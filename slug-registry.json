@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-11-27T23:36:40.387Z",
+  "lockedAt": "2026-11-28T23:38:42.238Z",
   "version": 1,
   "slugs": [
     {
@@ -1193,6 +1193,10 @@
     {
       "type": "article",
       "slug": "it-daily-2026-11-28"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-11-29"
     },
     {
       "type": "article",
