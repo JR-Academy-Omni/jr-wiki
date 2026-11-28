@@ -1,0 +1,292 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-11-29（Canvas 版）</title>
+<meta name="description" content="2026-11-29 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-11-29.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-11-29",
+  "summary": {
+    "hook": [
+      {
+        "text": "英国议会要Anthropic交出未删节METR报告"
+      },
+      {
+        "text": "亚马逊封堵AI购物代理"
+      },
+      {
+        "text": "Embo拿1.1亿美元种子轮做机器人模型"
+      }
+    ],
+    "sub": "感恩节周末新闻少，今天三条：一条AI安全评估的透明度，一条AI代理购物撞上零售商的墙，一条机器人基础模型融资。每条都对过一手原文和独立媒体。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#EF4444",
+        "t": "英国议会委员会致信Anthropic，要求12月4日前交出METR评估报告中被删节的内容"
+      },
+      {
+        "num": "02",
+        "cat": "代理",
+        "numColor": "#3B82F6",
+        "t": "AI购物代理被亚马逊等网站封堵，Visa基准测试里42.8%的测试运行失败"
+      },
+      {
+        "num": "03",
+        "cat": "融资",
+        "numColor": "#10A37F",
+        "t": "机器人AI公司Embo完成1.1亿美元种子轮，a16z领投，NVIDIA参投"
+      }
+    ]
+  },
+  "mp": {
+    "title": "英国议会要Anthropic交出未删节METR报告，亚马逊封堵AI购物代理，Embo拿1.1亿美元种子轮"
+  },
+  "news": [
+    {
+      "slug": "01-uk-parliament-anthropic-metr",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全",
+        "mid": "UNREDACTED REPORT",
+        "bot": "2026.11.29",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "英国议会要Anthropic交出未删节METR报告"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "METR评估里大部分关键证据被删，议会给了12月4日的期限。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "英国议会一个委员会主席11月27日致信Anthropic，要METR 11月5日报告的完整版。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "METR自己说，最有说服力的证据大部分被Anthropic删了，公众只能信评估方的判断。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "第三方评估能否看到原始证据，会决定企业采购时这类报告还有多少参考价值。"
+        }
+      ],
+      "src": "📎 metr.org · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "METR",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+          "claim": "METR在Anthropic做了高权限评估",
+          "quote": "METR staff performed a high-access evaluation at Anthropic to assess the degree to which AI is accelerating AI R&D"
+        },
+        {
+          "type": "primary",
+          "publisher": "METR",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+          "claim": "大部分关键证据被删节",
+          "quote": "Anthropic redacted a majority of the evidence we found most informative for these conclusions."
+        },
+        {
+          "type": "primary",
+          "publisher": "METR",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+          "claim": "加速倍数的不确定区间",
+          "quote": "we would not be surprised if the true acceleration was closer to 1.3x or 3x the historical rate."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "claim": "致信日期",
+          "quote": "made the request in a letter dated November 27."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "claim": "回复期限",
+          "quote": "wants the redacted material by December 4, along with an explanation of why it was redacted."
+        }
+      ]
+    },
+    {
+      "slug": "02-ai-shopping-agents-blocked",
+      "idx": "02",
+      "catText": "代理",
+      "accent": "#3B82F6",
+      "bg": {
+        "top": "代理",
+        "mid": "AGENTS BLOCKED",
+        "bot": "2026.11.29",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "AI购物代理撞上亚马逊的墙"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "零售商开始封堵代理，Visa测试里近一半运行失败。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "CNBC报道，亚马逊把AI购物代理整站挡在外面，9月还封了Meta的Muse。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "Visa测了22个模型，42.8%的测试运行失败，失败里54%照样下了单。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "做电商代理的团队，网站准入和买错东西的风险，都比模型能力更早卡住你。"
+        }
+      ],
+      "src": "📎 visa.com · cnbc.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Visa",
+          "url": "https://investor.visa.com/news/news-details/2026/Visa-Releases-First-of-Its-Kind-Industry-Benchmark-for-AI-Shopping-Almost-Half-of-Test-Runs-Fail/default.aspx",
+          "claim": "失败率",
+          "quote": "models failed 42.8% of test runs"
+        },
+        {
+          "type": "primary",
+          "publisher": "Visa",
+          "url": "https://investor.visa.com/news/news-details/2026/Visa-Releases-First-of-Its-Kind-Industry-Benchmark-for-AI-Shopping-Almost-Half-of-Test-Runs-Fail/default.aspx",
+          "claim": "测试范围",
+          "quote": "The first round of tests involved 22 different AI models from 12 labs"
+        },
+        {
+          "type": "primary",
+          "publisher": "Visa",
+          "url": "https://investor.visa.com/news/news-details/2026/Visa-Releases-First-of-Its-Kind-Industry-Benchmark-for-AI-Shopping-Almost-Half-of-Test-Runs-Fail/default.aspx",
+          "claim": "失败仍下单",
+          "quote": "About 1-in-2 (54%) of failed runs still ended in the AI making a purchase."
+        },
+        {
+          "type": "independent",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+          "claim": "亚马逊整站封堵",
+          "quote": "Amazon has responded the most aggressively to agents by walling off its site entirely."
+        },
+        {
+          "type": "independent",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+          "claim": "封堵Meta Muse",
+          "quote": "In September, the company also blocked Meta's Muse from shopping on its platform"
+        }
+      ]
+    },
+    {
+      "slug": "03-embo-110m-seed",
+      "idx": "03",
+      "catText": "融资",
+      "accent": "#10A37F",
+      "bg": {
+        "top": "融资",
+        "mid": "$110M SEED",
+        "bot": "2026.11.29",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Embo拿1.1亿美元种子轮做机器人模型"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "a16z领投，Khosla、DST和NVIDIA参投，产品细节未公布。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "机器人AI公司Embo宣布完成1.1亿美元种子轮，由Andreessen Horowitz领投。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "种子轮就过亿，说明资本在押机器人基础模型，Embo说要用强化学习从头训练。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "估值、产品和上线时间都没公布，现在只能当方向信号，不是可用的工具。"
+        }
+      ],
+      "src": "📎 embo.com · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Embo",
+          "url": "https://embo.com/introducing-embo",
+          "claim": "种子轮金额与领投方",
+          "quote": "We have raised a $110M Seed round led by Andreessen Horowitz."
+        },
+        {
+          "type": "primary",
+          "publisher": "Embo",
+          "url": "https://embo.com/introducing-embo",
+          "claim": "其他投资方",
+          "quote": "We are excited to partner with them, Khosla Ventures, DST Global, NVIDIA, and other strategic investors"
+        },
+        {
+          "type": "primary",
+          "publisher": "Embo",
+          "url": "https://embo.com/introducing-embo",
+          "claim": "团队训练基础设施经验",
+          "quote": "developed the infrastructure to train multimodal models across 70,000 GPUs"
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+          "claim": "训练路线",
+          "quote": "Embo says it's countering that by training a model from scratch with reinforcement learning."
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-11-29"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
