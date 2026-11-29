@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-11-30",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "本周 两条官网新闻",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共 33 场毕业典礼。",
+      "IMB 的 Mark Smythe 教授获 2026 Prime Minister's Prize for Innovation，他参与研发的两款药物今年获 FDA 批准。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "约 9,500 人下月毕业",
+        "data": "33 场典礼"
+      },
+      {
+        "num": "02",
+        "title": "IMB 教授获总理创新奖",
+        "data": "总理创新奖"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "约 9,500 名学生下月毕业",
+      "h2Sub": "St Lucia 和 Gatton 共 33 场典礼",
+      "h2Highlight": "33 场典礼",
+      "lead": "UQ 官网 11 月 27 日发布：下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共举办 33 场毕业典礼。",
+      "bullets": [
+        {
+          "k": "规模",
+          "v": "约 9,500 名学生，33 场典礼，St Lucia 和 Gatton 两个校区"
+        },
+        {
+          "k": "历史",
+          "v": "UQ 1913 年举办第一场毕业典礼，距建校 4 年，地点在布里斯班 CBD 的 Central Technical College"
+        },
+        {
+          "k": "Hood 颜色",
+          "v": "1990 年代末以前按学位和学科区分，1998 年起简化为区分学历层级"
+        },
+        {
+          "k": "Mayne Hall",
+          "v": "正在修复，2027 年起重新作为毕业典礼、公开讲座和音乐演出的专用场地"
+        },
+        {
+          "k": "Sashing ceremony",
+          "v": "即将毕业的原住民学生可参加 ATSIS Unit 主办的 sashing ceremony"
+        }
+      ],
+      "sourceQuote": "The first UQ graduation ceremony was held in 1913, 4 years after the University was founded.",
+      "sourceUrl": "https://news.uq.edu.au/2026-11-graduations-uq-caps-gowns-and-more-century-tradition",
+      "source": "UQ News · 2026-11-27"
+    },
+    {
+      "idx": "02",
+      "category": "学术荣誉",
+      "h2Main": "Mark Smythe 教授获总理创新奖",
+      "h2Sub": "参与创办 6 家公司",
+      "h2Highlight": "总理创新奖",
+      "lead": "UQ 官网 11 月 25 日发布：Institute for Molecular Bioscience 的 Mark Smythe 教授在堪培拉国会大厦获颁 2026 Prize for Innovation。",
+      "bullets": [
+        {
+          "k": "颁奖",
+          "v": "在堪培拉国会大厦由总理 Anthony Albanese 颁发"
+        },
+        {
+          "k": "身份",
+          "v": "UQ Institute for Molecular Bioscience 教授，Infensa Bioscience CEO"
+        },
+        {
+          "k": "创业",
+          "v": "参与创办 6 家公司，包括 Protagonist Therapeutics、Infensa Bioscience、Vast Bioscience"
+        },
+        {
+          "k": "新药",
+          "v": "参与研发的 Icotyde 和 Mimrylo 在 2026 年获美国 FDA 批准"
+        },
+        {
+          "k": "带人",
+          "v": "校长 Deborah Terry 教授表示他支持了 50 多位科学家的成长"
+        }
+      ],
+      "sourceQuote": "Professor Smythe has co-founded 6 companies, including Protagonist Therapeutics, Infensa Bioscience and Vast Bioscience.",
+      "sourceUrl": "https://news.uq.edu.au/2026-11-uq-professor-awarded-prime-ministers-prize-innovation",
+      "source": "UQ News · 2026-11-25"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ官网两条 · 数据都来自官方原文",
+    "items": [
+      {
+        "n": "01",
+        "title": "约 9,500 名学生下月毕业",
+        "body": "下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共 33 场毕业典礼。"
+      },
+      {
+        "n": "02",
+        "title": "Mark Smythe 教授获总理创新奖",
+        "body": "IMB 的 Mark Smythe 教授获 2026 Prime Minister's Prize for Innovation，他参与研发的两款药物今年获 FDA 批准。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金 + 科研 + 招生一手同步",
+      "badge": "11/30"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 本周两条新闻",
+      "body": "UQ 官网这周两条，我都读完了。\n\n一条是下个月的毕业季安排，一条是 IMB 教授拿了总理创新奖。\n\n下面一张图一条，关键句贴了官网原文。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "下个月 33 场毕业典礼",
+      "body": "官网 11/27 发的：下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区一共 33 场典礼 🎓\n\n要毕业的同学可以先跟家里人对一下时间，机票早订早安心。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "Hood 颜色原来有讲究",
+      "body": "官网原文：Until the late 1990s, UQ used hood colours to distinguish individual degrees and disciplines.\n\n1998 年起改成按学历层级区分。\n\n还有一个冷知识：UQ 的毕业典礼从 1913 年就开始办了。Mayne Hall 修好后，2027 年起会重新用来办典礼。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "生物医药方向看这条",
+      "body": "IMB 的 Mark Smythe 教授拿了 2026 Prime Minister's Prize for Innovation，在国会大厦领的奖。\n\n他参与创办了 6 家公司，参与研发的 Icotyde 和 Mimrylo 今年拿到 FDA 批准。\n\n我在纠结读研要不要往转化医学方向靠，这种案例看完确实心动。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "这两条一条偏校园、一条偏科研，跟奖学金和招生没关系。\n\n今年要在 St Lucia 或 Gatton 毕业的同学扣 1，大家都订到几号的场次了？",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ 下月 33 场毕业典礼约 9,500 人毕业；IMB 教授 Mark Smythe 获总理创新奖",
+    "lead": "本周昆士兰大学官网发布两条消息。下面逐条拆，原文都对着官网核过。",
+    "newsBodies": [
+      {
+        "h2": "01 约 9,500 名学生下月毕业",
+        "paragraphs": [
+          "UQ 官网 11 月 27 日发布：下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共举办 33 场毕业典礼。",
+          "官网原文：The first UQ graduation ceremony was held in 1913, 4 years after the University was founded. 那场典礼在布里斯班 CBD Old Government House 附近的 Central Technical College 举行。",
+          "官网原文：Until the late 1990s, UQ used hood colours to distinguish individual degrees and disciplines. 到 1998 年简化为用 hood 颜色区分学历层级。正在修复的 Mayne Hall 从 2027 年起会重新作为毕业典礼、公开讲座和音乐演出的专用场地；即将毕业的原住民学生可参加 ATSIS Unit 主办的 sashing ceremony。"
+        ],
+        "sourceHtml": "UQ News · 2026-11-27 · <a href=\"https://news.uq.edu.au/2026-11-graduations-uq-caps-gowns-and-more-century-tradition\">uq.edu.au</a>"
+      },
+      {
+        "h2": "02 Mark Smythe 教授获总理创新奖",
+        "paragraphs": [
+          "UQ 官网 11 月 25 日发布：Institute for Molecular Bioscience 的 Mark Smythe 教授在堪培拉国会大厦获颁 2026 Prize for Innovation，由总理 Anthony Albanese 颁奖。他同时是 Infensa Bioscience 的 CEO。",
+          "官网原文：Professor Smythe has co-founded 6 companies, including Protagonist Therapeutics, Infensa Bioscience and Vast Bioscience. 他参与研发的 Icotyde 和 Mimrylo 两款药物在 2026 年获美国 FDA 批准；Protagonist 在 Nasdaq 上市，估值超过 AU$12 billion。",
+          "UQ 校长 Deborah Terry 教授表示，他支持了 50 多位科学家的成长。Smythe 教授自己的说法是：success was a “people game”。"
+        ],
+        "sourceHtml": "UQ News · 2026-11-25 · <a href=\"https://news.uq.edu.au/2026-11-uq-professor-awarded-prime-ministers-prize-innovation\">uq.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共 33 场毕业典礼。",
+        "IMB 的 Mark Smythe 教授获 2026 Prime Minister's Prize for Innovation，他参与研发的两款药物今年获 FDA 批准。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 2 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金、科研、招生一手同步"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UQ官网这周两条，我都读完了。\n\n第1条：下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共 33 场毕业典礼。\n\n第2条：IMB 的 Mark Smythe 教授获 2026 Prime Minister's Prize for Innovation，他参与研发的两款药物今年获 FDA 批准。\n\n今年要在 St Lucia 或 Gatton 毕业的同学扣 1，大家都订到几号的场次了？",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

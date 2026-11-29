@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-11-30",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "本周 两条官网新闻",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "五个与悉尼大学研究者合作的行业项目在 CRC-P 第 19 轮获近 $15 million，覆盖 AI、空间天气、可再生燃料、关键矿产和医疗。",
+      "Chris Maher、Mengyu Li、Ann-Na Cho、Natalie Matosin 四位学者获 2026 NSW Premier's Prizes for Science and Engineering。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "五个校企项目获资助",
+        "data": "近 1,500 万"
+      },
+      {
+        "num": "02",
+        "title": "四位学者获州长科学奖",
+        "data": "四位学者"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "五个校企项目获近 1,500 万澳元",
+      "h2Sub": "CRC-P 第 19 轮 · AI 是重点",
+      "h2Highlight": "近 1,500 万",
+      "lead": "悉尼大学官网 11 月 25 日发布：五个与悉尼大学研究者合作的行业项目，在澳洲政府 CRC-P 计划第 19 轮获得近 $15 million 资助。",
+      "bullets": [
+        {
+          "k": "空间天气",
+          "v": "物理学院 Iver Cairns 教授，与 Saber Astronautics、Deneb Space 合作，$2.975 million"
+        },
+        {
+          "k": "生物甲烷运输",
+          "v": "化学学院 Cameron Kepert 教授，与 Rux Energy 等合作，$3 million"
+        },
+        {
+          "k": "关键矿产 AI",
+          "v": "计算机学院 Nguyen Tran 副教授，与 Scimita Operations 合作开发 APSYN，$3 million"
+        },
+        {
+          "k": "精神类药物研发",
+          "v": "Nicholas Everett 博士，qEEG-AI 平台，$2.993 million"
+        },
+        {
+          "k": "尿路感染治疗",
+          "v": "医学科学学院 Jamie Triccas 教授，$2.971 million"
+        },
+        {
+          "k": "本轮规模",
+          "v": "CRC-P 第 19 轮共资助 30 个项目、139 个机构，重点在 AI"
+        }
+      ],
+      "sourceQuote": "Five industry-led research collaborations involving University of Sydney researchers have been awarded almost $15 million through Round 19 of the Australian Government’s Cooperative Research Centres Projects (CRC-P) program.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/11/25/14m-boost-for-sydney-industry-research-partnership.html",
+      "source": "The University of Sydney · 2026-11-25"
+    },
+    {
+      "idx": "02",
+      "category": "学术荣誉",
+      "h2Main": "四位学者获 NSW 州长科学奖",
+      "h2Sub": "医学、神经科学、可持续三个方向",
+      "h2Highlight": "四位学者",
+      "lead": "悉尼大学官网 11 月 25 日发布：四位悉尼大学研究者在 2026 NSW Premier's Prizes for Science and Engineering 获奖。",
+      "bullets": [
+        {
+          "k": "Chris Maher AM",
+          "v": "医学院教授，获 Excellence in Medical Biological Sciences；腰背痛研究影响 20 个国家 124 份以上临床指南"
+        },
+        {
+          "k": "Mengyu Li",
+          "v": "物理学院副教授，并列获 Early Career Researcher of the Year (Physical Sciences)；参与创建 GLORIA 数据库和联合国 Global Footprint Tool"
+        },
+        {
+          "k": "Ann-Na Cho",
+          "v": "生物医学工程学院博士，并列获同一奖项；在做人类脑类器官平台"
+        },
+        {
+          "k": "Natalie Matosin",
+          "v": "医学科学学院博士，获 Early Career Researcher of the Year (Biological Sciences)；研究精神疾病的生物学机制"
+        }
+      ],
+      "sourceQuote": "Four University of Sydney researchers have been recognised at the 2026 NSW Premier’s Prizes for Science and Engineering for their contributions to medical research, neuroscience and sustainability.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/11/25/sydney-researchers-awarded-nsw-premiers-prizes.html",
+      "source": "The University of Sydney · 2026-11-25"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD官网两条 · 数据都来自官方原文",
+    "items": [
+      {
+        "n": "01",
+        "title": "五个校企项目获近 1,500 万澳元",
+        "body": "五个与悉尼大学研究者合作的行业项目在 CRC-P 第 19 轮获近 $15 million，覆盖 AI、空间天气、可再生燃料、关键矿产和医疗。"
+      },
+      {
+        "n": "02",
+        "title": "四位学者获 NSW 州长科学奖",
+        "body": "Chris Maher、Mengyu Li、Ann-Na Cho、Natalie Matosin 四位学者获 2026 NSW Premier's Prizes for Science and Engineering。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金 + 科研 + 招生一手同步",
+      "badge": "11/30"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 本周两条新闻",
+      "body": "USYD 官网这周两条，我都读完了。\n\n一条是五个校企项目拿到 CRC-P 资助，一条是四位学者拿了 NSW 州长科学奖。\n\n下面一张图一条，关键句贴了官网原文。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "五个校企项目拿到资助",
+      "body": "官网 11/25 发的：五个和悉尼大学研究者合作的行业项目，在 CRC-P 第 19 轮拿到近 $15 million。\n\n方向有空间天气、生物甲烷运输、关键矿产、精神类药物研发和尿路感染治疗。本轮重点是 AI 🛰️",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "CS 同学可以留意这个",
+      "body": "计算机学院 Nguyen Tran 副教授和 Scimita Operations 合作，$3 million 做关键矿产的 AI 平台 APSYN。\n\n物理学院那个空间天气项目也用 AI，从卫星遥测数据判断太空环境。\n\n我在想要不要选门 AI 应用方向的 research project，这种校企项目看着挺实在。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "四位学者拿州长奖",
+      "body": "官网原文：Four University of Sydney researchers have been recognised at the 2026 NSW Premier’s Prizes for Science and Engineering.\n\nMaher 教授的腰背痛研究影响了 20 个国家的 124 份以上临床指南。Cho 博士说：Having come to Australia from overseas, this award is particularly meaningful.",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "这两条都偏科研，跟奖学金和招生没关系。\n\n在 Camperdown 读理工科的同学，你们有没有跟过校企合作项目？评论区说说体验。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "悉尼大学五个校企项目获近 1,500 万澳元 CRC-P 资助；四位学者获 2026 NSW 州长科学奖",
+    "lead": "本周悉尼大学官网发布两条消息。下面逐条拆，原文都对着官网核过。",
+    "newsBodies": [
+      {
+        "h2": "01 五个校企项目获近 1,500 万澳元",
+        "paragraphs": [
+          "悉尼大学官网 11 月 25 日发布：Five industry-led research collaborations involving University of Sydney researchers have been awarded almost $15 million through Round 19 of the Australian Government’s Cooperative Research Centres Projects (CRC-P) program.",
+          "五个项目分别是：物理学院 Iver Cairns 教授的 $2.975 million 实时空间天气服务；化学学院 Cameron Kepert 教授的 $3 million 生物甲烷运输系统；计算机学院 Nguyen Tran 副教授的 $3 million 关键矿产 AI 平台 APSYN；Nicholas Everett 博士的 $2.993 million 精神类药物研发 qEEG-AI 平台；Jamie Triccas 教授的 $2.971 million 慢性尿路感染治疗项目。",
+          "本轮 CRC-P 共资助 30 个项目、139 个机构，重点放在 AI。和 Cairns 教授合作的 Deneb Space，创始人 Anne Bettens 是悉尼大学校友。"
+        ],
+        "sourceHtml": "The University of Sydney · 2026-11-25 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/11/25/14m-boost-for-sydney-industry-research-partnership.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 四位学者获 NSW 州长科学奖",
+        "paragraphs": [
+          "悉尼大学官网 11 月 25 日发布：Four University of Sydney researchers have been recognised at the 2026 NSW Premier’s Prizes for Science and Engineering for their contributions to medical research, neuroscience and sustainability.",
+          "医学院 Chris Maher AM 教授获 Excellence in Medical Biological Sciences，他的腰背痛研究影响了 20 个国家的 124 份以上临床指南。物理学院 Mengyu Li 副教授与生物医学工程学院 Ann-Na Cho 博士并列获 NSW Early Career Researcher of the Year (Physical Sciences)。",
+          "医学科学学院 Natalie Matosin 博士获 NSW Early Career Researcher of the Year (Biological Sciences)，研究精神疾病的生物学机制。Cho 博士的获奖感言里提到：Having come to Australia from overseas, this award is particularly meaningful."
+        ],
+        "sourceHtml": "The University of Sydney · 2026-11-25 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/11/25/sydney-researchers-awarded-nsw-premiers-prizes.html\">sydney.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "五个与悉尼大学研究者合作的行业项目在 CRC-P 第 19 轮获近 $15 million，覆盖 AI、空间天气、可再生燃料、关键矿产和医疗。",
+        "Chris Maher、Mengyu Li、Ann-Na Cho、Natalie Matosin 四位学者获 2026 NSW Premier's Prizes for Science and Engineering。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 2 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金、科研、招生一手同步"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "USYD官网这周两条，我都读完了。\n\n第1条：五个与悉尼大学研究者合作的行业项目在 CRC-P 第 19 轮获近 $15 million，覆盖 AI、空间天气、可再生燃料、关键矿产和医疗。\n\n第2条：Chris Maher、Mengyu Li、Ann-Na Cho、Natalie Matosin 四位学者获 2026 NSW Premier's Prizes for Science and Engineering。\n\n在 Camperdown 读理工科的同学，你们有没有跟过校企合作项目？评论区说说体验。",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
