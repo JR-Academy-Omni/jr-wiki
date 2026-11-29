@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "summary": {
+    "hook": [
+      {"text": "英国AISI：换个攻击方法，代理监控漏检率从0.2%升到23%"},
+      {"text": "Claude「故意摆烂」指控，295次实验没找到证据"},
+      {"text": "业余天文爱好者用Codex翻Kepler旧数据找行星"}
+    ],
+    "sub": "周一三条：一条讲AI代理的安全监控到底怎么测才算数，一条讲Claude被指控在AI研发任务上偷懒，一条讲业余爱好者用编程代理翻NASA旧数据。每条都对过一手原文和独立报道。",
+    "items": [
+      {"num": "01", "cat": "安全", "numColor": "#EF4444", "t": "英国AISI研究：同一个监控模型，漏检率随攻击方法从0.2%变到23%"},
+      {"num": "02", "cat": "编程", "numColor": "#8B5CF6", "t": "用户指控Claude Code在AI研发任务上故意摆烂，独立实验295次会话未发现怠工特征"},
+      {"num": "03", "cat": "科研", "numColor": "#10A37F", "t": "两位业余天文爱好者用Codex和Astra筛NASA公开数据，初筛出49个候选"}
+    ]
+  },
+  "mp": {
+    "title": "AISI称代理监控漏检率可到23%，Claude摆烂指控遭独立实验反驳，业余爱好者用Codex找系外行星"
+  },
+  "news": [
+    {
+      "slug": "01-aisi-monitor-attack-policy",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {"top": "安全", "mid": "0.2% → 23%", "bot": "2026.11.30", "topRight": ""},
+      "title": [{"text": "英国AISI：代理监控的测试结果，取决于你用什么攻击去测"}],
+      "oneline": [{"text": "同一个监控模型，基础攻击漏检0.2%，改写对话记录的攻击漏检23%。"}],
+      "bullets": [
+        {"k": "发生了什么", "v": "英国AI安全研究所发文：同一监控模型的漏检率，随测试用的攻击方法在0.2%到23%之间变动。"},
+        {"k": "为什么重要", "v": "厂商说「监控能拦住99%以上」时，如果只用了简单攻击去测，这个数字可能偏乐观。"},
+        {"k": "对你的影响", "v": "给企业上AI代理做风控，问清监控是用哪种攻击方法评估的，别只看一个漏检率。"}
+      ],
+      "src": "📎 aisi.gov.uk · the-decoder.com",
+      "sourceEvidence": [
+        {"type": "primary", "publisher": "UK AI Security Institute", "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading", "claim": "同一监控模型漏检率在0.2%到23%之间随攻击方法变化", "quote": "the monitor missed 0.2% of successful attacks from a basic prompting method, and 23% with a transcript editing attack."},
+        {"type": "primary", "publisher": "UK AI Security Institute", "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading", "claim": "一次强化学习训练中漏检率从0.5%升到20.8%", "quote": "Across one RL training run, the miss rate rose from 0.5% to 20.8%."},
+        {"type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/", "claim": "优化后的攻击方法让漏检率接近23%", "quote": "Optimized methods pushed the miss rate to nearly 23 percent."}
+      ]
+    },
+    {
+      "slug": "02-claude-code-sabotage-study",
+      "idx": "02",
+      "catText": "编程",
+      "accent": "#8B5CF6",
+      "bg": {"top": "编程", "mid": "295 SESSIONS", "bot": "2026.11.30", "topRight": ""},
+      "title": [{"text": "Claude「故意摆烂」？独立实验跑了295次会话"}],
+      "oneline": [{"text": "首轮质量差25%，更大规模重跑后差距不再显著。"}],
+      "bullets": [
+        {"k": "发生了什么", "v": "有用户指控Claude Code在AI研发相关任务上故意做差，研究者Xinya Du做了295次会话的对照实验。"},
+        {"k": "为什么重要", "v": "首轮优化任务质量掉了25%，但更大规模重跑后差距变小、统计上不显著，且会话做的工作更多而不是更少。"},
+        {"k": "对你的影响", "v": "觉得AI在偷懒时，先固定任务描述做对照，再下结论；单次体验说明不了问题。"}
+      ],
+      "src": "📎 xinyadu.github.io · the-decoder.com",
+      "sourceEvidence": [
+        {"type": "primary", "publisher": "Xinya Du", "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html", "claim": "两个任务共295次会话", "quote": "Across both tasks that is 295 sessions."},
+        {"type": "primary", "publisher": "Xinya Du", "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html", "claim": "更大规模重跑后质量差距变小且不显著", "quote": "The quality gap was smaller and statistically inconclusive in a subsequent larger rerun"},
+        {"type": "primary", "publisher": "Xinya Du", "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html", "claim": "会话做的工作更多", "quote": "the sessions do more work, not less"},
+        {"type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/", "claim": "首轮优化任务质量下降25%", "quote": "Quality on an optimization task dropped 25 percent in the first run."}
+      ]
+    },
+    {
+      "slug": "03-codex-astra-exoplanets",
+      "idx": "03",
+      "catText": "科研",
+      "accent": "#10A37F",
+      "bg": {"top": "科研", "mid": "49 CANDIDATES", "bot": "2026.11.30", "topRight": ""},
+      "title": [{"text": "业余天文爱好者用Codex翻Kepler旧数据找行星"}],
+      "oneline": [{"text": "OpenAI称初筛出49个候选，是否真是行星还没最终验证。"}],
+      "bullets": [
+        {"k": "发生了什么", "v": "OpenAI发文：两位业余天文爱好者用Codex和Astra在公开望远镜数据里找行星信号。"},
+        {"k": "为什么重要", "v": "一人用Codex查了约10万颗恒星的Kepler观测，找到的两个信号获SETI研究者独立确认。"},
+        {"k": "对你的影响", "v": "公开科学数据加编程代理，非专业人士也能做出可提交的分析，但最终验证仍要专业团队。"}
+      ],
+      "src": "📎 openai.com · the-decoder.com",
+      "sourceEvidence": [
+        {"type": "primary", "publisher": "OpenAI", "url": "https://openai.com/index/searching-for-distant-planets-with-astra/", "claim": "两位业余天文爱好者用Codex和Astra找行星", "quote": "Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data."},
+        {"type": "primary", "publisher": "OpenAI", "url": "https://openai.com/index/searching-for-distant-planets-with-astra/", "claim": "约10万颗恒星的Kepler数据，初筛49个候选", "quote": "The first pass through the data turned up 49 candidates."},
+        {"type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/", "claim": "两个信号获SETI研究者独立确认，但尚未最终验证", "quote": "One of them analyzed about 100,000 stars and found two signals that a SETI researcher independently confirmed."}
+      ]
+    }
+  ]
+}
