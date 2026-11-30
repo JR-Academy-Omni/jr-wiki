@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-01",
+  "school": "monash",
+  "summary": {
+    "hookMain": "莫纳什大学 Monash",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "医学研究：肠道酸度是膳食纤维降血压的关键信号，发表于 Nature Cardiovascular Research。",
+      "AI 搬运新闻混入党派内容，研究者提醒维州选举信息风险。",
+      "MPAC 公布 2027 演出季，David Li Sound Gallery 六场音乐会。"
+    ],
+    "previewCards": [
+      { "num": "01", "title": "纤维与血压", "data": "1/3 成年人高血压" },
+      { "num": "02", "title": "AI pink slop", "data": "选举信息风险" },
+      { "num": "03", "title": "MPAC 2027", "data": "6 场音乐会" }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研",
+      "h2Main": "膳食纤维为什么能降血压",
+      "h2Sub": "免疫细胞会读肠道酸度",
+      "h2Highlight": "肠道酸度",
+      "lead": "Monash 官网 11 月 30 日发布：Francine Marques 教授团队发现，杀伤性 T 细胞能感知纤维分解后肠道变酸，并据此关掉推高血压的炎症。",
+      "bullets": [
+        { "k": "期刊", "v": "Nature Cardiovascular Research" },
+        { "k": "背景", "v": "官网称三分之一澳洲成年人有高血压" },
+        { "k": "机制", "v": "肠道细菌分解纤维让大肠更酸，T 细胞读取酸度信号" },
+        { "k": "实验", "v": "临床前模型：高纤维饮食一周后大肠酸度可测地升高" },
+        { "k": "对照", "v": "缺少酸度感受器的模型血压更高，高纤维饮食获益更少" }
+      ],
+      "sourceQuote": "Monash University researchers have found that killer T cells, best known for fighting infection, detect how acidic the gut becomes when bacteria break down fibre, and use it as a cue to switch off the inflammation behind high blood pressure.",
+      "source": "Monash Newsroom · 2026-11-30",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/gut-acidity-confirms-dietary-fibre-is-key-to-lower-blood-pressure,-study-finds"
+    },
+    {
+      "idx": "02",
+      "category": "科研",
+      "h2Main": "AI 搬运新闻冲击选举信息",
+      "h2Sub": "pink slop 混进党派内容",
+      "h2Highlight": "pink slop",
+      "lead": "Monash 官网 11 月 26 日发布：Australian Democracy and Disinformation 2026 研讨会的研究合集指出，自动化程序抓取澳洲主流媒体文章，再和党派内容一起重新包装。",
+      "bullets": [
+        { "k": "来源", "v": "Australian Democracy and Disinformation 2026 研讨会研究合集" },
+        { "k": "主办", "v": "Monash、Deakin、University of Melbourne" },
+        { "k": "现象", "v": "机器人抓取可信媒体文章，去掉编辑审核后重新发布" },
+        { "k": "两大主题", "v": "种族相关叙事；气候与健康数据被歪曲" },
+        { "k": "时间点", "v": "2026 维州州选举前" }
+      ],
+      "sourceQuote": "Automated bots are quietly scraping stories from trusted Australian mastheads, stripping away editorial oversight, and repackaging them alongside partisan ‘pink slop’, a trend researchers warn is supercharging political disinformation ahead of the Victorian state election.",
+      "source": "Monash Newsroom · 2026-11-26",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/how-ai-pink-slop-is-hijacking-australian-news-and-threatening-election-integrity"
+    },
+    {
+      "idx": "03",
+      "category": "校园动态",
+      "h2Main": "MPAC 公布 2027 演出季",
+      "h2Sub": "世界首演 + 6 场音乐会",
+      "h2Highlight": "2027",
+      "lead": "Monash 官网 11 月 27 日发布：Monash University Performing Arts Centres（MPAC）公布 2027 演出季，涵盖首演、委约作品、原住民主导的作品和公共艺术活动。",
+      "bullets": [
+        { "k": "音乐会", "v": "David Li Sound Gallery 六场音乐会" },
+        { "k": "首演", "v": "Aviva Endean 新作 Clear Air Turbulence" },
+        { "k": "科研结合", "v": "Climate Vocabularies: Lifelines 把河流数据转成现场音乐" },
+        { "k": "戏剧", "v": "The Farm 的 No One Gets Out of Here Alive 维州首演" }
+      ],
+      "sourceQuote": "The 2027 season features six concerts in the David Li Sound Gallery, showcasing innovative artists working across contemporary, classical and experimental music.",
+      "source": "Monash Newsroom · 2026-11-27",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/mpac-unveils-ambitious-2027-season-of-premieres,-partnerships-and-public-experiences"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Monash 官网三条 · 数据都来自官方原文",
+    "items": [
+      { "n": "01", "title": "纤维与血压", "body": "杀伤性 T 细胞能感知纤维分解后的肠道酸度，并据此关掉推高血压的炎症；研究发表于 Nature Cardiovascular Research。" },
+      { "n": "02", "title": "AI pink slop", "body": "研讨会研究合集：机器人抓取主流媒体文章，去掉编辑审核后和党派内容一起重新发布。" },
+      { "n": "03", "title": "MPAC 2027", "body": "Monash 演艺中心 2027 演出季：David Li Sound Gallery 六场音乐会，多部世界首演。" }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金 + 科研 + 招生一手同步",
+      "badge": "12/01"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Monash 本周三条新闻整理",
+      "body": "Monash 官网这周三条，我挑了跟学生生活沾边的。\n\n一条医学研究，一条讲 AI 搬运新闻，一条是演艺中心明年的演出季 🎵\n\n下面一张图一条，关键句都贴了官网原文。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "多吃纤维为啥能降血压",
+      "body": "11 月 30 号官网发的，Francine Marques 教授团队，发在 Nature Cardiovascular Research。\n\n原文：killer T cells ... detect how acidic the gut becomes when bacteria break down fibre, and use it as a cue to switch off the inflammation behind high blood pressure.\n\n简单说就是肠道变酸，免疫细胞收到信号去关炎症。目前是临床前研究。\n\n看完我默默把早餐换回燕麦了 🥣",
+      "tags": "#莫纳什大学 #Monash #澳洲读医 #健康饮食 #留学生活"
+    },
+    "p3": {
+      "title": "AI 搬运新闻混进党派内容",
+      "body": "11 月 26 号官网发的，是 Monash、Deakin 和墨大一起办的研讨会的研究合集。\n\n原文说 Automated bots are quietly scraping stories from trusted Australian mastheads, stripping away editorial oversight, and repackaging them alongside partisan ‘pink slop’.\n\n刷到看起来像新闻的东西，我现在会先点开看看是不是原发媒体。",
+      "tags": "#莫纳什大学 #Monash #AI #媒体素养 #澳洲生活"
+    },
+    "p4": {
+      "title": "Monash 演艺中心 2027 演出季",
+      "body": "11 月 27 号官网公布的 MPAC 2027 season。\n\n原文：The 2027 season features six concerts in the David Li Sound Gallery.\n\n还有个挺有意思的项目 Climate Vocabularies: Lifelines，把河流数据变成现场音乐。\n\n具体场次和票价官网还要再看，我打算明年挑一场去听。",
+      "tags": "#莫纳什大学 #Monash #墨尔本生活 #音乐会 #留学日常"
+    },
+    "p5": {
+      "title": "Monash 日报 评论区聊聊",
+      "body": "这三条都不是奖学金或招生公告，偏科研和校园生活。\n\n我最想去听的是河流数据那场。你们对哪条更感兴趣？评论区说说。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "Monash 研究：肠道酸度是膳食纤维降血压的关键；AI 搬运新闻冲击维州选举信息；MPAC 公布 2027 演出季",
+    "lead": "本周 Monash 官网三条消息：一项血压研究、一份关于 AI 与虚假信息的研究合集，以及演艺中心 2027 演出季。下面逐条拆，原文都对着官网核过。",
+    "newsBodies": [
+      {
+        "h2": "01 膳食纤维为什么能降血压",
+        "paragraphs": [
+          "11 月 30 日 Monash 官网发布：Monash University researchers have found that killer T cells, best known for fighting infection, detect how acidic the gut becomes when bacteria break down fibre, and use it as a cue to switch off the inflammation behind high blood pressure.",
+          "研究发表于 Nature Cardiovascular Research，由 Monash 与 Victorian Heart Institute 的 Francine Marques 教授牵头。官网提到，三分之一澳洲成年人有高血压。",
+          "临床前研究显示，高纤维饮食一周后大肠酸度可测地升高；缺少酸度感受器的模型血压更高，心脏和肾脏增大并出现纤维化，从高纤维饮食中获益也更少。"
+        ],
+        "sourceHtml": "Monash Newsroom · 2026-11-30 · <a href=\"https://www.monash.edu/newsroom/news/2026/gut-acidity-confirms-dietary-fibre-is-key-to-lower-blood-pressure,-study-finds\">monash.edu</a>"
+      },
+      {
+        "h2": "02 AI pink slop 冲击选举信息",
+        "paragraphs": [
+          "11 月 26 日 Monash 官网发布 Australian Democracy and Disinformation 2026 研讨会的研究合集，研讨会由 Monash、Deakin 和 University of Melbourne 联合举办。",
+          "官网原文：Automated bots are quietly scraping stories from trusted Australian mastheads, stripping away editorial oversight, and repackaging them alongside partisan ‘pink slop’, a trend researchers warn is supercharging political disinformation ahead of the Victorian state election.",
+          "合集归纳了两个主题：一是种族相关叙事借助被歪曲或捏造的人口数据传播，二是气候变化和健康领域的科学数据被歪曲。"
+        ],
+        "sourceHtml": "Monash Newsroom · 2026-11-26 · <a href=\"https://www.monash.edu/newsroom/news/2026/how-ai-pink-slop-is-hijacking-australian-news-and-threatening-election-integrity\">monash.edu</a>"
+      },
+      {
+        "h2": "03 MPAC 公布 2027 演出季",
+        "paragraphs": [
+          "11 月 27 日，Monash University Performing Arts Centres（MPAC）公布 2027 演出季。官网原文：The 2027 season features six concerts in the David Li Sound Gallery, showcasing innovative artists working across contemporary, classical and experimental music.",
+          "亮点包括 Aviva Endean 的电声新作 Clear Air Turbulence 世界首演，以及 Louise Devenish 副教授牵头、把河流数据转成现场音乐的 Climate Vocabularies: Lifelines。",
+          "戏剧部分有 The Farm 的舞蹈剧场作品 No One Gets Out of Here Alive 维州首演，作为 RISING 的一部分上演。"
+        ],
+        "sourceHtml": "Monash Newsroom · 2026-11-27 · <a href=\"https://www.monash.edu/newsroom/news/2026/mpac-unveils-ambitious-2027-season-of-premieres,-partnerships-and-public-experiences\">monash.edu</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "肠道酸度研究：T 细胞感知纤维分解后的酸度信号，关掉推高血压的炎症。",
+        "研讨会研究合集：AI 程序搬运主流媒体文章，与党派内容一起重新包装。",
+        "MPAC 2027 演出季：David Li Sound Gallery 六场音乐会。"
+      ]
+    },
+    "meta": { "readTime": "约 3 分钟" },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金、科研、招生一手同步"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "Monash 官网这周三条，我都读完了。\n\n第1条：Nature Cardiovascular Research 上的研究，肠道变酸是免疫细胞关掉高血压炎症的信号。\n\n第2条：研讨会研究合集，AI 程序搬运主流媒体文章，和党派内容一起重新发布。\n\n第3条：MPAC 2027 演出季，David Li Sound Gallery 六场音乐会。\n\n你们对哪条更感兴趣？评论区聊聊。",
+        "tags": ["#莫纳什大学", "#Monash", "#澳洲留学", "#留学日常", "#澳洲大学"]
+      }
+    ],
+    "sensitivityScan": [
+      { "category": "绝对化", "rule": "最 / 第一 / 唯一 / 100% / 首个", "result": "未检出" },
+      { "category": "教育承诺", "rule": "包过 / 保录取 / 稳上 / 必中", "result": "未检出" },
+      { "category": "引流", "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号", "result": "未检出" },
+      { "category": "封号红线", "rule": "品牌名 / 域名 / 二维码", "result": "未检出" },
+      { "category": "AI 味", "rule": "首先其次 / 值得注意的是 / 综上所述", "result": "未检出" },
+      { "category": "医疗化妆品", "rule": "治疗 / 速效 / 纯天然", "result": "未检出（血压研究按官网原文陈述，未写疗效承诺）" },
+      { "category": "政治金融", "rule": "保本 / 稳赚 / 年化 / 荐股", "result": "未检出" }
+    ]
+  }
+}

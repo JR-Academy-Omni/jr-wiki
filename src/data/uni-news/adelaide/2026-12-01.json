@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-01",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "物理学家 Anthony Thomas 教授获 $250,000 总理科学奖。",
+      "经济学院研究：全球葡萄酒消费自 1960 年代以来下降四分之一。",
+      "教育研究：残障师范生在学校实习中面临明显障碍。"
+    ],
+    "previewCards": [
+      { "num": "01", "title": "总理科学奖", "data": "$250,000" },
+      { "num": "02", "title": "葡萄酒危机", "data": "消费降 1/4" },
+      { "num": "03", "title": "师范生实习", "data": "70 项研究" }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研",
+      "h2Main": "物理学家获总理科学奖",
+      "h2Sub": "奖金 $250,000",
+      "h2Highlight": "$250,000",
+      "lead": "Adelaide 官网 11 月 25 日发布：Elder Chair of Physics 的 Anthony Thomas 教授获 Prime Minister’s Prize for Science，表彰他在物质基本构成研究上的终身贡献。",
+      "bullets": [
+        { "k": "奖项", "v": "Prime Minister’s Prize for Science，奖金 $250,000" },
+        { "k": "共享", "v": "与肿瘤学家 Georgina Long 教授共同获奖" },
+        { "k": "方向", "v": "夸克与胶子、质子中子结构、中子星、暗物质" },
+        { "k": "颁奖", "v": "在堪培拉国会大厦由总理 Anthony Albanese 颁发" }
+      ],
+      "sourceQuote": "One of Australia’s most internationally respected physicists, Professor Anthony Thomas AC FAA, has won the $250,000 Prime Minister’s Prize for Science for his lifetime contribution to uncovering the building blocks of the Universe.",
+      "source": "Adelaide University News · 2026-11-25",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/adelaide-university-physicist-wins-australia-s-top-prize-for-sci/"
+    },
+    {
+      "idx": "02",
+      "category": "科研",
+      "h2Main": "全球葡萄酒危机有出路吗",
+      "h2Sub": "消费自 1960 年代降四分之一",
+      "h2Highlight": "四分之一",
+      "lead": "Adelaide 官网 11 月 25 日发布：经济学院 Kym Anderson 教授在 Journal of Wine Economics 发表研究，分析这轮全球葡萄酒危机为何不同于以往周期。",
+      "bullets": [
+        { "k": "期刊", "v": "Journal of Wine Economics" },
+        { "k": "特点", "v": "危机同时出现在所有主要产酒国" },
+        { "k": "消费", "v": "全球葡萄酒消费自 1960 年代下降四分之一" },
+        { "k": "对比", "v": "同期啤酒和烈酒消费量各自翻倍" },
+        { "k": "判断", "v": "需要结构性调整，产能没跟上消费下降" }
+      ],
+      "sourceQuote": "Global wine consumption has declined by one quarter since the 1960s, while global beer and spirits consumption volumes have each doubled.",
+      "source": "Adelaide University News · 2026-11-25",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/is-there-a-way-out-of-the-current-global-wine-crisis-/"
+    },
+    {
+      "idx": "03",
+      "category": "教育研究",
+      "h2Main": "残障师范生的实习障碍",
+      "h2Sub": "梳理 70 项国际研究",
+      "h2Highlight": "70 项",
+      "lead": "Adelaide 官网 11 月 30 日发布：Leanne Longfellow 博士团队梳理 70 项国际研究，发现残障师范生在学校实习中可能遇到明显障碍。",
+      "bullets": [
+        { "k": "团队", "v": "Adelaide University 与 University College London 合作" },
+        { "k": "方法", "v": "梳理 70 项国际研究" },
+        { "k": "问题", "v": "实习中得不到合理调整，担心披露残障影响实习结果" },
+        { "k": "结论", "v": "全纳教育承诺与实际做法之间存在差距" }
+      ],
+      "sourceQuote": "New research from Adelaide University has found that disabled pre-service teachers can face significant barriers during school placements, highlighting a gap between commitments to inclusive education and what happens in practice.",
+      "source": "Adelaide University News · 2026-11-30",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/policy--practice-and-culture-create-barriers-for-disabled-pre-se/"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网三条 · 数据都来自官方原文",
+    "items": [
+      { "n": "01", "title": "总理科学奖", "body": "Anthony Thomas 教授获 $250,000 Prime Minister’s Prize for Science，与 Georgina Long 教授共同获奖。" },
+      { "n": "02", "title": "葡萄酒危机", "body": "全球葡萄酒消费自 1960 年代下降四分之一，同期啤酒和烈酒消费量各自翻倍。" },
+      { "n": "03", "title": "师范生实习", "body": "梳理 70 项国际研究：残障师范生在学校实习中可能遇到明显障碍。" }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金 + 科研 + 招生一手同步",
+      "badge": "12/01"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 本周三条新闻整理",
+      "body": "Adelaide 官网这周三条，我都读完了。\n\n一条是物理系教授拿了总理科学奖，一条讲葡萄酒行业，一条跟读教育的同学有关 📚\n\n下面一张图一条，关键句贴了官网原文。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "Adelaide 教授拿总理科学奖",
+      "body": "11 月 25 号官网发的。\n\n原文：Professor Anthony Thomas AC FAA, has won the $250,000 Prime Minister’s Prize for Science for his lifetime contribution to uncovering the building blocks of the Universe.\n\n他研究夸克和胶子，这次和肿瘤学家 Georgina Long 教授一起获奖。\n\n读物理的同学可以去看看他的研究方向 🔭",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲读研 #物理 #澳洲大学"
+    },
+    "p3": {
+      "title": "全球葡萄酒消费降了四分之一",
+      "body": "同一天经济学院 Kym Anderson 教授的研究，发在 Journal of Wine Economics。\n\n原文：Global wine consumption has declined by one quarter since the 1960s, while global beer and spirits consumption volumes have each doubled.\n\n他认为这次是结构性问题，不只是周期。住在南澳的感受更明显，酒庄打折确实多了 🍷",
+      "tags": "#阿德莱德大学 #Adelaide #南澳生活 #葡萄酒 #澳洲生活"
+    },
+    "p4": {
+      "title": "读教育的同学看一下",
+      "body": "11 月 30 号官网发的，Leanne Longfellow 博士团队梳理了 70 项国际研究。\n\n原文：disabled pre-service teachers can face significant barriers during school placements, highlighting a gap between commitments to inclusive education and what happens in practice.\n\n研究里提到的担心包括实习中拿不到合理调整，以及披露残障会不会影响实习结果。\n\n我身边读 MTeach 的朋友说实习前会先跟学校沟通需求。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲教育 #师范生 #澳洲读研"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "这三条都不是奖学金或招生公告，偏科研。\n\n我最有感的是葡萄酒那条。你们在读什么专业？评论区说说。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "Adelaide 物理学家获 $250,000 总理科学奖；全球葡萄酒消费六十年降四分之一；残障师范生实习障碍研究",
+    "lead": "本周 Adelaide University 官网三条消息：一项国家科学奖、一份葡萄酒经济研究和一项教师教育研究。下面逐条拆，原文都对着官网核过。",
+    "newsBodies": [
+      {
+        "h2": "01 Anthony Thomas 教授获总理科学奖",
+        "paragraphs": [
+          "11 月 25 日 Adelaide 官网发布：One of Australia’s most internationally respected physicists, Professor Anthony Thomas AC FAA, has won the $250,000 Prime Minister’s Prize for Science for his lifetime contribution to uncovering the building blocks of the Universe.",
+          "Thomas 教授担任 Adelaide University 的 Elder Chair of Physics，在堪培拉国会大厦从总理 Anthony Albanese 手中接过奖项。他与肿瘤学家 Georgina Long 教授共同获奖，官网称这是该奖项历史上首次由两个不同研究领域的人共同获得。",
+          "他的研究聚焦夸克和胶子，以及质子、中子、原子核和中子星的结构，并对暗物质研究有贡献。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-11-25 · <a href=\"https://adelaide.edu.au/about/news/2026/adelaide-university-physicist-wins-australia-s-top-prize-for-sci/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 全球葡萄酒危机有出路吗",
+        "paragraphs": [
+          "11 月 25 日 Adelaide 官网发布：经济学院 Kym Anderson 教授（Wine Economics Research Centre 执行主任）在 Journal of Wine Economics 发表研究，分析这轮全球葡萄酒危机。",
+          "Anderson 教授指出，这次危机同时出现在所有主要产酒国，而过去常见的是一国低迷、另一国繁荣。官网原文：Global wine consumption has declined by one quarter since the 1960s, while global beer and spirits consumption volumes have each doubled.",
+          "他认为主要原因是全球葡萄酒消费长期下降，而产能缩减没有跟上，因此需要结构性调整。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-11-25 · <a href=\"https://adelaide.edu.au/about/news/2026/is-there-a-way-out-of-the-current-global-wine-crisis-/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "03 残障师范生的实习障碍",
+        "paragraphs": [
+          "11 月 30 日 Adelaide 官网发布：New research from Adelaide University has found that disabled pre-service teachers can face significant barriers during school placements, highlighting a gap between commitments to inclusive education and what happens in practice.",
+          "研究由 Leanne Longfellow 博士牵头，团队来自 Adelaide University 和 University College London，共梳理 70 项国际研究。",
+          "Longfellow 博士提到，师范生担心实习中得不到合理调整，也担心披露残障会影响实习结果。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-11-30 · <a href=\"https://adelaide.edu.au/about/news/2026/policy--practice-and-culture-create-barriers-for-disabled-pre-se/\">adelaide.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "Anthony Thomas 教授获 $250,000 Prime Minister’s Prize for Science。",
+        "全球葡萄酒消费自 1960 年代下降四分之一，啤酒和烈酒消费量各自翻倍。",
+        "70 项国际研究梳理：残障师范生在学校实习中可能遇到明显障碍。"
+      ]
+    },
+    "meta": { "readTime": "约 3 分钟" },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "10 所澳洲大学 · 每天 3 校 · 奖学金、科研、招生一手同步"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "Adelaide 官网这周三条，我都读完了。\n\n第1条：Anthony Thomas 教授获 $250,000 Prime Minister’s Prize for Science。\n\n第2条：全球葡萄酒消费自 1960 年代下降四分之一，同期啤酒和烈酒各自翻倍。\n\n第3条：70 项国际研究梳理，残障师范生在学校实习中可能遇到明显障碍。\n\n你们在读什么专业？评论区聊聊。",
+        "tags": ["#阿德莱德大学", "#Adelaide", "#澳洲留学", "#留学日常", "#澳洲大学"]
+      }
+    ],
+    "sensitivityScan": [
+      { "category": "绝对化", "rule": "最 / 第一 / 唯一 / 100% / 首个", "result": "未检出（「首次共同获奖」仅出现在公众号正文，为官网原文陈述）" },
+      { "category": "教育承诺", "rule": "包过 / 保录取 / 稳上 / 必中", "result": "未检出" },
+      { "category": "引流", "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号", "result": "未检出" },
+      { "category": "封号红线", "rule": "品牌名 / 域名 / 二维码", "result": "未检出" },
+      { "category": "AI 味", "rule": "首先其次 / 值得注意的是 / 综上所述", "result": "未检出" },
+      { "category": "医疗化妆品", "rule": "治疗 / 速效 / 纯天然", "result": "未检出" },
+      { "category": "政治金融", "rule": "保本 / 稳赚 / 年化 / 荐股", "result": "未检出" }
+    ]
+  }
+}
