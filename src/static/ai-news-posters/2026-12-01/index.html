@@ -1,0 +1,278 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-01（Canvas 版）</title>
+<meta name="description" content="2026-12-01 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-01.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-01",
+  "summary": {
+    "hook": [
+      {
+        "text": "Anthropic推迟下一代模型预训练，再调100多人去做安全"
+      },
+      {
+        "text": "AWS推出Quick Docs/Sheets/Slides，代理直接在文档里改稿"
+      },
+      {
+        "text": "Google拆开搜索记录和AI训练，可单独关掉"
+      }
+    ],
+    "sub": "周二三条：一家头部实验室主动放慢前沿模型，一家云厂商把AI代理塞进办公文档，一家搜索公司把AI训练开关从搜索记录里拆出来。每条都对过一手原文和独立报道。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#EF4444",
+        "t": "Anthropic把下一代模型预训练从11月推到1月，再调100多人去做对齐和安全"
+      },
+      {
+        "num": "02",
+        "cat": "办公",
+        "numColor": "#F59E0B",
+        "t": "AWS推出Quick Docs、Sheets、Slides，Docs 12月预览，代理以修订模式改文档"
+      },
+      {
+        "num": "03",
+        "cat": "隐私",
+        "numColor": "#3B82F6",
+        "t": "Google新增独立开关：保留搜索记录，同时拒绝未来活动被拿去训练生成式AI"
+      }
+    ]
+  },
+  "mp": {
+    "title": "Anthropic推迟下一代模型并调百人做安全，AWS推出AI办公三件套，Google让用户单独关掉AI训练"
+  },
+  "news": [
+    {
+      "slug": "01-anthropic-pace-the-frontier",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全",
+        "mid": "11月 → 1月",
+        "bot": "2026.12.01",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Anthropic主动踩刹车：下一代模型预训练推迟至少6周"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "再调100多人去做对齐和安全，Amodei同时呼吁立法给前沿AI限速。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Amodei发文：下一代模型预训练从11月推到1月，另有100多名技术员工转去做对齐、安全和防护。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "他强调这次推迟不是因为出了安全事故，并认为光靠企业自律不够，应该写进法律。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "Claude新一代模型的上线节奏可能放慢，选型和产品规划别押在某个具体发布时间上。"
+        }
+      ],
+      "src": "📎 darioamodei.com · techcrunch.com · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "claim": "下一代模型预训练推迟至少6周，从11月推到1月",
+          "quote": "delayed the pretraining of our next model by at least six weeks, from November to January."
+        },
+        {
+          "type": "primary",
+          "publisher": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "claim": "推迟不是因为发生了安全事故",
+          "quote": "This delay was not due to any safety or security incidents or a credible concern that such an incident had occurred."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "claim": "100多名技术员工从强化学习、预训练和推理岗位调去做安全",
+          "quote": "moving more than 100 technical employees working on reinforcement learning (RL), pretraining, and inference"
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+          "claim": "预训练推迟至少6周",
+          "quote": "The company delayed pretraining for its next generation by at least six weeks, from November to January."
+        }
+      ]
+    },
+    {
+      "slug": "02-aws-quick-docs-sheets-slides",
+      "idx": "02",
+      "catText": "办公",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "办公",
+        "mid": "DOCS · SHEETS · SLIDES",
+        "bot": "2026.12.01",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "AWS推出AI办公三件套，代理直接在文档里留修订"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Quick Docs 12月预览，Sheets和Slides 2027年1月跟上。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "AWS发布Quick Docs、Quick Sheets、Quick Slides，Docs 12月起预览，表格和幻灯片2027年1月预览。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "代理能更新数据、回复评论、做修订，每处改动以建议形式出现并链接来源，由人决定收不收。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "办公AI的竞争从聊天框搬进文档本身，学会审代理改动会是日常技能。"
+        }
+      ],
+      "src": "📎 aboutamazon.com · techcrunch.com · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "claim": "Quick Docs 12月开始预览",
+          "quote": "Quick Docs will be available in preview for customers starting in December."
+        },
+        {
+          "type": "primary",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "claim": "Quick Sheets和Quick Slides 2027年1月预览",
+          "quote": "Quick Sheets and Quick Slides will be available in preview in January 2027."
+        },
+        {
+          "type": "primary",
+          "publisher": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "claim": "代理可以更新数据、评论并做修订",
+          "quote": "Agents can keep data up to date, leave comments or respond to them, and make tracked edits."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "claim": "AWS Quick起价每用户每月20美元",
+          "quote": "Pricing for AWS Quick starts at $20 per user, per month."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+          "claim": "新应用包含在现有20美元和40美元套餐里",
+          "quote": "The apps are included in the existing $20 and $40 per-user monthly plans."
+        }
+      ]
+    },
+    {
+      "slug": "03-google-search-ai-training-control",
+      "idx": "03",
+      "catText": "隐私",
+      "accent": "#3B82F6",
+      "bg": {
+        "top": "隐私",
+        "mid": "OPT OUT",
+        "bot": "2026.12.01",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Google让步：搜索记录和AI训练拆成两个开关"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "保留搜索记录，也能拒绝未来活动被拿去训练生成式AI。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Google为搜索服务记录新增模型训练开关，覆盖Search、Maps、Shopping，未来几个月全球推送。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "此前想不让数据进AI训练，只能连搜索记录一起关掉，个性化功能也跟着没了。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "开关推送后，去账户设置里单独关掉训练选项；Google公告只提未来活动，没说历史数据。"
+        }
+      ],
+      "src": "📎 blog.google · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "claim": "Google为搜索服务记录推出新的模型训练开关",
+          "quote": "We're rolling out a new model training control for Search Services History."
+        },
+        {
+          "type": "primary",
+          "publisher": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "claim": "新设置未来几个月全球推送",
+          "quote": "This new setting will be rolling out globally over the coming months."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "claim": "Google把搜索记录和AI训练授权拆开",
+          "quote": "decouple users' search history from allowing the data to be used for AI training"
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-12-01"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
