@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-02",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。",
+      "UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "火场模拟 iFire 2.3",
+        "data": "360 度场景"
+      },
+      {
+        "num": "02",
+        "title": "AI 读病理切片",
+        "data": "仍需临床验证"
+      },
+      {
+        "num": "03",
+        "title": "AI 版权问卷",
+        "data": "每周 50-80 咨询"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "UNSW 联合消防部门发布 iFire 2.3",
+      "h2Sub": "AI 加沉浸式可视化训练消防员",
+      "h2Highlight": "iFire 2.3",
+      "lead": "UNSW 官网 11 月 30 日发布：UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。",
+      "bullets": [
+        {
+          "k": "合作方",
+          "v": "UNSW 与 Fire and Rescue NSW"
+        },
+        {
+          "k": "技术",
+          "v": "AI 加沉浸式可视化，360 度影院式环境，可重现超级山火场景"
+        },
+        {
+          "k": "研发",
+          "v": "由 UNSW iCinema 研究中心团队与消防部门共同开发"
+        },
+        {
+          "k": "节点",
+          "v": "发布会同时纪念 iCinema 研究中心 25 周年"
+        }
+      ],
+      "sourceQuote": "iFire version 2.3 is a world-first technology which uses artificial intelligence and immersive visualisation",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/11/unsw-sydney-with-fire-and-rescue-nsw-unveil-world-first-megafire-simulation-technology",
+      "source": "UNSW Newsroom · 2026-11-30"
+    },
+    {
+      "idx": "02",
+      "category": "科研发现",
+      "h2Main": "AI 或可预测卵巢癌用药反应",
+      "h2Sub": "研究发表于 Nature Communications",
+      "h2Highlight": "仍需验证",
+      "lead": "UNSW 官网 12 月 1 日发布：UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。",
+      "bullets": [
+        {
+          "k": "合作",
+          "v": "UNSW 与 University of British Columbia"
+        },
+        {
+          "k": "发表",
+          "v": "Nature Communications"
+        },
+        {
+          "k": "能力",
+          "v": "研究中模型可预测患者对 PARP 抑制剂的反应，并在大型独立队列中预测总生存期"
+        },
+        {
+          "k": "限制",
+          "v": "工具仍需进一步验证"
+        }
+      ],
+      "sourceQuote": "While further validation of the tool is needed, the findings could open avenues for precision cancer care",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/AI-tool-could-predict-ovarian-cancer-outcomes",
+      "source": "UNSW Newsroom · 2026-12-01"
+    },
+    {
+      "idx": "03",
+      "category": "科研项目",
+      "h2Main": "UNSW 调查 AI 与视觉艺术家权益",
+      "h2Sub": "研究平台条款如何影响作品使用",
+      "h2Highlight": "问卷调查",
+      "lead": "UNSW 官网 11 月 26 日发布：UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。",
+      "bullets": [
+        {
+          "k": "对象",
+          "v": "澳洲视觉艺术家"
+        },
+        {
+          "k": "团队",
+          "v": "UNSW、University of Newcastle 与 Arts Law，受 ARC Discovery Grant 支持"
+        },
+        {
+          "k": "咨询量",
+          "v": "Arts Law CEO 称每周收到 50 到 80 个相关法律咨询"
+        },
+        {
+          "k": "此前调查",
+          "v": "全国视觉艺术协会去年调查中，超过 80% 受访者认为 AI 威胁收入、创作和精神权利"
+        }
+      ],
+      "sourceQuote": "Arts Law currently receives between 50 and 80 legal queries a week from artists concerned about their rights in relation to generative AI",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/11/terms-conditions-TandCs-AI-copyright-reform-unsettling-artists",
+      "source": "UNSW Newsroom · 2026-11-26"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "UNSW 联合消防部门发布 iFire 2.3",
+        "body": "UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。"
+      },
+      {
+        "n": "02",
+        "title": "AI 或可预测卵巢癌用药反应",
+        "body": "UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。"
+      },
+      {
+        "n": "03",
+        "title": "UNSW 调查 AI 与视觉艺术家权益",
+        "body": "UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/02"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 本周三条新闻",
+      "body": "UNSW 官网这几天的三条，我读完原文整理好了。\n\nAI 火场模拟、AI 看病理切片、画师和 AI 版权。\n\n三条都跟 AI 有关，一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "用 AI 练应对超级山火",
+      "body": "这个跨学科项目挺酷 🔥\n\nUNSW 和新州消防发布 iFire 2.3，用 AI 和 360 度沉浸画面让消防员练应对超级山火。\n\n艺术设计、工程和科学一起做的，来自 iCinema 研究中心。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "AI 看病理切片有新进展",
+      "body": "生信和医学 AI 方向看这条 🔬\n\nUNSW 和 UBC 的研究：AI 从常规肿瘤切片里找规律，有望帮助判断卵巢癌患者的用药反应。\n\n发在 Nature Communications，研究团队说还需要进一步验证。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "画画的同学注意条款",
+      "body": "学艺术设计的看这条 🎨\n\nUNSW 在做问卷：生成式 AI 怎么用画师的作品、你知不知情、有什么版权权利。\n\nArts Law 说每周收到 50 到 80 个相关咨询。用创作软件前，条款还是翻一翻。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "做 AI、医学、艺术设计的同学，你更想跟哪个方向？评论区聊聊～",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW iFire 2.3 火场模拟系统、AI 卵巢癌预后研究、艺术家与 AI 版权调查",
+    "lead": "本周新南威尔士大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 UNSW 联合消防部门发布 iFire 2.3",
+        "paragraphs": [
+          "UNSW 官网 11 月 30 日发布：UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。",
+          "官网原文：iFire version 2.3 is a world-first technology which uses artificial intelligence and immersive visualisation",
+          "系统把数学火情数据转成沉浸式火场，受训人员可以体验风速、风向变化，理解火势快速演变如何影响关键决策。",
+          "校长 Attila Brungs 表示，消防员第一次面对极端火场的冲击，尽量不应发生在生命真正受威胁的时候。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-11-30 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/11/unsw-sydney-with-fire-and-rescue-nsw-unveil-world-first-megafire-simulation-technology\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 AI 或可预测卵巢癌用药反应",
+        "paragraphs": [
+          "UNSW 官网 12 月 1 日发布：UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。",
+          "官网原文：While further validation of the tool is needed, the findings could open avenues for precision cancer care",
+          "目前判断 PARP 抑制剂反应主要依赖分子检测，过程复杂且昂贵；而患者的肿瘤组织本来就会由病理医生检查。",
+          "UNSW 的 Susan Ramus 教授表示，如果工具能在更大规模临床研究中得到验证，有望提供更快、更便宜、更易获得的方案。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-01 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/AI-tool-could-predict-ovarian-cancer-outcomes\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "03 UNSW 调查 AI 与视觉艺术家权益",
+        "paragraphs": [
+          "UNSW 官网 11 月 26 日发布：UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。",
+          "官网原文：Arts Law currently receives between 50 and 80 legal queries a week from artists concerned about their rights in relation to generative AI",
+          "研究关注数字平台和创作工具附带的条款会如何影响作品被 AI 使用，以及艺术家可以做什么。",
+          "参与研究的 Oliver Bown 教授表示，调查重点是艺术家与所用平台之间的权力不对等。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-11-26 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/11/terms-conditions-TandCs-AI-copyright-reform-unsettling-artists\">unsw.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。",
+        "UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。",
+        "UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "新南威尔士大学官网这周三条，我读完了。\n\n第1条：UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。\n\n第2条：UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。\n\n第3条：UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。\n\n做 AI、医学、艺术设计的同学，你更想跟哪个方向？评论区聊聊～",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

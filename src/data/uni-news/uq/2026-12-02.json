@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-02",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "Master of Medicine Skin Cancer 项目今年满 20 周年，自 2006 年开办起一直全程在线授课。",
+      "UQ 的 Christoph Nedopil 教授呼吁中澳加强钢铁减排合作，否则两国这一价值很高的贸易关系可能快速受损。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "皮肤癌硕士 20 周年",
+        "data": "600+ 毕业生"
+      },
+      {
+        "num": "02",
+        "title": "中澳绿色钢铁",
+        "data": "19% 出口"
+      },
+      {
+        "num": "03",
+        "title": "HIV 预防提醒",
+        "data": "2025 年 37 例"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "课程",
+      "h2Main": "皮肤癌医学硕士开办 20 周年",
+      "h2Sub": "面向全科医生的在线项目",
+      "h2Highlight": "20 周年",
+      "lead": "UQ 官网 12 月 1 日发布：Master of Medicine Skin Cancer 项目今年满 20 周年，自 2006 年开办起一直全程在线授课。",
+      "bullets": [
+        {
+          "k": "项目",
+          "v": "Master of Medicine Skin Cancer，面向全科医生（GP）提升皮肤癌识别与处理能力"
+        },
+        {
+          "k": "授课",
+          "v": "2006 年起全程在线，学员可以边在偏远地区工作边读"
+        },
+        {
+          "k": "毕业生",
+          "v": "超过 600 人"
+        },
+        {
+          "k": "背景",
+          "v": "文章称澳洲约 75% 的黑色素瘤由 GP 负责处理"
+        }
+      ],
+      "sourceQuote": "The program has been delivered entirely online since its launch in 2006",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-equipping-regional-doctors-tackle-australias-skin-cancer-burden",
+      "source": "UQ News · 2026-12-01"
+    },
+    {
+      "idx": "02",
+      "category": "科研合作",
+      "h2Main": "中澳被呼吁加强绿色钢铁合作",
+      "h2Sub": "广州对话有 60 名代表参加",
+      "h2Highlight": "60 名代表",
+      "lead": "UQ 官网 11 月 27 日发布：UQ 的 Christoph Nedopil 教授呼吁中澳加强钢铁减排合作，否则两国这一价值很高的贸易关系可能快速受损。",
+      "bullets": [
+        {
+          "k": "依赖度",
+          "v": "Nedopil 教授称澳洲全球出口约 19% 是对华铁矿石"
+        },
+        {
+          "k": "中国目标",
+          "v": "计划未来 15 年将钢铁排放削减 40%"
+        },
+        {
+          "k": "时间窗口",
+          "v": "文章称行动窗口可能短至 18 到 24 个月"
+        },
+        {
+          "k": "对话",
+          "v": "UQ 联合主办的广州论坛有 60 名中澳代表"
+        }
+      ],
+      "sourceQuote": "Around 19 per cent of Australia’s global exports are one product to one country – iron ore to China",
+      "sourceUrl": "https://news.uq.edu.au/2026-11-strike-while-iron-still-hot-australia-china-and-transition-greener-steel",
+      "source": "UQ News · 2026-11-27"
+    },
+    {
+      "idx": "03",
+      "category": "校园健康",
+      "h2Main": "世界艾滋病日：UQ 教授撰文提醒",
+      "h2Sub": "原住民社区仍需持续投入",
+      "h2Highlight": "持续投入",
+      "lead": "UQ 官网 12 月 1 日刊出 James Ward 教授文章：原住民社区消除 HIV 是可能的，但预防、教育和诊疗需要持续投入。",
+      "bullets": [
+        {
+          "k": "主题",
+          "v": "今年世界艾滋病日主题是 End Stigma. Start Respect."
+        },
+        {
+          "k": "过去 30 年",
+          "v": "原住民群体每年约 20 到 30 例"
+        },
+        {
+          "k": "2025 年",
+          "v": "确诊 37 例"
+        },
+        {
+          "k": "UQ 工作",
+          "v": "UQ Poche Centre 通过 ATLAS 网络向 90 多个原住民社区健康服务机构提供数据"
+        }
+      ],
+      "sourceQuote": "In 2025 however 37 cases were diagnosed among Aboriginal and or Torres Strait Islander people",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-vigilance-needed-end-aids-and-hiv-indigenous-australian-communities",
+      "source": "UQ News · 2026-12-01"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "皮肤癌医学硕士开办 20 周年",
+        "body": "Master of Medicine Skin Cancer 项目今年满 20 周年，自 2006 年开办起一直全程在线授课。"
+      },
+      {
+        "n": "02",
+        "title": "中澳被呼吁加强绿色钢铁合作",
+        "body": "UQ 的 Christoph Nedopil 教授呼吁中澳加强钢铁减排合作，否则两国这一价值很高的贸易关系可能快速受损。"
+      },
+      {
+        "n": "03",
+        "title": "世界艾滋病日：UQ 教授撰文提醒",
+        "body": "原住民社区消除 HIV 是可能的，但预防、教育和诊疗需要持续投入。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/02"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 本周三条新闻",
+      "body": "UQ 官网这几天的三条，我读完原文整理好了。\n\n一条是医学在线硕士，一条是中澳钢铁减排，一条是世界艾滋病日的署名文章。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "一个读了不用离岗的硕士",
+      "body": "UQ 的皮肤癌医学硕士今年 20 周年 🎓\n\n从 2006 年开办起就是全程在线，面向全科医生，毕业生超过 600 人。\n\n它是给在职医生设计的，想读的同学先去官方课程页看入学要求。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "中澳钢铁这条值得看",
+      "body": "学能源、金融、国关的同学可以看这条。\n\nUQ 教授给的数字：澳洲全球出口约 19% 是卖给中国的铁矿石。中国钢铁业计划 15 年减排 40%。\n\nUQ 还在广州联合办了对话，60 名代表参加。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "世界艾滋病日提醒",
+      "body": "12/1 是世界艾滋病日，UQ 教授写了篇文章。\n\n主题是 End Stigma. Start Respect.\n\n文章提到原住民群体 2025 年确诊 37 例，高于过去常见的每年 20 到 30 例。安全措施和定期检测别忽略。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "学医、学金融能源、学公共卫生的同学，这三条里你对哪个方向感兴趣？评论区聊聊～",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ 皮肤癌在线硕士开办 20 周年、中澳绿色钢铁对话、HIV 预防提醒",
+    "lead": "本周昆士兰大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 皮肤癌医学硕士开办 20 周年",
+        "paragraphs": [
+          "UQ 官网 12 月 1 日发布：Master of Medicine Skin Cancer 项目今年满 20 周年，自 2006 年开办起一直全程在线授课。",
+          "官网原文：The program has been delivered entirely online since its launch in 2006",
+          "项目面向在职全科医生，目标是让乡村和偏远地区的患者在本地就能得到皮肤癌检查和处理，减少长途就医和等待时间。",
+          "2025 年完成课程的 Chris Earl 医生在昆州 Atherton 工作，他说线下课程对他并不现实，线上讨论区和协作学习很有帮助。入学要求请以 UQ 官方课程页为准。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-01 · <a href=\"https://news.uq.edu.au/2026-12-equipping-regional-doctors-tackle-australias-skin-cancer-burden\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 中澳被呼吁加强绿色钢铁合作",
+        "paragraphs": [
+          "UQ 官网 11 月 27 日发布：UQ 的 Christoph Nedopil 教授呼吁中澳加强钢铁减排合作，否则两国这一价值很高的贸易关系可能快速受损。",
+          "官网原文：Around 19 per cent of Australia’s global exports are one product to one country – iron ore to China",
+          "Nedopil 教授指出，澳洲铁矿石品位相对较低，不做大量提质投入就不太适合生产绿色钢铁。",
+          "论坛提出的建议包括：澳洲向国际投资者打包提供绿色钢铁、可再生电力、氢、氨和航运燃料项目，并让外商投资规则和审批更清晰。"
+        ],
+        "sourceHtml": "UQ News · 2026-11-27 · <a href=\"https://news.uq.edu.au/2026-11-strike-while-iron-still-hot-australia-china-and-transition-greener-steel\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "03 世界艾滋病日：UQ 教授撰文提醒",
+        "paragraphs": [
+          "UQ 官网 12 月 1 日刊出 James Ward 教授文章：原住民社区消除 HIV 是可能的，但预防、教育和诊疗需要持续投入。",
+          "官网原文：In 2025 however 37 cases were diagnosed among Aboriginal and or Torres Strait Islander people",
+          "Ward 教授写道，过去 30 年原住民群体每年约有 20 到 30 例 HIV，2025 年为 37 例，说明推广安全性行为和定期检测仍然需要继续。",
+          "UQ Poche Centre for Indigenous Health 同时通过 Young Deadly Free 项目等做健康推广。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-01 · <a href=\"https://news.uq.edu.au/2026-12-vigilance-needed-end-aids-and-hiv-indigenous-australian-communities\">news.uq.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "Master of Medicine Skin Cancer 项目今年满 20 周年，自 2006 年开办起一直全程在线授课。",
+        "UQ 的 Christoph Nedopil 教授呼吁中澳加强钢铁减排合作，否则两国这一价值很高的贸易关系可能快速受损。",
+        "原住民社区消除 HIV 是可能的，但预防、教育和诊疗需要持续投入。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "昆士兰大学官网这周三条，我读完了。\n\n第1条：Master of Medicine Skin Cancer 项目今年满 20 周年，自 2006 年开办起一直全程在线授课。\n\n第2条：UQ 的 Christoph Nedopil 教授呼吁中澳加强钢铁减排合作，否则两国这一价值很高的贸易关系可能快速受损。\n\n第3条：原住民社区消除 HIV 是可能的，但预防、教育和诊疗需要持续投入。\n\n学医、学金融能源、学公共卫生的同学，这三条里你对哪个方向感兴趣？评论区聊聊～",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

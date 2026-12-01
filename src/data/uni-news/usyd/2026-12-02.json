@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-02",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "盘点五家由本校研究者和校友推动的医疗初创公司。",
+      "澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "悉大系医疗初创",
+        "data": "口服胰岛素试验"
+      },
+      {
+        "num": "02",
+        "title": "可起诉科技平台",
+        "data": "罚款上限 5%"
+      },
+      {
+        "num": "03",
+        "title": "全身 MRI 广告研究",
+        "data": "188 次对 14 次"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "创业创新",
+      "h2Main": "悉大盘点五家医疗初创",
+      "h2Sub": "研究者与校友在做什么",
+      "h2Highlight": "医疗初创",
+      "lead": "悉大官网 12 月 1 日发布：盘点五家由本校研究者和校友推动的医疗初创公司。",
+      "bullets": [
+        {
+          "k": "Endo Axiom",
+          "v": "研发口服胰岛素，处于 1a 期临床试验，12 名健康志愿者"
+        },
+        {
+          "k": "Ambience Healthcare",
+          "v": "用 AI 处理病历和行政工作，校友 Mike Ng 联合创办"
+        },
+        {
+          "k": "DermScreen",
+          "v": "Philip Tong 医生创办，2023 年通过 Genesis 项目获得 $25,000"
+        },
+        {
+          "k": "Detected-X",
+          "v": "训练影像阅片能力的校内衍生公司"
+        }
+      ],
+      "sourceQuote": "The treatment is currently in a Phase 1a clinical trial at CMAX Clinical Research in Adelaide, South Australia, with 12 healthy volunteers.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/01/five-sydney-start-ups-transforming-how-you-access-healthcare.html",
+      "source": "University of Sydney News · 2026-12-01"
+    },
+    {
+      "idx": "02",
+      "category": "政策解读",
+      "h2Main": "网络注意义务法案新增起诉权",
+      "h2Sub": "政府与绿党达成协议",
+      "h2Highlight": "起诉权",
+      "lead": "悉大官网 11 月 25 日解读：澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。",
+      "bullets": [
+        {
+          "k": "起诉权",
+          "v": "个人和团体可起诉违反义务的平台"
+        },
+        {
+          "k": "罚款",
+          "v": "原最高约 1.09 亿澳元，新增可按全球收入最多 5% 的替代标准"
+        },
+        {
+          "k": "投诉路径",
+          "v": "平台内部投诉、拟设的科技平台监察专员、法院"
+        },
+        {
+          "k": "过渡期",
+          "v": "法律生效前有 12 个月过渡期"
+        }
+      ],
+      "sourceQuote": "a private right of action, allowing individuals and groups to sue platforms that breach the duty",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/11/25/digital-duty-of-care-australians-will-be-able-to-sue-big-tech-platforms-online-harm.html",
+      "source": "University of Sydney News · 2026-11-25"
+    },
+    {
+      "idx": "03",
+      "category": "科研发现",
+      "h2Main": "研究：全身 MRI 广告少提风险",
+      "h2Sub": "11 个澳洲网站被分析",
+      "h2Highlight": "188 比 14",
+      "lead": "悉大官网 12 月 1 日发布：发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。",
+      "bullets": [
+        {
+          "k": "样本",
+          "v": "11 个澳洲网站"
+        },
+        {
+          "k": "收益与风险",
+          "v": "潜在收益被提到 188 次，潜在危害 14 次"
+        },
+        {
+          "k": "医学建议",
+          "v": "只有 1 个网站提到不建议做此类筛查的医学意见"
+        },
+        {
+          "k": "价格",
+          "v": "网站标价 $2790 到 $3750"
+        }
+      ],
+      "sourceQuote": "potential benefits mentioned 188 times across the 11 websites, while potential harms were mentioned only 14 times",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/01/websites-selling-medically-unnecessary-whole-body-mri-scans-are-.html",
+      "source": "University of Sydney News · 2026-12-01"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "悉大盘点五家医疗初创",
+        "body": "盘点五家由本校研究者和校友推动的医疗初创公司。"
+      },
+      {
+        "n": "02",
+        "title": "网络注意义务法案新增起诉权",
+        "body": "澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。"
+      },
+      {
+        "n": "03",
+        "title": "研究：全身 MRI 广告少提风险",
+        "body": "发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/02"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 本周三条新闻",
+      "body": "悉大官网这几天的三条，我读完原文整理好了。\n\n校友和研究者的医疗初创、能起诉科技平台的新法案、全身核磁广告研究。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "悉大系医疗初创",
+      "body": "想创业的医工科同学看这条 💡\n\n悉大盘点了五家医疗初创，比如做口服胰岛素的 Endo Axiom，现在还在 1a 期试验阶段。\n\n还有校内 Genesis 项目，DermScreen 创办人 2023 年从中拿到 $25,000。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "科技平台以后能告了？",
+      "body": "学法律和传媒的看过来 📱\n\n悉大解读：政府和绿党就网络注意义务法案达成协议，加了个人起诉权，罚款上限可按全球收入的 5% 计。\n\n这是 11/25 时的进展，后续进展看议会官网。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "全身核磁别盲目跟风",
+      "body": "刷到全身 MRI 广告先别心动。\n\n悉大研究看了 11 个澳洲网站：收益提了 188 次，风险只提 14 次，标价 $2790 到 $3750。\n\n作者不建议没症状的健康人做。身体不舒服先找 GP 聊。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "这三条里你想展开看哪条？学医科、法律、传媒的同学评论区聊聊～",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "USYD 医疗初创盘点、网络平台注意义务法案、全身 MRI 广告研究",
+    "lead": "本周悉尼大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 悉大盘点五家医疗初创",
+        "paragraphs": [
+          "悉大官网 12 月 1 日发布：盘点五家由本校研究者和校友推动的医疗初创公司。",
+          "官网原文：The treatment is currently in a Phase 1a clinical trial at CMAX Clinical Research in Adelaide, South Australia, with 12 healthy volunteers.",
+          "Endo Axiom 的口服胰岛素目前只在健康志愿者中做 1a 期试验，之后才计划在 1 型糖尿病患者中做 1b 期。",
+          "官网称 Ambience Healthcare 的平台在 John Muir Health 应用后，记录时间减少 24%；Detected-X 称使用者在困难癌症病例上的准确率最高提升 34%。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-01 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/01/five-sydney-start-ups-transforming-how-you-access-healthcare.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 网络注意义务法案新增起诉权",
+        "paragraphs": [
+          "悉大官网 11 月 25 日解读：澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。",
+          "官网原文：a private right of action, allowing individuals and groups to sue platforms that breach the duty",
+          "法案要求网络服务负责方在合理可行范围内保障线上环境安全，平台需每年做书面风险评估并保存六年。",
+          "以上是 11 月 25 日文章发布时的进展，法案最新状态请以澳洲议会官网为准。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-11-25 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/11/25/digital-duty-of-care-australians-will-be-able-to-sue-big-tech-platforms-online-harm.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "03 研究：全身 MRI 广告少提风险",
+        "paragraphs": [
+          "悉大官网 12 月 1 日发布：发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。",
+          "官网原文：potential benefits mentioned 188 times across the 11 websites, while potential harms were mentioned only 14 times",
+          "第一作者 Ray Moynihan 博士表示，不建议无症状、低风险或健康的人做全身 MRI；对健康人容易查出无害的「异常」，引出更多不必要的检查。",
+          "研究还发现，所分析的网站都可能至少有一项不符合澳洲医疗广告法规。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-01 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/01/websites-selling-medically-unnecessary-whole-body-mri-scans-are-.html\">sydney.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "盘点五家由本校研究者和校友推动的医疗初创公司。",
+        "澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。",
+        "发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "悉尼大学官网这周三条，我读完了。\n\n第1条：盘点五家由本校研究者和校友推动的医疗初创公司。\n\n第2条：澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。\n\n第3条：发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。\n\n这三条里你想展开看哪条？学医科、法律、传媒的同学评论区聊聊～",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
