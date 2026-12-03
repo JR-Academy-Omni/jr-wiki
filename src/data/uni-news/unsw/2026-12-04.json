@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-04",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "本周 两条官网新闻",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "UNSW 与硅谷加速器 Plug and Play 签意向书，筹建澳洲 AI 卓越中心。",
+      "两个 UNSW 相关 AI 医学项目获 MRFF 共 860 万澳元。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "AI 卓越中心",
+        "data": "350+ AI 学者"
+      },
+      {
+        "num": "02",
+        "title": "AI 医学研究资助",
+        "data": "$8.6m"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "联手 Plug and Play 筹建 AI 中心",
+      "h2Sub": "连接初创、企业与政府",
+      "h2Highlight": "AI 中心",
+      "lead": "UNSW 官网 12 月 3 日发布：UNSW 与硅谷加速器 Plug and Play 签署意向书，计划在悉尼建立澳洲 AI 卓越中心（AI CoE）。",
+      "bullets": [
+        {
+          "k": "合作方",
+          "v": "Plug and Play，2006 年在硅谷成立，每年加速 2800 多家初创公司"
+        },
+        {
+          "k": "选址",
+          "v": "悉尼，具体地点待定"
+        },
+        {
+          "k": "建设",
+          "v": "创始企业伙伴到位后分四个阶段建设"
+        },
+        {
+          "k": "校内资源",
+          "v": "与 UNSW AI Institute（350 多名 AI 学者）和 UNSW Founders 配合"
+        }
+      ],
+      "sourceQuote": "The AI CoE will work closely with the UNSW AI Institute, home to more than 350 AI academics.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/unsw-plugs-into-silicon-valley-kingmaker-to-supercharge-australian-ai-startups",
+      "source": "UNSW Newsroom · 2026-12-03"
+    },
+    {
+      "idx": "02",
+      "category": "科研",
+      "h2Main": "860 万澳元研究大流行病与肝癌",
+      "h2Sub": "两个 AI 医学项目获 MRFF 资助",
+      "h2Highlight": "860 万",
+      "lead": "UNSW 官网 12 月 3 日发布：MRFF 向两个 UNSW 相关的 AI 医学项目拨款共 860 万澳元，分别研究大流行病预警和晚期肝癌。",
+      "bullets": [
+        {
+          "k": "EPIWATCH AI",
+          "v": "Raina MacIntyre 教授获 410 万澳元，做实时 AI 病原体基因组系统"
+        },
+        {
+          "k": "研究对象",
+          "v": "H5N1 禽流感和耐药菌，并首次加入原住民语言"
+        },
+        {
+          "k": "RESONATE-AI",
+          "v": "Ankur Sharma 副教授获近 450 万澳元，做晚期肝癌 AI 工具"
+        },
+        {
+          "k": "患者",
+          "v": "计划再招募 500 名晚期肝癌患者"
+        }
+      ],
+      "sourceQuote": "The model is already trained on data from more than 1000 cancer patients treated with immunotherapies.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/unsw-academics-secure-8m-to-research-pandemics-cancer-and-first-nations-health",
+      "source": "UNSW Newsroom · 2026-12-03"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "联手 Plug and Play 筹建 AI 中心",
+        "body": "UNSW 签意向书，计划在悉尼建立 AI 卓越中心，地点待定。"
+      },
+      {
+        "n": "02",
+        "title": "860 万澳元研究大流行病与肝癌",
+        "body": "EPIWATCH AI 获 410 万澳元，RESONATE-AI 获近 450 万澳元。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/04"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 本周两条 AI 新闻",
+      "body": "UNSW 官网 12/3 发了两条和 AI 有关的消息，我读完原文整理好了。\n\n一条是 AI 创业中心，一条是 AI 医学研究拿到资助。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "UNSW 要建 AI 创业中心 🚀",
+      "body": "UNSW 和硅谷加速器 Plug and Play 签了意向书，计划在悉尼建 AI 卓越中心，地点还没定。\n\nPlug and Play 每年加速 2800 多家初创公司，投过 Dropbox 和 PayPal。\n\n我挺想知道学生能怎么参与，等后续消息。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "AI 盯着下一场疫情",
+      "body": "Kirby Institute 的 Raina MacIntyre 教授拿到 410 万澳元做 EPIWATCH AI。\n\n要做实时 AI 病原体基因组系统，研究 H5N1 禽流感和耐药菌。\n\n学公卫和数据科学的同学可以留意这个组。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "AI 帮晚期肝癌选疗法",
+      "body": "Garvan Institute 的 Ankur Sharma 副教授拿到近 450 万澳元做 RESONATE-AI。\n\n模型已经用 1000 多名接受免疫疗法的癌症患者数据训练过，还要再招募 500 名晚期肝癌患者。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "想做 AI 创业的、想进医学 AI 课题组的同学，你更关注哪条？评论区聊聊～",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW 联手 Plug and Play 筹建 AI 卓越中心、AI 医学项目获 860 万澳元资助",
+    "lead": "本周新南威尔士大学官网的两条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 联手 Plug and Play 筹建 AI 中心",
+        "paragraphs": [
+          "UNSW 官网 12 月 3 日发布：UNSW 与硅谷加速器 Plug and Play 签署意向书，计划在悉尼建立澳洲 AI 卓越中心（AI CoE）。",
+          "官网原文：The AI CoE will work closely with the UNSW AI Institute, home to more than 350 AI academics.",
+          "Plug and Play 2006 年在硅谷成立，每年加速 2800 多家初创公司，投资过 Dropbox、Guardant Health 和 PayPal。",
+          "中心在创始企业伙伴到位后分四个阶段建设：初创教育与成长、本地能力、本地到全球的企业合作、欧洲和美国落地点。中心还会与 UNSW Founders 配合。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-03 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/unsw-plugs-into-silicon-valley-kingmaker-to-supercharge-australian-ai-startups\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 860 万澳元研究大流行病与肝癌",
+        "paragraphs": [
+          "UNSW 官网 12 月 3 日发布：MRFF 向两个 UNSW 相关的 AI 医学项目拨款共 860 万澳元，分别研究大流行病预警和晚期肝癌。",
+          "官网原文：The model is already trained on data from more than 1000 cancer patients treated with immunotherapies.",
+          "Kirby Institute 的 Raina MacIntyre 教授获 410 万澳元牵头 EPIWATCH AI，建立实时 AI 病原体基因组系统，研究 H5N1 禽流感和耐药菌，并首次在 EPIWATCH 中加入原住民语言。",
+          "Garvan Institute 的 Ankur Sharma 副教授获近 450 万澳元做 RESONATE-AI，结合肿瘤基因组分析、血液检测和机器学习模型 ARTEMIS，计划再招募 500 名晚期肝癌患者。文章称 HCC 五年生存率只有 20%。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-03 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/unsw-academics-secure-8m-to-research-pandemics-cancer-and-first-nations-health\">unsw.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UNSW 与 Plug and Play 签意向书，筹建悉尼 AI 卓越中心。",
+        "两个 AI 医学项目获 MRFF 共 860 万澳元。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 2 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12/3 的两条，我读完了。\n\n第1条：UNSW 和硅谷加速器 Plug and Play 签意向书，计划在悉尼建 AI 卓越中心，地点待定。\n\n第2条：两个 UNSW 相关的 AI 医学项目拿到 MRFF 共 860 万澳元，一个做疫情预警，一个做晚期肝癌。\n\n想做 AI 创业的、想进医学 AI 课题组的同学，你更关注哪条？评论区聊聊～",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
