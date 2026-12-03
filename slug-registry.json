@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-02T23:38:09.105Z",
+  "lockedAt": "2026-12-03T01:05:01.128Z",
   "version": 1,
   "slugs": [
     {
@@ -3119,6 +3119,16 @@
       "type": "chapter",
       "book": "trae-guide",
       "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "06-real-project-workflow"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "07-pitfalls-and-2026-updates"
     },
     {
       "type": "chapter",
