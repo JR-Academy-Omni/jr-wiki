@@ -1,0 +1,306 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-04（Canvas 版）</title>
+<meta name="description" content="2026-12-04 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-04.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-04",
+  "summary": {
+    "hook": [
+      {
+        "text": "8家科技公司联名催促迁移后量子加密"
+      },
+      {
+        "text": "OpenAI撤回断供，模型留在Grok Build"
+      },
+      {
+        "text": "Jeff Dean新公司种子轮12亿美元"
+      }
+    ],
+    "sub": "周五三条：美国政府和8家大厂同一天喊加密升级，OpenAI和SpaceX重新谈拢，Jeff Dean离开Google后的新公司拿到一笔罕见的种子轮。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#8B5CF6",
+        "t": "Amazon、Anthropic、Apple、Google、OpenAI等8家联名，催促尽快迁移到NIST后量子算法"
+      },
+      {
+        "num": "02",
+        "cat": "开发工具",
+        "numColor": "#3B82F6",
+        "t": "OpenAI与SpaceX达成新协议，模型继续留在Grok Build（原Cursor）"
+      },
+      {
+        "num": "03",
+        "cat": "融资",
+        "numColor": "#F59E0B",
+        "t": "Jeff Dean创办的Discovery Loop完成12亿美元种子轮，做自动化科研AI"
+      }
+    ]
+  },
+  "mp": {
+    "title": "8家大厂联名催加密升级，OpenAI模型留在Grok Build，Jeff Dean新公司种子轮12亿美元"
+  },
+  "news": [
+    {
+      "slug": "01-pqc-joint-statement",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "安全",
+        "mid": "8家联名",
+        "bot": "2026.12.04",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "8家科技公司联名：尽快迁移后量子加密"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "美国网络安全主管机构同日发声明，称AI公司的发现影响部分现用密码，但不构成即时威胁。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle联名，呼吁尽快迁移到NIST算法。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "ONCD、NSA、CISA同日声明，直接点名AI公司的发现，声明里没给统一截止日期。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "盘点系统里的RSA、ECC用法，先把TLS和长期存储的数据排进迁移计划。"
+        }
+      ],
+      "src": "📎 anthropic.com · cisa.gov · blog.cloudflare.com · democracynow.org",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "claim": "8家公司联名发布声明",
+          "quote": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle"
+        },
+        {
+          "type": "primary",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "claim": "呼吁尽快迁移到NIST算法",
+          "quote": "urging organizations to move to the algorithms in the National Institute of Standards and Technology"
+        },
+        {
+          "type": "primary",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "claim": "政府声明称AI公司的发现影响部分现用密码",
+          "quote": "American SI companies have disclosed discoveries that impact the security of some cryptography currently in use."
+        },
+        {
+          "type": "primary",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "claim": "不构成即时、大范围威胁",
+          "quote": "do not present an immediate and widespread threat to that cryptography"
+        },
+        {
+          "type": "primary",
+          "publisher": "Cloudflare",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "claim": "Cloudflare把全面后量子化的期限提前到2027年",
+          "quote": "we’ve moved our deadline to be fully post-quantum from 2029 to 2027."
+        },
+        {
+          "type": "independent",
+          "publisher": "Democracy Now!",
+          "url": "https://democracynow.org/2026/12/3/headlines",
+          "claim": "独立媒体报道8家公司联合声明",
+          "quote": "On Wednesday, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a joint statement that organizations should immediately begin adopting advanced encryption algorithms."
+        }
+      ]
+    },
+    {
+      "slug": "02-openai-grok-build-deal",
+      "idx": "02",
+      "catText": "开发工具",
+      "accent": "#3B82F6",
+      "bg": {
+        "top": "开发工具",
+        "mid": "断供撤回",
+        "bot": "2026.12.04",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "OpenAI撤回断供，模型留在Grok Build"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "8月宣布11月12日停供Cursor，12月2日与SpaceX签新协议，还要扩大Astra开放范围。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "OpenAI与SpaceX达成新协议，模型继续在Grok Build（原Cursor）可用。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "新协议加了对模型和输出用途的约束，Astra会开放给更多开发者和企业。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用Cursor写代码的团队暂时不用迁移；Astra扩大开放的时间表OpenAI没给。"
+        }
+      ],
+      "src": "📎 openai.com · thenextweb.com · appdevelopermagazine.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "claim": "OpenAI与SpaceX达成新协议，模型留在Grok Build",
+          "quote": "We’ve reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor)"
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "claim": "扩大Astra模型开放范围",
+          "quote": "and will expand access to Astra models to more developers and businesses."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "claim": "8月原定11月12日停供",
+          "quote": "we intend to wind down our contract providing OpenAI models to Cursor, with a proposed shutoff date of November 12, 2026"
+        },
+        {
+          "type": "independent",
+          "publisher": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor",
+          "claim": "独立媒体报道协议加强了使用约束",
+          "quote": "stronger protections around how OpenAI’s models and their outputs can be used"
+        },
+        {
+          "type": "independent",
+          "publisher": "App Developer Magazine",
+          "url": "https://appdevelopermagazine.com/openai-keeps-models-in-cursor-after-new-spacex-deal/",
+          "claim": "Astra扩大开放没有时间表",
+          "quote": "It also does not give dates for when Astra access will widen"
+        }
+      ]
+    },
+    {
+      "slug": "03-discovery-loop-seed",
+      "idx": "03",
+      "catText": "融资",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "融资",
+        "mid": "$1.2B",
+        "bot": "2026.12.04",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Jeff Dean新公司种子轮12亿美元"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Discovery Loop由Radical Ventures和Khosla Ventures领投，Alphabet参投，要做能自己做科研的AI。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Jeff Dean 8月离开Google，联合创办的Discovery Loop完成12亿美元种子轮。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "种子轮就拿12亿美元，投资方包括Alphabet；估值没有公开。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "自动化科研是明年的热门方向，但产品细节还没公布，先关注不急下结论。"
+        }
+      ],
+      "src": "📎 discoveryloop.com · reuters.com · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Discovery Loop",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "claim": "完成12亿美元超额认购种子轮",
+          "quote": "We closed our oversubscribed seed round to raise $1.2 billion, led by Radical Ventures and Khosla Ventures"
+        },
+        {
+          "type": "primary",
+          "publisher": "Discovery Loop",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "claim": "创始团队43人",
+          "quote": "Today, our founding team is 43 people"
+        },
+        {
+          "type": "primary",
+          "publisher": "Discovery Loop",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "claim": "公司自称人均效率至少10倍",
+          "quote": "we are at least 10x as productive per person as what we have seen elsewhere"
+        },
+        {
+          "type": "independent",
+          "publisher": "Reuters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html",
+          "claim": "其他投资方",
+          "quote": "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated, along with more than 200 individual investors"
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jeff-dean-startup-discovery-loop-214203329.html",
+          "claim": "产品细节未公开",
+          "quote": "The famed founder didn't divulge many more details on the kinds of products Discovery Loop hopes to one day sell."
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-12-04"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
