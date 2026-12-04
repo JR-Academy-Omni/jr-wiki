@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-05",
+  "summary": {
+    "hook": [
+      { "text": "阿里开源Qwen4-35B-A3B，Apache 2.0" },
+      { "text": "Nvidia听证结束，议员说还要查几个月" },
+      { "text": "F5约7亿美元收购AI代理安全公司Zenity" }
+    ],
+    "sub": "周六三条：阿里放出一个每次只激活30亿参数的开源多模态模型，Nvidia的出口合规方案没能让国会收手，老牌网络厂商F5花约7亿美元买下做AI代理安全的Zenity。",
+    "items": [
+      { "num": "01", "cat": "开源模型", "numColor": "#10B981", "t": "阿里开源Qwen4-35B-A3B：350亿参数只激活30亿，原生100万token上下文，Apache 2.0" },
+      { "num": "02", "cat": "芯片监管", "numColor": "#EF4444", "t": "Nvidia扩大出口合规方案后，黄仁勋国会作证两天，议员表示调查还要持续数月" },
+      { "num": "03", "cat": "并购", "numColor": "#3B82F6", "t": "F5宣布约7亿美元收购AI代理安全公司Zenity，预计2027财年第二季度完成" }
+    ]
+  },
+  "mp": {
+    "title": "阿里开源Qwen4-35B-A3B，Nvidia听证后议员继续追查芯片流向，F5约7亿美元收购Zenity"
+  },
+  "news": [
+    {
+      "slug": "01-qwen4-35b-a3b-open-weights",
+      "idx": "01",
+      "catText": "开源模型",
+      "accent": "#10B981",
+      "bg": { "top": "开源模型", "mid": "Qwen4", "bot": "2026.12.05", "topRight": "" },
+      "title": [{ "text": "阿里开源Qwen4-35B-A3B：350亿参数只激活30亿" }],
+      "oneline": [{ "text": "多模态、原生100万token上下文，权重按Apache 2.0放出，Ollama和vLLM当天可跑。" }],
+      "bullets": [
+        { "k": "发生了什么", "v": "Qwen放出Qwen4-35B-A3B权重，350亿参数每次激活30亿，带视觉编码器，许可证Apache 2.0。" },
+        { "k": "为什么重要", "v": "The Decoder报道单任务成本0.55美元，约为上一代的六分之一；但部分测试仍是Qwen3.8-Flash-Next领先。" },
+        { "k": "对你的影响", "v": "想本地跑代理任务的团队可以拿自己的任务集实测，别只看榜单；成本口径没有公开测法。" }
+      ],
+      "src": "📎 huggingface.co · the-decoder.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Qwen（Hugging Face模型卡）", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "claim": "350亿参数、激活30亿，另有n-gram嵌入和MTP参数", "quote": "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP" },
+        { "type": "primary", "publisher": "Qwen（Hugging Face模型卡）", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "claim": "原生上下文长度1,048,576", "quote": "Context Length: 1,048,576 natively." },
+        { "type": "primary", "publisher": "Qwen（Hugging Face模型卡）", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "claim": "许可证为Apache 2.0", "quote": "License: apache-2.0" },
+        { "type": "primary", "publisher": "Qwen（Hugging Face模型卡）", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "claim": "带视觉编码器的因果语言模型", "quote": "Type: Causal Language Model with Vision Encoder" },
+        { "type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/", "claim": "Qwen发布面向长代理任务的开源模型", "quote": "Qwen has released Qwen4-35B-A3B, an open AI model for longer agent tasks." },
+        { "type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/", "claim": "单任务0.55美元，约为上一代的六分之一", "quote": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor" },
+        { "type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/", "claim": "部分测试仍由Qwen3.8-Flash-Next领先", "quote": "On tests such as Terminal Bench 4.1, FrontierCode-AA 2.0, and GPQA, however, Qwen3.8-Flash-Next leads." }
+      ]
+    },
+    {
+      "slug": "02-nvidia-export-compliance-hearing",
+      "idx": "02",
+      "catText": "芯片监管",
+      "accent": "#EF4444",
+      "bg": { "top": "芯片监管", "mid": "Nvidia", "bot": "2026.12.05", "topRight": "" },
+      "title": [{ "text": "Nvidia听证结束，议员说调查还要持续数月" }],
+      "oneline": [{ "text": "Nvidia先扩大了出口合规方案，黄仁勋再去国会作证两天，议员带着更多问题离场。" }],
+      "bullets": [
+        { "k": "发生了什么", "v": "Nvidia 11月30日扩大出口合规方案；黄仁勋两天内回答了约15小时国会提问。" },
+        { "k": "为什么重要", "v": "TechCrunch称议员带着一批新问题离场，可能还要花几个月逐项调查。" },
+        { "k": "对你的影响", "v": "买GPU或租算力的团队，要预期供应商提出设备位置核验和更严的客户审查。" }
+      ],
+      "src": "📎 nvidianews.nvidia.com · unite.ai · techcrunch.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "NVIDIA Newsroom", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs", "claim": "Nvidia宣布扩大国家安全与出口管制合规方案", "quote": "today announced an expansion of its national security and export control compliance programs" },
+        { "type": "primary", "publisher": "NVIDIA Newsroom", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs", "claim": "Fleet Intelligence已覆盖超过10万块数据中心GPU", "quote": "Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing." },
+        { "type": "primary", "publisher": "NVIDIA Newsroom", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs", "claim": "新设首席合规官岗位", "quote": "NVIDIA has created a new role, chief compliance officer," },
+        { "type": "independent", "publisher": "Unite.AI", "url": "https://www.unite.ai/nvidia-outlines-four-pillar-chip-safeguards-after-senate-testimony/", "claim": "黄仁勋两天内回答约15小时国会提问", "quote": "Huang answered about 15 hours of congressional questions across two days" },
+        { "type": "independent", "publisher": "Unite.AI", "url": "https://www.unite.ai/nvidia-outlines-four-pillar-chip-safeguards-after-senate-testimony/", "claim": "黄仁勋承认单家公司无法阻止走私，同时否认明知故卖", "quote": "Huang conceded no company alone can stop smuggling while denying NVIDIA knowingly sold to diverting customers." },
+        { "type": "independent", "publisher": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/", "claim": "议员带着新问题离场，调查可能持续数月", "quote": "they are likely to spend months digging into each issue" }
+      ]
+    },
+    {
+      "slug": "03-f5-acquires-zenity",
+      "idx": "03",
+      "catText": "并购",
+      "accent": "#3B82F6",
+      "bg": { "top": "并购", "mid": "F5 × Zenity", "bot": "2026.12.05", "topRight": "" },
+      "title": [{ "text": "F5约7亿美元收购AI代理安全公司Zenity" }],
+      "oneline": [{ "text": "F5公告写的是约7亿美元，以色列媒体Globes报道的是9亿美元，两个数字对不上。" }],
+      "bullets": [
+        { "k": "发生了什么", "v": "F5 12月3日宣布拟收购Zenity，公告对价约7亿美元，预计2027财年第二季度完成。" },
+        { "k": "为什么重要", "v": "Zenity专做AI代理的安全与治理，F5为这笔交易新借最多5亿美元定期贷款。" },
+        { "k": "对你的影响", "v": "公司里已经在跑代理的，先列清每个代理能访问哪些系统和数据，这是这类产品的起点。" }
+      ],
+      "src": "📎 f5.com · en.globes.co.il",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "F5", "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity", "claim": "F5宣布拟收购Zenity", "quote": "today announced its intent to acquire Zenity, the leader in AI agent security and governance." },
+        { "type": "primary", "publisher": "F5", "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity", "claim": "收购对价约7亿美元", "quote": "F5 will acquire Zenity for approximately $700 million in purchase consideration" },
+        { "type": "primary", "publisher": "F5", "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity", "claim": "预计2027财年第二季度完成", "quote": "is expected to close in F5’s second quarter of fiscal year 2027." },
+        { "type": "primary", "publisher": "F5", "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity", "claim": "上调2027财年收入增速指引", "quote": "F5 is raising its fiscal year 2027 revenue growth guidance to 9% to 10%, up from its prior guidance of 8% to 9%." },
+        { "type": "independent", "publisher": "Globes", "url": "https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344", "claim": "Globes报道的对价为7.5亿美元现金加1.5亿美元股票", "quote": "F5 will pay $750 million cash and $150 million in stock." },
+        { "type": "independent", "publisher": "Globes", "url": "https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344", "claim": "Zenity现有260名员工", "quote": "The company currently has 260 employees." }
+      ]
+    }
+  ]
+}
