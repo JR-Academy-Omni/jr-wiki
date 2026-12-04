@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-05",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。",
+      "阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "监护法改革建议",
+        "data": "支持性决策"
+      },
+      {
+        "num": "02",
+        "title": "远古山脉研究",
+        "data": "超 10,000 公里"
+      },
+      {
+        "num": "03",
+        "title": "国防科研项目收官",
+        "data": "250 多家伙伴"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "法律研究",
+      "h2Main": "学者呼吁改革成年人监护法",
+      "h2Sub": "承认「支持性决策」",
+      "h2Highlight": "监护法",
+      "lead": "Adelaide 官网 12 月 4 日发布：法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。",
+      "bullets": [
+        {
+          "k": "作者",
+          "v": "法学院 Sylvia Villios 副教授，与毕业生 Abigail Isabella Douglas 合著"
+        },
+        {
+          "k": "发表",
+          "v": "University of Western Australia Law Review"
+        },
+        {
+          "k": "建议",
+          "v": "正式承认当事人选定的支持者，由裁判庭安排更有结构的支持"
+        },
+        {
+          "k": "各州差异",
+          "v": "维州正式承认支持者；南澳现行法下常由他人获授权代为决定"
+        }
+      ],
+      "sourceQuote": "An autism diagnosis alone does not justify guardianship.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/-an-autism-diagnosis-alone-does-not-justify-guardianship---resea/",
+      "source": "Adelaide University News · 2026-12-04"
+    },
+    {
+      "idx": "02",
+      "category": "科研发现",
+      "h2Main": "远古山脉长超一万公里",
+      "h2Sub": "横跨冈瓦纳超大陆",
+      "h2Highlight": "一万公里",
+      "lead": "Adelaide 官网 12 月 4 日发布：阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。",
+      "bullets": [
+        {
+          "k": "山脉",
+          "v": "East African Orogen，延伸超过 10,000 公里"
+        },
+        {
+          "k": "时间",
+          "v": "约 5.5 亿年前，相关地区同属冈瓦纳超大陆"
+        },
+        {
+          "k": "范围",
+          "v": "今天的东非、阿拉伯、土耳其、马达加斯加、斯里兰卡、印度南部和东南极部分地区"
+        },
+        {
+          "k": "发表",
+          "v": "Geological Society 的 Special Publications，Alan Collins 教授牵头"
+        }
+      ],
+      "sourceQuote": "An enormous mountain range stretching more than 10,000 kilometres across the ancient supercontinent of Gondwana may have played a crucial role in shaping Earth's climate, oceans and the evolution of life.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/ancient-mountain-range-dwarfed-the-himalayas---and-may-have-help/",
+      "source": "Adelaide University News · 2026-12-04"
+    },
+    {
+      "idx": "03",
+      "category": "产业合作",
+      "h2Main": "Defence Trailblazer 四年收官",
+      "h2Sub": "与 UNSW 合作的国防科研项目",
+      "h2Highlight": "四年",
+      "lead": "Adelaide 官网 12 月 3 日发布：阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。",
+      "bullets": [
+        {
+          "k": "周期",
+          "v": "2022 年 12 月至 2026 年 11 月"
+        },
+        {
+          "k": "伙伴",
+          "v": "产业伙伴从 30 家增至 250 多家，超过 87% 是澳洲中小企业"
+        },
+        {
+          "k": "资金",
+          "v": "带动产业伙伴共同投入超过 1.8 亿澳元"
+        },
+        {
+          "k": "人才",
+          "v": "108 个实习岗位、28 个产业资助的 PhD"
+        }
+      ],
+      "sourceQuote": "Created new talent pathways, including 108 internships and 28 industry‑sponsored PhDs",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/defence-trailblazer-completes-four-year-mission-to-deliver-sover/",
+      "source": "Adelaide University News · 2026-12-03"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "学者呼吁改革成年人监护法",
+        "body": "法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。"
+      },
+      {
+        "n": "02",
+        "title": "远古山脉长超一万公里",
+        "body": "阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。"
+      },
+      {
+        "n": "03",
+        "title": "Defence Trailblazer 四年收官",
+        "body": "阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/05"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 本周三条新闻",
+      "body": "Adelaide 官网这几天的三条，我对着原文整理好了。\n\n一项监护法改革研究、一条超过一万公里的远古山脉、一个国防科研项目的四年成绩单。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "监护法该不该改？",
+      "body": "学法律的同学看这条 ⚖️\n\nAdelaide 12/04 官网：法学院 Sylvia Villios 副教授发文，建议法律正式承认自闭症成年人的「支持性决策」。\n\n原文有句话我记住了：只凭一个自闭症诊断，不足以构成监护的理由。\n\n文章还对比了维州和南澳的做法，写 essay 找选题的可以翻翻。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "一万公里长的远古山脉",
+      "body": "地球科学的同学应该会喜欢 ⛰️\n\nAdelaide 12/04 官网：Alan Collins 教授团队重建了一条远古山脉，在冈瓦纳超大陆上延伸超过 10,000 公里。\n\n大约 5.5 亿年前，东非、阿拉伯、马达加斯加、印度南部这些地方还连在一起。\n\n研究认为这条山脉可能影响了地球的气候、海洋和生命演化。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "四年做了 108 个实习",
+      "body": "工科同学关心实习的看这条 🛠️\n\nAdelaide 12/03 官网：和 UNSW 合作的 Defence Trailblazer 四年任务收官。\n\n产业伙伴从 30 家到 250 多家，开出 108 个实习、28 个产业资助的 PhD。\n\n国防类岗位对身份有没有要求，原文没写，感兴趣的自己去官网和招聘页核对。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "这三条里你想展开看哪条？学法律、地球科学、工程的同学评论区聊聊～",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "Adelaide 自闭症成年人监护法改革建议、万公里级远古山脉研究、Defence Trailblazer 四年成果",
+    "lead": "本周阿德莱德大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 学者呼吁改革成年人监护法",
+        "paragraphs": [
+          "Adelaide 官网 12 月 4 日发布：法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。",
+          "官网原文：An autism diagnosis alone does not justify guardianship.",
+          "文章指出，澳洲各州和领地的监护法并不一致。作者建议正式承认当事人自己选定的支持者，帮助其获取信息、比较选项和表达选择，同时保留本人的决定权。",
+          "Villios 副教授表示，把决定权交给他人应当是最后手段，只限于必要事项，并接受复核。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-04 · <a href=\"https://adelaide.edu.au/about/news/2026/-an-autism-diagnosis-alone-does-not-justify-guardianship---resea/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 远古山脉长超一万公里",
+        "paragraphs": [
+          "Adelaide 官网 12 月 4 日发布：阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。",
+          "官网原文：An enormous mountain range stretching more than 10,000 kilometres across the ancient supercontinent of Gondwana may have played a crucial role in shaping Earth's climate, oceans and the evolution of life.",
+          "官网介绍，这条山脉的规模与今天的喜马拉雅相当，可能是过去十亿年间地球上规模和高度都居首的山脉。研究重建了它的形成过程、规模和海拔变化。",
+          "研究发表在 Geological Society 的 Special Publications，牵头人是物理、化学与地球科学学院的 ARC Australian Laureate Fellow Alan Collins 教授。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-04 · <a href=\"https://adelaide.edu.au/about/news/2026/ancient-mountain-range-dwarfed-the-himalayas---and-may-have-help/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "03 Defence Trailblazer 四年收官",
+        "paragraphs": [
+          "Adelaide 官网 12 月 3 日发布：阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。",
+          "官网原文：Created new talent pathways, including 108 internships and 28 industry‑sponsored PhDs",
+          "项目由澳洲教育部支持，目标是加快科研成果转化、加强产学合作、培养国防领域人才。四年间建立了 300 多项产学合作，推进了 110 多项技术。",
+          "官网还提到，项目为 800 多名学生和国防产业从业者提供了技能提升。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-03 · <a href=\"https://adelaide.edu.au/about/news/2026/defence-trailblazer-completes-four-year-mission-to-deliver-sover/\">adelaide.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。",
+        "阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。",
+        "阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "阿德莱德大学官网这周三条，我读完了。\n\n第1条：法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。\n\n第2条：阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。\n\n第3条：阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。\n\n这三条里你想展开看哪条？学法律、地球科学、工程的同学评论区聊聊～",
+        "tags": [
+          "#阿德莱德大学",
+          "#Adelaide",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

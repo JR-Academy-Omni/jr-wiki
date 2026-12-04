@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-05",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。",
+      "欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "六位学者入选",
+        "data": "2027-28 届"
+      },
+      {
+        "num": "02",
+        "title": "Gaia DR4 发布",
+        "data": "二十亿颗恒星"
+      },
+      {
+        "num": "03",
+        "title": "SCA 毕业展",
+        "data": "12/3 至 12/12"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "人物荣誉",
+      "h2Main": "六位悉大学者入选 STEM 计划",
+      "h2Sub": "2027-28 届 Superstars of STEM",
+      "h2Highlight": "六位",
+      "lead": "USYD 官网 12 月 2 日发布：六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。",
+      "bullets": [
+        {
+          "k": "人数",
+          "v": "六位悉尼大学研究者"
+        },
+        {
+          "k": "届别",
+          "v": "2027-28 届 Superstars of STEM"
+        },
+        {
+          "k": "主办",
+          "v": "Science & Technology Australia"
+        },
+        {
+          "k": "对象",
+          "v": "在 STEM 领域工作的女性和非二元性别者"
+        }
+      ],
+      "sourceQuote": "Six researchers from the University of Sydney have been named in Science & Technology Australia's 2027-28 Superstars of STEM cohort",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/02/six-sydney-researchers-named-among-australias-newest-superstars-of-stem.html",
+      "source": "University of Sydney News · 2026-12-02"
+    },
+    {
+      "idx": "02",
+      "category": "科研发现",
+      "h2Main": "Gaia 发布二十亿颗恒星数据",
+      "h2Sub": "悉大教授参与 Gaia 合作组",
+      "h2Highlight": "二十亿颗",
+      "lead": "USYD 官网 12 月 3 日发布：欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。",
+      "bullets": [
+        {
+          "k": "数据集",
+          "v": "Gaia DR4，由欧洲航天局 ESA 发布"
+        },
+        {
+          "k": "规模",
+          "v": "二十亿颗恒星，超过 400 TB"
+        },
+        {
+          "k": "任务",
+          "v": "Gaia 望远镜 2013 年 12 月发射，去年完成 12 年任务"
+        },
+        {
+          "k": "悉大参与",
+          "v": "天文研究所所长 Joss Bland-Hawthorn 教授"
+        }
+      ],
+      "sourceQuote": "The dataset captures detailed observations of two billion stars",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/03/astronomers-unveil-galaxy-map-esa-gaia-dr4.html",
+      "source": "University of Sydney News · 2026-12-03"
+    },
+    {
+      "idx": "03",
+      "category": "校园动态",
+      "h2Main": "SCA 毕业展 12 月 3 日开展",
+      "h2Sub": "New Contemporaries 2026",
+      "h2Highlight": "12 月 3 日",
+      "lead": "USYD 官网 12 月 4 日发布：Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。",
+      "bullets": [
+        {
+          "k": "展期",
+          "v": "12 月 3 日（周四）至 12 月 12 日（周六）"
+        },
+        {
+          "k": "地点",
+          "v": "悉大校内 Old Teachers’ College"
+        },
+        {
+          "k": "规模",
+          "v": "100 多件作品"
+        },
+        {
+          "k": "门类",
+          "v": "影像、摄影、绘画、版画、雕塑、陶瓷、玻璃、首饰与物件设计"
+        }
+      ],
+      "sourceQuote": "from Thursday 3 December to Saturday 12 December at the Old Teachers’ College on the University of Sydney campus",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/04/sydneys-graduating-artists-present-new-contemporaries-2026.html",
+      "source": "University of Sydney News · 2026-12-04"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "六位悉大学者入选 STEM 计划",
+        "body": "六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。"
+      },
+      {
+        "n": "02",
+        "title": "Gaia 发布二十亿颗恒星数据",
+        "body": "欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。"
+      },
+      {
+        "n": "03",
+        "title": "SCA 毕业展 12 月 3 日开展",
+        "body": "Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/05"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 本周三条新闻",
+      "body": "悉大官网这几天的三条，我对着原文整理好了。\n\n六位研究者入选 Superstars of STEM、Gaia 望远镜放出二十亿颗恒星的数据、艺术学院毕业展开展。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "悉大六位学者入选 STEM",
+      "body": "学理工科的女生可以看看这条 🔬\n\n悉大 12/02 官网：六位研究者入选 2027-28 届 Superstars of STEM，方向有公共卫生、数字技术、眼健康这些。\n\n项目是帮 STEM 领域的女性和非二元性别研究者练公众表达。我自己一做 pre 就紧张，看完有点被鼓励到。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "二十亿颗恒星的银河地图",
+      "body": "天文爱好者集合 🌌\n\n悉大 12/03 官网：欧洲航天局放出 Gaia DR4，二十亿颗恒星的观测数据，超过 400 TB。\n\n悉大天文研究所所长 Joss Bland-Hawthorn 教授在合作组里，他说要花好几年才能读完这些线索。\n\n学物理和数据的同学，这种公开数据集拿来练手应该很过瘾。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "悉大艺术毕业展开了",
+      "body": "考完试想找地方逛的看这条 🎨\n\n悉大艺术学院 SCA 的毕业展 New Contemporaries 2026，12/3 到 12/12，在校内 Old Teachers’ College，100 多件作品。\n\n陶瓷、玻璃、摄影、影像都有，还有线上展示。\n\n开放时间我没在原文里看到，去之前记得查一下官网。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "这三条里你想展开看哪条？学理科、天文、艺术设计的同学评论区聊聊～",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "USYD 六位学者入选 Superstars of STEM、Gaia DR4 二十亿颗恒星数据、SCA 毕业展 New Contemporaries",
+    "lead": "本周悉尼大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 六位悉大学者入选 STEM 计划",
+        "paragraphs": [
+          "USYD 官网 12 月 2 日发布：六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。",
+          "官网原文：Six researchers from the University of Sydney have been named in Science & Technology Australia's 2027-28 Superstars of STEM cohort",
+          "这个项目支持在科学、技术、工程和数学领域工作的女性和非二元性别者提升公众沟通能力，成为公众榜样。",
+          "官网介绍，六位入选者的研究涉及公共卫生、心理健康、数字技术、眼健康和新兴科学领域，其中包括医学与健康学院的 Stephanie Watson 教授。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-02 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/02/six-sydney-researchers-named-among-australias-newest-superstars-of-stem.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 Gaia 发布二十亿颗恒星数据",
+        "paragraphs": [
+          "USYD 官网 12 月 3 日发布：欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。",
+          "官网原文：The dataset captures detailed observations of two billion stars",
+          "数据量超过 400 TB，包含恒星的温度、化学成分以及精确的位置和运动信息。",
+          "Bland-Hawthorn 教授说，这些数据提供了银河系 130 亿年间如何形成的线索，要花好几年才能解读完。Gaia 望远镜于 2013 年 12 月发射，去年完成了 12 年的任务。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-03 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/03/astronomers-unveil-galaxy-map-esa-gaia-dr4.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "03 SCA 毕业展 12 月 3 日开展",
+        "paragraphs": [
+          "USYD 官网 12 月 4 日发布：Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。",
+          "官网原文：from Thursday 3 December to Saturday 12 December at the Old Teachers’ College on the University of Sydney campus",
+          "展览汇集影像艺术、摄影、绘画、版画、雕塑、陶瓷、玻璃、首饰与物件设计等门类的 100 多件作品。",
+          "同期还有一个线上展示平台，让展厅之外的观众也能看到毕业生作品。开放时间等细节官网文章没有写，去之前请到悉大官网核对。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-04 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/04/sydneys-graduating-artists-present-new-contemporaries-2026.html\">sydney.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。",
+        "欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。",
+        "Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "悉尼大学官网这周三条，我读完了。\n\n第1条：六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。\n\n第2条：欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。\n\n第3条：Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。\n\n这三条里你想展开看哪条？学理科、天文、艺术设计的同学评论区聊聊～",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
