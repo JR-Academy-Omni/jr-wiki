@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-06",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "AI 预测哪片海滩有蓝瓶水母",
+      "Kingsford 法律中心 45 周年",
+      "年轻人对知情同意认识提升"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "AI 预测蓝瓶水母",
+        "data": "254 个海滩"
+      },
+      {
+        "num": "02",
+        "title": "法律中心 45 周年",
+        "data": "免费法律咨询"
+      },
+      {
+        "num": "03",
+        "title": "知情同意认识提升",
+        "data": "年轻人 91%"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研",
+      "h2Main": "AI 预测哪片海滩有蓝瓶水母",
+      "h2Sub": "覆盖东海岸 254 个海滩",
+      "h2Highlight": "254 个",
+      "lead": "UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。",
+      "bullets": [
+        {
+          "k": "范围",
+          "v": "东海岸 254 个海滩"
+        },
+        {
+          "k": "时长",
+          "v": "预测未来三天的出现几率"
+        },
+        {
+          "k": "时间",
+          "v": "每年 10 月到次年 3 月提供预警"
+        },
+        {
+          "k": "入口",
+          "v": "模型已接入 Surf Life Saving Australia 的 Beachsafe 服务"
+        }
+      ],
+      "sourceQuote": "Our tool forecasts the chance of bluebottles over the next three days at 254 beaches along the east coast, where bluebottles are most common.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be",
+      "source": "UNSW Newsroom · 2026-12-03"
+    },
+    {
+      "idx": "02",
+      "category": "社区服务",
+      "h2Main": "Kingsford 法律中心 45 周年",
+      "h2Sub": "1981 年在 UNSW 成立",
+      "h2Highlight": "45 周年",
+      "lead": "UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。",
+      "bullets": [
+        {
+          "k": "成立",
+          "v": "1981 年在 UNSW Sydney 成立"
+        },
+        {
+          "k": "服务",
+          "v": "免费法律咨询与代理、推动法律改革"
+        },
+        {
+          "k": "案例",
+          "v": "帮助租客争取到维修、减租和赔偿"
+        },
+        {
+          "k": "教学",
+          "v": "律师和法学院学生一起处理个案"
+        }
+      ],
+      "sourceQuote": "Every year it provides thousands of people with free legal advice and representation, advocates for law reform and helps people understand their legal rights.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/kingsford-legal-centre-marks-45-years-of-changing-lives-laws-and-legal-education",
+      "source": "UNSW Newsroom · 2026-12-04"
+    },
+    {
+      "idx": "03",
+      "category": "社会研究",
+      "h2Main": "年轻人对知情同意认识提升",
+      "h2Sub": "全国态度调查新结果",
+      "h2Highlight": "91%",
+      "lead": "UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。",
+      "bullets": [
+        {
+          "k": "调查",
+          "v": "Anrows 发布的 2025 年 NCAS"
+        },
+        {
+          "k": "整体",
+          "v": "四项总体指标与 2021 年相同"
+        },
+        {
+          "k": "年轻人",
+          "v": "91% 知道婚内未经同意发生性行为属犯罪，2021 年为 84%"
+        },
+        {
+          "k": "影像",
+          "v": "97% 年轻男性知道未经同意分享前任私密图像属犯罪"
+        }
+      ],
+      "sourceQuote": "In 2025, 91% of young people knew it was a criminal offence for a man to have sex with his wife without her consent, up from 84% in 2021.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/young-australians-are-getting-the-message-on-consent-why-has-everyone-else-stalled",
+      "source": "UNSW Newsroom · 2026-12-02"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "AI 预测哪片海滩有蓝瓶水母",
+        "body": "UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。"
+      },
+      {
+        "n": "02",
+        "title": "Kingsford 法律中心 45 周年",
+        "body": "UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。"
+      },
+      {
+        "n": "03",
+        "title": "年轻人对知情同意认识提升",
+        "body": "UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯",
+      "badge": "12/06"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 本周三条新闻",
+      "body": "UNSW 官网这几天的三条，对着原文整理好了。\n\nAI 预测蓝瓶水母、法律中心 45 周年、知情同意认识提升。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "去海边前先查蓝瓶水母 🌊",
+      "body": "UNSW 学者做了个 AI 预测工具，能看东海岸 254 个海滩未来三天碰到蓝瓶水母的几率。\n\n已经接进 Beachsafe。我打算以后出门前先查一下。\n\n预测归预测，现场还是听救生员的。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "租房遇到坑，记住这类机构",
+      "body": "UNSW 的 Kingsford Legal Centre 今年 45 周年，官网说它每年给数以千计的人提供免费法律咨询和代理。\n\n报道里有租客靠它争取到了维修和赔偿。\n\n能不能帮到你，要看中心的受理范围，先去官网查。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "澳洲年轻人更懂 consent 了",
+      "body": "UNSW 官网解读了 2025 年的全国态度调查。\n\n整体和 2021 年比没进步，但 16 到 24 岁的人在知情同意问题上有提升。91% 知道婚内未经同意也是犯罪，之前是 84%。\n\n刚来澳洲的同学，这块规则值得认真了解。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "这三条你更想看哪条展开？评论区聊聊～",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW 蓝瓶水母预测工具上线、Kingsford 法律中心 45 周年、年轻人对知情同意认识提升",
+    "lead": "本周新南威尔士大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 AI 预测哪片海滩有蓝瓶水母",
+        "paragraphs": [
+          "UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。",
+          "官网原文：Our tool forecasts the chance of bluebottles over the next three days at 254 beaches along the east coast, where bluebottles are most common.",
+          "蓝瓶水母自己无法决定去向，靠风和洋流带着走，所以预测要结合风、水温以及每个海滩的朝向和开阔程度。",
+          "模型学习了新州和昆州沿岸的蜇伤记录，并使用气象局的风和水温预报。这是对几率的预测，下水前仍请听从现场救生员指引。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-03 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be\">www.unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 Kingsford 法律中心 45 周年",
+        "paragraphs": [
+          "UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。",
+          "官网原文：Every year it provides thousands of people with free legal advice and representation, advocates for law reform and helps people understand their legal rights.",
+          "报道里的一个例子：一位母亲的出租屋有危险电路故障，房东多次不修；中心律师和学生紧急采取法律行动后，房东完成维修、减租并支付赔偿。",
+          "遇到租房或工作纠纷的同学可以了解这类社区法律服务。能否受理、服务范围和预约方式，请到中心官方页面核对。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-04 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/kingsford-legal-centre-marks-45-years-of-changing-lives-laws-and-legal-education\">www.unsw.edu.au</a>"
+      },
+      {
+        "h2": "03 年轻人对知情同意认识提升",
+        "paragraphs": [
+          "UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。",
+          "官网原文：In 2025, 91% of young people knew it was a criminal offence for a man to have sex with his wife without her consent, up from 84% in 2021.",
+          "文章介绍，这次比较使用的是对 1,862 名 16 岁及以上人士的电话调查。超过九成受访者认同针对女性的暴力在澳洲是个问题，但只有 53% 意识到它在自己居住的社区也是问题。",
+          "作者认为调查无法说明年轻人变化的原因。在澳洲遇到相关困扰，可以联系 1800RESPECT 或学校的支持服务；紧急情况拨打 000。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-02 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/young-australians-are-getting-the-message-on-consent-why-has-everyone-else-stalled\">www.unsw.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。",
+        "UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。",
+        "UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "新南威尔士大学官网这周三条，我读了原文。\n\n第1条：UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。\n\n第2条：UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。\n\n第3条：UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。\n\n哪条想看展开？评论区聊聊～",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#澳洲留学",
+          "#悉尼留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / 薇信 / 私信领取",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

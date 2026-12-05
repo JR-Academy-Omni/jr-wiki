@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-06",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "UQ 遥控昆虫进入搜救测试",
+      "高温天订单涨，配送员在扛",
+      "数字注意义务法案已通过"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "遥控昆虫进搜救测试",
+        "data": "UQ × FRNSW"
+      },
+      {
+        "num": "02",
+        "title": "高温天配送员的代价",
+        "data": "30 亿人点外卖"
+      },
+      {
+        "num": "03",
+        "title": "网络安全新法解读",
+        "data": "12 个月过渡期"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "UQ 遥控昆虫进入搜救测试",
+      "h2Sub": "与新州消防救援部门合作",
+      "h2Highlight": "搜救测试",
+      "lead": "UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。",
+      "bullets": [
+        {
+          "k": "合作方",
+          "v": "Fire and Rescue NSW（FRNSW）"
+        },
+        {
+          "k": "地点",
+          "v": "悉尼西部 Orchard Hills 的应急服务学院做概念验证"
+        },
+        {
+          "k": "原理",
+          "v": "活体甲虫和蟑螂背可拆卸电子背包，用手柄引导"
+        },
+        {
+          "k": "测试内容",
+          "v": "穿越瓦砾、钻狭窄空间、无线通信与实时回传"
+        }
+      ],
+      "sourceQuote": "Remote controlled ‘cyborg’ insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uqs-cyborg-insects-selected-field-trials-fire-and-rescue-nsw",
+      "source": "UQ News · 2026-12-04"
+    },
+    {
+      "idx": "02",
+      "category": "研究观点",
+      "h2Main": "高温天订单涨，配送员在扛",
+      "h2Sub": "UQ 学者谈平台与酷热",
+      "h2Highlight": "高温",
+      "lead": "UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。",
+      "bullets": [
+        {
+          "k": "现象",
+          "v": "研究者称为 bunkering：躲在室内用平台解决日常需求"
+        },
+        {
+          "k": "规模",
+          "v": "去年全球有 30 亿人通过外卖平台点餐"
+        },
+        {
+          "k": "越南",
+          "v": "2023 年气温创纪录 44.1°C 时出现配送热潮"
+        },
+        {
+          "k": "代价",
+          "v": "受访骑手提到体重下降、头晕、疲惫等情况"
+        }
+      ],
+      "sourceQuote": "To deliver goods on-demand, workers must navigate the worst effects of climate change, such as heatwaves, floods and toxic air.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-online-food-and-shopping-orders-surge-when-its-boiling-hot-delivery-workers-pay-price",
+      "source": "UQ News · 2026-12-03"
+    },
+    {
+      "idx": "03",
+      "category": "政策解读",
+      "h2Main": "数字注意义务法案已通过",
+      "h2Sub": "UQ 教授解读网络安全新法",
+      "h2Highlight": "12 个月",
+      "lead": "UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。",
+      "bullets": [
+        {
+          "k": "核心",
+          "v": "让网络服务对平台安全承担更多责任"
+        },
+        {
+          "k": "过渡期",
+          "v": "12 个月后生效"
+        },
+        {
+          "k": "投诉",
+          "v": "网络服务须设立位于澳洲的投诉流程"
+        },
+        {
+          "k": "诉讼",
+          "v": "个人可以就伤害把网络服务告上法庭"
+        }
+      ],
+      "sourceQuote": "online services have a 12-month transition period before it comes into effect.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-legislating-safer-online-world",
+      "source": "UQ News · 2026-12-02"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "UQ 遥控昆虫进入搜救测试",
+        "body": "UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。"
+      },
+      {
+        "n": "02",
+        "title": "高温天订单涨，配送员在扛",
+        "body": "UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。"
+      },
+      {
+        "n": "03",
+        "title": "数字注意义务法案已通过",
+        "body": "UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯",
+      "badge": "12/06"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 本周三条新闻",
+      "body": "UQ 官网这几天的三条，对着原文整理好了。\n\n遥控昆虫进搜救测试、高温天配送员的代价、网络安全新法解读。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "蟑螂背上小背包去搜救 🪲",
+      "body": "UQ 官网 12 月 4 日的消息：学校研发的遥控昆虫要和新州消防救援部门一起做模拟搜救测试。\n\n甲虫和蟑螂背着可拆卸的电子背包，研究员拿手柄引导。现在还是概念验证阶段。\n\n我看图的时候有点怕，又觉得思路很妙。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "高温天点外卖之前看一眼 🥵",
+      "body": "UQ 官网 12 月 3 日有篇学者文章，讲天越热大家越爱下单，热风险落到了配送员身上。\n\n文中越南受访骑手说，忙到下午两点都没空吃一口饭。\n\n暑假打算跑单的同学，多带水，头晕就停。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "澳洲网络安全新法，先看这几点",
+      "body": "UQ 教授 12 月 2 日在官网解读了刚通过的 Digital Duty of Care。\n\n平台要有设在澳洲的投诉流程，个人也能就伤害起诉。法律有 12 个月过渡期，还没马上生效。\n\n学传媒和法律的同学可以读原文。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "这三条你更想看哪条展开？评论区聊聊～",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ 遥控昆虫进搜救测试、高温天外卖配送的代价、网络安全注意义务立法解读",
+    "lead": "本周昆士兰大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 UQ 遥控昆虫进入搜救测试",
+        "paragraphs": [
+          "UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。",
+          "官网原文：Remote controlled ‘cyborg’ insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+          "UQ 生物机器人学者 Thang Vo-Doan 博士表示，长远设想是把成群的专用昆虫部署到灾害现场。",
+          "首批演练包括模拟地震环境。研究团队通过触角和腹部附近的电极给昆虫发送指令，体型较大的昆虫还可以带摄像头。目前处于概念验证阶段。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-04 · <a href=\"https://news.uq.edu.au/2026-12-uqs-cyborg-insects-selected-field-trials-fire-and-rescue-nsw\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 高温天订单涨，配送员在扛",
+        "paragraphs": [
+          "UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。",
+          "官网原文：To deliver goods on-demand, workers must navigate the worst effects of climate change, such as heatwaves, floods and toxic air.",
+          "作者收集并编码了澳洲热门 Reddit 论坛里数千条提到高温的评论，也访谈了越南的几十名零工。",
+          "文章指出，配送员停下或放慢就意味着少赚钱，只能在保护身体和多接单之间取舍。暑期在澳洲兼职跑单的同学，高温天记得补水、该停就停。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-03 · <a href=\"https://news.uq.edu.au/2026-12-online-food-and-shopping-orders-surge-when-its-boiling-hot-delivery-workers-pay-price\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "03 数字注意义务法案已通过",
+        "paragraphs": [
+          "UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。",
+          "官网原文：online services have a 12-month transition period before it comes into effect.",
+          "文章用游乐场打比方：16 岁以下社媒年龄限制是不让孩子进场，Digital Duty of Care 是要把游乐场建得更安全。",
+          "按文章介绍，对投诉处理不满意时，很可能有监察专员可以独立处理；个人也有了起诉网络服务的私人诉因。具体规则以法律文本和部长后续规定为准。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-02 · <a href=\"https://news.uq.edu.au/2026-12-legislating-safer-online-world\">news.uq.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。",
+        "UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。",
+        "UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "昆士兰大学官网这周三条，我读了原文。\n\n第1条：UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。\n\n第2条：UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。\n\n第3条：UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。\n\n哪条想看展开？评论区聊聊～",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / 薇信 / 私信领取",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
