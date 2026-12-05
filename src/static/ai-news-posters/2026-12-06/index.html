@@ -1,0 +1,295 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-06（Canvas 版）</title>
+<meta name="description" content="2026-12-06 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-06.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-06",
+  "summary": {
+    "hook": [
+      {
+        "text": "OpenAI与Anthropic：2027上半年迁完后量子加密"
+      },
+      {
+        "text": "法院让出版商继续追究OpenAI"
+      },
+      {
+        "text": "DoorDash遭AI工具入侵"
+      }
+    ],
+    "sub": "周日四条：两家AI公司给自家加密迁移定了时间表，一个版权案在上诉法院翻盘，外卖平台披露AI工具入侵，YouTube在分成上给纯AI歌曲划线。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "后量子加密",
+        "numColor": "#10B981",
+        "t": "OpenAI与Anthropic：自家系统2027年上半年迁完"
+      },
+      {
+        "num": "02",
+        "cat": "版权诉讼",
+        "numColor": "#8B5CF6",
+        "t": "第二巡回法院让两家出版商继续追究OpenAI"
+      },
+      {
+        "num": "03",
+        "cat": "安全事件",
+        "numColor": "#EF4444",
+        "t": "DoorDash披露：入侵者用自动化AI工具拿到用户数据"
+      },
+      {
+        "num": "04",
+        "cat": "AI音乐",
+        "numColor": "#F59E0B",
+        "t": "YouTube把纯AI歌曲排除出音乐订阅分成"
+      }
+    ]
+  },
+  "mp": {
+    "title": "OpenAI与Anthropic把后量子迁移提前到2027年上半年，法院让出版商继续追究OpenAI，DoorDash遭AI工具入侵，YouTube停给纯AI歌曲分订阅钱"
+  },
+  "news": [
+    {
+      "slug": "01-openai-anthropic-pqc-2027",
+      "idx": "01",
+      "catText": "后量子加密",
+      "accent": "#10B981",
+      "bg": {
+        "top": "后量子加密",
+        "mid": "PQC",
+        "bot": "2026.12.06",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "OpenAI与Anthropic：自家系统2027年上半年迁完"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "两家称测试未发布模型时各自发现部分互联网加密的弱点，把迁移从数年后提前。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月5日联合声明：两家把自家系统的后量子迁移提前到2027年上半年，关键系统更早。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "两家称弱点在底层数学里，不影响NIST后量子标准，对公众没有迫在眉睫的威胁。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "方法和时间线没有公开，外部无法复核；现在能做的是盘点自己系统里的加密依赖。"
+        }
+      ],
+      "src": "📎 openai.com · unite.ai",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "claim": "两家把迁移提前到2027年上半年",
+          "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
+        },
+        {
+          "type": "independent",
+          "publisher": "Unite.AI",
+          "url": "https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/",
+          "claim": "研究人员用未发布模型发现弱点",
+          "quote": "researchers testing unreleased models had separately found weaknesses in some of the cryptography protecting the internet"
+        }
+      ]
+    },
+    {
+      "slug": "02-second-circuit-openai-dmca",
+      "idx": "02",
+      "catText": "版权诉讼",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "版权诉讼",
+        "mid": "DMCA",
+        "bot": "2026.12.06",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "第二巡回法院让两家出版商继续追究OpenAI"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "法院以2比1认定修订后的起诉状足以确立原告资格，案件发回地区法院。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月4日，第二巡回上诉法院撤销原判并发回，指示允许Raw Story和AlterNet修改起诉状。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "法院认为，起诉状所称的文本提取过程制作了去掉版权管理信息的副本，足以构成损害。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "这只解决原告能不能告，没有认定OpenAI违法。做数据清洗的团队要留意署名信息怎么处理。"
+        }
+      ],
+      "src": "📎 courtlistener.com · unite.ai",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "美国第二巡回上诉法院判决书（CourtListener）",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63.61.1.pdf",
+          "claim": "撤销原判并发回，指示准许修改起诉状",
+          "quote": "we VACATE the judgment of the district court and REMAND with directions to grant leave to amend the complaint."
+        },
+        {
+          "type": "independent",
+          "publisher": "Unite.AI",
+          "url": "https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed/",
+          "claim": "判决没有认定OpenAI违法",
+          "quote": "It does not decide whether OpenAI violated the statute."
+        }
+      ]
+    },
+    {
+      "slug": "03-doordash-ai-tools-breach",
+      "idx": "03",
+      "catText": "安全事件",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全事件",
+        "mid": "DoorDash",
+        "bot": "2026.12.06",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "DoorDash披露：入侵者用自动化AI工具拿到用户数据"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "受影响的主要是姓名、邮箱、电话和地址，官方称完整支付信息和密码未被访问。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "DoorDash称11月发现有人用AI工具访问用户信息，已切断访问并修补漏洞。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "The Decoder报道称受通知用户包括美国、加拿大、澳大利亚和新西兰。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "在澳新用过DoorDash的同学，对索要密码或验证码的邮件、短信和电话多留个心眼。"
+        }
+      ],
+      "src": "📎 help.doordash.com · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "DoorDash",
+          "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+          "claim": "入侵者使用自动化AI工具获得访问",
+          "quote": "Our investigation indicates unauthorized actors used automated AI tools to gain access."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+          "claim": "通知了四国用户",
+          "quote": "DoorDash notified users in the US, Canada, Australia, and New Zealand"
+        }
+      ]
+    },
+    {
+      "slug": "04-youtube-fully-ai-music-payouts",
+      "idx": "04",
+      "catText": "AI音乐",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "AI音乐",
+        "mid": "YouTube",
+        "bot": "2026.12.06",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "YouTube把纯AI歌曲排除出音乐订阅分成"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "同时推出歌声相似检测工具，参与的艺人可以决定下架还是保留。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "YouTube称正在推行调整，纯AI曲目不再参与订阅分成，并开始推出歌声检测工具。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "平台开始在钱上区分纯AI内容和人类创作。The Decoder认为纯AI的定义相当含糊。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用AI做音乐的创作者，建议保留自己参与创作的记录，并关注平台对界线的后续说明。"
+        }
+      ],
+      "src": "📎 blog.youtube · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "YouTube官方博客",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "claim": "纯AI曲目排除出订阅分成",
+          "quote": "we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts"
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+          "claim": "纯AI定义含糊",
+          "quote": "\"Fully AI,\" however, is a fairly vague term"
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-12-06"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
