@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-07",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "两位悉大博士生和 OurFutures Institute 获 2026 年 NSW International Education Awards。",
+      "Georgina Long 教授和 Fengwang Li 副教授获 2026 年总理科学奖项。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "NSW 国际教育奖",
+        "data": "两位博士生"
+      },
+      {
+        "num": "02",
+        "title": "总理科学奖",
+        "data": "两位学者"
+      },
+      {
+        "num": "03",
+        "title": "荣誉博士",
+        "data": "WHO 首席护理官"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "人物荣誉",
+      "h2Main": "悉大两位博士生拿下 NSW 国际教育奖",
+      "h2Sub": "OurFutures Institute 同获 EdTech 奖",
+      "h2Highlight": "两位博士生",
+      "lead": "USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。",
+      "bullets": [
+        {
+          "k": "获奖学生",
+          "v": "Dezijian (Teddy) Zhou、Madelaine Pankhurst"
+        },
+        {
+          "k": "奖项",
+          "v": "Contribution to Research；Sydney Metropolitan Community Engagement"
+        },
+        {
+          "k": "机构奖",
+          "v": "OurFutures Institute 获 EdTech & Innovation 奖"
+        },
+        {
+          "k": "成果",
+          "v": "Pankhurst 通过七场免费活动联系约 370 名参与者"
+        }
+      ],
+      "sourceQuote": "Each year, the NSW International Education Awards recognise international students, organisations and programs making meaningful contributions to international education across the state.",
+      "sourceUrl": "https://www.sydney.edu.au/study/student-life/student-news/2026/12/01/celebrating-our-2026-nsw-international-education-awards-winners.html",
+      "source": "University of Sydney Student News · 2026-12-01"
+    },
+    {
+      "idx": "02",
+      "category": "科研荣誉",
+      "h2Main": "悉大两位学者获总理科学奖",
+      "h2Sub": "黑色素瘤治疗与 CO2 转乙烯",
+      "h2Highlight": "总理科学奖",
+      "lead": "USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。",
+      "bullets": [
+        {
+          "k": "获奖人",
+          "v": "Georgina Long 教授（总理科学奖）、Fengwang Li 副教授（Malcolm McIntosh Prize）"
+        },
+        {
+          "k": "Long 的成果",
+          "v": "晚期黑色素瘤 IV 期患者生存率提高十倍，脑转移患者提高 24 倍"
+        },
+        {
+          "k": "Li 的成果",
+          "v": "CO2 转乙烯反应器，碳效率 77%，官网称为世界纪录"
+        },
+        {
+          "k": "颁奖",
+          "v": "九位获奖者出席堪培拉颁奖晚宴"
+        }
+      ],
+      "sourceQuote": "Professor Long’s clinical and scientific breakthroughs have improved survival tenfold for people with stage IV melanoma and 24-fold for those with brain metastases.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html",
+      "source": "University of Sydney News · 2026-11-24"
+    },
+    {
+      "idx": "03",
+      "category": "校园动态",
+      "h2Main": "WHO 首席护理官获悉大荣誉博士",
+      "h2Sub": "悉大 2012 届博士毕业生",
+      "h2Highlight": "荣誉博士",
+      "lead": "USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。",
+      "bullets": [
+        {
+          "k": "授予",
+          "v": "Doctor of Nursing (honoris causa)"
+        },
+        {
+          "k": "典礼",
+          "v": "12 月 3 日（周四）在 Great Hall 举行"
+        },
+        {
+          "k": "背景",
+          "v": "2012 年在悉大完成博士学位，2019 至 2021 年任汤加卫生部长"
+        },
+        {
+          "k": "现任",
+          "v": "世界卫生组织首席护理官"
+        }
+      ],
+      "sourceQuote": "Dr Amelia Latu Afuhaamango Tuipulotu has been admitted to the degree of Doctor of Nursing (honoris causa), in recognition of her outstanding leadership and contributions to global healthcare.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/04/dr-amelia-latu-afuhaamango-tuipulotu-receives-honorary-doctorate.html",
+      "source": "University of Sydney News · 2026-12-04"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "两位博士生获 NSW 国际教育奖",
+        "body": "Dezijian (Teddy) Zhou 和 Madelaine Pankhurst 获 International Student of the Year 奖项，OurFutures Institute 获 EdTech & Innovation 奖。"
+      },
+      {
+        "n": "02",
+        "title": "悉大两位学者获总理科学奖",
+        "body": "Georgina Long 教授因黑色素瘤治疗研究获奖，Fengwang Li 副教授因 CO2 转乙烯研究获 Malcolm McIntosh Prize。"
+      },
+      {
+        "n": "03",
+        "title": "WHO 首席护理官获荣誉博士",
+        "body": "Amelia Latu Afuhaamango Tuipulotu 博士 12 月 3 日在 Great Hall 获授护理学荣誉博士学位。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/07"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 本周三条新闻",
+      "body": "悉大官网这几天的三条，我对着原文整理好了。\n\n国际学生拿奖、总理科学奖、WHO 首席护理官拿荣誉博士。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "悉大博士生拿了 NSW 奖",
+      "body": "读博或者想读博的看这条 🎓\n\n悉大 12/01 官网：两位博士生拿了 NSW International Education Awards，一位做 VR 帮老年人保持社交，一位办了七场免费活动，连接约 370 人。\n\nOurFutures Institute 还拿了 EdTech & Innovation 奖。\n\n有一位获奖者是从中国来悉尼读书的，说看到官网这条我有点被触动。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "悉大教授拿总理科学奖",
+      "body": "学医学和化工的同学看看 🔬\n\n悉大 11/24 官网：Georgina Long 教授拿了总理科学奖，官网写她的研究让 IV 期黑色素瘤患者生存率提高十倍。\n\nFengwang Li 副教授做 CO2 转乙烯，碳效率 77%。\n\n两个方向差很远，但都是把实验室成果往真实场景里推。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "WHO 首席护理官回母校",
+      "body": "学护理的同学可以看 👩‍⚕️\n\n悉大 12/04 官网：Amelia Latu Afuhaamango Tuipulotu 博士 12/3 在 Great Hall 拿到护理学荣誉博士。\n\n她 2012 年在悉大读完博士，做过汤加卫生部长，现在是 WHO 首席护理官。\n\n读这条我在想，读完书以后到底想做什么。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "这三条里你想展开看哪条？学医、化工、护理的同学评论区聊聊～",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "USYD 博士生获 NSW 国际教育奖、两位学者获总理科学奖、WHO 首席护理官获荣誉博士",
+    "lead": "近几天悉尼大学官网的三条消息，逐条整理如下。",
+    "newsBodies": [
+      {
+        "h2": "01 悉大两位博士生拿下 NSW 国际教育奖",
+        "paragraphs": [
+          "USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。",
+          "官网原文：Each year, the NSW International Education Awards recognise international students, organisations and programs making meaningful contributions to international education across the state.",
+          "Dezijian (Teddy) Zhou 在 Design Lab 研究用 VR 帮助老年人在距离或行动不便时保持社交，他以 Finding Christmas 项目获 Contribution to Research 奖。Madelaine Pankhurst 获 Sydney Metropolitan Community Engagement 奖，通过七场免费活动联系了约 370 名悉尼生物技术与创新社群的参与者。",
+          "OurFutures Institute 由 Matilda Centre 的 Maree Teesson 教授和 Nicola Newton 教授创立，获 EdTech & Innovation 奖，官网提到它在一项大型校园试验中使 12 个月随访时的电子烟使用几率降低 65%。"
+        ],
+        "sourceHtml": "University of Sydney Student News · 2026-12-01 · <a href=\"https://www.sydney.edu.au/study/student-life/student-news/2026/12/01/celebrating-our-2026-nsw-international-education-awards-winners.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 悉大两位学者获总理科学奖",
+        "paragraphs": [
+          "USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。",
+          "官网原文：Professor Long’s clinical and scientific breakthroughs have improved survival tenfold for people with stage IV melanoma and 24-fold for those with brain metastases.",
+          "Li 副教授的研究把工业 CO2 排放转化为乙烯，官网称其碳效率 77% 是世界纪录，意味着超过四分之三被捕获的 CO2 转化为可再生化学品和燃料。",
+          "官网称悉大是今年获奖者超过一位的唯一机构，九位获奖者在堪培拉的颁奖晚宴上受到表彰。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-11-24 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "03 WHO 首席护理官获悉大荣誉博士",
+        "paragraphs": [
+          "USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。",
+          "官网原文：Dr Amelia Latu Afuhaamango Tuipulotu has been admitted to the degree of Doctor of Nursing (honoris causa), in recognition of her outstanding leadership and contributions to global healthcare.",
+          "典礼 12 月 3 日（周四）在 Great Hall 举行。她 2012 年在悉大完成博士学位，研究后来促成汤加注册护士国家专业标准，并写入法律。",
+          "她 2019 至 2021 年担任汤加首位女性卫生部长，现任世界卫生组织首席护理官。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-04 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/04/dr-amelia-latu-afuhaamango-tuipulotu-receives-honorary-doctorate.html\">sydney.edu.au</a>"
+      }
+    ],
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。",
+        "USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。",
+        "USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "悉尼大学官网这几天三条，我读完了。\n\n第1条：两位悉大博士生和 OurFutures Institute 获 2026 年 NSW International Education Awards。\n\n第2条：Georgina Long 教授和 Fengwang Li 副教授获 2026 年总理科学奖项。\n\n第3条：WHO 首席护理官 Tuipulotu 博士获悉大护理学荣誉博士。\n\n这三条里你想展开看哪条？学医、化工、护理的同学评论区聊聊～",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
