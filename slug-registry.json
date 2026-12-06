@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-05T23:37:04.994Z",
+  "lockedAt": "2026-12-06T23:39:29.449Z",
   "version": 1,
   "slugs": [
     {
@@ -533,6 +533,10 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-12-06"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-07"
     },
     {
       "type": "article",
@@ -1249,6 +1253,10 @@
     {
       "type": "article",
       "slug": "it-daily-2026-12-06"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-07"
     },
     {
       "type": "article",
@@ -2205,6 +2213,10 @@
     {
       "type": "article",
       "slug": "uni-news-usyd-2026-12-05"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-usyd-2026-12-07"
     },
     {
       "type": "article",
