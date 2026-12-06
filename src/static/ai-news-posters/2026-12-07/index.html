@@ -1,0 +1,236 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-07（Canvas 版）</title>
+<meta name="description" content="2026-12-07 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-07.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-07",
+  "summary": {
+    "hook": [
+      {
+        "text": "FBI：攻击者用AI发动代理式攻击"
+      },
+      {
+        "text": "英伟达延迟提交10-Q，披露重大内控缺陷"
+      },
+      {
+        "text": "Salesforce给AI智能体发身份和记忆"
+      }
+    ],
+    "sub": "周一三条：FBI点名AI驱动的自动化攻击，英伟达财报因内部调查和内控问题推迟，Salesforce把智能体的身份与记忆做成平台功能，12月8日部分上线。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "网络安全",
+        "numColor": "#EF4444",
+        "t": "FBI通告：攻击者已把AI用于代理式攻击"
+      },
+      {
+        "num": "02",
+        "cat": "公司治理",
+        "numColor": "#10B981",
+        "t": "英伟达延迟提交10-Q，披露重大内控缺陷"
+      },
+      {
+        "num": "03",
+        "cat": "企业智能体",
+        "numColor": "#8B5CF6",
+        "t": "Salesforce推出智能体身份与共享记忆"
+      }
+    ]
+  },
+  "mp": {
+    "title": "FBI通告攻击者用AI发动代理式攻击，英伟达推迟提交10-Q并披露内控缺陷，Salesforce给AI智能体发身份和记忆"
+  },
+  "news": [
+    {
+      "slug": "01-fbi-agentic-attacks-psa",
+      "idx": "01",
+      "catText": "网络安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "网络安全",
+        "mid": "FBI",
+        "bot": "2026.12.07",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "FBI通告：攻击者已把AI用于代理式攻击"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "FBI建议防守方把事件响应自动化，并要求内部AI工具付款前必须有人确认。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月5日FBI发公共服务通告，称攻击者用AI做自动化的代理式攻击，ARTEX是其中一例。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "通告没有给出受害者名单和事件数量，重点是防守速度要跟上攻击速度。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "关键处置动作配成自动执行，内部AI工具不要放行无人确认的付款。"
+        }
+      ],
+      "src": "📎 ic3.gov · bleepingcomputer.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "FBI IC3",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+          "claim": "攻击者用AI发动代理式攻击",
+          "quote": "Threat actors have weaponized SI to conduct agentic attacks"
+        },
+        {
+          "type": "independent",
+          "publisher": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+          "claim": "FBI建议防守方自动化事件响应",
+          "quote": "urging defenders to automate incident response to match the speed of these attacks."
+        }
+      ]
+    },
+    {
+      "slug": "02-nvidia-late-10q-icfr",
+      "idx": "02",
+      "catText": "公司治理",
+      "accent": "#10B981",
+      "bg": {
+        "top": "公司治理",
+        "mid": "NVDA",
+        "bot": "2026.12.07",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "英伟达延迟提交10-Q，披露重大内控缺陷"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "12月4日提交的延迟申报文件称，公司识别出财务报告内部控制的重大缺陷，需要更多时间准备季报。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "英伟达12月4日提交NT 10-Q，称发现内控重大缺陷，季报需要更多时间。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "文件称这些缺陷没有导致此前报表出现错报，但此前的内控结论不应再被依赖。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "文件没有给出新的提交日期，已提交与否需看SEC最新披露。"
+        }
+      ],
+      "src": "📎 sec.gov · cnbc.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "SEC EDGAR（英伟达NT 10-Q）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "claim": "识别出内控重大缺陷",
+          "quote": "NVIDIA identified material weaknesses in its internal control over financial reporting, or ICFR"
+        },
+        {
+          "type": "independent",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+          "claim": "10-Q在黄仁勋国会作证后被推迟",
+          "quote": "Nvidia delayed its Form 10-Q quarterly report after CEO Jensen Huang testified before Congress."
+        }
+      ]
+    },
+    {
+      "slug": "03-salesforce-agent-identity-memory",
+      "idx": "03",
+      "catText": "企业智能体",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "企业智能体",
+        "mid": "Salesforce",
+        "bot": "2026.12.07",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Salesforce推出智能体身份与共享记忆"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Agent Memory已可用，Agent Identity和Scoped Access定在12月8日上线。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月3日Salesforce发布Agent Identity与Agent Memory，给智能体独立身份和共享记忆。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "Computerworld指出，发布内容没有说明权限控制具体怎么执行。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用Agentforce的团队先问清记忆怎么纠错、过期和删除，再放开权限。"
+        }
+      ],
+      "src": "📎 salesforce.com · computerworld.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "claim": "智能体获得独立身份",
+          "quote": "Agent Identity gives AI agents their own distinct identity"
+        },
+        {
+          "type": "independent",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html",
+          "claim": "发布内容没说明权限如何执行",
+          "quote": "it offered no information about how it would enforce them."
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-12-07"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
