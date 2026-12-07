@@ -1,0 +1,257 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-08（Canvas 版）</title>
+<meta name="description" content="2026-12-08 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-08.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-08",
+  "summary": {
+    "hook": [
+      {
+        "text": "NSA考虑限制AI公司做密码学研究"
+      },
+      {
+        "text": "中国电信开源285B参数的Xing4.1-Preview"
+      },
+      {
+        "text": "Quantinuum用英伟达GPU实时纠错"
+      }
+    ],
+    "sub": "周二三条：路透称NSA在考虑给AI密码学研究设门槛，中国电信放出用8192张昇腾910C训练的MoE模型，Quantinuum把GPU解码接进了正在运行的量子计算。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "政策安全",
+        "numColor": "#EF4444",
+        "t": "路透：NSA考虑限制AI公司的密码学研究"
+      },
+      {
+        "num": "02",
+        "cat": "开源模型",
+        "numColor": "#10B981",
+        "t": "中国电信开源Xing4.1-Preview，昇腾集群训练"
+      },
+      {
+        "num": "03",
+        "cat": "量子计算",
+        "numColor": "#8B5CF6",
+        "t": "Quantinuum用英伟达GPU实时解码纠错"
+      }
+    ]
+  },
+  "mp": {
+    "title": "NSA考虑限制AI公司做密码学研究，中国电信开源昇腾训练的Xing4.1-Preview，Quantinuum用英伟达GPU实时纠错"
+  },
+  "news": [
+    {
+      "slug": "01-nsa-ai-cryptography-restrictions",
+      "idx": "01",
+      "catText": "政策安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "政策安全",
+        "mid": "NSA",
+        "bot": "2026.12.08",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "路透：NSA考虑限制AI公司的密码学研究"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "方案包括安全许可、限制商业用户找加密漏洞、重大发现先给NSA看，目前尚未定案。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "路透援引两名知情人称，NSA在考虑对AI公司的密码学研究设一揽子限制。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "报道称Google、OpenAI、Anthropic已应NSA要求暂停相关研究，各方未回应置评。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用AI做安全研究的团队，可能会遇到更多模型侧的拒答和用途限制。"
+        }
+      ],
+      "src": "📎 cnbc.com（路透）· techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "CNBC（转载路透独家报道）",
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+          "claim": "NSA在考虑对AI公司的密码学研究设限",
+          "quote": "The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter"
+        },
+        {
+          "type": "primary",
+          "publisher": "CNBC（转载路透独家报道）",
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+          "claim": "三家公司已应NSA要求暂停",
+          "quote": "Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA"
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "claim": "OpenAI与Anthropic已限制相关发现的访问",
+          "quote": "restricted access to these findings, tightened security around our most capable models"
+        }
+      ]
+    },
+    {
+      "slug": "02-china-telecom-xing41-preview",
+      "idx": "02",
+      "catText": "开源模型",
+      "accent": "#10B981",
+      "bg": {
+        "top": "开源模型",
+        "mid": "Xing4.1",
+        "bot": "2026.12.08",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "中国电信开源Xing4.1-Preview，昇腾集群训练"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "285B总参数、17B激活的MoE模型，原生1M上下文，Apache-2.0许可。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "中国电信发布Xing4.1-Preview，已在GitHub和Hugging Face开源。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "模型卡写明用8192张昇腾910C加MindSpore训练，是国产算力训练大模型的一个公开样本。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "12月15日前登录天翼AI开放平台可领10亿Token试用；跑分多为自测。"
+        }
+      ],
+      "src": "📎 huggingface.co · ithome.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Hugging Face 模型卡（XingChen-AGI）",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+          "claim": "总参数与激活参数",
+          "quote": "285B total parameters / 17B activated parameters per token"
+        },
+        {
+          "type": "primary",
+          "publisher": "Hugging Face 模型卡（XingChen-AGI）",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+          "claim": "训练硬件与框架",
+          "quote": "8,192 Ascend 910C chips + MindSpore training framework"
+        },
+        {
+          "type": "independent",
+          "publisher": "IT之家",
+          "url": "https://www.ithome.com/1/037/086.htm",
+          "claim": "12月4日正式发布，此前已开源",
+          "quote": "IT之家 12 月 4 日消息，中国电信今日正式发布星辰大模型系列新成员 Xing4.1-Preview，此前该模型已在各大平台开源。"
+        }
+      ]
+    },
+    {
+      "slug": "03-quantinuum-nvidia-gpu-decoding",
+      "idx": "03",
+      "catText": "量子计算",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "量子计算",
+        "mid": "Helios",
+        "bot": "2026.12.08",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Quantinuum用英伟达GPU实时解码纠错"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Helios通过NVQLink连Grace Hopper，GPU在计算进行中给出纠错结果。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月2日Quantinuum称完成首个由实时GPU解码引导的通用容错逻辑计算。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "另一项基准里，解码把每层有效逻辑错误率从10.79%降到0.719%。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "这是慢周期机器上的实验，Helios上的实时解码目前只对合作方开放。"
+        }
+      ],
+      "src": "📎 quantinuum.com · postquantum.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Quantinuum新闻稿",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "claim": "首个实时GPU解码引导的容错逻辑计算",
+          "quote": "the industry's first universal, fault-tolerant logical computation guided by real-time GPU decoding"
+        },
+        {
+          "type": "primary",
+          "publisher": "Quantinuum新闻稿",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "claim": "逻辑错误率约15倍改善",
+          "quote": "The decoding framework reduced the effective logical error rate from 10.79% to 0.719% per operation layer, an approximately 15-fold improvement."
+        },
+        {
+          "type": "independent",
+          "publisher": "PostQuantum",
+          "url": "https://postquantum.com/engineering-news/quantinuum-gpu-decoding-helios/",
+          "claim": "实时解码仅对合作方开放",
+          "quote": "According to NVIDIA's CUDA-Q QEC documentation, real-time decoding on Helios-1 is available only to partners and collaborators."
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-12-08"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
