@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-08",
+  "school": "monash",
+  "summary": {
+    "hookMain": "莫纳什大学 Monash",
+    "hookSub": "本周 两条官网新闻",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "ESA 发布 Gaia DR4，覆盖二十亿颗恒星，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。",
+      "Jack Corbett 教授 12 月 7 日起正式出任 Monash 文学院院长。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "Gaia 星图",
+        "data": "二十亿颗恒星"
+      },
+      {
+        "num": "02",
+        "title": "文学院新院长",
+        "data": "12 月 7 日起"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研动态",
+      "h2Main": "Gaia DR4 发布：二十亿颗恒星的银河系星图",
+      "h2Sub": "Monash 研究者是澳洲 Gaia 联盟成员",
+      "h2Highlight": "二十亿颗恒星",
+      "lead": "Monash 官网 12 月 3 日发布：欧洲航天局（ESA）发布 Gaia DR4 数据，覆盖二十亿颗恒星的详细观测，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。",
+      "bullets": [
+        {
+          "k": "数据量",
+          "v": "超过 400 TB"
+        },
+        {
+          "k": "观测",
+          "v": "28 亿个天体源、1420 亿次探测，跨越五年半观测"
+        },
+        {
+          "k": "望远镜",
+          "v": "2013 年 12 月发射，去年完成 12 年任务"
+        },
+        {
+          "k": "Monash 参与者",
+          "v": "Thavisha Dharmawardena 博士"
+        }
+      ],
+      "sourceQuote": "Instead of only having access to snapshots of the Milky Way, we now have access to 142 billion detections across 2.8 billion astronomical sources spanning five-and-a-half years of observing.",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/astronomers-unveil-most-ambitious-map-of-our-galaxy-ever-made",
+      "source": "Monash University Newsroom · 2026-12-03"
+    },
+    {
+      "idx": "02",
+      "category": "人事任命",
+      "h2Main": "Jack Corbett 教授出任 Monash 文学院院长",
+      "h2Sub": "此前自 7 月底起任代理院长",
+      "h2Highlight": "文学院院长",
+      "lead": "Monash 官网 12 月 4 日发布：经全球招聘，Jack Corbett 教授出任 Monash 文学院（Faculty of Arts）院长，12 月 7 日（周一）起生效。",
+      "bullets": [
+        {
+          "k": "生效",
+          "v": "12 月 7 日（周一）"
+        },
+        {
+          "k": "此前",
+          "v": "7 月底院长空缺后担任代理院长"
+        },
+        {
+          "k": "2023 年加入",
+          "v": "社会科学学院院长、政治学教授"
+        },
+        {
+          "k": "学术",
+          "v": "著有 10 本书"
+        }
+      ],
+      "sourceQuote": "Following an extensive global search, Professor Jack Corbett has been appointed as Monash University’s new Dean, Faculty of Arts, effective Monday 7 December.",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/professor-jack-corbett-appointed-monash-universitys-next-dean,-faculty-of-arts",
+      "source": "Monash University Newsroom · 2026-12-04"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Monash 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "Gaia DR4 覆盖二十亿颗恒星",
+        "body": "数据超过 400 TB，包含 28 亿个天体源的 1420 亿次探测，Monash 的 Dharmawardena 博士参与其中。"
+      },
+      {
+        "n": "02",
+        "title": "Jack Corbett 出任文学院院长",
+        "body": "12 月 7 日起生效；他 2023 年加入 Monash，任社会科学学院院长期间主导推出两个新学位。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/08"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Monash 本周两条新闻",
+      "body": "Monash 官网这几天的两条，我对着原文整理好了。\n\n一条是银河系星图，一条是文学院换了新院长。\n\n后面一张图说一条。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "Gaia 星图来了 二十亿颗星",
+      "body": "学天文和物理的同学看这条 🔭\n\nMonash 12/03 官网：欧洲航天局发布 Gaia DR4，覆盖二十亿颗恒星，数据超过 400 TB。\n\nMonash 的 Dharmawardena 博士是澳洲 Gaia 联盟成员，她说这次有 28 亿个天体源的 1420 亿次探测。\n\n400 TB 这个量，我自己的电脑肯定装不下😂",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "Monash 文学院新院长",
+      "body": "文学院的同学可以留意一下 📚\n\nMonash 12/04 官网：Jack Corbett 教授 12 月 7 日起正式出任文学院院长，他从 7 月底开始就在代理这个职位。\n\n他是政治学教授，任社会科学学院院长期间推出了两个新学位。\n\n读社科的我挺好奇后面文学院会有什么变化。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "文科和理科我都想看看",
+      "body": "这周两条正好一文一理。\n\n我自己读的不是天文，但看到 Gaia 这种公开数据集，会想以后能不能拿来练数据分析。\n\n文学院换院长这条，在读的同学可以关注学院邮件。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "Monash 日报 评论区聊聊",
+      "body": "这两条里你想展开看哪条？学天文、物理、文科的同学评论区聊聊～",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "Monash 研究者参与 Gaia DR4 银河系星图发布、Jack Corbett 出任文学院院长",
+    "lead": "近几天莫纳什大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "Monash 官网 12 月 3 日发布：欧洲航天局（ESA）发布 Gaia DR4 数据，覆盖二十亿颗恒星的详细观测，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。",
+        "Monash 官网 12 月 4 日发布：经全球招聘，Jack Corbett 教授出任 Monash 文学院（Faculty of Arts）院长，12 月 7 日（周一）起生效。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 Gaia DR4 发布：二十亿颗恒星的银河系星图",
+        "paragraphs": [
+          "Monash 官网 12 月 3 日发布：欧洲航天局（ESA）发布 Gaia DR4 数据，覆盖二十亿颗恒星的详细观测，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。",
+          "官网原文：Instead of only having access to snapshots of the Milky Way, we now have access to 142 billion detections across 2.8 billion astronomical sources spanning five-and-a-half years of observing.",
+          "官网介绍，DR4 包含恒星的温度、化学成分、精确位置和运动等信息，数据量超过 400 TB。这是 Gaia 任务的第一次主要数据发布，此前几次都是中间版本。",
+          "Dharmawardena 博士在官网中说，这次不再只是银河系的快照，而是一个时间序列数据集，可以研究银河系动态变化的一面。",
+          "Gaia 望远镜 2013 年 12 月发射，原计划巡天十亿颗恒星，去年完成了 12 年任务。悉尼大学的 Joss Bland-Hawthorn 教授也是 Gaia 合作成员。"
+        ],
+        "sourceHtml": "Monash University Newsroom · 2026-12-03 · <a href=\"https://www.monash.edu/newsroom/news/2026/astronomers-unveil-most-ambitious-map-of-our-galaxy-ever-made\">monash.edu</a>"
+      },
+      {
+        "h2": "02 Jack Corbett 教授出任 Monash 文学院院长",
+        "paragraphs": [
+          "Monash 官网 12 月 4 日发布：经全球招聘，Jack Corbett 教授出任 Monash 文学院（Faculty of Arts）院长，12 月 7 日（周一）起生效。",
+          "官网原文：Following an extensive global search, Professor Jack Corbett has been appointed as Monash University’s new Dean, Faculty of Arts, effective Monday 7 December.",
+          "Corbett 教授 2023 年加入 Monash，任社会科学学院院长兼政治学教授。官网提到，他在任期间学生入学人数和科研收入稳步增长，主导推出了两个新学位，并更新了授课和考核方式。",
+          "他 2024 年当选学术委员会副主席并连任，今年早些时候出任文学院副院长（学术事务）。加入 Monash 前，他在南安普顿大学、格里菲斯大学和澳大利亚国立大学任职。"
+        ],
+        "sourceHtml": "Monash University Newsroom · 2026-12-04 · <a href=\"https://www.monash.edu/newsroom/news/2026/professor-jack-corbett-appointed-monash-universitys-next-dean,-faculty-of-arts\">monash.edu</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Monash 官网这几天两条，我读完了。\n\n第1条：欧洲航天局发布 Gaia DR4，覆盖二十亿颗恒星，Monash 的 Dharmawardena 博士是澳洲 Gaia 联盟成员。\n\n第2条：Jack Corbett 教授 12 月 7 日起出任 Monash 文学院院长。\n\n这两条里你想展开看哪条？学天文、物理、文科的同学评论区聊聊～",
+        "tags": [
+          "#莫纳什大学",
+          "#Monash",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

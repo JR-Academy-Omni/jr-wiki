@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-08",
+  "school": "umelb",
+  "summary": {
+    "hookMain": "墨尔本大学 UMelb",
+    "hookSub": "本周 三条官网新闻",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "墨大法学院报告：澳洲约 165 个 AI 数据中心在运行，还没有全国性监管法律。",
+      "六个项目获 MRFF 逾 1200 万澳元；墨大研究称气候变化让 2026 年 El Niño 可能性高约六倍。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "AI 数据中心监管",
+        "data": "165 个在运行"
+      },
+      {
+        "num": "02",
+        "title": "MRFF 资助",
+        "data": "六个项目"
+      },
+      {
+        "num": "03",
+        "title": "El Niño 研究",
+        "data": "约六倍"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研报告",
+      "h2Main": "墨大报告：澳洲 AI 数据中心缺全国监管",
+      "h2Sub": "到 2035 年或占全澳 13% 用电",
+      "h2Highlight": "AI 数据中心",
+      "lead": "UMelb 官网 12 月 7 日发布：墨大法学院 Christine Parker 教授与 UNSW 学者的新报告指出，澳洲目前没有全国性的 AI 数据中心监管法律体系。",
+      "bullets": [
+        {
+          "k": "现状",
+          "v": "约 165 个 AI 数据中心在运行，另有 225 个在规划中，多在墨尔本和西悉尼"
+        },
+        {
+          "k": "投资",
+          "v": "预计到 2030 年达 1500 亿澳元"
+        },
+        {
+          "k": "用电",
+          "v": "到 2035 年预计占全澳 13% 的电力"
+        },
+        {
+          "k": "维州",
+          "v": "已建和规划中的数据中心共 72 个"
+        }
+      ],
+      "sourceQuote": "Australia has about 165 AI data centres already working, and another 225 are proposed, mostly in Melbourne and Western Sydney.",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/unregulated-data-centres-put-australians-at-risk-new-research",
+      "source": "University of Melbourne Newsroom · 2026-12-07"
+    },
+    {
+      "idx": "02",
+      "category": "科研资助",
+      "h2Main": "六个墨大项目获 MRFF 逾 1200 万澳元",
+      "h2Sub": "传染病、肺健康、原住民围产期",
+      "h2Highlight": "1200 万",
+      "lead": "UMelb 官网 12 月 7 日发布：由墨大研究者及合作机构牵头的六个项目，从 Medical Research Future Fund（MRFF）获得合计超过 1200 万澳元资助。",
+      "bullets": [
+        {
+          "k": "Willa Huston 教授",
+          "v": "逾 210 万澳元，开发评估传染病干预效果的新一代测序检测"
+        },
+        {
+          "k": "Shyamali Dharmage 教授",
+          "v": "300 万澳元，LUNG-life 项目面向 40–65 岁人群的肺健康"
+        },
+        {
+          "k": "Cath Chamberlain 教授",
+          "v": "300 万澳元，原住民和托雷斯海峡岛民女性的分娩创伤"
+        },
+        {
+          "k": "另外三项",
+          "v": "Lena Sanci 教授、Hui Yin Lim 博士、Peter Lange 副教授"
+        }
+      ],
+      "sourceQuote": "Six projects led by University of Melbourne researchers and partner organisations have received a combined total of more than $12 million from the Medical Research Future Fund (MRFF).",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/six-projects-awarded-$12-million-from-the-medical-research-future-fund",
+      "source": "University of Melbourne Newsroom · 2026-12-07"
+    },
+    {
+      "idx": "03",
+      "category": "科研动态",
+      "h2Main": "墨大研究：气候变化让这次 El Niño 概率高约六倍",
+      "h2Sub": "第一作者是墨大博士生",
+      "h2Highlight": "约六倍",
+      "lead": "UMelb 官网 12 月 2 日发布：发表在 Environmental Research Letters 的研究发现，人为气候变化让 2026 年 El Niño 出现的可能性提高约六倍，强度也明显更大。",
+      "bullets": [
+        {
+          "k": "可能性",
+          "v": "约六倍，估计区间为 3 到 18 倍"
+        },
+        {
+          "k": "重现期",
+          "v": "工业化前约 2000 年一遇，当前气候下约 300 年一遇"
+        },
+        {
+          "k": "预测强度",
+          "v": "RONI 指数预计达 3.23°C，超过 1982-83 年那次"
+        },
+        {
+          "k": "第一作者",
+          "v": "墨大地理、地球与大气科学学院博士生 Aditya Sengupta"
+        }
+      ],
+      "sourceQuote": "Human-caused climate change has made the potentially record-breaking 2026 El Niño around six times more likely and significantly more intense than it would have been in a pre-industrial climate, according to new research.",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/climate-change-made-record-breaking-el-nino-six-times-more-likely,-study-finds",
+      "source": "University of Melbourne Newsroom · 2026-12-02"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UMelb 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "澳洲 AI 数据中心缺全国监管",
+        "body": "约 165 个在运行、225 个规划中；报告称现有及拟议规则都没有充分覆盖山火、噪音、污染和电子垃圾等风险。"
+      },
+      {
+        "n": "02",
+        "title": "六个项目获 MRFF 逾 1200 万",
+        "body": "覆盖传染病检测、40–65 岁人群肺健康、原住民女性分娩创伤、青少年健康评估、糖尿病心血管风险和谵妄试验。"
+      },
+      {
+        "n": "03",
+        "title": "气候变化让 El Niño 概率高约六倍",
+        "body": "研究由墨大和 ARC Centre of Excellence for 21st Century Weather 牵头，第一作者是墨大博士生 Aditya Sengupta。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/08"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UMelb 本周三条新闻",
+      "body": "墨大官网这几天的三条，我对着原文整理好了。\n\nAI 数据中心监管、MRFF 医学经费、El Niño 气候研究。\n\n后面一张图说一条。",
+      "tags": "#墨尔本大学 #UniMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "澳洲 AI 数据中心没人管？",
+      "body": "学法律和做 AI 的同学可以看 🤖\n\n墨大 12/07 官网：法学院 Parker 教授和 UNSW 学者出了份报告，澳洲约 165 个 AI 数据中心在运行，另有 225 个在规划，多在墨尔本和西悉尼。\n\n报告说澳洲还没有全国性的监管法律，数据中心到 2035 年预计占全澳 13% 用电。\n\n平时只顾着用 AI，这条让我头一回想到它背后的电和水。",
+      "tags": "#墨尔本大学 #UniMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "墨大六个项目拿到 MRFF",
+      "body": "学公卫和医学的同学看这条 🔬\n\n墨大 12/07 官网：六个项目从 MRFF 拿到合计超过 1200 万澳元。\n\n有做传染病测序检测的，有拍纪录片推动 40–65 岁人群保护肺的，还有关注原住民女性分娩创伤的。\n\n公卫能做的事比我想的宽。",
+      "tags": "#墨尔本大学 #UniMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "气候变化让 El Niño 更常见",
+      "body": "学地理和环境的同学可以看 🌏\n\n墨大 12/02 官网：研究发现人为气候变化让 2026 年 El Niño 的可能性高约六倍。\n\n工业化前大约 2000 年一遇，现在大约 300 年一遇。\n\n论文一作是墨大的博士生，读博也能把成果做到这么受关注，我挺佩服。",
+      "tags": "#墨尔本大学 #UniMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UMelb 日报 评论区聊聊",
+      "body": "这三条里你想展开看哪条？学法律、公卫、环境的同学评论区聊聊～",
+      "tags": "#墨尔本大学 #UniMelb #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UMelb 报告：澳洲 AI 数据中心缺全国监管；六个项目获 MRFF 1200 万；气候变化让 El Niño 概率高约六倍",
+    "lead": "近几天墨尔本大学官网的三条消息，逐条整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "UMelb 官网 12 月 7 日发布：墨大法学院 Christine Parker 教授与 UNSW 学者的新报告指出，澳洲目前没有全国性的 AI 数据中心监管法律体系。",
+        "UMelb 官网 12 月 7 日发布：由墨大研究者及合作机构牵头的六个项目，从 Medical Research Future Fund（MRFF）获得合计超过 1200 万澳元资助。",
+        "UMelb 官网 12 月 2 日发布：发表在 Environmental Research Letters 的研究发现，人为气候变化让 2026 年 El Niño 出现的可能性提高约六倍，强度也明显更大。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 墨大报告：澳洲 AI 数据中心缺全国监管",
+        "paragraphs": [
+          "UMelb 官网 12 月 7 日发布：墨大法学院 Christine Parker 教授与 UNSW 学者的新报告指出，澳洲目前没有全国性的 AI 数据中心监管法律体系。",
+          "官网原文：Australia has about 165 AI data centres already working, and another 225 are proposed, mostly in Melbourne and Western Sydney.",
+          "Parker 教授在官网中说，澳洲这方面的投资预计到 2030 年达到 1500 亿澳元，只有美国和中国会超过澳洲；数据中心预计到 2035 年占全澳 13% 的电力，还会给用水、土地和住房带来压力。",
+          "报告名为 Managing Environmental and Climate Change Risks of Australian Data Centres: Mapping the Current Regulatory Landscape Across Australia，由 Parker 教授与 UNSW 的 Cameron Holley 教授、Sonia Qadir 博士合作，梳理了各州领地法律及拟议的全国性法律。",
+          "她指出维州已建和规划中的数据中心共 72 个，9 月发布的 Sustainable Data Centre Action Plan 拟议新规不适用于已经建成的数据中心。报告建议标准应要求 AI 数据公司承担实质性的能源和用水义务，而不只是报告义务。"
+        ],
+        "sourceHtml": "University of Melbourne Newsroom · 2026-12-07 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/unregulated-data-centres-put-australians-at-risk-new-research\">unimelb.edu.au</a>"
+      },
+      {
+        "h2": "02 六个墨大项目获 MRFF 逾 1200 万澳元",
+        "paragraphs": [
+          "UMelb 官网 12 月 7 日发布：由墨大研究者及合作机构牵头的六个项目，从 Medical Research Future Fund（MRFF）获得合计超过 1200 万澳元资助。",
+          "官网原文：Six projects led by University of Melbourne researchers and partner organisations have received a combined total of more than $12 million from the Medical Research Future Fund (MRFF).",
+          "Dharmage 教授来自 Melbourne School of Public Health，她的 LUNG-life 项目会与 Small Word Stories 和 Lung Foundation Australia 合作制作一部纪录片，并测试它对公众行为的影响。",
+          "另外三个项目：Lena Sanci 教授的青少年健康评估项目 THRIVE-CHECK 获 2,999,964 澳元；Hui Yin Lim 博士的糖尿病心血管风险分层项目获 935,894 澳元；Peter Lange 副教授的澳洲谵妄适应性平台试验合作项目获 299,087 澳元。",
+          "官网介绍，MRFF 是澳洲政府一项 262 亿澳元的长期投资，用于支持澳洲的健康与医学研究。"
+        ],
+        "sourceHtml": "University of Melbourne Newsroom · 2026-12-07 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/six-projects-awarded-$12-million-from-the-medical-research-future-fund\">unimelb.edu.au</a>"
+      },
+      {
+        "h2": "03 墨大研究：气候变化让这次 El Niño 概率高约六倍",
+        "paragraphs": [
+          "UMelb 官网 12 月 2 日发布：发表在 Environmental Research Letters 的研究发现，人为气候变化让 2026 年 El Niño 出现的可能性提高约六倍，强度也明显更大。",
+          "官网原文：Human-caused climate change has made the potentially record-breaking 2026 El Niño around six times more likely and significantly more intense than it would have been in a pre-industrial climate, according to new research.",
+          "研究由墨大和 ARC Centre of Excellence for 21st Century Weather 的研究者牵头，用的是常用于热浪、洪水和干旱的归因科学方法。官网称，这是首个有把握地把单次 El Niño 强度归因于人为温室气体排放的研究。",
+          "Sengupta 在官网中说，这种强度的 El Niño 在工业化前气候下大约是 2000 年一遇，在当前气候下大约是 300 年一遇。研究使用 Relative Oceanic Niño Index（RONI），这次事件预计达到 3.23°C，若成真将超过 1982-83 年那次 El Niño。",
+          "合著者包括墨大 Andrew King 副教授和 Mandy Freund 博士。"
+        ],
+        "sourceHtml": "University of Melbourne Newsroom · 2026-12-02 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/climate-change-made-record-breaking-el-nino-six-times-more-likely,-study-finds\">unimelb.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "墨尔本大学官网这几天三条，我读完了。\n\n第1条：墨大法学院报告指出，澳洲约 165 个 AI 数据中心在运行，还没有全国性监管法律。\n\n第2条：六个墨大项目从 MRFF 获得合计超过 1200 万澳元。\n\n第3条：墨大研究发现人为气候变化让 2026 年 El Niño 可能性高约六倍。\n\n这三条里你想展开看哪条？学法律、公卫、环境的同学评论区聊聊～",
+        "tags": [
+          "#墨尔本大学",
+          "#UniMelb",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
