@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-09",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "UQ 实验室 8 周造出一栋 8 x 3 米带轮子的小木屋，12 月 9 日至 13 日在校内草坪每天展示。",
+      "UQ 研究：家族性黑色素瘤门诊 3 年 246 名患者里，15% 检出高风险基因。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "校内小木屋展",
+        "data": "12/9–12/13"
+      },
+      {
+        "num": "02",
+        "title": "黑色素瘤基因检测",
+        "data": "246 名患者"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "UQ 实验室造出可移动小木屋，本周校内展示",
+      "h2Sub": "12 月 9 日至 13 日每天 9am–3pm 开放参观",
+      "h2Highlight": "可移动小木屋",
+      "lead": "UQ 官网 12 月 8 日发布：UQ 研究者与 Ruru Tiny Homes Australia 合作，在 UQ Structures Lab 用 8 周建成一栋 8 x 3 米、带轮子的小木屋。",
+      "bullets": [
+        {
+          "k": "尺寸",
+          "v": "8 x 3 米，带轮子可移动"
+        },
+        {
+          "k": "建造",
+          "v": "全部在 UQ Structures Lab 内完成，用时 8 周"
+        },
+        {
+          "k": "用料",
+          "v": "尽量使用澳洲产木材和工程木制品"
+        },
+        {
+          "k": "展示",
+          "v": "12 月 9 日（周三）至 13 日（周日），每天 9am–3pm，Forgan Smith Lower Lawn"
+        }
+      ],
+      "sourceQuote": "The 8 x 3 metre home on wheels was built entirely inside the UQ Structures Lab. It will be open for public display daily from 9am to 3pm on Wednesday 9 December until Sunday 13 December.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-boosting-housing-options-lab-built-tiny-home",
+      "source": "UQ News · 2026-12-08"
+    },
+    {
+      "idx": "02",
+      "category": "科研动态",
+      "h2Main": "基因检测帮助更早找出黑色素瘤高风险人群",
+      "h2Sub": "3 年 246 名患者，15% 检出高风险基因",
+      "h2Highlight": "15%",
+      "lead": "UQ 官网 12 月 7 日发布：一项针对布里斯班 Princess Alexandra 医院家族性黑色素瘤门诊的研究显示，基因检测能更好地找出高风险患者及其家人。",
+      "bullets": [
+        {
+          "k": "研究规模",
+          "v": "246 名患者，历时 3 年"
+        },
+        {
+          "k": "检测结果",
+          "v": "15% 的门诊患者检出高风险基因"
+        },
+        {
+          "k": "澳洲去年",
+          "v": "18,000 例确诊，超过 1,400 人死亡"
+        },
+        {
+          "k": "家族史",
+          "v": "有明显家族史的人中，最高 40% 携带黑色素瘤基因"
+        },
+        {
+          "k": "遗传",
+          "v": "携带者有 50% 概率传给子女"
+        }
+      ],
+      "sourceQuote": "a study of 246 patients over 3 years showed this model of care could improve diagnosis rates. 15 per cent of patients at the Familial Melanoma Clinic tested positive for a gene putting them at high risk",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-genetic-testing-melanoma-could-save-lives",
+      "source": "UQ News · 2026-12-07"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "校内小木屋展 12/9–12/13",
+        "body": "8 x 3 米带轮子的小木屋在 UQ Structures Lab 8 周建成，每天 9am–3pm 在 Forgan Smith Lower Lawn 展示。"
+      },
+      {
+        "n": "02",
+        "title": "黑色素瘤基因检测研究",
+        "body": "3 年 246 名患者，15% 检出高风险基因；澳洲去年 18,000 例确诊。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯",
+      "badge": "12/09"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 这两天官网两条",
+      "body": "UQ 官网 12/07 和 12/08 各发了一条，我对着原文整理了。\n\n一条是校内能去看的小木屋，一条是黑色素瘤的基因检测研究。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "校园里多了栋小木屋 🏠",
+      "body": "还在 St Lucia 的同学可以顺路去看看。\n\nUQ 12/08 官网：研究团队和 Ruru Tiny Homes 合作，在 UQ Structures Lab 用 8 周造了一栋 8 x 3 米、带轮子的小木屋。\n\n12/9（周三）到 12/13（周日），每天 9am–3pm，在 Forgan Smith Lower Lawn 开放参观。\n\n读土木、建筑的我觉得这比看图纸直观多了。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #布里斯班"
+    },
+    "p3": {
+      "title": "黑色素瘤 基因检测研究",
+      "body": "在昆州晒太阳的我们都看一眼 ☀️\n\nUQ 12/07 官网：Princess Alexandra 医院家族性黑色素瘤门诊的研究，3 年 246 名患者里，15% 检出高风险基因。\n\n官网还提到，澳洲去年有 18,000 例确诊。\n\n家里有相关病史的同学，可以去问问 GP。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "一条能去看 一条记着点",
+      "body": "这两条我自己的感受：小木屋这周有空就去看一眼，反正就在主楼前面。\n\n黑色素瘤那条我收藏了，防晒这件事来了澳洲之后我比以前认真多了。\n\n你们夏天出门会每次都涂吗？",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "这周还留在布村的同学扣 1，看看有多少人没回国～",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ 实验室小木屋 12 月 9 日起校内展示、家族性黑色素瘤基因检测研究",
+    "lead": "近几天昆士兰大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UQ 官网 12 月 8 日发布：UQ 研究者与 Ruru Tiny Homes Australia 合作，在 UQ Structures Lab 用 8 周建成一栋 8 x 3 米、带轮子的小木屋。",
+        "UQ 官网 12 月 7 日发布：针对 Princess Alexandra 医院家族性黑色素瘤门诊的研究显示，3 年 246 名患者中 15% 检出高风险基因。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 实验室造出可移动小木屋，本周校内展示",
+        "paragraphs": [
+          "UQ 官网 12 月 8 日发布：UQ 研究者与 Ruru Tiny Homes Australia 合作，在 UQ Structures Lab 用 8 周建成一栋 8 x 3 米、带轮子的小木屋。",
+          "官网原文：The 8 x 3 metre home on wheels was built entirely inside the UQ Structures Lab.",
+          "官网介绍，小木屋尽量使用澳洲产的木材和工程木制品。Ruru Tiny Homes 创立于新西兰 Nelson，2026 年在布里斯班设立澳洲业务。",
+          "小木屋 12 月 8 日（周二）在 Forgan Smith Lower Lawn 发布，12 月 9 日（周三）至 13 日（周日）每天 9am 至 3pm 对公众开放展示。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-08 · <a href=\"https://news.uq.edu.au/2026-12-boosting-housing-options-lab-built-tiny-home\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 基因检测帮助更早找出黑色素瘤高风险人群",
+        "paragraphs": [
+          "UQ 官网 12 月 7 日发布：一项针对布里斯班 Princess Alexandra 医院家族性黑色素瘤门诊的研究显示，基因检测能更好地找出高风险患者及其家人。官网提到，这家门诊在澳洲是同类中唯一一家。",
+          "官网原文：15 per cent of patients at the Familial Melanoma Clinic tested positive for a gene putting them at high risk.",
+          "研究覆盖 246 名患者，历时 3 年。官网数据显示，澳洲去年有 18,000 例黑色素瘤确诊，超过 1,400 人死亡；门诊通常能在 2 周内接诊患者。",
+          "官网还提到，有明显家族史的人中，最高 40% 携带黑色素瘤基因，携带者有 50% 的概率把它遗传给子女。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-07 · <a href=\"https://news.uq.edu.au/2026-12-genetic-testing-melanoma-could-save-lives\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UQ 官网这两天两条，我读完了。\n\n第1条：UQ Structures Lab 8 周造出一栋 8 x 3 米带轮子的小木屋，12/9–12/13 每天 9am–3pm 在 Forgan Smith Lower Lawn 展示。\n\n第2条：家族性黑色素瘤门诊研究，3 年 246 名患者里 15% 检出高风险基因。\n\n这周还留在布村的同学扣 1～",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

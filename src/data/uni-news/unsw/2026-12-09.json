@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-09",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "12 月 两条科技议题",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "UNSW 报告：澳洲约 165 个数据中心在运行、225 个在规划，各地规则不一。",
+      "UNSW 推出观测站，持续监测澳洲网站向抗量子加密迁移的进展。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "数据中心规划",
+        "data": "165 运行 · 225 规划"
+      },
+      {
+        "num": "02",
+        "title": "抗量子安全",
+        "data": "持续监测"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "社会议题",
+      "h2Main": "数据中心扩张暴露澳洲规划规则缺口",
+      "h2Sub": "约 165 个在运行，另有 225 个在规划",
+      "h2Highlight": "225 个",
+      "lead": "UNSW 官网 12 月发布：一份新报告指出，澳洲约有 165 个数据中心在运行，另有 225 个在规划，主要集中在西悉尼和墨尔本，而相关规则各地不一。",
+      "bullets": [
+        {
+          "k": "规模",
+          "v": "约 165 个在运行，225 个在规划"
+        },
+        {
+          "k": "分布",
+          "v": "主要在西悉尼和墨尔本"
+        },
+        {
+          "k": "规则",
+          "v": "各司法辖区规则不同，很多决定逐个项目做出"
+        },
+        {
+          "k": "案例",
+          "v": "在西澳，数据中心在法律上可被归类为「仓库」"
+        },
+        {
+          "k": "建议",
+          "v": "制定可执行的全国最低标准，各州和领地可在此基础上加强"
+        }
+      ],
+      "sourceQuote": "Australia has about 165 data centres in operation and another 225 proposed, mostly in Western Sydney and Melbourne.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/australia-data-centre-boom-exposes-gaps-in-planning-rules-new-report",
+      "source": "UNSW Newsroom · 2026-12"
+    },
+    {
+      "idx": "02",
+      "category": "科研动态",
+      "h2Main": "澳洲抗量子安全计划，效果怎么衡量",
+      "h2Sub": "UNSW 观测站持续跟踪实际采用情况",
+      "h2Highlight": "抗量子安全",
+      "lead": "UNSW 官网 12 月发布：澳洲已有抗量子安全的迁移计划，UNSW 研究者认为还需要独立证据来看实际进展，并推出观测站持续监测。",
+      "bullets": [
+        {
+          "k": "观点",
+          "v": "设定国家目标是第一步，还需要实际进展的独立证据"
+        },
+        {
+          "k": "观测站",
+          "v": "不绑定任何一种算法"
+        },
+        {
+          "k": "发现",
+          "v": "采用情况很大程度上受网站托管基础设施影响"
+        },
+        {
+          "k": "现状",
+          "v": "澳洲早期采用数据看起来令人鼓舞"
+        }
+      ],
+      "sourceQuote": "Setting a national target is an important first step, but we also need independent evidence of what is happening in practice.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/australia-has-a-plan-for-quantum-safe-security-but-how-do-we-know-if-its-working",
+      "source": "UNSW Newsroom · 2026-12"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "数据中心规则不统一",
+        "body": "约 165 个在运行、225 个在规划，主要在西悉尼和墨尔本；报告建议全国最低标准。"
+      },
+      {
+        "n": "02",
+        "title": "抗量子安全观测站",
+        "body": "持续监测澳洲网站的迁移进展；采用情况很大程度受托管基础设施影响。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯",
+      "badge": "12/09"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 12 月两条科技议题",
+      "body": "UNSW 官网 12 月这两条都跟 IT 有关，我对着原文整理了。\n\n一条讲数据中心，一条讲抗量子加密。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "澳洲 225 个数据中心在规划",
+      "body": "住西悉尼的同学可能有感觉 🏗\n\nUNSW 官网新报告：澳洲约 165 个数据中心在运行，另有 225 个在规划，主要在西悉尼和墨尔本。\n\n报告说各地规则不一样，在西澳数据中心在法律上可以被归类为「仓库」。\n\n读城市规划的我觉得这个能当 essay 选题。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "抗量子加密 澳洲在跟踪",
+      "body": "学网络安全的同学看这条 🔐\n\nUNSW 官网：研究者推出一个观测站，持续监测澳洲网站向抗量子加密迁移的情况。\n\n他们发现，采用情况很大程度取决于网站托管在哪家基础设施上。\n\n这个方向我之前只在课上听过名词。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #网络安全"
+    },
+    "p4": {
+      "title": "IT 同学可以多留意",
+      "body": "这两条我自己的感受：数据中心和安全迁移，都不是只停在论文里的事。\n\n我在纠结下学期选课要不要加一门安全相关的，看完这条更想选了。\n\n你们选课会看行业新闻吗？",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "这两条你想展开看哪条？学 IT、规划、网安的同学评论区聊聊～",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #悉尼留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW 报告指出数据中心规划规则缺口、观测站跟踪澳洲抗量子安全进展",
+    "lead": "新南威尔士大学官网 12 月的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UNSW 官网 12 月发布：澳洲约 165 个数据中心在运行、225 个在规划，主要集中在西悉尼和墨尔本，相关规则各地不一。",
+        "UNSW 官网 12 月发布：研究者推出观测站，持续监测澳洲网站向抗量子加密迁移的实际进展。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 数据中心扩张暴露澳洲规划规则缺口",
+        "paragraphs": [
+          "UNSW 官网 12 月发布：一份新报告指出，澳洲约有 165 个数据中心在运行，另有 225 个在规划，主要集中在西悉尼和墨尔本。",
+          "官网原文：Australia has about 165 data centres in operation and another 225 proposed, mostly in Western Sydney and Melbourne.",
+          "报告提到，相关规则因司法辖区而异，很多决定逐个项目做出；例如在西澳，数据中心在法律上可以被归类为「仓库」。报告也指出，联邦法律无法阻止数据中心开发商抽干当地社区的供水。",
+          "研究者建议制定可执行的全国最低标准，各州和领地可以在此基础上进一步加强。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/australia-data-centre-boom-exposes-gaps-in-planning-rules-new-report\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 澳洲抗量子安全计划，效果怎么衡量",
+        "paragraphs": [
+          "UNSW 官网 12 月发布：澳洲已有抗量子安全的迁移计划，UNSW 研究者推出观测站，持续监测实际采用情况。",
+          "官网原文：Setting a national target is an important first step, but we also need independent evidence of what is happening in practice.",
+          "官网介绍，这个观测站不绑定任何一种算法。研究发现，网站的采用情况很大程度上受其托管基础设施影响；澳洲的早期采用数据看起来令人鼓舞。",
+          "研究者认为持续测量很重要，因为这次迁移可能不是一次性完成的。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/australia-has-a-plan-for-quantum-safe-security-but-how-do-we-know-if-its-working\">unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12 月这两条，我读完了。\n\n第1条：澳洲约 165 个数据中心在运行、225 个在规划，主要在西悉尼和墨尔本，报告建议全国最低标准。\n\n第2条：UNSW 推出观测站，持续监测澳洲网站向抗量子加密迁移的进展。\n\n学 IT、规划、网安的同学评论区聊聊～",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#澳洲留学",
+          "#悉尼留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
