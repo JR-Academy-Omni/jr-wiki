@@ -1,0 +1,330 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-09（Canvas 版）</title>
+<meta name="description" content="2026-12-09 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-09.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-09",
+  "summary": {
+    "hook": [
+      {
+        "text": "美国起诉3人涉嫌为Megaspeed转运英伟达服务器"
+      },
+      {
+        "text": "纽约时报起诉SpaceX旗下AI公司"
+      },
+      {
+        "text": "Google发布Nano Banana 3，Canva上线Cora"
+      }
+    ],
+    "sub": "周三四条：起诉书把Megaspeed写进了25亿美元服务器转运案，纽约时报把Grok告上法庭，Google的图像模型能拆图层了，Canva把AI助手重做成单一智能体。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "芯片管制",
+        "numColor": "#EF4444",
+        "t": "美国起诉3人涉嫌为Megaspeed转运英伟达服务器"
+      },
+      {
+        "num": "02",
+        "cat": "版权诉讼",
+        "numColor": "#F59E0B",
+        "t": "纽约时报起诉SpaceX旗下AI公司训练Grok侵权"
+      },
+      {
+        "num": "03",
+        "cat": "图像模型",
+        "numColor": "#3B82F6",
+        "t": "Google发布Nano Banana 3，图片可拆成图层编辑"
+      },
+      {
+        "num": "04",
+        "cat": "AI产品",
+        "numColor": "#8B5CF6",
+        "t": "Canva推出Cora，单一智能体做完整项目"
+      }
+    ]
+  },
+  "mp": {
+    "title": "美国起诉3人为Megaspeed转运英伟达服务器，纽约时报起诉SpaceX旗下AI公司，Google发布Nano Banana 3，Canva推出Cora"
+  },
+  "news": [
+    {
+      "slug": "01-megaspeed-superseding-indictment",
+      "idx": "01",
+      "catText": "芯片管制",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "芯片管制",
+        "mid": "Megaspeed",
+        "bot": "2026.12.09",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "美国起诉3人涉嫌为Megaspeed转运英伟达服务器"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "纽约南区追加起诉一名中国电子企业负责人，指控其代表新加坡Megaspeed下单。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "检方公开新起诉书，在3月的25亿美元服务器转运案里加入被告Shuwei Shao。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "起诉书第一次把Megaspeed写成转运链条里的下游买家，英伟达未被起诉。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "做GPU采购、云算力转售的团队，合规审查只会更严。"
+        }
+      ],
+      "src": "📎 justice.gov（起诉书）· cbsnews.com · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "美国纽约南区联邦法院 起诉书 S2 26 Cr. 100 (ER)",
+          "url": "https://www.justice.gov/usao-sdny/media/1476081/dl",
+          "claim": "Shao代表Megaspeed与两名被告合谋购买集成英伟达GPU的服务器",
+          "quote": "SHAO worked on behalf of Megaspeed International Pte. Ltd. (“Megaspeed”), a Singapore-based company that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled SI technology to China."
+        },
+        {
+          "type": "primary",
+          "publisher": "美国纽约南区联邦法院 起诉书 S2 26 Cr. 100 (ER)",
+          "url": "https://www.justice.gov/usao-sdny/media/1476081/dl",
+          "claim": "3月的原起诉书涉及约25亿美元服务器",
+          "quote": "conspiring to divert approximately $2.5 billion worth of the U.S. Manufacturer’s servers integrating Nvidia GPUs to China without a license to do so."
+        },
+        {
+          "type": "independent",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+          "claim": "被告在押状态",
+          "quote": "Liaw has pleaded not guilty. Shao and Chang are currently fugitives."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "claim": "起诉书未指控两家公司的任何人",
+          "quote": "it does not charge anyone at either company with participating in the scheme"
+        }
+      ]
+    },
+    {
+      "slug": "02-nyt-sues-spacex-ai-grok",
+      "idx": "02",
+      "catText": "版权诉讼",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "版权诉讼",
+        "mid": "NYT v Grok",
+        "bot": "2026.12.09",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "纽约时报起诉SpaceX旗下AI公司训练Grok侵权"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "41页诉状指控Grok用数百万篇纽约时报文章训练，要求赔偿并申请永久禁令。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "纽约时报在北加州联邦法院起诉SpaceX Super Intelligence，被告尚未回应。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "这是纽约时报继OpenAI和微软、Perplexity之后，又一起针对AI训练数据的诉讼。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用新闻内容做训练或RAG的项目，数据授权记录要留好。"
+        }
+      ],
+      "src": "📎 thewrap.com · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "纽约时报诉状（经TechCrunch引述）",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "claim": "诉状原文立场",
+          "quote": "The existence of generative AI technology and independent journalism are not mutually exclusive"
+        },
+        {
+          "type": "independent",
+          "publisher": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+          "claim": "诉讼请求",
+          "quote": "The Times is seeking monetary damages, a permanent injunction against the alleged infringement"
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "claim": "被告尚未回应",
+          "quote": "SpaceXAI has not yet addressed the lawsuit."
+        }
+      ]
+    },
+    {
+      "slug": "03-google-nano-banana-3",
+      "idx": "03",
+      "catText": "图像模型",
+      "accent": "#3B82F6",
+      "bg": {
+        "top": "图像模型",
+        "mid": "Nano Banana 3",
+        "bot": "2026.12.09",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Google发布Nano Banana 3，图片可拆成图层编辑"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "能单独选中物体修改，把平面图拆成图层并补全被遮挡部分，原生1K和2K输出。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Google 12月8日发布Nano Banana 3，在Gemini应用、Google搜索和Gemini Notebook全球推送。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "从整张重画变成按物体和图层改，AI改图更接近设计软件的工作方式。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "开发者可通过Gemini API付费层调用，生成图都带SynthID水印。"
+        }
+      ],
+      "src": "📎 blog.google · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Google官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "claim": "图层拆分与遮挡补全",
+          "quote": "Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others."
+        },
+        {
+          "type": "primary",
+          "publisher": "Google官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "claim": "分辨率",
+          "quote": "across native 1K and 2K outputs, with options to upscale up to 4K and 8K."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "claim": "付费订阅用户可在Docs和Slides中使用",
+          "quote": "Subscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs, and Slides."
+        }
+      ]
+    },
+    {
+      "slug": "04-canva-cora-ai-assistant",
+      "idx": "04",
+      "catText": "AI产品",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "AI产品",
+        "mid": "Canva Cora",
+        "bot": "2026.12.09",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Canva推出Cora，单一智能体做完整项目"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Canva把多个智能体合成一个，称交付AI的成本最多降95%，此前裁员22%。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Canva 12月8日开始推送AI创意助手Cora，可在编辑器里从头做完整项目。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "Canva称重构后AI交付成本最多降95%，TechCrunch报道的数字是90%。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "免费版用户也能用，做海报和社媒图的流程可以先试一遍。"
+        }
+      ],
+      "src": "📎 canva.com · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Canva Newsroom",
+          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "claim": "Cora由单一智能体驱动",
+          "quote": "Cora is powered by a single agent that can take on entire projects from start to finish."
+        },
+        {
+          "type": "primary",
+          "publisher": "Canva Newsroom",
+          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "claim": "成本下降幅度",
+          "quote": "Through this rebuild, we’ve reduced the cost of delivering AI on Canva by up to 95%"
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "claim": "此前裁员比例",
+          "quote": "laid off 22% of its staff"
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-12-09"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
