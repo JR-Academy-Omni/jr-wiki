@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-10",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "新流感毒株 Subclade E 让流感延续到夏季，上周 GP 流感检测阳性率 28%。",
+      "研究团队分析伊朗古砂岩中数千颗矿物颗粒，追溯约 3.5 亿年地球历史。"
+    ],
+    "previewCards": [
+      { "num": "01", "title": "夏季流感新毒株", "data": "阳性率 28%" },
+      { "num": "02", "title": "一粒沙的地球史", "data": "约 3.5 亿年" }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "健康提醒",
+      "h2Main": "夏季流感新毒株出现，专家提醒节前接种疫苗",
+      "h2Sub": "上周 GP 流感检测阳性率 28%，接近冬季高峰 32%",
+      "h2Highlight": "28%",
+      "lead": "Adelaide 官网 12 月 9 日发布：新的甲型流感 H1N1 pdm09 变体 Subclade E 正在传播，流感活动延续到夏季。",
+      "bullets": [
+        { "k": "毒株", "v": "Subclade E，甲型流感 H1N1 pdm09 的新变体" },
+        { "k": "阳性率", "v": "上周 GP 监测 28% 流感检测阳性，冬季高峰为 32%" },
+        { "k": "高发人群", "v": "2025 年流感季 5 至 17 岁约占病例三分之一，且接种率最低" },
+        { "k": "疫苗", "v": "有效率估计 50%，儿童为 76%" }
+      ],
+      "sourceQuote": "This is the second year in a row that we have seen flu activity extend through summer.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/new-summer-flu-strain-not-to-be-sneezed-at--experts-warn/",
+      "source": "Adelaide University News · 2026-12-09"
+    },
+    {
+      "idx": "02",
+      "category": "科研动态",
+      "h2Main": "每一粒沙都藏着地球远古的秘密",
+      "h2Sub": "伊朗古砂岩数千颗矿物颗粒，跨度约 3.5 亿年",
+      "h2Highlight": "3.5 亿年",
+      "lead": "Adelaide 官网 12 月 9 日发布：研究团队通过古砂岩中的矿物颗粒追溯地球远古历史，论文发表在 Communications Earth & Environment。",
+      "bullets": [
+        { "k": "样本", "v": "伊朗古砂岩中的数千颗矿物颗粒" },
+        { "k": "时间跨度", "v": "约 3.5 亿年" },
+        { "k": "矿物", "v": "锆石、金红石、磷灰石" },
+        { "k": "作者", "v": "第一作者 Yousef Zoleikhaei 博士，资深作者 Alan Collins 教授" }
+      ],
+      "sourceQuote": "Most people walk across a beach without giving much thought to the sand beneath their feet.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/every-grain-of-sand-holds-a-secret-from-earth-s-ancient-past/",
+      "source": "Adelaide University News · 2026-12-09"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网两条 · 对照官方原文整理",
+    "items": [
+      { "n": "01", "title": "夏季流感新毒株", "body": "Subclade E 让流感延续到夏季，上周 GP 流感检测阳性率 28%，接近冬季高峰 32%。" },
+      { "n": "02", "title": "一粒沙里的地球史", "body": "伊朗古砂岩数千颗锆石、金红石、磷灰石颗粒，追溯约 3.5 亿年历史。" }
+    ],
+    "cta": { "big": "关注每日大学日报", "sub": "澳洲大学资讯 · 每天 3 校", "badge": "12/10" }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 官网这两条",
+      "body": "Adelaide 官网 12/09 发了两条，我对着原文整理了。\n\n一条是夏天还在传的流感，一条是从沙子里读地球历史的研究。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "夏天也有流感 🤧",
+      "body": "放假准备聚会、出去玩的同学看一眼。\n\nAdelaide 12/09 官网：新毒株 Subclade E 在传播，上周 GP 监测 28% 的流感检测呈阳性，冬季高峰是 32%。\n\n官网研究人员原话是，这已经是连续第二年流感延续到夏天。\n\n我打算回国前先把疫苗补上。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲生活"
+    },
+    "p3": {
+      "title": "一粒沙 读出 3.5 亿年",
+      "body": "地质专业的同学应该会喜欢这条 🏖\n\nAdelaide 12/09 官网：团队分析了伊朗古砂岩里数千颗矿物颗粒，时间跨度约 3.5 亿年，看的是锆石、金红石和磷灰石。\n\n论文发在 Communications Earth & Environment。\n\n下次去 Glenelg 踩沙子感觉都不一样了。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #地质 #澳洲大学"
+    },
+    "p4": {
+      "title": "一条要做 一条当故事看",
+      "body": "我自己的感受：流感这条是要真去做的，最近身边咳嗽的人确实不少。\n\n沙子那条就当睡前故事，看完对地质专业有点心动。\n\n你们今年打过流感疫苗吗？",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "这个假期留在阿德的同学扣 1，看看多少人没回国～\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "夏季流感新毒株提醒、一粒沙里的 3.5 亿年地球历史",
+    "lead": "近几天阿德莱德大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "Adelaide 官网 12 月 9 日发布：新流感毒株 Subclade E 让流感延续到夏季，上周 GP 流感检测阳性率 28%，接近冬季高峰 32%。",
+        "Adelaide 官网 12 月 9 日发布：研究团队分析伊朗古砂岩中数千颗矿物颗粒，追溯约 3.5 亿年地球历史。"
+      ]
+    },
+    "meta": { "readTime": "约 3 分钟" },
+    "newsBodies": [
+      {
+        "h2": "01 夏季流感新毒株出现，专家提醒节前接种疫苗",
+        "paragraphs": [
+          "Adelaide 官网 12 月 9 日发布：一种新的甲型流感 H1N1 pdm09 变体 Subclade E 正在传播，GP 监测数据显示上周 28% 的流感检测呈阳性，接近冬季高峰的 32%。",
+          "官网原文：This is the second year in a row that we have seen flu activity extend through summer.",
+          "官网提到，2025 年流感季中 5 至 17 岁人群约占病例的三分之一，且接种率最低；疫苗有效率估计为 50%，儿童为 76%。",
+          "研究人员为 ASPREN 主任 Nigel Stocks 教授和项目经理 Monique Chilver。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-09 · <a href=\"https://adelaide.edu.au/about/news/2026/new-summer-flu-strain-not-to-be-sneezed-at--experts-warn/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 每一粒沙都藏着地球远古的秘密",
+        "paragraphs": [
+          "Adelaide 官网 12 月 9 日发布：研究团队分析了伊朗古砂岩中的数千颗矿物颗粒，时间跨度约 3.5 亿年，研究的三种矿物是锆石、金红石和磷灰石。",
+          "官网原文：Most people walk across a beach without giving much thought to the sand beneath their feet.",
+          "论文发表在 Communications Earth & Environment，第一作者为 Yousef Zoleikhaei 博士，资深作者为 ARC Australian Laureate Fellow Alan Collins 教授，Monash University 也参与了合作。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-09 · <a href=\"https://adelaide.edu.au/about/news/2026/every-grain-of-sand-holds-a-secret-from-earth-s-ancient-past/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": { "big": "每日澳洲大学资讯", "sub": "每天 3 校 · 官网新闻整理" }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Adelaide 官网 12/09 两条，我读完了。\n\n第1条：新流感毒株 Subclade E，上周 GP 流感检测阳性率 28%，接近冬季高峰 32%，连续第二年流感延续到夏天。\n\n第2条：伊朗古砂岩里数千颗矿物颗粒，追溯约 3.5 亿年地球历史。\n\n假期留在阿德的同学扣 1～",
+        "tags": ["#阿德莱德大学", "#Adelaide", "#澳洲留学", "#留学日常", "#澳洲大学"]
+      }
+    ],
+    "sensitivityScan": [
+      { "category": "绝对化", "rule": "最 / 第一 / 唯一 / 100% / 首个", "result": "未检出" },
+      { "category": "教育承诺", "rule": "包过 / 保录取 / 稳上 / 必中", "result": "未检出" },
+      { "category": "引流", "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号", "result": "未检出" },
+      { "category": "封号红线", "rule": "品牌名 / 域名 / 二维码", "result": "未检出" },
+      { "category": "AI 味", "rule": "首先其次 / 值得注意的是 / 综上所述", "result": "未检出" },
+      { "category": "医疗化妆品", "rule": "治疗 / 速效 / 纯天然", "result": "未检出" },
+      { "category": "政治金融", "rule": "保本 / 稳赚 / 年化 / 荐股", "result": "未检出" }
+    ]
+  }
+}

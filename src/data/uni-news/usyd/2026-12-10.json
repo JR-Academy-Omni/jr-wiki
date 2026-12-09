@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-10",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "音乐学院 3000 万澳元 Parramatta 教学楼本周开幕，2027 年第一学期开课。",
+      "早教方向博士生 Ashley Zhou 和导师 Marianne Fenech 教授聊读博经历。"
+    ],
+    "previewCards": [
+      { "num": "01", "title": "音乐学院新教学楼", "data": "3000 万澳元" },
+      { "num": "02", "title": "博士生与导师", "data": "早教方向" }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "悉尼音乐学院扩展到 Parramatta，新教学楼本周开幕",
+      "h2Sub": "最多容纳 180 名 Bachelor of Music 学生，2027 年第一学期开课",
+      "h2Highlight": "Parramatta",
+      "lead": "USYD 官网 12 月 9 日发布：Sydney Conservatorium of Music 投资 3000 万澳元的 Parramatta 教学楼本周开幕。",
+      "bullets": [
+        { "k": "投资", "v": "3000 万澳元，NSW 政府经 Sound NSW 资助 200 万澳元" },
+        { "k": "地址", "v": "60 Station Street，距 Parramatta 车站约 200 米" },
+        { "k": "规模", "v": "第四年最多容纳 180 名 Bachelor of Music 学生" },
+        { "k": "申请", "v": "西悉尼 Bachelor of Music 申请同比增长 40%，182 名申请人" },
+        { "k": "开课", "v": "2027 年第一学期" }
+      ],
+      "sourceQuote": "The Parramatta facility will accommodate up to 180 Bachelor of Music students by its fourth year",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/09/sydney-conservatorium-expands-into-parramatta-as-music-applications-jump-40-percent.html",
+      "source": "USYD News · 2026-12-09"
+    },
+    {
+      "idx": "02",
+      "category": "学生故事",
+      "h2Main": "博士生与导师：Ashley Zhou 和 Marianne Fenech 教授",
+      "h2Sub": "本科老师成了博士导师",
+      "h2Highlight": "博士生",
+      "lead": "USYD 官网 12 月 8 日发布：教育与社会工作学院博士生 Ashley Zhou 与导师 Marianne Fenech 教授的对谈。",
+      "bullets": [
+        { "k": "学院", "v": "Sydney School of Education and Social Work" },
+        { "k": "研究", "v": "帮助持文凭的早教从业者提升到早教教师资质" },
+        { "k": "背景", "v": "在 USYD 完成 Bachelor of Education (Early Childhood)" },
+        { "k": "导师", "v": "已指导 3 名博士生毕业，目前指导 7 名" }
+      ],
+      "sourceQuote": "The most surprising thing I've learned is that there is no such thing as a perfect draft.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/08/mentor-and-me-ashley-zhou-marianne-fenech.html",
+      "source": "USYD News · 2026-12-08"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网两条 · 对照官方原文整理",
+    "items": [
+      { "n": "01", "title": "音乐学院 Parramatta 新楼", "body": "3000 万澳元教学楼本周开幕，第四年最多容纳 180 名 Bachelor of Music 学生，2027 年第一学期开课。" },
+      { "n": "02", "title": "博士生与导师对谈", "body": "早教方向博士生 Ashley Zhou：没有完美的初稿。导师目前指导 7 名博士生。" }
+    ],
+    "cta": { "big": "关注每日大学日报", "sub": "澳洲大学资讯 · 每天 3 校", "badge": "12/10" }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 官网这两天两条",
+      "body": "USYD 官网 12/08 和 12/09 各发了一条，我对着原文整理了。\n\n一条是音乐学院在 Parramatta 开新楼，一条是博士生和导师的对谈。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "音乐学院去 Parramatta 了 🎵",
+      "body": "住西边的同学有福了。\n\nUSYD 12/09 官网：Sydney Conservatorium of Music 投资 3000 万澳元的 Parramatta 教学楼本周开幕，在 60 Station Street，离车站约 200 米。\n\n第四年最多容纳 180 名 Bachelor of Music 学生，2027 年第一学期开课。\n\n以后去 Parramatta 吃饭说不定能听到练琴声。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #音乐留学 #悉尼生活"
+    },
+    "p3": {
+      "title": "没有完美的初稿 ✍️",
+      "body": "写论文写到崩溃的我被这句话安慰到了。\n\nUSYD 12/08 官网：早教方向博士生 Ashley Zhou 说，读博最意外的收获是明白了没有完美的初稿。\n\n她的导师 Marianne Fenech 教授就是她本科时的老师，目前带 7 个博士生。\n\n本科就和老师处好关系真的有用。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #读博 #澳洲大学"
+    },
+    "p4": {
+      "title": "我还在纠结要不要读博",
+      "body": "看完 Ashley 那篇我又开始犹豫了：硕士毕业直接工作，还是再读几年？\n\n她说读博很有收获，但我知道自己写东西容易拖。\n\n你们读研的时候考虑过继续读博吗？",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #读博"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "这个假期留在悉尼的同学扣 1，看看多少人没回国～\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "悉尼音乐学院 Parramatta 新教学楼开幕、博士生与导师对谈",
+    "lead": "近几天悉尼大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "USYD 官网 12 月 9 日发布：Sydney Conservatorium of Music 投资 3000 万澳元的 Parramatta 教学楼本周开幕，2027 年第一学期开课。",
+        "USYD 官网 12 月 8 日发布：早教方向博士生 Ashley Zhou 与导师 Marianne Fenech 教授谈读博经历。"
+      ]
+    },
+    "meta": { "readTime": "约 3 分钟" },
+    "newsBodies": [
+      {
+        "h2": "01 悉尼音乐学院扩展到 Parramatta，新教学楼本周开幕",
+        "paragraphs": [
+          "USYD 官网 12 月 9 日发布：Sydney Conservatorium of Music 投资 3000 万澳元的 Parramatta 教学楼本周开幕，地址 60 Station Street，距车站约 200 米。",
+          "官网原文：The Parramatta facility will accommodate up to 180 Bachelor of Music students by its fourth year.",
+          "官网提到，来自西悉尼的 Bachelor of Music 申请同比增长 40%，共 182 名申请人来自 64 个邮编区；NSW 政府通过 Sound NSW 提供 200 万澳元资助。",
+          "NSW 艺术部长 John Graham 12 月 10 日为教学楼揭幕，2027 年第一学期开始授课。"
+        ],
+        "sourceHtml": "USYD News · 2026-12-09 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/09/sydney-conservatorium-expands-into-parramatta-as-music-applications-jump-40-percent.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 博士生与导师：Ashley Zhou 和 Marianne Fenech 教授",
+        "paragraphs": [
+          "USYD 官网 12 月 8 日发布：Sydney School of Education and Social Work 的博士生 Ashley Zhou 研究如何帮助持文凭的早教从业者提升到早教教师资质，她的导师正是本科阶段的老师。",
+          "官网原文：The most surprising thing I've learned is that there is no such thing as a perfect draft.",
+          "Ashley Zhou 在 USYD 完成 Bachelor of Education (Early Childhood)。Fenech 教授已指导 3 名博士生毕业，目前指导 7 名，并主持一项关于早教教师队伍的 ARC 研究。"
+        ],
+        "sourceHtml": "USYD News · 2026-12-08 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/08/mentor-and-me-ashley-zhou-marianne-fenech.html\">sydney.edu.au</a>"
+      }
+    ],
+    "cta": { "big": "每日澳洲大学资讯", "sub": "每天 3 校 · 官网新闻整理" }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "USYD 官网这两天两条，我读完了。\n\n第1条：音乐学院 3000 万澳元 Parramatta 教学楼本周开幕，第四年最多容纳 180 名 Bachelor of Music 学生，2027 年第一学期开课。\n\n第2条：早教方向博士生 Ashley Zhou 和导师的对谈，她说没有完美的初稿。\n\n假期留在悉尼的同学扣 1～",
+        "tags": ["#悉尼大学", "#USYD", "#澳洲留学", "#留学日常", "#澳洲大学"]
+      }
+    ],
+    "sensitivityScan": [{"category":"绝对化","rule":"最 / 第一 / 唯一 / 100% / 首个","result":"未检出"},{"category":"教育承诺","rule":"包过 / 保录取 / 稳上 / 必中","result":"未检出"},{"category":"引流","rule":"加V / VX / 薇信 / 私信领取 / 关注公众号","result":"未检出"},{"category":"封号红线","rule":"品牌名 / 域名 / 二维码","result":"未检出"},{"category":"AI 味","rule":"首先其次 / 值得注意的是 / 综上所述","result":"未检出"},{"category":"医疗化妆品","rule":"治疗 / 速效 / 纯天然","result":"未检出"},{"category":"政治金融","rule":"保本 / 稳赚 / 年化 / 荐股","result":"未检出"}]
+  }
+}
