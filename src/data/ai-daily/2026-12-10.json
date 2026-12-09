@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-10",
+  "summary": {
+    "hook": [
+      {
+        "text": "英国AISI：开源Kimi K3.1 Pro网络攻防测试追平Claude Mythos 5"
+      },
+      {
+        "text": "Meta发布Muse Ember 1.1，价格降30%"
+      },
+      {
+        "text": "Roblox AI做游戏工具Build开放美国玩家"
+      }
+    ],
+    "sub": "周四三条：英国AI安全研究所的新靶场里，开源权重的Kimi K3.1 Pro和Claude Mythos 5打成平手且一个任务都没拒绝；Meta把最小的Muse模型做得更便宜；Roblox的AI做游戏工具Build开始在美国推送。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "AI安全",
+        "numColor": "#EF4444",
+        "t": "英国AISI：Kimi K3.1 Pro网络攻防测试与Claude Mythos 5相当"
+      },
+      {
+        "num": "02",
+        "cat": "模型发布",
+        "numColor": "#3B82F6",
+        "t": "Meta发布Muse Ember 1.1，输入每百万token 0.07美元"
+      },
+      {
+        "num": "03",
+        "cat": "AI产品",
+        "numColor": "#10B981",
+        "t": "Roblox的AI做游戏工具Build开始在美国推送"
+      }
+    ]
+  },
+  "mp": {
+    "title": "开源Kimi K3.1 Pro网络攻防测试追平Claude Mythos 5，Meta发布Muse Ember 1.1，Roblox Build开放美国玩家"
+  },
+  "news": [
+    {
+      "slug": "01-aisi-kimi-k3-1-pro-cyber-ranges",
+      "idx": "01",
+      "catText": "AI安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "AI安全",
+        "mid": "Kimi vs Mythos",
+        "bot": "2026.12.10",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "英国AISI：开源Kimi K3.1 Pro网络攻防测试与Claude Mythos 5相当"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "在模拟企业网络靶场里，两者表现接近，Kimi一个攻击任务都没拒绝。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "AISI在新靶场测试两款模型：Doing Life端到端攻破，Kimi 3/10次，Mythos 5 2/10次。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "开源权重模型在进攻型网络任务上追到闭源前沿，且无拒答、无需越狱。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "做安全的团队要按「攻击方也有这种能力」来设防，补齐基础安全控制。"
+        }
+      ],
+      "src": "📎 aisi.gov.uk · officechai.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "claim": "Kimi K3.1 Pro在所有测试靶场与Claude Mythos 5表现相当",
+          "quote": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on every range we tested."
+        },
+        {
+          "type": "primary",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "claim": "Doing Life端到端成功次数",
+          "quote": "Kimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10 attempts ."
+        },
+        {
+          "type": "primary",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "claim": "Kimi未拒绝任何任务",
+          "quote": "Kimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it."
+        },
+        {
+          "type": "primary",
+          "publisher": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "claim": "两者都没攻破更难的靶场",
+          "quote": "Neither model could complete Zero Energy, our harder range."
+        },
+        {
+          "type": "independent",
+          "publisher": "OfficeChai",
+          "url": "https://officechai.com/ai/kimi-k3-1-pro-performs-comparably-to-mythos-5-on-cyber-evals-with-no-refusals-uks-ai-safety-institute/",
+          "claim": "Kimi未拒绝任何AISI网络任务",
+          "quote": "Kimi K3.1 Pro didn’t refuse a single one of AISI’s cyber tasks."
+        }
+      ]
+    },
+    {
+      "slug": "02-meta-muse-ember-1-1",
+      "idx": "02",
+      "catText": "模型发布",
+      "accent": "#3B82F6",
+      "bg": {
+        "top": "模型发布",
+        "mid": "Muse Ember 1.1",
+        "bot": "2026.12.10",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Meta发布Muse Ember 1.1，价格比上一版低30%"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Meta最小的多模态模型，专给智能体跑大量子任务，上下文1M。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Muse Ember 1.1上线Muse Code和Meta Model API，首周免费。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "之后输入0.07美元、输出0.35美元每百万token，比上一版低30%。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "让大模型做规划、小模型跑子任务，这类智能体架构的成本又低了一档。"
+        }
+      ],
+      "src": "📎 dev.meta.ai · siliconangle.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Meta",
+          "url": "https://dev.meta.ai/models/muse-ember",
+          "claim": "Muse Ember 1.1是Meta最小、最省成本的多模态模型",
+          "quote": "Muse Ember 1.1 is our smallest and most cost-efficient multimodal model, built to keep your agents moving at scale across high-volume agentic workflows."
+        },
+        {
+          "type": "primary",
+          "publisher": "Meta",
+          "url": "https://dev.meta.ai/models/muse-ember",
+          "claim": "用途：编码子任务、工具调用、文档摘要与抽取",
+          "quote": "Muse Ember 1.1 is our smallest multimodal model built for high-volume agentic workflow execution, from coding subtasks and tool calls to document summarization and extraction."
+        },
+        {
+          "type": "independent",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+          "claim": "首周免费，之后价格比上一版低30%",
+          "quote": "It’s free for the first week. At the end of the promotion, it will cost seven cents per million input tokens and 35 cents per million output tokens, or 30% less than its predecessor."
+        },
+        {
+          "type": "independent",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+          "claim": "设计为配合更强的前沿模型使用",
+          "quote": "The algorithm is designed to be used alongside a more capable frontier model."
+        }
+      ]
+    },
+    {
+      "slug": "03-roblox-build-us-rollout",
+      "idx": "03",
+      "catText": "AI产品",
+      "accent": "#10B981",
+      "bg": {
+        "top": "AI产品",
+        "mid": "Roblox Build",
+        "bot": "2026.12.10",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Roblox的AI做游戏工具Build开始在美国推送"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "打字描述就能做游戏，alpha期130万玩家发布了30万款游戏。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Roblox开始向美国符合条件的玩家推送Build，2027年全球推出。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "alpha只在5个国家开放，已有超130万玩家用过、发布超30万款游戏。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "AI生成内容平台的门槛在往孩子和普通玩家下沉，审核会是长期成本。"
+        }
+      ],
+      "src": "📎 about.roblox.com · thebrief.news",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Roblox Newsroom",
+          "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "claim": "开始向美国符合条件玩家推送，2027年全球推出",
+          "quote": "Today, we’re beginning to roll it out to eligible players across the U.S., with a global rollout to follow in 2027."
+        },
+        {
+          "type": "primary",
+          "publisher": "Roblox Newsroom",
+          "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "claim": "alpha期数据",
+          "quote": "Since Build’s opening in public alpha last July, more than 1.3 million players in just five countries (Canada, New Zealand, Singapore, Serbia, and Thailand) have used it, and they’ve published over 300,000 games."
+        },
+        {
+          "type": "primary",
+          "publisher": "Roblox Newsroom",
+          "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "claim": "发布的游戏初期只对16岁以上玩家开放",
+          "quote": "Published games are available to all players age 16+ to start and go through the same additional reviews as any other game before they can be played in Roblox Kids and Select accounts."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Brief",
+          "url": "https://www.thebrief.news/en/standard/article/51441/roblox-brings-build-its-ai-game-making-tool-to-us-players",
+          "claim": "9岁以上且完成年龄验证可用",
+          "quote": "According to Roblox spokesperson Sophie Jennings, players aged nine or older who have had their age verified are eligible to use it."
+        }
+      ]
+    }
+  ]
+}
