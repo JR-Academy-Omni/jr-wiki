@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-06-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-06-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 迎来两条截然不同却同样重量级的新闻：Tech eChallenge 2026 年度冠军由在读学生 Oliver Snoad、Tobias Cazzolato、Dular Desai 和 Matthew Fuhlbohm 打造的金融教育 App Predikted 摘得，产品把时事新闻转化为互动金融学习体验；与此同时，Adelaide University 研究员 Dr Matthew Borg 参与的国际团队在《柳叶刀》(The Lancet) 发表肾病系列研究，揭示全球约 8.44 亿成年人患有慢性肾病，但多达半数从未被确诊——一项简单的三联筛查即可在早期发现这种沉默的杀手。
 
 ## 01. Tech eChallenge 2026：学生团队 Predikted 把新闻变成金融课
@@ -42,9 +38,7 @@ Adelaide University 在慢病研究和公共卫生领域拥有系统性的研究
 
 > 来源：[The Lancet · 2026-06-04](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00702-6/abstract)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Tech eChallenge 冠军 Predikted**：Oliver Snoad 等 4 名在读学生打造；金融教育 Web App；把新闻变互动市场学习；Adelaide ThincLab 孵化生态支持
 - **02 · Lancet CKD 研究**：Dr Matthew Borg 参与国际团队；全球 8.44 亿患者 / 半数未确诊；澳大利亚 270 万人（1/7）受影响；三联筛查可早发现；2040 年预测全球第五大死因
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

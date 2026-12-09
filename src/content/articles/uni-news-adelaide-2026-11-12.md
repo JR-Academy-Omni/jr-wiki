@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 11 日阿德莱德大学官网发布两条研究消息：大学生看教学视频时的走神；控制大麦休眠到发芽的蛋白复合体结构。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 看视频课为什么走神：53 名学生参与
+## 01. 看视频课为什么走神：53 名学生参与
 
 **一句话**：11 月 11 日阿大官网发布：Centre for Change and Complexity in Learning 的研究者考察了大学生看教学视频时的走神情况。
 
@@ -30,7 +26,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-11](https://adelaide.edu.au/about/news/2026/understanding-a-wandering-mind-in-video-learning-/)
 
-## 02. 02 大麦发芽的蛋白结构：3D 结构被解析
+## 02. 大麦发芽的蛋白结构：3D 结构被解析
 
 **一句话**：11 月 11 日阿大官网发布：阿大和 Plant Synthetic Biology Australia 的研究者解析了控制大麦从休眠到发芽的一个关键蛋白复合体。
 
@@ -42,9 +38,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-11](https://adelaide.edu.au/about/news/2026/new-3d-protein-complex-discovery-offers-pathway-to-climate-resil/)
 
-## 3. 今日速览
+## 今日速览
 
 - 阿大研究跟踪 8 门课的 53 名大学生看教学视频，计划和时间管理得分高的学生走神更少。
 - 阿大与 Plant Synthetic Biology Australia 解析了控制大麦休眠到发芽的关键蛋白复合体三维结构。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

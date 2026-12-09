@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-04-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-04-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学 4 月一连串国际合作和科研动作把「中国战略 + 东南亚布局 + 本地生态」三条线全部点亮：4 月 22 日上海中心揭幕，整合学生服务 + 校友 + 科研合作五大功能，是 USYD 在亚洲最大办事节点；与印尼大学续签覆盖教育、科研、社区服务的合作备忘录，扩大联合研究和学术流动；加入 NSW Narrandera 考拉哨兵研究项目，兽医学院主导野生考拉健康监测。三条放在一起看，是 USYD 在国际化和科研投入上的最新一组明牌动作。
 
 ## 01. USYD 上海中心 4-22 揭幕：澳中关系敏感期 USYD 选择实体扩张
@@ -54,10 +50,8 @@ USYD 团队在项目中负责三块核心工作：临床样本分析（兽医学
 
 > 来源：[USYD News · 2026-04-17](https://www.sydney.edu.au/news-opinion/news/2026/04/17/nsw-koala-sentinel-program-narrandera-research.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 国际合作**：USYD 上海中心 4-22 揭幕，整合学生服务 + 校友 + 科研合作五大功能；澳中关系敏感期 USYD 选实体扩张
 - **02 · 双边合作**：USYD × 印尼大学（UI）续签 MOU，教育 + 科研 + 社区服务三大方向；东南亚研究 / 公共卫生方向利好
 - **03 · 野生动物研究**：USYD 加入 NSW Narrandera 考拉哨兵项目，兽医学院主导；Veterinary / Wildlife / Ecology 方向 Honours 课题
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

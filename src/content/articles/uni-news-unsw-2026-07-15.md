@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-07-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-07-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 本周三条新闻横跨光伏能源、历史建模与气候建筑三条线。Scientia Professor Martin Green AM 7 月 10 日在北京获颁「国家国际科学技术合作奖」，表彰其 PERC 和 TOPCon 两大光伏技术对中国及全球产业的贡献，合作逾 40 年。UNSW 联合团队同期在 Nature Human Behaviour 发表历史建模研究，用随机模型证明 1789 年悉尼天花源自英国第一舰队，最多 22 万原住民死亡。Nature Reviews Clean Technology 同期刊载 Santamouris 教授综述，指出被动降温技术整合可减少热带气候最多 80% 制冷需求，呼吁重塑气候适应技术优先级。
 
 ## 01. UNSW 太阳能先驱摘获中国对外最高科学合作奖：PERC + TOPCon 改变全球光伏产业
@@ -54,10 +50,8 @@ Santamouris 和 Vasilakopoulou 的框架不是要废除空调，而是把机械�
 
 > 来源：[UNSW Newsroom · 2026-07](https://www.unsw.edu.au/newsroom/news/2026/07/we-cant-air-condition-our-way-out-of-a-hotter-future-says-unsw-expert)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Martin Green 北京获奖**：国家国际科技合作奖 · PERC + TOPCon 两大光伏技术路线奠基者 · 中澳合作 40 年 · ACAP 创始主任
 - **02 · 1789 天花 22 万死亡**：Nature Human Behaviour · 随机模型+原住民网络图 · 源自 First Fleet · UNSW+三校联合
 - **03 · 被动降温减 80% 需求**：Nature Reviews Clean Technology · 辐射+蒸发复合技术 · Santamouris 教授 · 城市热韧性新路径
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

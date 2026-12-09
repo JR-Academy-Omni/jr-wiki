@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-07-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-07-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学首届 Melbourne Winter School 2026 于 7 月 10 日圆满落幕，9 所亚太合作大学的 75 名学生在 Parkville 校区完成了两周跨学科研讨，聚焦联合国 SDG 可持续目标，由维多利亚州政府专项资助。与此同时，Semester 2 新国际生提示：UMelb 的 Student Travel Grant 已开放申请，只需在抵达墨尔本并完成选课后提交，要求持有 2026 年 3 月 1 日至 8 月 31 日期间购买的国际机票凭证。两条消息一条给在读同学看下一届交流机会，一条给刚落地的新生要立刻行动。
 
 ## 01. 首届 Melbourne Winter School 2026 圆满：75 名亚太学生两周密集研讨
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb · Student Travel Grant](https://scholarships.unimelb.edu.au/awards/student-travel-grant)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Melbourne Winter School 2026 圆满**：亚太 9 校 75 人 / 6/28–7/10 Parkville / SDG 跨学科研讨 / 维州政府「Yes to International Students Fund」资助 / 覆盖韩、泰、印度、太平洋院校；关注 2027 届招募
 - **02 · Semester 2 旅行补贴**：Student Travel Grant 抵澳 + 完成选课后提交；机票需 2026-03-01 至 08-31 购买；1-2 周出结果；金额和细则查 scholarships.unimelb.edu.au 官网
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

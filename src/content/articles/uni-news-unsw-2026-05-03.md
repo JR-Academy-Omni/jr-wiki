@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 新南威尔士大学 2026-05-03 的重点消息是：双语 AI 伴侣 Tom & Mia 为中国留学生缓解孤独感、NSW 政府 $4m 加速女性创业者进入健康创新领域、班加罗尔印度校区 8 月开幕 · 4 月 25 日开放日已举行。
 
 ## 01. UNSW双语AI伴侣上线：Tom & Mia 说中英文 · 专为国际学生缓解孤独与心理压力
@@ -54,10 +50,8 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Bengaluru · 2026-04-25 Open Day](https://www.unsw.edu.au/bengaluru)
 
-## 4. 今日速览
+## 今日速览
 
 - **AI 伴侣 Tom & Mia**：4月发布；英文 + 普通话双语；专为中国留学生缓解孤独；Big Anxiety Research Centre 团队与中国留学生共同设计
 - **NSW $4m 女性创业计划**：Impact X；10 周全付费；面向女性临床医生 / 研究员 / 社区成员；George Institute + Westpac 合作
 - **班加罗尔校区 8 月开幕**：CS + 商科 + 数据 + 网安；4-25 开放日已举行；申请开放；首批仅印度公民；悉尼学生可关注双向合作机会
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

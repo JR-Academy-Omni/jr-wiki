@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 本周三条各有侧重。NSW 政府注资 $400 万，UNSW Founders 启动 Impact X 计划，专门加速医疗健康领域女性创业者，聚焦临床医生、研究人员和社区工作者等深度行业洞察者。AI 研究方向，UNSW 研究人员发表新论文，从进化生物学视角分析大语言模型是否在逼近一个「可进化性」临界点，提出跨学科分析框架。数据隐私方向，UNSW 与 QUT 联合研究在 ACM Web Conference 2026 揭示，AI 可仅凭广告展示序列推断用户的政治倾向、教育背景等敏感属性，直接指向当前隐私监管框架的执行空白。
 
 ## 01. Impact X 女性创业加速计划：NSW 政府 $400 万注资 UNSW Founders 主导
@@ -54,10 +50,8 @@ UNSW 与 QUT 联合研究团队在 ACM Web Conference 2026 发表研究，揭示
 
 > 来源：[UNSW Newsroom · May 2026](https://www.unsw.edu.au/newsroom/news/2026/05/online-ads-could-be-revealing-private-life)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Impact X 女性创业加速**：NSW 政府 $400 万注资；UNSW Founders 主导；聚焦医疗健康领域临床医生 / 研究人员 / 社区工作者；全链条创业支持
 - **02 · AI 进化性论文**：用进化生物学「可进化性」框架分析 LLM 当前趋势；重大进化节点结构相似性；AI Safety / 系统设计参考；UNSW AI Institute PhD 持续招生
 - **03 · 广告算法隐私漏洞**：AI 仅凭广告展示序列可推断政治倾向 / 教育背景；ACM Web Conf 2026 发表；指向 GDPR / 澳洲隐私法执行空白；ADM+S 中心 PhD / RA 可关注
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

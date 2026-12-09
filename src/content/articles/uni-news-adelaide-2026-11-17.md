@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-17**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 16 日，阿德莱德大学官网发布三条消息：首届毕业创意节、孕期常规疫苗研究，以及商业线上医疗平台的伦理分析。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Thinking/Making 创意节：11 月 25 日至 12 月 11 日
+## 01. Thinking/Making 创意节：11 月 25 日至 12 月 11 日
 
 **一句话**：11 月 16 日阿德莱德大学官网宣布，首届 Thinking/Making 创意节在 City West 校区举办，展出学生主导的美术、动画、工业设计、建筑等方向作品。
 
@@ -30,7 +26,7 @@ Craig Batty 教授表示，这是两所前身大学的毕业展首次合并在�
 
 > 来源：[Adelaide University News · 2026-11-16](https://adelaide.edu.au/about/news/2026/inaugural-festival-showcases-adelaide-s-next-generation-of-creat/)
 
-## 02. 02 孕期疫苗研究：19,000 名孕妇数据
+## 02. 孕期疫苗研究：19,000 名孕妇数据
 
 **一句话**：11 月 16 日阿德莱德大学与 WCHN 发布研究，分析 19,000 名孕妇接种流感、百日咳和 Covid-19 常规疫苗的安全性与影响。
 
@@ -42,7 +38,7 @@ Craig Batty 教授表示，这是两所前身大学的毕业展首次合并在�
 
 > 来源：[Adelaide University News · 2026-11-16](https://adelaide.edu.au/about/news/2026/vaccines-protect-more-than-mums-to-be--study-shows/)
 
-## 03. 03 订阅式线上医疗：学者提醒风险
+## 03. 订阅式线上医疗：学者提醒风险
 
 **一句话**：11 月 16 日阿德莱德大学 Hilary Bowman-Smart 博士与 University of Wollongong 合作发表文章，分析商业线上医疗平台的伦理问题。
 
@@ -54,10 +50,8 @@ Hilary Bowman-Smart 博士与 University of Wollongong 的 Patti Shih 博士分�
 
 > 来源：[Adelaide University News · 2026-11-16](https://adelaide.edu.au/about/news/2026/prescription-by-subscription--the-hidden-risks-of-online-healthc/)
 
-## 4. 今日速览
+## 今日速览
 
 - Thinking/Making：11 月 25 日至 12 月 11 日，City West 校区，免费。
 - 孕期疫苗：流感、百日咳疫苗分别与早产风险降低 13%、17% 相关。
 - 线上医疗：2025 年超过 1,100 万澳洲人做过 telehealth 问诊。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

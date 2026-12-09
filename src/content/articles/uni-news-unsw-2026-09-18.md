@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-09-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-09-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 9 月 7 日到 11 日，UNSW Newsroom 连着发了三条经费类消息：新州政府 1.5 亿澳元科学与创新基金、ARC Future Fellowships 的 3280 万澳元、以及三个各获 300 万澳元的 NHMRC 卓越研究中心。看起来都是机构层面的钱，但对准备申研究型学位的同学，这三份名单的信息价值很高。
 
-## 01. 01 新州设立 1.5 亿澳元科学与创新基金
+## 01. 新州设立 1.5 亿澳元科学与创新基金
 
 **一句话**：9 月 11 日 UNSW Newsroom：新州财长 **Daniel Mookhey** 在 Sydney Investment Summit 上宣布设立 **1.5 亿澳元**的科学与创新基金，**先与新州公立大学共同投资**，之后再扩展到创新生态中的其他机构。
 
@@ -30,7 +26,7 @@ UNSW 校监 Warwick Negus AM 表示欢迎这笔战略投资，认为它会为研
 
 > 来源：[UNSW Newsroom · 2026-09-11](https://www.unsw.edu.au/newsroom/news/2026/09/new-150-million-fund-to-boost-research-and-innovation-in-nsw)
 
-## 02. 02 ARC Future Fellowships：28 位学者、3280 万澳元
+## 02. ARC Future Fellowships：28 位学者、3280 万澳元
 
 **一句话**：UNSW Newsroom 公布：本轮 **ARC 2026 Future Fellowships** 有 **28 位 UNSW 学者**获资助，合计 **3280 万澳元**。官方同时给出全澳盘子：这一轮为全澳 290 多个研究项目提供超过 3.44 亿澳元。
 
@@ -42,7 +38,7 @@ UNSW Newsroom 公布，本轮 ARC 2026 Future Fellowships 有 28 位 UNSW 学者
 
 > 来源：[UNSW Newsroom · 2026-09](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-experts-awarded--32-million-to-drive-ambitious-research)
 
-## 03. 03 三个 NHMRC 卓越研究中心落地
+## 03. 三个 NHMRC 卓越研究中心落地
 
 **一句话**：9 月 7 日 UNSW Newsroom：UNSW 研究者在最新一轮 NHMRC **Centres of Research Excellence** 中获得 **900 万澳元**，用于**痴呆、自身免疫病与养老机构疫情防控**三个方向，每个中心 300 万澳元。
 
@@ -54,10 +50,8 @@ UNSW Newsroom 公布，本轮 ARC 2026 Future Fellowships 有 28 位 UNSW 学者
 
 > 来源：[UNSW Newsroom · 2026-09-07](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-awarded-9-million-for-three-new-centres-of-research-excellence)
 
-## 4. 今日速览
+## 今日速览
 
 - 新州 1.5 亿澳元科学与创新基金：先与新州公立大学共投再扩展，聚焦技术、生物医学与环境科学的研究商业化。
 - ARC Future Fellowships：UNSW 28 位学者获 3280 万澳元；全澳超过 290 个项目、逾 3.44 亿澳元。
 - 三个 NHMRC 卓越研究中心：共 900 万澳元，各 300 万，方向为血管性痴呆、养老机构疫情防控与自身免疫病。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

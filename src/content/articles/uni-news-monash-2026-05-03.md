@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 4 月 30 日与 The Alfred 医院联合宣布成立澳洲癌症研究基金会动态免疫肿瘤学研究中心（CDIO），专攻癌症免疫疗法个体差异难题，走医学科研方向的学生有新的联合 PhD 通道。同期，莫纳什新设东盟学生专项奖学金项目，亚太区国际招生布局继续扩展，RTP International Round 3 截止 8 月 31 日。此外，莫纳什宣布全校整合可持续发展与气候变化研究教育资源，跨院 PhD 通道和气候课程组合自由度均有提升。三条分别对医学科研、奖学金规划、气候方向选专业的同学有直接参考价值。
 
 ## 01. Monash × The Alfred 成立 CDIO：攻克癌症免疫疗法个体差异
@@ -54,10 +50,8 @@ Monash University 宣布在全校范围内整合可持续发展与气候变化�
 
 > 来源：[Monash News](https://www.monash.edu/news/articles/monash-strengthens-sustainability-and-climate-change-research-and-education-across-the-university)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · CDIO 动态免疫肿瘤中心**：Monash × The Alfred 4 月 30 日成立；澳洲癌症研究基金会注资；攻克免疫疗法个体差异难题；联合 PhD 和双机构导师制通道同步开放；走 Immunology / Cancer Biology / Biomedical 方向的同学直接利好
 - **02 · 东盟学生专项奖学金**：莫纳什新设面向东盟各国学生的奖学金项目；中国学生 Merit + RTP 通道独立不受影响；RTP International Round 3 截止 8 月 31 日，有博士意向的同学尽快联系导师
 - **03 · 全校气候研究整合**：跨院气候课程和科研资金统一打通；联合 PhD 行政壁垒降低；气候 + 数字化在澳洲和东南亚市场需求持续走高；MSDI 为核心门户
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

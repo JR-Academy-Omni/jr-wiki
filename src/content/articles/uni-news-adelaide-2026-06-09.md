@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-06-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-06-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 2026 年 6 月 4 日，Adelaide University 联合乌干达 Gulu University、英国 University of Bristol、加拿大 University of Calgary 和 University of Victoria 共同创立 EpiNet（UNESCO UNITWIN Network on Education, Epistemic Justice and the Knowledge Commons），推动国际科研合作与学生交流。6 月 8 日世界海洋日，Professor Sean Connell 和 Dr Dominic McAfee 分享了通过播放健康礁声音修复南澳牡蛎礁的最新进展，揭示大南礁 8000 公里绵延与南澳独特海洋生物多样性。6 月 5 日，澳洲嘻哈代表人物 Daniel Rankine（Trials）正式加盟 CASM，成为 15 年来首位原住民制作导师。三条消息分别代表 Adelaide 在国际科研网络布局、海洋环境修复研究和校园文化建设三个维度的最新进展。
 
 ## 01. Adelaide University 联合创立 EpiNet：UNESCO 知识公正网络，覆盖国际学生交流与科研合作
@@ -54,10 +50,8 @@ CASM 对这次任命的评价是：「这是 15 年来首次有原住民制作�
 
 > 来源：[Adelaide University News · 2026-06-05](https://adelaide.edu.au/about/news/2026/hip-hop-icon-trials-joins-casm-to-mentor-aboriginal-artists/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · EpiNet UNESCO 知识公正网络**：Adelaide 联合创立；6 月 4 日；覆盖国际科研合作 + 学生交流 + 知识共享；合作方包括乌干达 Gulu University、Bristol、Calgary 和 Victoria；Adelaide 为大洋洲唯一代表
 - **02 · 声学修复牡蛎礁**：Prof. Connell + Dr McAfee；播放健康礁声音吸引幼虫定居；大南礁 8000km；南澳藻类物种多样性超大堡礁珊瑚；与南澳政府合作推进
 - **03 · Trials 加盟 CASM**：Ngarrindjeri 艺术家 Daniel Rankine；Funkoars + A.B. Original；个人专辑 hendle 发布后入驻；15 年来首位原住民制作导师；Kaurna Songbook 社区项目参与
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

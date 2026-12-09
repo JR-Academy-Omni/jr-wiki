@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-04-29**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-04-29` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 莫纳什大学 2026-04-29 的重点消息是：超加工食品每多 10% · 视觉专注力可测量下降 · Alzheimer's Dementia 期刊、蜜蜂数量认知确认 · Dr Scarlett Howard · Proceedings Royal Society B、3 名莫纳什研究生获 Westpac 未来领袖奖学金 · $345 万总额。
 
 ## 01. 莫纳什新研究：超加工食品多吃 10%，专注力即可测量下降：Dr Barbara Cardoso 领衔 · 2100+ 澳洲成人 · Alzheimer's Dementia 期刊
@@ -54,10 +50,8 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash University News · 2026](https://www.monash.edu/news/articles/monash-students-awarded-2026-westpac-future-leaders-scholarships)
 
-## 4. 今日速览
+## 今日速览
 
 - **超加工食品 → 专注力下降**：UPF 每增 10% → 视觉专注力可测量下降；2100+ 澳洲成人；Alzheimer's Dementia 期刊；就算整体饮食健康也不例外
 - **蜜蜂真的懂数量评估**：Dr Scarlett Howard，Proceedings Royal Society B；从蜂类感知约束重设实验；系统排除视觉模式替代解释；方法论贡献超越蜜蜂本身
 - **Westpac 未来领袖 3 人**：Vivien Dao（东南亚心理健康）+ Zara Mammone（vault 纳米颗粒）；全澳 18 人 $345 万；研究者社群网络是核心价值
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,17 +12,11 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-12-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-12-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周新南威尔士大学官网的三条消息，逐条整理如下。
 
-## 01. 01 UNSW 联合消防部门发布 iFire 2.3
+## 01. UNSW 联合消防部门发布 iFire 2.3
 
 **一句话**：UNSW 官网 11 月 30 日发布：UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。
-
-UNSW 官网 11 月 30 日发布：UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。
 
 官网原文：iFire version 2.3 is a world-first technology which uses artificial intelligence and immersive visualisation
 
@@ -32,11 +26,9 @@ UNSW 官网 11 月 30 日发布：UNSW 与 Fire and Rescue NSW 推出山火模�
 
 > 来源：[UNSW Newsroom · 2026-11-30](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-sydney-with-fire-and-rescue-nsw-unveil-world-first-megafire-simulation-technology)
 
-## 02. 02 AI 或可预测卵巢癌用药反应
+## 02. AI 或可预测卵巢癌用药反应
 
 **一句话**：UNSW 官网 12 月 1 日发布：UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。
-
-UNSW 官网 12 月 1 日发布：UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。
 
 官网原文：While further validation of the tool is needed, the findings could open avenues for precision cancer care
 
@@ -46,11 +38,9 @@ UNSW 的 Susan Ramus 教授表示，如果工具能在更大规模临床研究�
 
 > 来源：[UNSW Newsroom · 2026-12-01](https://www.unsw.edu.au/newsroom/news/2026/12/AI-tool-could-predict-ovarian-cancer-outcomes)
 
-## 03. 03 UNSW 调查 AI 与视觉艺术家权益
+## 03. UNSW 调查 AI 与视觉艺术家权益
 
 **一句话**：UNSW 官网 11 月 26 日发布：UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。
-
-UNSW 官网 11 月 26 日发布：UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。
 
 官网原文：Arts Law currently receives between 50 and 80 legal queries a week from artists concerned about their rights in relation to generative AI
 
@@ -60,10 +50,8 @@ UNSW 官网 11 月 26 日发布：UNSW 研究者面向澳洲视觉艺术家发�
 
 > 来源：[UNSW Newsroom · 2026-11-26](https://www.unsw.edu.au/newsroom/news/2026/11/terms-conditions-TandCs-AI-copyright-reform-unsettling-artists)
 
-## 4. 今日速览
+## 今日速览
 
 - UNSW 与 Fire and Rescue NSW 推出山火模拟训练工具 iFire 2.3。
 - UNSW 与 UBC 共同领导的研究显示，AI 或能从常规肿瘤切片图像中识别规律，帮助判断卵巢癌患者预后和用药反应。
 - UNSW 研究者面向澳洲视觉艺术家发起问卷，了解他们对生成式 AI 使用自己作品以及版权、报酬权利的认识。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

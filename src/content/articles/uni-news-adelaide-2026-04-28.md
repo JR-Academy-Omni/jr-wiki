@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-04-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-04-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 21-24 日 Adelaide University newsroom 集中放出三条方向完全不同的研究新闻：公共卫生团队用 10 万 + 澳洲学生数据找出社媒每周 12.5 小时的「甜蜜点」并发表在 JAMA Pediatrics；健康与医学院 Lyndsey Collins-Praino 团队用脑脊液 + MRI 生物标志物显著提升帕金森 5 年症状预测准确度；Roseworthy 兽医团队联合产业伙伴用 90 天益生菌跟踪 12 只金毛，从动物层面验证肠皮轴假说。三条横跨公共卫生、神经医学、兽医科学，是阿大研究厚度的一个直观切片。
 
 ## 01. Adelaide 青少年社媒「甜蜜点」研究：JAMA Pediatrics 4-24 发文
@@ -54,10 +50,8 @@ Adelaide University 4 月 21 日宣布一项兽医微生物组研究：研究团
 
 > 来源：[Adelaide University Newsroom · 2026-04-21](https://adelaide.edu.au/about/news/2026/daily-probiotic-could-help-prevent-skin-infections-in-dogs/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 公共卫生**：阿大用 10 万 + 澳洲学生数据找出社媒每周 12.5 小时甜蜜点 · JAMA Pediatrics 发文 · 7-9 年级女生最受影响
 - **02 · 神经医学**：Lyndsey Collins-Praino 团队用 CSF + MRI 标志物显著提升帕金森 5 年预测准确度 · 85% 患者会有非运动症状
 - **03 · 兽医科研**：90 天益生菌跟踪 12 只金毛 · 肠道 + 皮肤同步出现有益菌增加 · 从动物层面验证肠皮轴假说
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-04-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-04-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 莫纳什大学 2026-04-21 的重点消息是：Nature Communications 光学突破、博士全奖 $37,145 / 年、本科 Merit $15,000 / 年。
 
 ## 01. 一片指甲盖大小的透镜：同时做 11 项光学功能
@@ -54,10 +50,8 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash International Merit Scholarship](https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770)
 
-## 4. 今日速览
+## 今日速览
 
 - **单片透镜 11 项功能**：Nature Communications · 纳米光子实验室 · 可做 PhD 候选实验室
 - **博士全奖 $37,145 / 年**：学费全免 + 搬家 $2,000 · 8 月 31 日截止 · 递交研究项目自动评估
 - **本科 Merit $15,000 / 年**：拿 offer 自动评 · 985 / IB 38+ 进入有效竞争 · 持续覆盖整个学位
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

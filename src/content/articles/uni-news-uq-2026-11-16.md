@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-11-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 12 日和 16 日，昆士兰大学官网发布两条消息：一项关于成人 ADHD 改革的研究，以及失语症研究中心 QARC 获奖。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 ADHD 改革：GP 需要培训，也需要 Medicare 支持
+## 01. ADHD 改革：GP 需要培训，也需要 Medicare 支持
 
 **一句话**：11 月 16 日 UQ 官网发布研究：昆州从 2025 年 12 月起允许 GP 诊断并开始治疗成人 ADHD，研究者认为还需要培训和 Medicare 配套。
 
@@ -30,7 +26,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-11-16](https://news.uq.edu.au/2026-11-adhd-reform-needs-gp-training-and-medicare-support-study-finds)
 
-## 02. 02 QARC 获 Engagement Australia 研究影响力奖
+## 02. QARC 获 Engagement Australia 研究影响力奖
 
 **一句话**：11 月 12 日 UQ 官网宣布：昆士兰失语症研究中心 QARC 获得 2026 Engagement Australia Excellence Awards 的 Outstanding Engagement for Research Impact 奖。
 
@@ -42,9 +38,7 @@ QARC 的成果包括嵌入常规医院照护的高剂量失语症治疗服务，
 
 > 来源：[UQ News · 2026-11-12](https://news.uq.edu.au/2026-11-uqs-qarc-wins-engagement-australia-awards)
 
-## 3. 今日速览
+## 今日速览
 
 - ADHD 改革：77% 的受访 GP 支持承担更多照护，但培训和 Medicare 配套还没跟上。
 - QARC：在 121 份申报中获研究影响力奖。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

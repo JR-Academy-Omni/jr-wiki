@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 本周两条新闻值得留意。其一：Monash 与 The Alfred 医院联合宣布成立澳洲癌症研究基金会动态免疫肿瘤学中心（CDIO），对免疫治疗患者的免疫应答进行实时监测，依托 The Alfred 价值 2400 万澳元的 Quadra PET/CT 扫描仪开展研究——这一「顶级医院+高端设备+新建中心」的配置在澳洲大学里属于罕见组合，对申请生物医学、临床科学、肿瘤学方向 PhD 和 Honours 的学生有直接参考价值。其二：Monash Art, Design and Architecture（MADA）亮相5月14-24日墨尔本设计周，以工作坊、论坛和展览形式呈现 AI 城市应用、住房紧缺、可持续建筑三条跨学科议题，向公众免费开放，建筑与设计方向学生可借此建立本地行业人脉。
 
 ## 01. Monash+Alfred 成立 CDIO：动态免疫肿瘤学中心，实时监测癌症免疫应答
@@ -42,9 +38,7 @@ Monash University 与 The Alfred 医院联合宣布成立澳洲癌症研究基�
 
 > 来源：[Monash MADA Events · 2026-05](https://www.monash.edu/mada/events/2026/melbourne-design-week)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CDIO 动态免疫肿瘤学中心**：Monash+Alfred 成立，澳洲癌症研究基金会资助；实时监测患者免疫应答；配 2400 万 Quadra PET/CT；生物医学/临床科学/肿瘤学方向 PhD 和 Honours 可关注科研课题
 - **02 · MADA 墨尔本设计周**：5月14-24日，MADA 带 AI城市+住房+可持续建筑跨学科展演；工作坊+论坛+展览免票开放；建筑/设计/城规方向同学可现场建立本地行业人脉
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

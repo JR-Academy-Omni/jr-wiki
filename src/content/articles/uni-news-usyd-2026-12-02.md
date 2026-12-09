@@ -12,17 +12,11 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-12-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-12-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周悉尼大学官网的三条消息，逐条整理如下。
 
-## 01. 01 悉大盘点五家医疗初创
+## 01. 悉大盘点五家医疗初创
 
 **一句话**：悉大官网 12 月 1 日发布：盘点五家由本校研究者和校友推动的医疗初创公司。
-
-悉大官网 12 月 1 日发布：盘点五家由本校研究者和校友推动的医疗初创公司。
 
 官网原文：The treatment is currently in a Phase 1a clinical trial at CMAX Clinical Research in Adelaide, South Australia, with 12 healthy volunteers.
 
@@ -32,11 +26,9 @@ Endo Axiom 的口服胰岛素目前只在健康志愿者中做 1a 期试验，�
 
 > 来源：[University of Sydney News · 2026-12-01](https://www.sydney.edu.au/news-opinion/news/2026/12/01/five-sydney-start-ups-transforming-how-you-access-healthcare.html)
 
-## 02. 02 网络注意义务法案新增起诉权
+## 02. 网络注意义务法案新增起诉权
 
 **一句话**：悉大官网 11 月 25 日解读：澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。
-
-悉大官网 11 月 25 日解读：澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。
 
 官网原文：a private right of action, allowing individuals and groups to sue platforms that breach the duty
 
@@ -46,11 +38,9 @@ Endo Axiom 的口服胰岛素目前只在健康志愿者中做 1a 期试验，�
 
 > 来源：[University of Sydney News · 2026-11-25](https://www.sydney.edu.au/news-opinion/news/2026/11/25/digital-duty-of-care-australians-will-be-able-to-sue-big-tech-platforms-online-harm.html)
 
-## 03. 03 研究：全身 MRI 广告少提风险
+## 03. 研究：全身 MRI 广告少提风险
 
 **一句话**：悉大官网 12 月 1 日发布：发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。
-
-悉大官网 12 月 1 日发布：发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。
 
 官网原文：potential benefits mentioned 188 times across the 11 websites, while potential harms were mentioned only 14 times
 
@@ -60,10 +50,8 @@ Endo Axiom 的口服胰岛素目前只在健康志愿者中做 1a 期试验，�
 
 > 来源：[University of Sydney News · 2026-12-01](https://www.sydney.edu.au/news-opinion/news/2026/12/01/websites-selling-medically-unnecessary-whole-body-mri-scans-are-.html)
 
-## 4. 今日速览
+## 今日速览
 
 - 盘点五家由本校研究者和校友推动的医疗初创公司。
 - 澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。
 - 发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

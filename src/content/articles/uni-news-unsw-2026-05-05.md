@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 2026年中国应届毕业生规模突破1270万创历史新高，UNSW发布深度报道展现海外学位在极端竞争市场的实际价值，UNSW China Alumni Association 本土网络被多位校友点名为就业突围关键。同期，UNSW与中国科技部建立的Torch@UNSW创新合作迎来10周年，10年间吸引1.4亿澳元科研合同、280+项目，并在江苏宜兴落地了环境技术转化中心，是中国火炬计划模式在全球唯一的海外复制版。4月30日，UNSW校长宣布G25新教学楼正式破土动工，12层/20,000平方米+，School of Psychology将于2028年竣工后整体迁入。三条横跨就业、科研产业化、校园建设，对有意在中国发展或走科研产业化路线的留学生来说值得细读。
 
 ## 01. UNSW学位在中国1270万应届生竞争中怎么开门
@@ -54,10 +50,8 @@ G25建成后，School of Psychology将整体迁入并以此为专属大本营—
 
 > 来源：[Inside UNSW · 2026-04-30](https://www.inside.unsw.edu.au/vc-message/ground-breaking-g25-education-building-celebrating-10-years-torch-unsw-and-60-years-unsw)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · UNSW学位×中国就业**:1270万应届生竞争创历史新高；UNSW China Alumni Association本土互助网络被点名；「国际视野+实战能力」成雇主优先筛选标准；Business/Law/Engineering回国需求最稳
 - **02 · Torch@UNSW 10周年**:中国科技部×UNSW火炬合作10年；1.4亿澳元/280+项目/130+企业；江苏宜兴CTET落地；全额PhD奖学金+永居签证通道；全球唯一海外火炬样板
 - **03 · G25新教学楼破土**:12层/20,000㎡+/SSD审批通过；2028年竣工；School of Psychology专属新大本营；UNSW校园扩容关键节点
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

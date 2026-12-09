@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周阿德莱德大学官网发布两条消息：物理学家 Anthony Thomas 教授获总理科学奖，以及经济学院关于全球葡萄酒消费的研究。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 物理学家获总理科学奖
+## 01. 物理学家获总理科学奖
 
 **一句话**：11 月 25 日阿德莱德大学官网发布：Anthony Thomas AC FAA 教授获 $250,000 Prime Minister’s Prize for Science。
 
@@ -30,7 +26,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-25](https://adelaide.edu.au/about/news/2026/adelaide-university-physicist-wins-australia-s-top-prize-for-sci/)
 
-## 02. 02 全球葡萄酒危机有没有出路
+## 02. 全球葡萄酒危机有没有出路
 
 **一句话**：11 月 25 日阿德莱德大学官网发布：经济学院 Kym Anderson 教授在 Journal of Wine Economics 发表研究，分析全球葡萄酒消费下滑。
 
@@ -42,9 +38,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-25](https://adelaide.edu.au/about/news/2026/is-there-a-way-out-of-the-current-global-wine-crisis-/)
 
-## 3. 今日速览
+## 今日速览
 
 - Anthony Thomas AC FAA 教授获 $250,000 Prime Minister’s Prize for Science。
 - 经济学院 Kym Anderson 教授在 Journal of Wine Economics 发表研究，分析全球葡萄酒消费下滑。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

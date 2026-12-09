@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-04-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-04-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 这周三条新闻方向完全不同但都很硬。Cyber Research Centre 的 Dr Ivano Bongiovanni 发在《Computers & Security》的新研究指出，企业最大的安全短板不是技术而是人，提出行业-组织-团队-个人四层评估框架。5 月 18–21 日 ICC 2026 国际网络安全挑战赛在黄金海岸 The Star 举行，UQ × AUSCERT 主办，UQ 两名 CS + Math 双学位本科生进入 Team Oceania 冲击首冠。同期，澳洲女性健康纵向研究（ALSWH）满 30 周年，覆盖 5.7 万名女性、4 代人、产出 1200+ 论文，由 Prof Gita Mishra AO 主持。三条横跨治理研究、学生顶级赛事、长周期公卫研究——任意一条都值得在申专业前看一遍。
 
 ## 01. UQ Cyber Research Centre 新研究:网络安全不是 IT 的事，是人的问题
@@ -54,10 +50,8 @@ UQ 这边的负责人是 Professor Gita Mishra AO，她在 ALSWH 启动那年作
 
 > 来源：[UQ News · 2026-04-22](https://news.uq.edu.au/2026-04-australias-longest-running-womens-health-study-achieves-30-year-milestone)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 网络安全治理**:UQ Cyber Research Centre 新研究指出 cyber 短板在「人」不在技术；提出行业-组织-团队-个人四层评估框架；董事会必须把 cyber 当企业级风险，治理不外包
 - **02 · ICC 2026 网络世界杯**:5 月 18–21 日黄金海岸 The Star，UQ × AUSCERT 主办；UQ 两名 CS + Math 双学位本科生进 Team Oceania 冲击首冠；UQ Cyber Squad 实战社团是训练大本营
 - **03 · ALSWH 30 周年**:5.7 万女性 / 4 代人 / 1200+ 论文 / 135 位百岁老人；Prof Gita Mishra AO 主持；家暴影响数十年研究已写进国家级反家暴计划
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

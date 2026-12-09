@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 4 月 10–20 日首次以合并后新品牌亮相中国 CIEET 和 CSAF 两大教育展，副校长（全球合作）Lori Hocking 在北京 CSAF 做主旨演讲，重点介绍面向中国学生的招生政策和奖学金资源，是 University of Adelaide 与 University of South Australia 合并后首次大规模进军中国市场的明确信号。同期，Adelaide University 主导的国际研究团队 4 月下旬发布鲸群保育研究，通过分析 700 余份历史捕鲸日志，揭示冰区是弓头鲸种群复苏的天然屏障，这一 Marine Biology × Historical Ecology 跨学科研究成果在学术资助圈持续受关注。两条合看，Adelaide 在招生端和科研端同步有动作。
 
 ## 01. Adelaide University 首亮相中国教育巡展：Pro Vice Chancellor 北京主旨演讲
@@ -42,9 +38,7 @@ Adelaide University 4 月 10–20 日出现在中国最重要的两个国际教�
 
 > 来源：[Adelaide University Newsroom · 2026-04](https://www.adelaide.edu.au/newsroom/news/list)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 中国教育展首秀**：Adelaide University 4 月 10–20 日首亮相 CIEET + CSAF；副校长 Lori Hocking 北京 CSAF 主旨演讲；合并新品牌战略进中国市场；奖学金政策 2026 下半年预期落地
 - **02 · 弓头鲸保育研究**：Adelaide 领衔分析 700+ 历史捕鲸日志；冰区是鲸群复苏天然屏障；Marine Biology × Historical Ecology × 数字人文交叉；ARC 近年重点资助赛道
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

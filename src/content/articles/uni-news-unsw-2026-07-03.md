@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-07-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-07-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 新南威尔士大学今日（2026-07-01）带来两条重磅资讯：全球领先的软体机器人心脏研究成果同步登上国际顶刊，澳洲薪日超级年金制度同步正式落地，留学生和打工族的退休权益保障再升级。
 
 ## 01. 软体机器人心脏：模拟心脏病变的科研突破
@@ -42,9 +38,7 @@ UNSW 研究测算显示，以 25 岁中位收入劳动者为例，新制度下�
 
 > 来源：[UNSW Newsroom · 2026-07-01](https://www.unsw.edu.au/newsroom/news/2026/07/payday-super-what-does-it-mean-for-your-retirement-savings)
 
-## 3. 今日速览
+## 今日速览
 
 - 软体机器人心脏：UNSW 全合成模型模拟瓣膜病变，顶刊双发，支持个体化心脏装置测试
 - 薪日超级年金：2026-07-01 起 7 日内缴付，中位收入者退休多获约 $6,000
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

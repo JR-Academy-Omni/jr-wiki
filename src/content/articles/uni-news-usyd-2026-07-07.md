@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-07-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-07-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 USyd 这周两条研究方向截然不同，但都是高质量产出。一是 University of Sydney 联合 UQ 和巴西北帕拉纳大学发布世界杯点球大战策略研究，指出球员出场顺序不同可导致胜率相差超过 10 个百分点，并给出先罚和后罚两套不同的排兵策略。二是悉大量子科学实验室与 IBM Quantum 合作，首次系统量化量子纠错电路中「中途测量（MCM）」引入的误差机制，通过重新设计电路将逻辑量子比特的每周期存活率从 90% 以下提升至 96% 以上，成果发表于《Nature Communications》。
 
 ## 01. 世界杯点球排兵布阵：出场顺序不同胜率差超 10 个百分点
@@ -42,9 +38,7 @@ USyd 量子科学实验室是澳洲量子计算研究的领军机构之一，与
 
 > 来源：[USyd News · 2026-06-23](https://www.sydney.edu.au/news-opinion/news/2026/06/23/pathway-to-high-fidelity-quantum-computing-identified-in-new-res.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 世界杯点球研究**：先罚从强到弱排；后罚最强最稳压 4、5 位；胜率差超 10 个百分点；高压场景转化率 60% vs 90%；USyd + UQ + 巴西北帕拉纳大学
 - **02 · USyd + IBM 量子误差突破**：首次量化 MCM 误差机制；156 量子比特 Heron 处理器；逻辑比特存活率 96%；Dr Robin Harper + Prof Stephen Bartlett；《Nature Communications》
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

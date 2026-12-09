@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学本周三条消息横跨校园建设、环境学术奖助和产学研合作三条线。7400 万澳元共建的 Rothwell 大楼将为建筑设计专业带来旗舰级硬件升级；Sydney Environment Institute 公布 2026 年四位荣誉研究员，覆盖城市生态、气候政策和原住民环境知识四个研究方向；与 Thermo Fisher Scientific 签署的战略 MoU 则为生命科学方向的研究生打开了通向跨国产业的实习通道。
 
 ## 01. 7400万澳元共建 Rothwell 大楼：建筑设计专业迎来旗舰级教学空间
@@ -54,10 +50,8 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[BioSpectrum Asia · 2026-05](https://www.biospectrumasia.com/news/26/27583/university-of-sydney-partners-with-thermo-fisher-for-strategic-research-collaborations.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **Rothwell 大楼 · 7400万共建**：Cadigal Green 旁新建 2000㎡ ADP 专属大楼，工作室 + 加工区 + 协作学习一体，预计同时容纳 300 名 Architecture/Design 学生
 - **SEI 荣誉研究员 · 4个方向**：城市生态 / 气候适应 / 土地治理 / 原住民环境知识；有奖学金 + 导师 + 国际网络，Environmental Science / Climate Policy PhD 入口
 - **Thermo Fisher MoU · 产业通道**：Chemistry / Pharma / Biomedical Engineering 方向研究生重点关注；前沿仪器访问 + 联合培训，通向跨国生命科学产业职位
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

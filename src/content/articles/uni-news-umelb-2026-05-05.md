@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Melbourne Research Scholarship 2026年度名额正式开放，每年约600个席位覆盖PhD和研究型硕士，获录取后自动进入评审池无需单独申请奖学金，资助包含全额学费+每年$39,500生活费+OSHC+$3,000搬家补贴，截止2026年10月31日。同期，2026年第二学期7月入学申请截止日已延长至5月31日，本科与授课型研究生全部覆盖，给仍在考虑申请的学生留下约四周窗口。Bachelor of Commerce 2026年新增Business Analytics专业方向，结合数据分析、商业建模与决策科学，商学院5年硕博连读也扩大招生提供全额奖学金。三条均对规划近期申请的中国留学生有直接时效影响。
 
 ## 01. Melbourne Research Scholarship 2026: 每年600名额，获录取自动受评
@@ -54,10 +50,8 @@ Melbourne Research Scholarship（MRS）是墨尔本大学面向PhD和研究型�
 
 > 来源：[艾迪留学 · 墨大2026课程更新](https://www.eduglobal.com/aus/Article/132072/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · MRS 2026 PhD全额奖学金**:~600名额/年；获录取自动受评，无需单独申请；全额学费+$39,500/年+OSHC+$3,000搬家费；总包约$135,000；截止2026年10月31日
 - **02 · 7月入学截止延至5月31日**:本科+授课研究生全覆盖；约4周最后窗口；热门专业先到先得；7月开学是今年最快入读节点
 - **03 · BCom新增Business Analytics方向**:数据分析+商业建模+决策科学；5年MCom/PhD硕博连读3-5名额全额奖；今年入学已可选
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

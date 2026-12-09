@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-04-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-04-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 24 日 Adelaide 同步明牌三条对中国留学生有信号的硬料：医学院和药学院两位青年研究员入选 2026 Fulbright Scholarship，分别赴 NYU Langone 做 AI 临床教育、赴 Yale 跟 Prof Joseph Ross 做临床试验透明度研究——其中 Modi 拿到的是全国一年仅一名的 National Fulbright Postdoctoral Scholar 名额；PhD student Shannon Evenden 拿到 SA 州政府的 Catherine Helen Spence Scholarship AUD 25,000 + 赴 Stockholm 田野研究机会；同时 Launch Your Future ASEAN Scholarship Semester 2 2026 开放申请，提供 50% 学费减免 + AUD 10,000 生活补贴，5 月 22 日截止。三条放在一起看，Adelaide 在医药科研声誉、social science PhD funding、ASEAN 招生池子上都在持续加码。
 
 ## 01. Adelaide 两位研究员拿 2026 Fulbright：NYU 做 AI 临床教育、Yale 做临床试验透明度
@@ -54,10 +50,8 @@ Adelaide 的 Launch Your Future: ASEAN Scholarship Semester 2 2026 这一轮申�
 
 > 来源：[Adelaide University · 2026-04-01](https://adelaide.edu.au/study/scholarships/int/adelaide-launch-your-future-asean-scholarship/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Fulbright 2026**：2 位 Adelaide 研究员入选——Stretton 赴 NYU Langone 做 AI 临床教育；Modi 拿全国唯一名额赴 Yale 跟 Joseph Ross 做临床试验透明度
 - **02 · Spence 奖学金**：PhD 学生 Shannon Evenden 拿 AUD 25,000 + 赴 Stockholm 田野研究；研究私人地主参与本土植被修复障碍
 - **03 · ASEAN S2 奖学金**：Launch Your Future ASEAN 50% 学费减免 + AUD 10,000 生活补贴；ASEAN 11 国学生可申；S2 2026 截止 5 月 22 日
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

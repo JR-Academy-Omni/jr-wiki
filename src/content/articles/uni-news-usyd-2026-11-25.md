@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周悉尼大学官网发布两条医学健康方向的科研消息。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Canfell 获 NSW 癌症研究最高奖
+## 01. Canfell 获 NSW 癌症研究最高奖
 
 **一句话**：11 月 20 日悉尼大学官网发布：癌症流行病学家 Karen Canfell AC 教授获 2026 NSW Premier’s Awards for Outstanding Cancer Research 的年度杰出癌症研究者奖。
 
@@ -30,7 +26,7 @@ Canfell 教授在 Sydney School of Public Health 领导 Cancer Elimination Colla
 
 > 来源：[University of Sydney News · 2026-11-20](https://www.sydney.edu.au/news-opinion/news/2026/11/20/karen-canfell-named-premiers-outstanding-cancer-researcher-of-the-year.html)
 
-## 02. 02 mRNA 鼻滴剂改善老年小鼠记忆
+## 02. mRNA 鼻滴剂改善老年小鼠记忆
 
 **一句话**：11 月 19 日悉尼大学官网发布：Charles Perkins Centre 的 Greg Neely 教授团队在 Advanced Science 发表研究，用鼻腔 mRNA 递送 BDNF，改善了老年小鼠的学习和记忆。
 
@@ -42,9 +38,7 @@ Canfell 教授在 Sydney School of Public Health 领导 Cancer Elimination Colla
 
 > 来源：[University of Sydney News · 2026-11-19](https://www.sydney.edu.au/news-opinion/news/2026/11/19/experimental-nose-drops-tested-in-mice-could-prevent-alzheimer-s.html)
 
-## 3. 今日速览
+## 今日速览
 
 - 癌症流行病学家 Karen Canfell AC 教授获 2026 NSW Premier’s Awards for Outstanding Cancer Research 的年度杰出癌症研究者奖。
 - Charles Perkins Centre 的 Greg Neely 教授团队在 Advanced Science 发表研究，用鼻腔 mRNA 递送 BDNF，改善了老年小鼠的学习和记忆。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

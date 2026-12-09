@@ -12,10 +12,6 @@ keywords: "悉尼科技大学, University of Technology Sydney, UTS, 澳洲留�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼科技大学 / University of Technology Sydney**
-> 日期：**2026-04-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uts-2026-04-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 24 日 UTS 三条线索同步明牌——4 月 14 日 Vice-Chancellor's Research Excellence Awards 公布，数物学院 Solntsev 教授拿下 Research Leadership and Development 奖，意味着 UTS 数物学院的科研基建被持续加码；Academic Merit International Scholarship 2026 继续给国际新生 15% 学费减免，本科 3 年净省 AUD 21,000+；校友捐赠驱动的 Pay It Forward 计划持续给 Equal Access Scholarship 输血，反映 UTS 校园 equity 文化和 community 凝聚力。三条分别影响走研究路线、付学费、看校园氛围三类决策。
 
 ## 01. Solntsev 教授拿下 VC 研究领导力奖，UTS 数物学院科研基建被持续加码
@@ -54,10 +50,8 @@ UTS 校友捐赠驱动的 Pay It Forward 计划继续在给 Equal Access Scholar
 
 > 来源：[UTS · 2026-03](https://www.uts.edu.au/news/2026/03/pay-it-forward)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 科研奖励**：Solntsev 教授（光子学 + 量子光学）4 月 14 日拿下 VC Research Excellence 的 Research Leadership and Development 奖，UTS 数物学院的 supervisor pool / 设备 / internal funding 持续加码
 - **02 · 国际生奖学金**：Academic Merit International Scholarship 2026 给 15% 学费减免，覆盖整段课程，本科 3 年省 AUD 21,000+，硕士 1.5 年省 AUD 10,500+，拿到 unconditional offer 自动评估
 - **03 · 校园 equity**：Pay It Forward 校友计划持续给本地 Equal Access Scholarship 输血，反映 UTS 校园 community 凝聚力 + sustainability 投入
-
-如果你在看 UTS 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

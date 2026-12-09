@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-06-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-06-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 6 月 12 日三条：遗传学教授 Jozef Gécz 在 2026 年国王生日荣誉中获颁 AM，表彰其在转化遗传科学与神经发育障碍领域识别 350 余个致病基因的毕生贡献；PhD 候选人 Albert Rajkumar（Andy Thomas Centre for Space Resources）发布月球栖息地新研究，提出建筑构件是人机协作中「主动参与者」的框架；植物外水解酶研究揭示新结构功能特性，潜在应用覆盖医学、制药、化工和生物技术四个方向。三条横跨学术荣誉、太空建造研究与生命科学前沿，覆盖 Adelaide 在遗传学、工程与生物技术三条研究线的最新进展。
 
 ## 01. 2026 国王生日荣誉：Professor Jozef Gécz 获 AM，毕生识别 350+ 神经发育致病基因
@@ -54,10 +50,8 @@ Adelaide University 在农业生物技术和植物科学领域有长期的研究
 
 > 来源：[Adelaide University News · 2026-06-10](https://adelaide.edu.au/about/news/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Prof Gécz 获 AM 国王荣誉**：6 月 8 日公布；表彰人类转化遗传科学 + 基因组研究 + 儿童健康 + 神经发育障碍；识别 350+ 致病基因；Robinson Research Institute 创始主任
 - **02 · 月球栖息地 PhD 新框架**：Albert Rajkumar；Andy Thomas Centre for Space Resources；砖块是「主动参与者」；人机协作建造；兼顾太空与地球场景
 - **03 · 植物外水解酶新特性**：6 月 10 日；结构功能新发现；医学 + 制药 + 化工 + 生物技术四方向潜力
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

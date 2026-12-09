@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 澳洲首位职业女性航天员 Katherine Bennell-Pegg——2026 年度澳大利亚人——近期访问 Monash University Clayton 校区，参观了学生自主研发火箭、机器人和高空气球技术的 Monash Makerspace，并与 STEM 在读学生展开对谈。同日（5 月 26 日），泰国排名第一的朱拉隆功大学校长 Prof. Dr. Wilert Puriwat 率高层代表团访问 Monash，参观 Monash Innovation Labs，就工程与创新科研领域的深化合作进行系列会谈。
 
 ## 01. 澳洲首位职业航天员 Bennell-Pegg 访 Monash Makerspace：激励 STEM 学生
@@ -42,9 +38,7 @@ Monash University 的国际合作版图持续扩展。Monash 在东南亚已有�
 
 > 来源：[Chulalongkorn University News · 2026-05-26](https://www.chula.ac.th/en/news/410084/)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 航天员访 Makerspace**：2026 澳大利亚年度人物 Bennell-Pegg；Monash Makerspace 火箭/机器人/高空气球团队；STEM 职业路径对谈；工程实践生态背书
 - **02 · 朱拉隆功大学来访**：5月26日校长率团；参观 Monash Innovation Labs；工程/创新/科研深化合作；泰国第一高校；亚太学术网络扩张
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

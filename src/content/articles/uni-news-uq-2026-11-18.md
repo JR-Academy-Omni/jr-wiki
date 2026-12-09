@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-11-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 12 日到 17 日，UQ 官网发布三条消息：AFR 2026 Best University Ranking、与奥克兰大学的新合作协议，以及木结构建筑防火实验。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 AFR 2026 Best University Ranking：总排名第 3
+## 01. AFR 2026 Best University Ranking：总排名第 3
 
 **一句话**：11 月 16 日 UQ 官网发布：在 Australian Financial Review 2026 Best University Ranking 中，UQ 总排名第 3，教学全国第 2。
 
@@ -30,7 +26,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-11-16](https://news.uq.edu.au/2026-11-uq-ranked-third-nationally-afr-best-universities-ranking)
 
-## 02. 02 UQ 与奥克兰大学签 5 年国际合作协议
+## 02. UQ 与奥克兰大学签 5 年国际合作协议
 
 **一句话**：11 月 17 日 UQ 官网宣布：UQ 与 Waipapa Taumata Rau, University of Auckland 签署新的 International Cooperation Agreement，期限 5 年。
 
@@ -42,7 +38,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-11-17](https://news.uq.edu.au/2026-11-uq-strengthens-indigenous-partnership-new-zealand)
 
-## 03. 03 12 米 CLT 天花板实火测试
+## 03. 12 米 CLT 天花板实火测试
 
 **一句话**：11 月 12 日 UQ 官网发布：UQ 消防安全工程团队与 Queensland Fire Department 合作，对 12 米长的交叉层压木（CLT）天花板隔间做实火测试。
 
@@ -54,10 +50,8 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-11-12](https://news.uq.edu.au/2026-11-improving-safety-timber-buildings-setting-them-fire)
 
-## 4. 今日速览
+## 今日速览
 
 - AFR 排名：UQ 总排名第 3，教学全国第 2。
 - 奥克兰合作：5 年协议，聚焦原住民研究、教育与治理交流。
 - 木结构防火：12 米 CLT 天花板隔间实火测试，属于 PhD 课题。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-07-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-07-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 阿德莱德大学本周两条新闻横跨艺术合作与心理健康研究两条线。7 月 13 日，大学宣布与 State Theatre Company South Australia（STCSA）签署战略合作协议，学生和教职人员将直接参与工坊、实习及新作品创作开发，大学同时作为 Presenting Partner 联合呈现 2028 年一部全新委约戏剧作品；STCSA 演员还将作为模拟患者参与医护临床沟通培训。7 月 14 日，ifarmwell 团队推出五集「Weather it Together」视频系列，由 Associate Professor Kate Gunn 主导，CMV 集团基金会资助，通过农民真实故事和 rural GP 建议破除农村社区对心理求助的污名。
 
 ## 01. 阿德莱德大学 × 州立剧院：学生工坊实习+2028 委约+演员做医学模拟患者
@@ -42,9 +38,7 @@ ifarmwell 是阿德莱德大学在农村心理健康领域的代表性研究和�
 
 > 来源：[Adelaide University / phys.org · 2026-07-14](https://phys.org/news/2026-07-weather-farmers-mental-health.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · STCSA 战略合作**：学生工坊+实习+创作介入 · 大学为 2028 委约新作 Presenting Partner · 演员作模拟患者训练医护 · 艺术与医学跨界
 - **02 · ifarmwell 五集视频**：农民真实故事+rural GP 建议 · 产后抑郁/悲伤/孤独/累积压力 · CMV 基金资助 · Associate Prof. Gunn 主导
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

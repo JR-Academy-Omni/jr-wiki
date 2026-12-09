@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 5 月 25 日 University of Melbourne 三条值得关注的消息：墨大与 Cyclotek 在 Parkville 共建 LARS 放射化学科学实验室，由 Paul Donnelly 教授主导放射性药物新分子研究；Journal of Transport & Health 研究揭示墨尔本外郊区无车居民就医严重困难；墨大 MD 项目联合 Victoria University 北西路径获联邦 10 个新增医学 CSP，专项培养西区 GP。
 
 ## 01. LARS 放射化学实验室落地 Parkville：墨大 + Cyclotek 合力推进癌症精准治疗研发
@@ -54,10 +50,8 @@ University of Melbourne Doctor of Medicine（MD）项目推出「增强基础医
 
 > 来源：[University of Melbourne Newsroom · 2026-05](https://www.unimelb.edu.au/newsroom/news/2026/may/students-from-melbournes-west-to-be-part-of-next-generation-of-gps)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 科研合作**：LARS 放射化学实验室落地 Parkville；墨大 + Cyclotek；Paul Donnelly 教授主导放射性药物新分子研究
 - **02 · 社会研究**：Journal of Transport & Health：外郊区无车居民公交 60 分钟内到不了医院；公共交通就医可及性严重碎片化
 - **03 · 医学教育**：北西路径 10 个新增 Medical CSP（8 北西 + 2 Shepparton）；墨大 MD + VU 合作；GP 专项培养增强流
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

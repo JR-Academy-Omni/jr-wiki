@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-07-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-07-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 2026 年 6 月 17-18 日，QS 世界大学排名 2027 和 US News Best Global Universities 2026-2027 先后发布，University of Sydney 在两份榜单上均有值得关注的表现。QS 2027 综合全球第 28、澳洲第 3；雇主声誉从第 53 大幅升至第 46，可持续全球第 16，国际学生多样性全球第 12。US News 全球第 31，NSW 第 1，澳洲第 2。同期，悉大多项国际奖学金项目持续开放，涵盖本科及研究生层次。
 
 ## 01. QS 2027 全球第 28 · 雇主声誉 7 位跃升 · 可持续第 16
@@ -42,9 +38,7 @@ University of Sydney 每年为国际学生提供多种奖学金项目，涵盖�
 
 > 来源：[University of Sydney · International Scholarships](https://www.sydney.edu.au/scholarships/international.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · QS 2027 全球 #28**：雇主声誉 #53→#46（↑7位），可持续 #16，国际生多样性 #12；US News 同期 #31 NSW 第 1；UNSW 首夺澳洲 #1（#19）
 - **02 · 国际奖学金一览**：VC 国际奖学金 / 本科卓越奖（约 20 名额）/ 国际生专项奖 / RTP 研究奖学金——具体金额查 sydney.edu.au/scholarships；2027 Sem 1 最迟 9 月提交
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

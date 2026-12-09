@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 5 月 28 日两条方向完全不同的科研新闻各有分量。一是 UQ 联合 IHME 等机构在《柳叶刀》发布迄今最大规模全球心理疾病负担研究，数据指出 2023 年近 12 亿人患心理疾病，较 1990 年几乎翻倍，心理疾病已超越癌症和心血管疾病成为全球致残首因，15–19 岁群体和女性受影响最深；二是 UQ 澳大利亚生物工程与纳米技术研究院（AIBN）Dr Tahmina Tabassum 团队开发出全球首款辅助 CRISPR-Cas9 降低脱靶错误率的蛋白，为淋巴瘤和白血病的 CAR-T / CAR-NK 免疫疗法提供更安全的基因编辑路径。
 
 ## 01. UQ 参与《柳叶刀》全球最大规模研究:全球 12 亿人患心理疾病，超癌症成为致残首因
@@ -42,9 +38,7 @@ CRISPR-Cas9 的问题在于它不是 100% 精准——偶尔会在 DNA 的错误
 
 > 来源：[UQ AIBN · 2026-04](https://aibn.uq.edu.au/article/2026/04/improved-gene-editing-tool-will-deliver-safer-cancer-therapies)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 全球心理疾病危机**:UQ 联合 IHME 在《柳叶刀》发布：2023 年全球近 12 亿人患心理疾病，较 1990 年翻倍；超越癌症成全球致残首因；15–19 岁和女性高风险；仅 9% 获有效治疗
 - **02 · CRISPR-Cas9 辅助蛋白**:UQ AIBN Tabassum / Wolvetang 团队；全球首款降低脱靶错误率的辅助蛋白；为淋巴瘤和白血病 CAR-T / CAR-NK 疗法打开更安全通道
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-07-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-07-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 这周两条方向截然不同。生物医学科学学院的 Prof Trent Woodruff 联合六国七所高校开发出小分子药物 R8Y，首次成功靶向此前「打不到」的 C5aR2 免疫受体，为 MND 抗炎治疗开辟新路径，Woodruff 预估 5 年内可进入临床测试。与此同时，NAIDOC Week 2026（7 月 6–13 日）的 UQ 校级主旨讲座邀请了澳洲原住民社会正义倡导者 Dr (Aunty) Pat Anderson AO，7 月 7 日 15:30 在 St Lucia 高级工程楼，线上线下均免费。
 
 ## 01. UQ 新药 R8Y 解锁 C5aR2 免疫受体，MND 治疗迎来关键突破
@@ -42,9 +38,7 @@ Dr Anderson AO 是 Alyawarre 族女性，在原住民健康、社区发展、政
 
 > 来源：[UQ News / Eventbrite · 2026-07-07](https://news.uq.edu.au/2026-07-powerful-and-personal-uq-celebrates-naidoc-week-2026)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · R8Y 新药 MND 突破**：Prof Woodruff 团队与 6 国 7 所高校联合开发 C5aR2 靶向小分子药物；5 年内有望进入 MND 临床测试；或让终末期病转为可管理慢性病
 - **02 · NAIDOC Week 主旨讲座**：7 月 7 日 St Lucia 高级工程楼 15:30；Dr (Aunty) Pat Anderson AO 主讲；免费，线上线下均可；NAIDOC Week 全周 7 月 6–13 日
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周阿德莱德大学官网发布两条消息。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 找中介租房和直租房东，差别有多大
+## 01. 找中介租房和直租房东，差别有多大
 
 **一句话**：11 月 26 日阿德莱德大学官网发布：Australian Centre for Housing Research（ACHR）分析发现，通过中介租房的人遇到维修拖延和不合理涨租的可能性是直租房东的 2.5 倍以上。
 
@@ -30,7 +26,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-28](https://adelaide.edu.au/about/news/2026/whether-you-rent-directly-from-a-landlord-or-via-an-agent-matter/)
 
-## 02. 02 熟悉的人，更能读懂你的表情
+## 02. 熟悉的人，更能读懂你的表情
 
 **一句话**：11 月 27 日阿德莱德大学官网发布：心理学院研究发现，亲子之间识别彼此情绪表情更准确。
 
@@ -42,9 +38,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-28](https://adelaide.edu.au/about/news/2026/familiar-faces-help-children-develop-emotional-understanding/)
 
-## 3. 今日速览
+## 今日速览
 
 - Australian Centre for Housing Research（ACHR）分析发现，通过中介租房的人遇到维修拖延和不合理涨租的可能性是直租房东的 2.5 倍以上。
 - 心理学院研究发现，亲子之间识别彼此情绪表情更准确。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

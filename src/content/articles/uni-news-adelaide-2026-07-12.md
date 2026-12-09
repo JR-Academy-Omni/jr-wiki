@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-07-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-07-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 阿德莱德大学今日两项应用研究：一是 Ke Xing 博士团队在南澳 APY Lands 土著偏远社区的住宅节能改造试点发布阶段成果，6 户家庭完成改造，核心发现是解决漏气（air leakage）是改善极端热区室内温度的最有效单项干预；二是农业育种团队通过国家蚕豆育种计划发布两个新品种 FBA Coorong 和 FBA Barmah，兼具增强病害抗性和出口市场品质优化。
 
 ## 01. APY Lands 节能改造成果：漏气治理是极端热区降温的最有效单项干预
@@ -42,9 +38,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University · 2026-07-08](https://adelaide.edu.au/about/news/)
 
-## 3. 今日速览
+## 今日速览
 
 - APY Lands 节能改造：解决漏气是极端热区降温最有效单项干预；50mm 无断桥隔热层最优；RACE for 2030 资助，社区培训同步推进
 - 蚕豆育种：FBA Coorong + FBA Barmah 发布，GRDC 资助，增强 Chocolate Spot / Ascochyta Blight 抗性，出口市场品质优化
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

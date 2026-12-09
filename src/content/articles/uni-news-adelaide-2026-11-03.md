@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 10 月 29 日-11 月 2 日，Adelaide 官网发布三条消息：Andy Thomas Centre for Space Resources 升级为 Adelaide University 首个新研究所 ATISR；DASL-HiCaP 试验显示，加用 darolutamide 的患者无转移生存期长于安慰剂组；心理学院用 TILTED 做四周干预，研究青少年电竞选手的情绪管理。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 太空资源研究所：Adelaide University 首个新研究所
+## 01. 太空资源研究所：Adelaide University 首个新研究所
 
 **一句话**：10 月 29 日 Adelaide 官网发布：Andy Thomas Centre for Space Resources 将升级为 Adelaide University 的首个新研究所 Andy Thomas Institute for Space Resources（ATISR）。
 
@@ -30,7 +26,7 @@ ATISR 正在参与测试澳洲首辆月球车，月球车计划 2030 年前往�
 
 > 来源：[Adelaide University News · 2026-10-29](https://adelaide.edu.au/about/news/2026/adelaide-university-s-first-new-institute-launching-into-space/)
 
-## 02. 02 前列腺癌试验：DASL-HiCaP 结果公布
+## 02. 前列腺癌试验：DASL-HiCaP 结果公布
 
 **一句话**：11 月 2 日 Adelaide 官网发布：Professor Christopher Sweeney 参与领导的国际 DASL-HiCaP 试验显示，在标准治疗上加用 darolutamide 可降低高风险前列腺癌扩散风险。
 
@@ -42,7 +38,7 @@ ATISR 正在参与测试澳洲首辆月球车，月球车计划 2030 年前往�
 
 > 来源：[Adelaide University News · 2026-11-02](https://adelaide.edu.au/about/news/2026/promising-treatment-prevents-relapse-of-advanced-prostate-cancer/)
 
-## 03. 03 电竞情绪研究：TILTED 四周干预
+## 03. 电竞情绪研究：TILTED 四周干预
 
 **一句话**：10 月 30 日 Adelaide 官网发布：心理学院博士生 Tyla Richards 和 HIGHER 研究组用 TILTED 和青少年电竞选手做了四周的情绪管理研究。
 
@@ -54,10 +50,8 @@ ATISR 正在参与测试澳洲首辆月球车，月球车计划 2030 年前往�
 
 > 来源：[Adelaide University News · 2026-10-30](https://adelaide.edu.au/about/news/2026/on-tilt--how-esports-players-can-better-regulate-their-emotions/)
 
-## 4. 今日速览
+## 今日速览
 
 - Andy Thomas Centre for Space Resources 升级为 Adelaide University 首个新研究所 ATISR。
 - DASL-HiCaP 试验显示，加用 darolutamide 的患者无转移生存期长于安慰剂组。
 - 心理学院用 TILTED 做四周干预，研究青少年电竞选手的情绪管理。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

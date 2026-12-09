@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-07-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-07-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 近期三条新闻方向各异但都值得细看：绿色院士计划（Green Fellowships）首届收到 58 国 400 份申请，首届院士涵盖关键矿产、宪法法律、人口健康与可持续建筑；澳大利亚先进光伏研究中心（ACAP）获 ARENA 9540 万澳元续资，总规模 2.2 亿，研究延续至 2033 年，AI 驱动材料发现成为新阶段重点；UNSW 联合 TotalEnergies 与 EPFL 于《Energy & Environmental Science》发表研究，首次通过操作态同步辐射成像攻克工业电解槽气泡积聚难题。三条横跨学术招募、科研资助、绿色能源突破，任意一条都对工程和科学方向的申请者有直接参考价值。
 
 ## 01. UNSW 绿色院士计划：58 国竞争、首届院士涵盖关键矿产与公共卫生
@@ -54,10 +50,8 @@ ACAP 目前在全球太阳能研究排名中位列第一。这次续资的战略
 
 > 来源：[UNSW Newsroom · 2026-06-11](https://www.unsw.edu.au/newsroom/news/2026/06/bubble-problem-solved-linking-porous-electrode-design-to-green-hydrogen-production)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 绿色院士计划首届**：58 国 400 申请；首届院士涵盖关键矿产（Saleem Ali，国家地理探险家）+ 宪法法律 + 人口健康 + 可持续建筑；最多 12 职位，全额薪资与搬迁
 - **02 · ACAP 太阳能 9540 万续资**：UNSW 领衔 + ANU + CSIRO + 5 校联盟；总规模 2.2 亿；新阶段 AI 驱动材料发现；目标电价 <AU$20/MWh；延续至 2033
 - **03 · 绿氢电解槽突破**：联合 TotalEnergies + EPFL；首次操作态同步辐射成像；均匀有序孔结构 = 气泡最少；已与 TotalEnergies 推进商业化
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

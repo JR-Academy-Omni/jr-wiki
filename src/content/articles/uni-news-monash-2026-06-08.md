@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-06-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-06-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 维多利亚心脏医院（Monash Health 运营，与 Monash University 合作）成为全球首个启动 STX-1150 胆固醇基因编辑疗法临床试验的中心。STX-1150 采用 CRISPR 表观遗传沉默技术，通过一次性输液沉默 PCSK9 基因、长期降 LDL 胆固醇，且不永久改变患者 DNA，澳大利亚药监局 TGA 已完成审批清关。同期，Monash University 犯罪学研究员 Dr Ross Hendy 与 Dr Zarina Vakhitova 发布 50 年（1970—2020）澳洲警察枪击数据研究，发现强制配枪政策出台后枪击率不升反降，战术培训是影响枪击率的关键因素，研究成果已被英国、新西兰等国引用。两条研究分别代表了 Monash 在医学科研与社会科学领域的国际影响力。
 
 ## 01. 全球首例：STX-1150 胆固醇基因编辑疗法在维多利亚心脏医院启动临床试验
@@ -42,9 +38,7 @@ Dr Zarina Vakhitova 对此给出了一个清晰的解释：战术培训（tactic
 
 > 来源：[Monash Criminology · 2026-06-03](https://www.monash.edu/news/articles/new-study-challenges-link-between-arming-police-and-officer-shootings)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 全球首例基因编辑试验**：STX-1150 在维多利亚心脏医院全球首发；CRISPR 表观遗传沉默沉默 PCSK9 降 LDL；64 名参与者 AU+NZ；TGA 已清关；Prof Nicholls 主导；不永久改变 DNA
 - **02 · 50 年枪击数据**：Dr Hendy + Dr Vakhitova；NSW 1991 / VIC 1993 配枪政策后枪击率下降；战术培训是关键；英国 / 新西兰 / 挪威 / 苏格兰已参考
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

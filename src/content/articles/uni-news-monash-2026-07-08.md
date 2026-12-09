@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-07-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-07-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash 这周在截然不同的两个方向同时推进重大项目。艺术学院 Associate Professor Xin Gu 团队以科学负责人身份主导欧盟 Horizon Europe CULTURAI 项目（€500 万 / 四年 / 11 国合作 / 9 月启动），专门研究 AI 渗透音乐、影视、游戏、数字叙事等创意产业时如何维护创作者的多元性与自主权，并在 Living Labs 中与真实创作者共同设计人本位 AI 工具。与此同时，Monash Institute of Pharmaceutical Sciences 的 Dr Emily Reeve 获联邦 QUDTP $500 万资助启动 SUPPORT-Meds，这是一项覆盖全国的合理限药（deprescribing）计划，首批聚焦苯二氮䓬类和阿片类高风险药物，通过 knowledge brokers 网络和免费学分教育帮助全科医生、药剂师、护士在日常执业中科学减药。两条各自代表了 Monash 在人文 AI 和药学政策两个领域的深度布局，任意一条都值得在选专业前了解一遍。
 
 ## 01. Monash 主导 CULTURAI：AI 时代如何守护创作产业的多元性
@@ -42,9 +38,7 @@ SUPPORT-Meds 的合作机构横跨澳洲初级医疗生态的主要参与方：A
 
 > 来源：[Monash News · 2026-07-01](https://www.monash.edu/news/articles/new-national-program-targeting-harmful-and-unnecessary-medicine-use-in-australia)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CULTURAI AI 创意项目**：Assoc Prof Xin Gu（Monash Faculty of Arts）科学负责人；€500 万 Horizon Europe；11 国合作；荷兰国家图书馆统筹；9 月启动；Living Labs 让创作者共设人本 AI 工具
 - **02 · SUPPORT-Meds**：Dr Emily Reeve（Monash Pharmacy）主持；联邦 QUDTP $500 万；首批聚焦苯二氮䓬类 + 阿片类；全国 knowledge brokers 网络；RACGP + PSA 等 8 家峰会机构合作
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

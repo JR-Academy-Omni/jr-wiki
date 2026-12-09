@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-04-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-04-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 28 日的 UMelb 同时摆出三件方向完全不同的硬料：与 Amazon Web Services 签校级战略合作把云、AI、数据科学三条线整体打通；地球科学团队在《Australian Journal of Earth Sciences》发表论文，把 Great Ocean Road 十二门徒岩的形成时间锁定在 8.6 万到 1400 万年的跨度区间；建筑学院在 Anzac Day 当天于日本横滨开幕「Eucalypts of Hodogaya」展览，重新打开横滨战争公墓里 1950 年代澳日设计师合作的档案。三条横跨工程云计算、地球科学、人文档案——任意一条都值得申专业前看一遍。
 
 ## 01. UMelb × AWS 战略合作：校级层面把云、AI、数据科学整条链路接进来
@@ -54,10 +50,8 @@ UMelb 4 月 25 日 Anzac Day 在日本横滨开幕「Eucalypts of Hodogaya」展
 
 > 来源：[UMelb Newsroom · 2026-04-25](https://www.unimelb.edu.au/newsroom/news/2026/april/australian-and-japanese-designers-of-yokohama-war-cemetery-revealed-in-new-exhibition)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 战略合作**：UMelb × AWS 校级合作覆盖云 / AI / 数据科学；CS / DS / 工程方向毕业生云厂商关键词利好
 - **02 · 科研突破**：UMelb 给十二门徒岩定年 8.6 万–1400 万年；U-Th + 宇宙射线核素 + 三维测绘三方法组合；Earth Sciences / 海岸工程方向值得关注
 - **03 · 人文档案**：Anzac Day 横滨「Eucalypts of Hodogaya」展开幕；揭澳日设计师 1950 年代合作；ABP 学院联合策展，Architecture / Landscape 方向资源入口
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

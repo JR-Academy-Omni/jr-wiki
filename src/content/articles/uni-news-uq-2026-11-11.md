@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-11-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 5 日 - 11 月 11 日 UQ 官网发布三条消息：生物塑料水凝胶；MND 二期试验；课堂数字排毒。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 生物塑料变医用水凝胶：UQ 博士生的发现
+## 01. 生物塑料变医用水凝胶：UQ 博士生的发现
 
 **一句话**：11 月 11 日 UQ 官网发布：UQ 化学工程学院博士生 Cole Walchle 把生物塑料 PHB 做成了一种「superstructure」水凝胶，可用于医疗技术和术后恢复。
 
@@ -32,7 +28,7 @@ Walchle 也说，还需要进一步研究才能完全了解这种材料，尤其
 
 > 来源：[UQ News · 2026-11-11](https://news.uq.edu.au/2026-11-researchers-transforming-bioplastics-superstructure-medical-hydrogels)
 
-## 02. 02 MND 疗法进二期试验：75 人 · 6 个临床点
+## 02. MND 疗法进二期试验：75 人 · 6 个临床点
 
 **一句话**：11 月 10 日 UQ 官网发布：源自 UQ 昆士兰脑研究所（QBI）的 MND 疗法 NUN-004 将进入全国二期临床试验。
 
@@ -46,7 +42,7 @@ NUN-004 是一种蛋白类疗法，用来抑制受体 EphA4，这个受体过度
 
 > 来源：[UQ News · 2026-11-10](https://news.uq.edu.au/2026-11-national-clinical-trial-australian-developed-mnd-therapy)
 
-## 03. 03 澳洲课堂要数字排毒：UQ 教授解读
+## 03. 澳洲课堂要数字排毒：UQ 教授解读
 
 **一句话**：11 月 5 日 UQ 官网发布：UQ Professor Jason Lodge 撰文分析联邦政府推动的学校「digital detox」报告。
 
@@ -60,10 +56,8 @@ Lodge 认为，这会让学校减少对技术的依赖、回到纸笔，老师�
 
 > 来源：[UQ News · 2026-11-05](https://news.uq.edu.au/2026-11-australian-classrooms-are-getting-digital-detox-what-does-mean-schools-and-students)
 
-## 4. 今日速览
+## 今日速览
 
 - UQ 化学工程学院博士生 Cole Walchle 把生物塑料 PHB 做成了一种「superstructure」水凝胶，可用于医疗技术和术后恢复。
 - 源自 UQ 昆士兰脑研究所（QBI）的 MND 疗法 NUN-004 将进入全国二期临床试验。
 - UQ Professor Jason Lodge 撰文分析联邦政府推动的学校「digital detox」报告。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

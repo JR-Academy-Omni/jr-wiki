@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-11-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-11-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 17 日，墨尔本大学官网发布两条消息：QS 可持续发展排名 2027 的最新结果，以及四所维州大学新闻系学生联合直播大选之夜的安排。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 QS 可持续排名：墨大从第 11 升到第 9
+## 01. QS 可持续排名：墨大从第 11 升到第 9
 
 **一句话**：11 月 17 日墨大官网发布：在 QS World University Rankings: Sustainability 2027 中，墨大从去年的第 11 升到第 9。
 
@@ -30,7 +26,7 @@ Social Impact 一项墨大排全球第一。官方原文：The University of Mel
 
 > 来源：[UniMelb Newsroom · 2026-11-17](https://www.unimelb.edu.au/newsroom/news/2026/november/university-of-melbourne-ranked-number-one-in-world-for-social-impact-in-global-sustainability-rankings)
 
-## 02. 02 四校新闻系学生直播维州大选之夜
+## 02. 四校新闻系学生直播维州大选之夜
 
 **一句话**：11 月 17 日墨大官网发布：四所维州大学的新闻系学生将在 11 月 28 日大选之夜做全州直播。
 
@@ -44,9 +40,7 @@ CAJII 主任 Andrea Carson 教授：By working alongside experienced journalists
 
 > 来源：[UniMelb Newsroom · 2026-11-17](https://www.unimelb.edu.au/newsroom/news/2026/november/student-journalists-from-four-universities-to-lead-live-victorian-election-broadcast)
 
-## 3. 今日速览
+## 今日速览
 
 - QS 可持续排名 2027：墨大从第 11 升到第 9，总分 97.9；Social Impact 满分 100，全球排第一。
 - 墨大、RMIT、Swinburne、La Trobe 新闻系学生 11 月 28 日晚 6 点在 Vision Australia Radio 直播维州大选。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

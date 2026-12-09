@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 5 月迎来两条直接影响学生的动态。2026 澳洲年度人物、澳大利亚首位专业宇航员 Katherine Bennell-Pegg 到访克莱顿校区，参观 Monash Makerspace，与火箭、机器人、高空系统方向学生面对面交流职业路径和太空产业前景。同期，Monash Research Training Program（RTP）2027 学年第三轮国际申请 5 月 4 日已正式开放，截止 7 月 31 日，提供每年 AU$37,145 生活津贴 + 全额学费减免 + AU$2,000 搬迁补助，适用于 PhD 和 Master by Research 国际申请人。两条一条看校园生态，一条看升学机会，都值得在申请 Monash 前仔细读一遍。
 
 ## 01. 澳洲首位专业宇航员造访 Monash · Makerspace 参观 + 学生职业论坛
@@ -42,9 +38,7 @@ Monash University 研究生训练计划（Research Training Program, RTP）2027 
 
 > 来源：[Monash Graduate Research Scholarships · 2026-05-04](https://www.monash.edu/graduate-research/study/scholarships)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 宇航员校园行**：Katherine Bennell-Pegg（2026 澳洲年度人物 / 澳大利亚首位专业宇航员）到访 Monash 克莱顿，参观 Makerspace 火箭 + 机器人实验室，主持学生职业论坛；工程 / 航天 / 机器人方向学生关注 Monash Space 社团
 - **02 · RTP 博士奖学金第三轮**：5 月 4 日开放，7 月 31 日截止；AU$37,145/年 + 全额学费 + AU$2,000 搬迁；PhD / Master by Research 国际生均可申；建议现在开始联系导师
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

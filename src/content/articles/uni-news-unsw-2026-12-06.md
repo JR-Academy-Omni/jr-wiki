@@ -12,17 +12,11 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-12-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-12-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周新南威尔士大学官网的三条消息，逐条整理如下。
 
-## 01. 01 AI 预测哪片海滩有蓝瓶水母
+## 01. AI 预测哪片海滩有蓝瓶水母
 
 **一句话**：UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。
-
-UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。
 
 官网原文：Our tool forecasts the chance of bluebottles over the next three days at 254 beaches along the east coast, where bluebottles are most common.
 
@@ -32,11 +26,9 @@ UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 
 
 > 来源：[UNSW Newsroom · 2026-12-03](https://www.unsw.edu.au/newsroom/news/2026/12/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be)
 
-## 02. 02 Kingsford 法律中心 45 周年
+## 02. Kingsford 法律中心 45 周年
 
 **一句话**：UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。
-
-UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。
 
 官网原文：Every year it provides thousands of people with free legal advice and representation, advocates for law reform and helps people understand their legal rights.
 
@@ -46,11 +38,9 @@ UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每�
 
 > 来源：[UNSW Newsroom · 2026-12-04](https://www.unsw.edu.au/newsroom/news/2026/12/kingsford-legal-centre-marks-45-years-of-changing-lives-laws-and-legal-education)
 
-## 03. 03 年轻人对知情同意认识提升
+## 03. 年轻人对知情同意认识提升
 
 **一句话**：UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。
-
-UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。
 
 官网原文：In 2025, 91% of young people knew it was a criminal offence for a man to have sex with his wife without her consent, up from 84% in 2021.
 
@@ -60,10 +50,8 @@ UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021
 
 > 来源：[UNSW Newsroom · 2026-12-02](https://www.unsw.edu.au/newsroom/news/2026/12/young-australians-are-getting-the-message-on-consent-why-has-everyone-else-stalled)
 
-## 4. 今日速览
+## 今日速览
 
 - UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。
 - UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。
 - UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

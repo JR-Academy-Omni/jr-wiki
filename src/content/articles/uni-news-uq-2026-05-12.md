@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 本周两条消息方向完全不同但同样分量不轻。CREATE Lab 正在把工程师、音乐家、戏剧制作者、宇宙学家集结在同一个沉浸式空间里做跨学科研究，近 200 名师生参与首演项目《时间历史交响》；与此同时，UQ Frazer Institute 主导联合全国医疗专家发布了澳大利亚首个老年人虚弱症预防与管理共识框架，19 项建议直接为临床实践提供标准化指南。两条都对应当前留学申请热度较高的专业方向。
 
 ## 01. UQ CREATE Lab：200 名师生跨学科做沉浸式艺术科技：工程 + 音乐 + 戏剧 + 宇宙学 一体，首演《时间历史交响》
@@ -42,9 +38,7 @@ UQ 本周两条消息方向完全不同但同样分量不轻。CREATE Lab 正在
 
 > 来源：[UQ News · 2026-05-12](https://news.uq.edu.au/2026-05-national-framework-target-rising-frailty-older-australians)
 
-## 3. 今日速览
+## 今日速览
 
 - **CREATE Lab · 艺术科技沉浸**：工程 + 音乐 + 戏剧 + 宇宙学跨学科，全墙投影 + 360 度音频；Creative Industries / Digital Media / XR / Music Technology 方向直接对口
 - **虚弱症框架 · 澳洲首个**：Dr Chopra 主导，19 项共识建议，覆盖 65 岁以上老年人临床干预；Nursing / Public Health / Geriatric Medicine / Aged Care Policy 方向必看
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

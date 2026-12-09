@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周悉尼大学官网发布两条消息。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 五个校企项目获近 1,500 万澳元
+## 01. 五个校企项目获近 1,500 万澳元
 
 **一句话**：悉尼大学官网 11 月 25 日发布：五个与悉尼大学研究者合作的行业项目，在澳洲政府 CRC-P 计划第 19 轮获得近 $15 million 资助。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[The University of Sydney · 2026-11-25](https://www.sydney.edu.au/news-opinion/news/2026/11/25/14m-boost-for-sydney-industry-research-partnership.html)
 
-## 02. 02 四位学者获 NSW 州长科学奖
+## 02. 四位学者获 NSW 州长科学奖
 
 **一句话**：悉尼大学官网 11 月 25 日发布：四位悉尼大学研究者在 2026 NSW Premier's Prizes for Science and Engineering 获奖。
 
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[The University of Sydney · 2026-11-25](https://www.sydney.edu.au/news-opinion/news/2026/11/25/sydney-researchers-awarded-nsw-premiers-prizes.html)
 
-## 3. 今日速览
+## 今日速览
 
 - 五个与悉尼大学研究者合作的行业项目在 CRC-P 第 19 轮获近 $15 million，覆盖 AI、空间天气、可再生燃料、关键矿产和医疗。
 - Chris Maher、Mengyu Li、Ann-Na Cho、Natalie Matosin 四位学者获 2026 NSW Premier's Prizes for Science and Engineering。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

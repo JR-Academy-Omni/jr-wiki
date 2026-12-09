@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-06-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-06-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学本周两条：2026 年国王生日荣誉勋章 6 月 8 日公布，儿科学杰出教授 Elizabeth Elliott 获颁 AO，表彰其三十余年在儿科医学、女性健康及胎儿酒精谱系障碍（FASD）领域的杰出贡献；与此同时，悉大博士生 Toby Kovacs 领衔的考拉种群基因组研究 6 月 9 日登上《Molecular Biology and Evolution》，分析 457 只考拉全基因组后发现，考拉种群崩溃发生在约 10 万年前——远早于人类踏上澳洲大陆，主要驱动因素是冰川期气候变化和栖息地萎缩，而非人类活动。
 
 ## 01. Elizabeth Elliott 教授获 AO：儿科转化研究 30 年，FASD 诊断框架奠基人
@@ -42,9 +38,7 @@ Elliott 教授在 FASD 领域的贡献有明确的政策落地点：她主导和
 
 > 来源：[USYD News · 2026-06-09](https://www.sydney.edu.au/news-opinion/news/2026/06/09/-koala-population-crash-came-before-humans---genomic-study-revea.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Elizabeth Elliott 教授 AO**：儿科 + FASD + 女性健康 30 年 · Children's Hospital Westmead 顾问 · 2026-06-08 国王生日荣誉公布
 - **02 · 考拉基因组研究**：Toby Kovacs 博士生第一作者 · 457 只考拉全基因组 · 10 万年前崩溃早于人类到来 · 气候变化是主因 · Molecular Biology and Evolution · 2026-06-09
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

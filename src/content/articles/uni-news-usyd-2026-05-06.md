@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学近期两条新闻都指向同一个方向：亚太战略布局在提速。4 月 22 日，USYD 官宣上海中心将于 6 月正式揭幕，这是 USYD 在中国设立实体中心的重要节点，上海中心将成为中国学生了解课程、对接招生团队的直接本地渠道。4 月 15 日，USYD 与印度尼西亚高等教育、科学与技术部（MoHEST）签署赞助留学生奖学金协议，为印尼政府奖学金学生提供最高 20% 学费资助，优先支持 AI、数字化、健康医疗等方向。两条新闻对中国留学生的实际意义：信息获取渠道更直接，以及 USYD 在 AI 和数字化核心方向的政府级资源背书持续强化。
 
 ## 01. USYD 上海中心 6 月揭幕:在华战略从网络合作升级为实体落地
@@ -42,9 +38,7 @@ USYD 已与多所顶尖中国高校建立合作关系，上海中心的设立进
 
 > 来源：[University of Sydney News · 2026-04-15](https://www.sydney.edu.au/news-opinion/news/2026/04/15/indonesia-partners-with-university-of-sydney-on-education.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 上海中心 6 月揭幕**:USYD 在华战略从合作网络升级为实体落地；中国学生可本地直接对接招生团队；在读生获中澳合作新渠道
 - **02 · 印尼政府奖学金协议**:最高 20% 学费资助；优先 AI + 数字化 + 健康医疗；USYD 在这些核心方向的政府级资源背书持续强化
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

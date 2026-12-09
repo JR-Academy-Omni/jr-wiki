@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 5月连出三条值得关注的消息。Westpac Scholars Trust 公布2026年度 Future Leaders Scholarships，3名Monash研究生入选，共享345万澳元，方向覆盖干细胞生物学与vault纳米颗粒药物递送。法学院 Global Discovery Program 2026年录取3名学生，赴纽约/伦敦/新加坡/香港顶级律所开展沉浸式实践，项目竞争极为激烈。研究生联合资助奖学金（Co-funded Monash Graduate Scholarships）第3轮从5月4日起开放国际申请，截止7月31日，支持全额学费豁免 + 年度补贴37,145澳元 + 搬迁补助2,000澳元。三条消息横跨荣誉奖学金、法学职业发展、研究生申请三条线，在读或申请中的同学建议逐条了解。
 
 ## 01. Westpac Future Leaders Scholarships 2026：Monash 3名研究生入选，共享345万澳元
@@ -54,10 +50,8 @@ Monash University Graduate Research 宣布，2027年度联合资助研究生奖�
 
 > 来源：[Monash Graduate Research Scholarships · 2026-05](https://www.monash.edu/graduate-research/study/scholarships)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Westpac Future Leaders Scholarships**：Monash 3名研究生入选2026年度，共享345万澳元；干细胞生物学 + vault纳米颗粒方向；内部提名制，入读第一年即需规划研究课题
 - **02 · 法学 Global Discovery Program**：3名学生入选2026年，赴纽约/伦敦/新加坡/香港顶级律所沉浸实践；百余人中3名；GPA + 法律实操经历双重要求，入学第一年起规划
 - **03 · 研究生Co-funded奖学金R3**：5月4日起开放，截止7月31日；全额学费 + 37,145澳元/年补贴 + 2,000澳元搬迁补助；先联系导师确认联合资助意向，再提交申请
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

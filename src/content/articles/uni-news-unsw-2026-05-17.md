@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-17**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW Sydney 5 月 17 日两条前沿研究发布：UNSW 研究团队在 ACM Web Conference 2026 发表「When Ads Become Profiles」，证明大型语言模型可通过用户广告序列精准还原健康状况、政治倾向等敏感属性，现行 GDPR 和澳洲隐私法对此存在法律空白；另一篇 UNSW 论文引入生物学「重大进化跃迁」框架分析可进化 AI，探讨当 AI 系统可自主修改自身结构时，人类对 AI 进化路径的控制力是否将根本性下降。两条横跨数据隐私、网络安全、AI 安全和 AI 治理四个交叉方向。
 
 ## 01. UNSW 广告追踪隐私研究：LLM 能从广告序列「还原」你的隐私画像
@@ -42,9 +38,7 @@ UNSW 研究者提出的核心问题是：当 AI 系统可以自主修改自身�
 
 > 来源：[UNSW Newsroom · 2026-05](https://www.unsw.edu.au/newsroom/news/2026/05/evolvable-ai-are-we-on-the-brink-of-the-next-major-evolutionary-transition)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 广告追踪暴露隐私**：ACM Web Conference 2026 发布；LLM 通过广告序列还原健康状况/政治倾向等敏感属性；GDPR 和澳洲隐私法存在法律空白；数据科学 / 网络安全 / PET 方向直接前沿参考
 - **02 · 可进化 AI 跃迁论**：引入生物学重大进化跃迁框架；探讨 AI 自主修改自身结构时人类控制力根本性下降的可能；AI 安全 / AI 治理核心议题；UNSW 有完整研究团队
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

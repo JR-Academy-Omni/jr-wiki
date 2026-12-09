@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-26**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 UNSW 官网发布两条科研消息：Green Fellowships Program 第二批四位学者加入学校，以及计算机科学与工程学院 46 篇论文入选 NeurIPS 2026。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Green Fellowships 第二批四位学者加入
+## 01. Green Fellowships 第二批四位学者加入
 
 **一句话**：11 月 25 日 UNSW 官网发布：Green Fellowships Program 第二批四位学者加入学校，覆盖法律、健康、社会科学和人文。
 
@@ -30,7 +26,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-25](https://www.unsw.edu.au/newsroom/news/2026/11/green-fellows-to-bring-international-expertise-to-unsw)
 
-## 02. 02 计算机学院 46 篇论文入选 NeurIPS 2026
+## 02. 计算机学院 46 篇论文入选 NeurIPS 2026
 
 **一句话**：11 月 17 日 UNSW 官网发布：计算机科学与工程学院有 46 篇论文被 NeurIPS 2026 接收。
 
@@ -42,9 +38,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW · 2026-11-17](https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026)
 
-## 3. 今日速览
+## 今日速览
 
 - Green Fellowships 第二批四位学者加入 UNSW，第三轮申请 2027 年 2 月开放。
 - 计算机科学与工程学院 46 篇论文入选 NeurIPS 2026。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

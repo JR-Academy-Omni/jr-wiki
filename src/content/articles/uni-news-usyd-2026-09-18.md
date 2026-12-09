@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-09-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-09-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 9 月 9 日到 14 日，悉尼大学官网连着发了三条值得留学生知道的消息。第一条直接影响日常：全校学生和教职工将获得免费且有支持的 ChatGPT Edu 使用权。另外两条关于科研转化与经费。下面逐条拆，数据全部回到官网原文核过。
 
-## 01. 01 全校学生和教职工免费用 ChatGPT Edu
+## 01. 全校学生和教职工免费用 ChatGPT Edu
 
 **一句话**：9 月 14 日悉尼大学官宣：**全校学生和教职工都将获得免费且有支持的 ChatGPT Edu 使用权**。官方同时说明功能会**分阶段开放**，并设立一笔 100 万澳元的种子投资用于 AI 可持续研究与创新基金。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[The University of Sydney · 2026-09-14](https://www.sydney.edu.au/news-opinion/news/2026/09/14/students-staff-to-receive-free-chatgpt-edu-access.html)
 
-## 02. 02 口服胰岛素进入人体试验
+## 02. 口服胰岛素进入人体试验
 
 **一句话**：9 月 10 日悉尼大学官网：由学校衍生的生物科技公司 **Endo Axiom** 启动口服胰岛素的 **Phase 1a 临床研究**，在健康志愿者身上评估不同剂量的安全性与耐受性，公司由此进入临床阶段。
 
@@ -42,7 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[The University of Sydney · 2026-09-10](https://www.sydney.edu.au/news-opinion/news/2026/09/10/oral-insulin-drug-achieves-a-critical-milestone--.html)
 
-## 03. 03 ARC Future Fellowships 拿下 39 个项目
+## 03. ARC Future Fellowships 拿下 39 个项目
 
 **一句话**：9 月 9 日悉尼大学官网：在本轮 **ARC Future Fellowships** 中，悉大研究者拿到 **39 个以影响力为导向的项目**，获得**超过 4500 万澳元**，用于未来四年的研究。全澳本轮共向 290 位中期研究者投入 3.44 亿澳元。
 
@@ -54,10 +50,8 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[The University of Sydney · 2026-09-09](https://www.sydney.edu.au/news-opinion/news/2026/09/09/university-of-sydney-leads-australia-in-arc-future-fellowships.html)
 
-## 4. 今日速览
+## 今日速览
 
 - ChatGPT Edu：全校学生与教职工免费且有支持地使用，功能分阶段开放；另设 100 万澳元 AI 可持续研究与创新基金。
 - 口服胰岛素：衍生公司 Endo Axiom 启动 Phase 1a，12 人首次人体给药，随机双盲安慰剂对照，后续做 1b 期。
 - ARC Future Fellowships：悉大 39 个项目、逾 4500 万澳元；全澳 290 个项目、3.44 亿澳元。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

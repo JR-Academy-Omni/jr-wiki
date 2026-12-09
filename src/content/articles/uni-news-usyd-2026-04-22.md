@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-04-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-04-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 今天悉尼大学的三条新闻走的是"招生新通道 + 博士全奖 + 本科奖学金"路线：4 月 13 日雅加达签约印尼大学工程 2+2 双学位打开东南亚生源管道、USYDIS 博士奖学金 2026 年生活费标准提到 AUD 42,754/年（滚动评审全年可申）、Vice-Chancellor's International Scholarships 新增 AUD 60,000 额度叠加 SISA 上限 AUD 40,000。想冲 USYD PhD、想拿本科奖学金、想考虑跨国双学位的同学，今天这三条基本够用了。
 
 ## 01. USYD × 印尼大学签约工程 2+2 双学位：两张学位证一起拿
@@ -54,10 +50,8 @@ VCIS 涵盖多个子项目，包括学术卓越奖、领导力奖和特定专业
 
 > 来源：[USYD International Scholarships](https://www.sydney.edu.au/scholarships/international.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **印尼 × USYD 2+2 工程双学位**：4 月 13 日雅加达签约，前 2 年印尼大学 + 后 2 年 USYD，毕业拿两张学位证。
 - **USYDIS 博士全奖**：AUD 42,754 / 年生活费 + 学费全免 + 搬家补贴 + 论文补贴，滚动评审全年可申。
 - **VCIS 本科 / 授课硕士奖学金**：2026 新增 AUD 60,000，叠加 SISA 上限 AUD 40,000，拿 offer 自动评。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

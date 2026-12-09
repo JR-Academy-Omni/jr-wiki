@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-09-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-09-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 9 月 14 日到 15 日，墨尔本大学 Newsroom 发了两条跟生物医学工程有关的消息：多通道人工耳蜗发明人 Graeme Clark 获得 2026 本田奖，以及一项用 623 名大学生智能手表数据做的心率周期研究。下面逐条拆，数字全部对着官网原文核过。
 
-## 01. 01 仿生耳发明人 Graeme Clark 获 2026 本田奖
+## 01. 仿生耳发明人 Graeme Clark 获 2026 本田奖
 
 **一句话**：9 月 15 日墨大 Newsroom：荣誉教授 **Graeme Clark AC** 获得 **2026 Honda Prize**。官方原文说他的突破让全球**超过 650,000 人**重获听力。
 
@@ -30,7 +26,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[University of Melbourne Newsroom · 2026-09-15](https://www.unimelb.edu.au/newsroom/news/2026/september/professor-graeme-clark-awarded-japans-honda-prize)
 
-## 02. 02 智能手表数据显示：70% 的人心率有长周期
+## 02. 智能手表数据显示：70% 的人心率有长周期
 
 **一句话**：9 月 14 日墨大 Newsroom：一项基于智能手表数据的研究发现，**70% 的人**心率遵循每周、每季度甚至每年的周期。研究分析了 **623 名健康大学生**超过 **900 年**的累计手表数据。
 
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[University of Melbourne Newsroom · 2026-09-14](https://www.unimelb.edu.au/newsroom/news/2026/september/beating-to-a-different-drum-the-hidden-rhythms-shaping-heart-rate)
 
-## 3. 今日速览
+## 今日速览
 
 - Graeme Clark AC 与 Dr Ingeborg Hochmair 共获 2026 Honda Prize，多通道人工耳蜗让全球超过 65 万人重获听力。
 - Pip Karoly 团队分析 623 名健康大学生 900 多年智能手表数据，70% 的人心率有周、季度或年周期，发表于 EBioMedicine。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

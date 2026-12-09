@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-17**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 5 月 17 日三条关键更新：Graduate Research Scholarships 2026 开放约 600 个名额，最高资助 $135,000（免学费 + 每年 $39,500 生活津贴），PhD 和 Master by Research 均可，国际生递交入学申请时自动评审，截止 10 月 31 日；Melbourne Law School 于 5 月 14 日开放 Human Rights Scholarship，法学、公共政策、社会工作等方向全额资助，定向申请竞争圈子更小；2026 年第二学期（7 月入学）所有本科和授课型研究生项目国际生申请截止延至 5 月 31 日，语言桥接 EAP 条件同步更新，商科和 IT 奖学金补录。三条横跨奖学金、定向资助和招生窗口。
 
 ## 01. Graduate Research Scholarships 2026：600 名额，最高 $135,000 + 免学费，自动评审
@@ -54,10 +50,8 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[留学资讯 · 墨尔本大学 2026 年第二学期招生更新 · 2026-05](http://www.eduwo.com/newzealandnewsb/90568.htm)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 研究生奖学金 600 名额**：Graduate Research Scholarships 自动评审，最高 $135,000 免学费；GPA + 研究计划书是关键；截止 10 月 31 日
 - **02 · 人权奖学金全额开放**：Melbourne Law School 主办；法学 / 公共政策 / 社科方向；5 月 14 日起接受申请；定向竞争圈子小
 - **03 · 年中截止延至 5 月 31 日**：S2 全线延长；EAP 语言桥接同步更新；商科 IT 奖学金补录；Research 学位不在范围；建议 28 日前提交
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-07-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-07-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 7 月初两条重要消息同时落地。其一，UQ 研究团队与印度理工学院、东京大学、韩国成均馆大学联合在《Molecular Cell》发表成果，首次解析免疫受体 C5aR2 分子结构，为 MND 等神经退行性疾病抗炎治疗打开新路径，5 年内有望进入临床试验。其二，UQ 研究生院奖学金（UQGRSS，含 RTP）2026 年度综合轮次 7 月 1 日正式开窗，提供 AUD $37,500 免税年薪（2026 费率）及单人 OSHC；国际生专场 8 月 20 日至 10 月 19 日接受申请。两条消息对关注 UQ 科研和 PhD 资助的中国留学生都有直接参考价值。
 
 ## 01. UQ 联手日印韩高校：首次解析 MND 相关免疫受体 C5aR2 分子结构
@@ -42,9 +38,7 @@ UQ 研究生院奖学金（UQGRSS，Graduate Research School Scholarships，含 
 
 > 来源：[UQ Scholarships](https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · MND 科研突破**：UQ + IIT + 东京大学 + 成均馆大联合攻克 C5aR2 受体；论文发 Molecular Cell；5 年内有望进 MND 临床试验；Biomedical PhD 方向关注 UQ IMB
 - **02 · UQGRSS 奖学金**：7 月 1 日开窗；AUD $37,500 免税年薪（2026 费率）+ OSHC；综合轮 8/31 截止；国际生专场 8/20 ~ 10/19；先锁导师再提 EOI
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

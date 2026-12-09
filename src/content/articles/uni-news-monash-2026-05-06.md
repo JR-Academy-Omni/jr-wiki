@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 莫纳什大学近期三条新闻横跨奖学金、科研实力和中国留学生专属资助。Westpac Future Leaders Scholarship 2026 名单出炉，Monash 三名研究生获批共 345 万澳元，方向覆盖可持续发展、技术、健康与社会变革。2026 年 ARC Discovery Projects 资助结果显示，Monash 以 78 个项目、6280 万澳元拿下全澳最高，同时 DECRA 25 项全澳第一——对博士申请者意味着大量资助型导师岗位。与此同时，面向中国大陆籍授课型研究生的 S2 2026 未来领导力助学金（AUD 10,000）开放先到先得申请，叠加已有的 10% 学费折扣，实际学费支出可明显低于官方公示价格。
 
 ## 01. Westpac 未来领袖奖学金 2026:Monash 3 名研究生获批 345 万澳元
@@ -54,10 +50,8 @@ ARC Discovery Projects 是澳洲基础研究最重要的政府资助渠道之一
 
 > 来源：[Monash China Scholarships · 2026](https://www.monashuniversity.cn/study/scholarships)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Westpac 奖学金 345 万**:3 名 Monash 研究生获批；可持续 + 技术 + 健康方向；Westpac Scholars Network 精英圈入场券；走研究路的姐妹参考学校科研环境的好指标
 - **02 · ARC 全澳第一 78 项**:6280 万澳元 Discovery Projects + DECRA 25 项全澳第一；工程 / 医学 / 科学三大院尤其突出；博士申请者资助型导师多
 - **03 · S2 中国学生助学金先到先得**:AUD 10,000；中国大陆籍授课型研究生专属；先到先得名额有限；叠加 10% 学费折扣省更多
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

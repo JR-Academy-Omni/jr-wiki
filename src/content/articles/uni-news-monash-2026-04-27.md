@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-04-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-04-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 27 日 Monash 同步明牌三条对中国留学生方向选择有信号的硬料：物理与天文学院在 Nature Communications 发表 disordered mosaic metasurfaces 研究，单个芯片集成 11 项光学功能，给相机模组、AR / VR、光通信芯片新路线；工程学院在 International Journal of Life Cycle Assessment 发表综述，指出新兴清洁技术上游制造和材料阶段排放被严重低估，可能占总生命周期 50% 以上；4 月 13-15 日 Monash Faculty of Law 与 Business School 联合在马来西亚校区主办 2026 Asian Corporate Law Forum，覆盖中港新马印 5 个司法管辖区。三条放一起看，Monash 在科研顶刊、产业实操、跨国学术活动三个维度都明确加码。
 
 ## 01. Monash 物理学院 Nature Communications 光学突破：混乱设计 metasurface 一片集成 11 项功能
@@ -54,10 +50,8 @@ Monash Engineering 团队 4 月在 International Journal of Life Cycle Assessmen
 
 > 来源：[Monash CLARS · 2026-04-13](https://www.monash.edu/law/research/excellence/clars/news/2026/monash-university-to-host-2026-asian-corporate-law-forum-in-malaysia)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 科研突破**：Monash Nature Communications 光学突破 mosaic metasurfaces 一片集成 11 项功能；Photonics / Quantum Engineering 方向 PhD 候选实验室
 - **02 · 学术研究**：Engineering 全生命周期 LCA 揭示新兴清洁技术上游排放被低估 50%+；澳洲 LCA 工程师紧缺岗位起薪 AUD 85K-110K
 - **03 · 学术活动**：Monash 主办 2026 亚洲公司法论坛 4-13 至 4-15；Faculty of Law + Business School 联合 · ASIC + SFC + SGX + 四大律所齐聚
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

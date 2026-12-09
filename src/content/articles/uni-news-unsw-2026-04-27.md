@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-04-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-04-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 27 日 UNSW 同步明牌三条对中国留学生方向选择有信号的硬料：4 月 21 日 UNSW Chemical Engineering 主导的 ARC Hub for Photovoltaic Solar Panel Recycling and Sustainability 正式揭幕，Prof Yansong Shen 任 Hub Director，澳洲 Research Council Industrial Transformation Research Program 资助 AUD 5M，应对澳洲 2030 年预计 10 万吨/年的太阳板废料；Garvan Institute（跟 UNSW Medicine 共用部分实验室资源）与 Anthropic 合作，用 Claude AI 解码人类基因变异 → 疾病机制 + 新治疗靶点；NASA Artemis II 任务 4 月 1 日发射，UNSW 历史学院 Dr Tristan Moss 受邀解读澳洲在 NASA 深空通信网络中的不可替代角色。三条放一起看，UNSW 在工程、AI 医学、航天三条线一起加码。
 
 ## 01. UNSW 主导全澳首个太阳板回收 ARC Hub 4-21 揭幕：$5M 资助 · Prof Yansong Shen 任 Director
@@ -54,10 +50,8 @@ NASA Artemis II 任务于 4 月 1 日发射，4 名宇航员（含首位非洲�
 
 > 来源：[UNSW Newsroom · 2026-04](https://www.unsw.edu.au/newsroom/news/2026/04/as-nasa-launches-a-crewed-moon-mission-australia-is-once-again-playing-a-critical-role)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 工程突破**：UNSW 主导全澳首个太阳板回收 ARC Hub 4-21 揭幕；Prof Yansong Shen 任 Director · $5M ARC 资助；Chemical Eng / SPREE 方向 PhD 候选实验室
 - **02 · AI 医学**：Garvan + UNSW Medicine + Anthropic 三方合作，用 Claude AI 解码人类基因变异 → 疾病机制 + 新治疗靶点；UNSW + Garvan 联合 PhD 是澳洲基因组学最强组合
 - **03 · 航天科技**：UNSW 历史学家 Dr Tristan Moss 解读 NASA Artemis II + 澳洲深空通信；Tidbinbilla + Parkes 望远镜支撑整个任务；UNSW Aerospace 2026 +25% 岗位增长
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

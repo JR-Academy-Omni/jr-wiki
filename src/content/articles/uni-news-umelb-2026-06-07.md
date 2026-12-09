@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-06-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-06-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周两条新闻覆盖校园绿色转型和跨学科展览。大学发布《2025 可持续报告》，在 2026 年 QS 世界大学可持续排名中位居全球并列第 11，同期确认自 2025 年起实现 100% 可再生电力供应，27 项主动可持续研究项目在推进，Choose to ReUse 餐具服务 2024 年减少超过 28.8 万件垃圾。与此同时，Science Gallery Melbourne 在 Melbourne Connect 于 6 月 5–6 日「世界环境日」开幕大型免费展览 EMERGENCE[Y]，展期至 2026 年 12 月 5 日，主题围绕「适应」，聚焦生命科学、生态学与生物技术。艺术家 Patricia Piccinini 在 Murdoch Children's Research Institute 干细胞实验室驻留一年后的委任作品领衔，另有墨大工程与信息技术学院研究人员联创的垂直农场装置，两条线索合在一起，体现了墨大在可持续研究和跨学科文化上的双重投入。
 
 ## 01. 墨大 2025 可持续报告：QS 全球第 11、100% 可再生电力兑现
@@ -42,9 +38,7 @@ EMERGENCE[Y] 以「适应」为核心主题，汇聚来自全球的艺术家、�
 
 > 来源：[UMelb Newsroom · 2026-06](https://www.unimelb.edu.au/newsroom/news/2026/june/new-exhibition-examines-adaptation-in-an-era-of-change)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · QS 可持续排名第 11**：2026 QS 可持续全球并列第 11；100% 可再生电力自 2025 年起兑现；27 项主动可持续研究；28.8 万件一次性餐具垃圾减少
 - **02 · EMERGENCE[Y] 免费大展**：Science Gallery Melbourne · 6 月 5 日开幕 · 至 12 月 5 日 · 免费 · Patricia Piccinini 干细胞驻留委任作品 + 垂直农场装置
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

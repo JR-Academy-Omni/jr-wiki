@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 本周两条科研方向不同但分量相当。Institute for Molecular Bioscience（IMB）5 月 5 日宣布在 CRISPR-Cas9 上发现新机制，可显著降低基因编辑脱靶风险，为癌症和遗传病基因疗法的临床应用扫清关键障碍。与此同时，AIBN 博士生 Zitong Wang 在导师 Dr Miaoqiang Lyu 和 Prof Lianzhou Wang 的指导下，用工业兼容蒸镀工艺开发出完全无铅、无有毒溶剂的钙钛矿室内太阳能电池，效率达 16.36%，是这一赛道全球最高纪录。两条都直接对应热门留学方向，也都有清晰的 UQ 研究入口。
 
 ## 01. CRISPR 升级：UQ IMB 新发现降低脱靶风险，癌症基因疗法向临床应用迈近一步
@@ -42,9 +38,7 @@ UQ 澳大利亚生物工程与纳米技术研究所（AIBN）博士生 Zitong Wa
 
 > 来源：[UQ News · 2026-05-01](https://news.uq.edu.au/2026-05-toxic-solar-panels-cleaned-bring-them-indoors)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CRISPR 升级**：UQ IMB 新发现降低脱靶风险，癌症和遗传病基因疗法临床应用路径更安全；IMB 提供 Honours/MSc/PhD 直接入口
 - **02 · 无铅太阳能 16.36%**：AIBN 博士生 Zitong Wang 主导，工业蒸镀工艺、完全无铅无毒溶剂、全球纪录效率；Lianzhou Wang 教授组接受 PhD 申请
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

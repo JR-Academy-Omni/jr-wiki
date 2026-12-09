@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 5-6 日UNSW 官网发布三条消息：富钾盐；Bragg 奖；夜间出行。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 换一种盐能救命：Nature Health
+## 01. 换一种盐能救命：Nature Health
 
 **一句话**：11 月 5 日 UNSW 官网发布：The George Institute 与 UNSW 研究发现，把普通食盐换成富钾盐，全球每年可能避免数百万例死亡。
 
@@ -30,7 +26,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-05](https://www.unsw.edu.au/newsroom/news/2026/11/healthier-form-of-salt-could-prevent-millions-of-deaths-from-stroke-and-heart-disease)
 
-## 02. 02 Bragg 科普写作奖：三位作者共享
+## 02. Bragg 科普写作奖：三位作者共享
 
 **一句话**：11 月 6 日 UNSW 官网发布：2026 UNSW Press Bragg Prize 由三位作者共享，获奖作品分别写海洋和挑战者号航天飞机事故。
 
@@ -42,7 +38,7 @@ James Bradley 的 An Oceanic Tempo 最早发表在 Aeon，借海洋的节律和�
 
 > 来源：[UNSW Newsroom · 2026-11-06](https://www.unsw.edu.au/newsroom/news/2026/11/from-the-sky-to-the-ocean-science-writers-share-UNSW-Press-Bragg-prize)
 
-## 03. 03 夜生活从出门就开始：交通 厕所 人行道
+## 03. 夜生活从出门就开始：交通 厕所 人行道
 
 **一句话**：11 月 6 日 UNSW 官网发布：新州推动夜间经济之际，UNSW 研究关注容易被忽视的部分：回家交通、厕所、通畅的人行道和免费体验。
 
@@ -54,10 +50,8 @@ City of Sydney 正在就 20 多个区域设立娱乐区征求意见。Dr Fatemeh
 
 > 来源：[UNSW Newsroom · 2026-11-06](https://www.unsw.edu.au/newsroom/news/2026/11/your-night-out-starts-before-you-leave-home)
 
-## 4. 今日速览
+## 今日速览
 
 - The George Institute 与 UNSW 研究发现，把普通食盐换成富钾盐，全球每年可能避免数百万例死亡。
 - 2026 UNSW Press Bragg Prize 由三位作者共享，获奖作品分别写海洋和挑战者号航天飞机事故。
 - 新州推动夜间经济之际，UNSW 研究关注容易被忽视的部分：回家交通、厕所、通畅的人行道和免费体验。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

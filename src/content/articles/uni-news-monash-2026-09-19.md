@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-09-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-09-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 9 月 15 日到 17 日，Monash News 发了两条消息：2026 ShanghaiRanking 学科排名结果，以及 30 位研究者获得 ARC Future Fellowships。下面逐条拆，数字全部对着官网原文核过。
 
-## 01. 01 19 个学科进 ShanghaiRanking 全球前 50
+## 01. 19 个学科进 ShanghaiRanking 全球前 50
 
 **一句话**：9 月 15 日 Monash News：在 **2026 ShanghaiRanking Global Ranking of Academic Subjects（GRAS）**里，Monash 有 **19 个学科**进入全球前 50，**4 个学科**进入前 10。
 
@@ -30,7 +26,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash News · 2026-09-15](https://www.monash.edu/news/articles/monash-reaffirms-global-position-in-latest-subject-rankings-release)
 
-## 02. 02 30 位研究者获 ARC Future Fellowships
+## 02. 30 位研究者获 ARC Future Fellowships
 
 **一句话**：9 月 17 日 Monash News：**30 位** Monash 研究者获得 **ARC Future Fellowships**，合计投入 **$34.7 million**。这个项目给中期职业研究者提供四年资助。
 
@@ -42,9 +38,7 @@ ARC Future Fellowships 为中期职业研究者提供四年资助。本次获资
 
 > 来源：[Monash News · 2026-09-17](https://www.monash.edu/news/articles/monash-researchers-awarded-more-than-%2434-million-to-tackle-major-national-and-global-challenges)
 
-## 3. 今日速览
+## 今日速览
 
 - 2026 GRAS：19 个学科进全球前 50，药学第 5、采矿第 6、教育第 6、护理第 7，7 个学科澳洲第一。
 - 30 位研究者获 ARC Future Fellowships，合计 $34.7 million，每项四年，覆盖 7 个学院。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

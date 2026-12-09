@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周两条更新，方向完全不同但都有实质性意义。Buxton Contemporary 5 月 1 日开幕年度重磅展览「Poetry goes no further than language」，聚焦 1980 年代末至 1990 年代初中国概念艺术的崛起，是 Buxton 历史上首次中英双语并列呈现的展览，展至 10 月 3 日。同期，墨大与莫纳什大学联合主导、联邦政府注资的 Point Nepean $2700 万研究教育中心 5 月正式开工，2028 年落成，聚焦气候科学、沿海生态与文化遗产，是墨大在实地研究资源上最近几年最重要的扩张动作。
 
 ## 01. Buxton Contemporary 首次中英双语大展：80-90 年代中国概念艺术先驱的原作在墨尔本
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[University of Melbourne · Newsroom · April 2026](https://www.unimelb.edu.au/newsroom/news/2026/april/national-$27m-research-and-cultural-education-centre-at-point-nepean)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Buxton 中国概念艺术大展**：5 月 1 日 — 10 月 3 日；新刻度工作组完整档案 + 钱卫康作品；首次中英双语展览；北京策展人陆晓雁 + 刘鼎；艺术史/策展方向同学的田野素材
 - **02 · Point Nepean $2700 万研究中心**：5 月动工 · 2028 落成；联邦 $1700 万 + 墨大/Monash 各 $500 万；气候科学/沿海生态/文化遗产；双校导师；环境科学方向重大利好
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-07-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-07-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 7 月初放出两条研究方向截然不同的消息。健康经济学家 Dr Yufan Wang 与 Professor Haitham Tuffaha 团队在《Journal of Nuclear Medicine》发表系统综述，指出放射核素治疗（theranostic nuclear medicine）作为全球最前沿的个性化癌症治疗之一，患者获取渠道受阻，根因是卫生系统缺乏合适的成本效益评估框架，呼吁建立专项报销通道。另一方面，UQ Sustainable Minerals Institute（SMI）参与的欧盟 Horizon Europe m4mining 联合体完成最终验证飞行，€450 万资助开发的矿业无人机高光谱成像系统已可商用，合作方 HySpex 将核心技术整合进 BiFrost 产品即将商业发布。两条研究跨越生命科学政策与矿业遥感两条完全不同的轨道，合起来展示了 UQ 的研究覆盖广度。
 
 ## 01. UQ 研究：个性化癌症治疗被卡报销壁垒，呼吁建立专项通道
@@ -42,9 +38,7 @@ UQ SMI 在这个欧洲-澳大利亚跨大陆联合体中承担了两项关键角
 
 > 来源：[Mirage News / UQ SMI · 2026-07-01](https://www.miragenews.com/uq-geoscientists-propel-horizon-europe-tech-1701969/)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 癌症治疗报销改革**：UQ Dr Wang + Prof Tuffaha 系统综述 · 放射核素治疗（theranostics）前沿但报销框架不适配 · Journal of Nuclear Medicine · 呼吁专项报销通道 · Health Economics / Biomedical / Public Health 研究线入口
 - **02 · 矿业无人机 EU 验证**：UQ SMI + m4mining 联合体 · Horizon Europe €450 万 · 高光谱无人机实时 3D 矿物分布图 · 昆州验证通过 · HySpex BiFrost 商业化
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

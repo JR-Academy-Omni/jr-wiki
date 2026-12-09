@@ -12,17 +12,11 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-12-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-12-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周昆士兰大学官网的三条消息，逐条整理如下。
 
-## 01. 01 UQ 下月毕业季：33 场典礼
+## 01. UQ 下月毕业季：33 场典礼
 
 **一句话**：UQ 官网 11 月 27 日发布：约 9500 名学生下个月有资格在 St Lucia 和 Gatton 两个校区的 33 场典礼上毕业。
-
-UQ 官网 11 月 27 日发布：约 9500 名学生下个月有资格在 St Lucia 和 Gatton 两个校区的 33 场典礼上毕业。
 
 官网原文：Around 9,500 students will be eligible to graduate from The University of Queensland next month across 33 ceremonies at the St Lucia and Gatton campuses.
 
@@ -32,11 +26,9 @@ UQ 第一场毕业典礼在 1913 年举行，距建校四年。1998 年起帽兜
 
 > 来源：[UQ News · 2026-11-27](https://news.uq.edu.au/2026-11-graduations-uq-caps-gowns-and-more-century-tradition)
 
-## 02. 02 在太空造药再送回地球
+## 02. 在太空造药再送回地球
 
 **一句话**：UQ 官网 12 月 2 日刊出 UQ 高超声速中心 Chris James 博士文章：解读 Varda 太空制药胶囊如何以约 29,000 km/h 再入大气层。
-
-UQ 官网 12 月 2 日刊出 UQ 高超声速中心 Chris James 博士文章：解读 Varda 太空制药胶囊如何以约 29,000 km/h 再入大气层。
 
 官网原文：This allowed Merck to reformulate its cancer treatment pembrolizumab so instead of being administered via infusion over two hours, it can now be delivered by injection in a minute.
 
@@ -46,11 +38,9 @@ Varda 在 10 月 20 日发射 W-7 胶囊，载有 PROTACs 类抗癌药物，预�
 
 > 来源：[UQ News · 2026-12-02](https://news.uq.edu.au/2026-12-why-would-company-manufacture-medicines-space-and-return-them-earth-29000-km-h)
 
-## 03. 03 早吃花生，食物过敏降约 30%
+## 03. 早吃花生，食物过敏降约 30%
 
 **一句话**：UQ 官网 12 月 3 日刊出文章：澳洲 2016 年建议婴儿一岁内引入花生等食物后，六岁儿童食物过敏从约 6.5% 降到约 4.5%。
-
-UQ 官网 12 月 3 日刊出文章：澳洲 2016 年建议婴儿一岁内引入花生等食物后，六岁儿童食物过敏从约 6.5% 降到约 4.5%。
 
 官网原文：Before the new guidelines, around 6.5% of six-year-old children had food allergy.
 
@@ -60,10 +50,8 @@ UQ 官网 12 月 3 日刊出文章：澳洲 2016 年建议婴儿一岁内引入�
 
 > 来源：[UQ News · 2026-12-03](https://news.uq.edu.au/2026-12-food-allergies-have-dropped-30-parents-were-advised-introduce-peanuts-early)
 
-## 4. 今日速览
+## 今日速览
 
 - 约 9500 名学生下月有资格在 33 场典礼上毕业。
 - Varda 太空制药胶囊再入速度约 29,000 km/h，预计在南澳着陆。
 - 六岁儿童食物过敏从约 6.5% 降到约 4.5%。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

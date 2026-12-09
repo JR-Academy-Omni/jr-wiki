@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 近日迎来两条直接影响选校和申请决策的重要消息。QS 2026 年世界大学学科排名显示，Adelaide University 首年参与即以 22 个学科跻身全球百强，QS 总榜位列第 82 位（澳洲第八），五大宽泛学科领域（工程与技术、自然科学、生命科学与医学、人文艺术、社会科学与管理）全部进入全球前 100。同期，学校面向 2026 年入学国际生的 50% 学费减免奖学金（学术优秀及 ASEAN 国家类别）截止日为 5 月 31 日，叠加 AU$2,000 首届入学 Welcome Grant，是本届国际生在最后冲刺阶段值得重点关注的财务支持政策。
 
 ## 01. Adelaide University QS 学科排名 · 22 科进全球百强 · 合并首年获背书
@@ -42,9 +38,7 @@ Adelaide University 面向 2026 年入学的国际学生推出两类 50% 学费�
 
 > 来源：[Adelaide University Scholarships · 2026](https://scholarships.adelaide.edu.au/)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · QS 学科 22 科进百强**：总榜第 82 位（澳洲第八）；五大领域全进百强；合并首年获外部背书；工程 / 商科 / 理科 / 人文全覆盖；可直接写入申请文书
 - **02 · 50% 学费奖学金 · 5月31截止**：学术优秀（含中国学生）+ ASEAN 两类；工程硕士每年省约 AU$21,500；可叠加 AU$2,000 Welcome Grant；已有 CoE 者立即联系招生办确认资格
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

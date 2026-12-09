@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-06-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-06-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学本周三条新闻覆盖前沿科研、国际政策和校园基础设施三个方向。物理系博士生 Kovi Rose 主导国际团队在《Nature Astronomy》以第一作者发表论文，发现「长周期射电暂现源」宿主双星系统 ASKAP J1745-5051——白矮星撕裂伴星物质每 1.4 小时爆发射电波，被称为理解此类宇宙信号的「罗塞塔石碑」。6 月 3 日大学发布国际合作立场声明，在澳洲政治敏感背景下明确欢迎国际生和研究人员，约 500 个海外科研项目全程合规，Super Exchange 协议支持每校每年最多 100 名学生交换。此外，Rothwell 家族捐资 4000 万澳元加上大学配套 3400 万澳元，共 7400 万澳元打造 Rothwell Building，约 2000 平方米将无缝连接 Wilkinson 历史楼，是建筑设计系 10 年内最大基础设施投资。
 
 ## 01. USYD 博士生发现宇宙「罗塞塔石碑」：长周期射电暂现源起源首次确认
@@ -54,10 +50,8 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD News · 2026-05-10](https://www.sydney.edu.au/news-opinion/news/2026/05/10/-74-million-investment-to-benefit-architecture-and-design-studen.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 宇宙罗塞塔石碑**：博士生 Kovi Rose × CSIRO · ASKAP J1745-5051 白矮星双星 · Nature Astronomy 6 月 1 日发表；博士生第一作者，迄今首次确认长周期射电暂现源宿主类型
 - **02 · 国际合作声明**：6 月 3 日正式声明；约 500 个海外科研项目合规运作；Super Exchange 每校 100 名学生/年；明确欢迎国际生参与科研合作
 - **03 · Rothwell Building**：Rothwell 家族捐 $4000 万 + 大学 $3400 万 = $7400 万；2000 平方米连通历史 Wilkinson 楼；建筑设计系 10 年最大硬件投资
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

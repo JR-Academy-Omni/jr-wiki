@@ -12,17 +12,11 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-12-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-12-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周阿德莱德大学官网的三条消息，逐条整理如下。
 
-## 01. 01 学者呼吁改革成年人监护法
+## 01. 学者呼吁改革成年人监护法
 
 **一句话**：Adelaide 官网 12 月 4 日发布：法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。
-
-Adelaide 官网 12 月 4 日发布：法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。
 
 官网原文：An autism diagnosis alone does not justify guardianship.
 
@@ -32,11 +26,9 @@ Villios 副教授表示，把决定权交给他人应当是最后手段，只限
 
 > 来源：[Adelaide University News · 2026-12-04](https://adelaide.edu.au/about/news/2026/-an-autism-diagnosis-alone-does-not-justify-guardianship---resea/)
 
-## 02. 02 远古山脉长超一万公里
+## 02. 远古山脉长超一万公里
 
 **一句话**：Adelaide 官网 12 月 4 日发布：阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。
-
-Adelaide 官网 12 月 4 日发布：阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。
 
 官网原文：An enormous mountain range stretching more than 10,000 kilometres across the ancient supercontinent of Gondwana may have played a crucial role in shaping Earth's climate, oceans and the evolution of life.
 
@@ -46,11 +38,9 @@ Adelaide 官网 12 月 4 日发布：阿德莱德大学牵头的研究重建了 
 
 > 来源：[Adelaide University News · 2026-12-04](https://adelaide.edu.au/about/news/2026/ancient-mountain-range-dwarfed-the-himalayas---and-may-have-help/)
 
-## 03. 03 Defence Trailblazer 四年收官
+## 03. Defence Trailblazer 四年收官
 
 **一句话**：Adelaide 官网 12 月 3 日发布：阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。
-
-Adelaide 官网 12 月 3 日发布：阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。
 
 官网原文：Created new talent pathways, including 108 internships and 28 industry‑sponsored PhDs
 
@@ -60,10 +50,8 @@ Adelaide 官网 12 月 3 日发布：阿德莱德大学与 UNSW 合作的 Defenc
 
 > 来源：[Adelaide University News · 2026-12-03](https://adelaide.edu.au/about/news/2026/defence-trailblazer-completes-four-year-mission-to-deliver-sover/)
 
-## 4. 今日速览
+## 今日速览
 
 - 法学院 Sylvia Villios 副教授在新文章中建议，澳洲法律应正式承认自闭症成年人的「支持性决策」安排。
 - 阿德莱德大学牵头的研究重建了 East African Orogen 这条远古山脉，它在冈瓦纳超大陆上延伸超过 10,000 公里。
 - 阿德莱德大学与 UNSW 合作的 Defence Trailblazer 项目结束四年任务，产业伙伴从 30 家增至 250 多家。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-06-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-06-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周三条值得关注：与 Cyclotek 在 Parkville 共建的 Laboratory for Advanced Radiochemical Science（LARS）正式开放，把科研与放射制药生产直接打通，Prof Paul Donnelly 主导放射性药物分子研究；与 AWS 签战略合作意向书，框架涵盖数字基础设施转型、研究商业化和全校云资源共享；同期，墨大主导的全国糖尿病研究中心 ACADI 获联邦 MRFF 四年 $1460 万资助，整合超 60 个机构协作网络。
 
 ## 01. UMelb × Cyclotek 共建 LARS 放射化学实验室：校企联合加速癌症药物研发
@@ -54,10 +50,8 @@ University of Melbourne 与 Amazon Web Services（AWS）签署了合作意向书
 
 > 来源：[UMelb Newsroom · 2026-05](https://www.unimelb.edu.au/newsroom/news/2026/may/university-of-melbourne-welcomes-new-medical-research-strategy-and-boost-to-funding)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · LARS 放化实验室**：UMelb × Cyclotek 在 Parkville 开放；Prof Donnelly 主导放射药物研究；学生直接接触产业 + 临床挑战；加强澳洲本土放射制药能力
 - **02 · AWS 云合作意向**：签署 Letter of Support；框架含 Solutions Architects + 培训 + 积分资助；全校含研究生可访问 AWS 云；覆盖商业化 + 创业支持
 - **03 · ACADI $1460 万**：联邦 MRFF 四年资助；整合 60+ 机构虚拟网络；配套全国医学研究策略；UMelb 慢病研究最有资源的方向之一
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

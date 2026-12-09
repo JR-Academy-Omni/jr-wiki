@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-06-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-06-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 6 月集中释放三条重磅信号。6 月 18 日 QS 2027 世界大学排名出炉，UNSW Sydney 跃升全球第 19、澳洲第一，NSW 大学历史首次问鼎全国排名，成为唯一进入全球前 20 的澳洲院校，就业结果和可持续发展两项均列澳洲第一。6 月 19 日，UNSW 牵头的澳洲光伏研究中心 ACAP 宣布获得 ARENA $9540 万资助、国家级计划合计 $2.2 亿，研究期延伸至 2033 年，引入 AI 加速材料发现以实现 $20/MWh 以下的低成本太阳能。同期，UNSW Green Fellowships 绿色院士项目首批入驻——来自 58 个国家的 400 份申请中选出最多 12 位顶尖学者，以太阳能技术奠基人 Martin Green 教授命名，12 个月后可转正式教职。
 
 ## 01. UNSW QS 2027 全球第 19 澳洲第一：6 月 18 日发布 · NSW 大学历史首位 · 唯一进全球前 20
@@ -54,10 +50,8 @@ UNSW 6 月集中释放三条重磅信号。6 月 18 日 QS 2027 世界大学排�
 
 > 来源：[UNSW Newsroom · 2026-06](https://www.unsw.edu.au/newsroom/news/2026/06/unsw-attracts-world-leading-academics-through-green-fellowships)
 
-## 4. 今日速览
+## 今日速览
 
 - **QS 2027 澳洲第一**：全球 19 位（2017 年起涨 30 位）；唯一进全球前 20 的澳洲大学；就业结果 97.4 分全澳第一；VC Brungs 表示第一让 UNSW 「有更大影响力」
 - **ACAP 太阳能 $9540 万**：ARENA 资助 $9540 万；结合配套共 $2.2 亿国家计划；AI 加速材料发现；目标将电价降至 $20/MWh 以下；研究期至 2033
 - **Green Fellowships 首批**：58 国 400 申请选出最多 12 位；4 大社会议题方向；12 个月后可转正职；以太阳能奠基人 Prof Martin Green 命名
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

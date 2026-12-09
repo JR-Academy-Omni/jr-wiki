@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-09-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-09-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 9 月 14 日到 17 日，UQ News 连着发了三条值得留学生知道的消息：一份带中国玩家数据的游戏财务伤害研究、一项去掉铅和危险溶剂的室内光伏工艺、以及正在校园里展出的 Visions of Research 影像展。下面逐条拆，数据全部对着官网原文核过。
 
-## 01. 01 打游戏花钱失控，UQ 把它写成了论文
+## 01. 打游戏花钱失控，UQ 把它写成了论文
 
 **一句话**：9 月 17 日 UQ News 发布：国家青少年物质使用研究中心（NCYSUR）的研究发现，**有游戏障碍风险的人里，接近 10 个有 8 个出现过超支或财务损害**。研究覆盖澳洲、中国、印尼三国玩家，成果发表在 Journal of Behavioral Addictions。
 
@@ -30,7 +26,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-09-17](https://news.uq.edu.au/2026-09-risk-gamers-gambling-their-financial-future)
 
-## 02. 02 无铅钙钛矿室内光伏，让健康设备不用再充电
+## 02. 无铅钙钛矿室内光伏，让健康设备不用再充电
 
 **一句话**：9 月 15 日 UQ News：化学工程学院的 Dr Miaoqiang Lyu 团队做出可规模化的**气相沉积工艺**，在室内光伏制造里去掉有毒的铅和危险溶剂，同时把无铅钙钛矿器件的性能做到了官方称的 record performance。方向是给可穿戴健康设备供电。
 
@@ -42,7 +38,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-09-15](https://news.uq.edu.au/2026-09-lead-free-solar-powers-battery-free-future-health-tech)
 
-## 03. 03 Visions of Research 影像展，校园里就能看
+## 03. Visions of Research 影像展，校园里就能看
 
 **一句话**：9 月 14 日 UQ News：Visions of Research 竞赛的入围作品在 **Global Change Institute（building 20）**展出，配合 **Research and Innovation Week（09-14 至 09-18）**。这个竞赛面向 UQ 教职工和研究生，用照片、科学可视化或创意诠释来呈现研究。
 
@@ -54,10 +50,8 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-09-14](https://news.uq.edu.au/2026-09-visions-research-reflecting-creativity-and-impact-uq-community)
 
-## 4. 今日速览
+## 今日速览
 
 - 游戏超支研究：近 8 成有游戏障碍风险者经历过超支或财务损害，中国玩家超支比例 63.3%，发表于 Journal of Behavioral Addictions。
 - 无铅室内光伏：化工学院 Dr Miaoqiang Lyu 的气相沉积工艺去掉铅与危险溶剂，用于可穿戴健康设备供电，获 UQ FREA 奖。
 - Visions of Research 影像展：Global Change Institute（20 号楼），配合 09-14 至 09-18 研究与创新周。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

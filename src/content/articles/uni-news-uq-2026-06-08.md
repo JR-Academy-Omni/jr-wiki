@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-06-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-06-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 与 MIT FutureTech 联合发布的全球 AI 专家调研显示，未来 5 年人工智能导致灾难性后果的概率至少达到 10%，四大优先风险涵盖 AI 网络攻击、武器研发、竞争压力与治理失败。同日，UQ 研究员就 Google 扩张 AI 广告系统发出警报，指出 AI 技术正让消费者越来越难以辨别付费内容与真实内容，平台自律已不足以应对这一趋势。两条研究共同指向同一个现实：AI 技术在加速，监管机制在跟跑，这个缺口对 CS / IT / 传播类方向的留学生来说既是警示，也是机会窗口。
 
 ## 01. 272 位 AI 专家联评：未来 5 年灾难性后果概率至少 10%
@@ -42,9 +38,7 @@ UQ 研究员 6 月 3 日发布研究，分析在线广告如何在 AI 技术的�
 
 > 来源：[UQ News · 2026-06-03](https://news.uq.edu.au/2026-06-online-ads-are-becoming-harder-spot-were-not-powerless-stop-it)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · AI 灾难风险超 10%**：UQ+MIT FutureTech 联调 272 位专家；网络攻击 / 武器研发 / 竞争压力 / 治理失败为四大优先风险；AI 治理是 IT / CS 就业新门槛
 - **02 · AI 广告难辨真假**：Google 扩张 AI 广告系统；UQ 研究员预警消费者识别负担加重；平台自律不够用，需要外部机制介入；Marketing / Digital Media 方向直接相关
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

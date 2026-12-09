@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-06-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-06-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University Biomedicine Discovery Institute 与 Lions Eye Institute 团队在 Nature 发表重要研究，发现 CD44 蛋白是控制 T 细胞协调网络的核心机制，并揭示 CMV 病毒如何劫持这套系统逃避免疫清除；研究结果为自身免疫疾病治疗和癌症免疫疗法改进提供新靶点。与此同时，Monash University 与 The Alfred 联合成立澳洲癌症研究基金会动态免疫肿瘤研究中心（CDIO），获 ACRF $200 万及国家成像基础设施 $70 万资助，核心使命是利用先进成像技术实时监控患者对免疫疗法的应答，让 120 万人受益于更精准的癌症临床试验。
 
 ## 01. Monash + Lions Eye Institute：Nature 发现免疫系统「交通指挥官」CD44
@@ -42,9 +38,7 @@ CDIO 的成立进一步强化了 Monash-Alfred 癌症研究生态的整体能力
 
 > 来源：[Monash University News · 2026-05](https://www.monash.edu/medicine/news/latest/2026-articles/monash-university-and-partners-boost-south-east-melbournes-launchpad-for-cancer-research-and-clinical-trials)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CD44 免疫交通指挥官 · Nature**：Monash BDI + Lions Eye Institute 联合发表；CD44 控制 fibroblastic reticular cells 网络引导 T 细胞协调；CMV 产生蛋白阻断 CD44 功能劫持免疫协调；靶点对自身免疫疾病和癌症免疫疗法有意义
 - **02 · CDIO 动态免疫肿瘤中心**：ACRF $200万 + NIF $70万；The Alfred Paula Fox 中心 · Monash-Alfred 共址；Quadra PET/CT $2400万；实时监控免疫疗法应答；120 万人受益；MORI 30+ 活跃临床试验
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

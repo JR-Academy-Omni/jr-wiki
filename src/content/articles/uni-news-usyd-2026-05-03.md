@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学 2026-05-03 的重点消息是：与 Thermo Fisher 签研究合作 MoU · 覆盖生命科学与医疗健康、两位土著女性领袖获颁荣誉文学博士 · 4 月 28 日典礼、副校长国际生奖学金 2026 · 新入学国际学生专属。
 
 ## 01. USYD × Thermo Fisher：战略科研 MoU · 生命科学 + 医疗健康 + 先进制造全覆盖
@@ -54,10 +50,8 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD Scholarships · 2026](https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **Thermo Fisher 科研 MoU**：5-01 签署；覆盖生命科学 + 医疗健康 + 先进制造；研究生和博士生有望获益于合作课题和行业就业渠道
 - **两位土著女性领袖获荣誉博士**：4-28 典礼；Aunty Pam Greer + Melva Kennedy；5 月是 Reconciliation Month，理解原住民文化背景对留学生融入本地有帮助
 - **VCISS 国际生奖学金开放**：2026 新生专属；入学申请自动审核；无需另填表；接到 offer 后第一时间确认条款
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

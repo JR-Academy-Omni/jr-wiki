@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-06-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-06-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 昆士兰大学 6 月有两条覆盖不同研究维度的重磅新闻。WildObs——澳大利亚野生动物观测站——正式发布，这是 UQ 联合 ARDC、QCIF Digital Research 和 TERN 共同开发的国家级野生动物图像识别 AI 平台，能以人工 10 倍的速度分析野外隐藏摄像机拍摄的数百万张图像。同期，UQ 化学与分子生物科学学院 Bostjan Kobe 教授于 5 月 29 日正式当选英国皇家学会院士，成为全球当届 90 名新院士之一，研究贡献在于推进人类对蛋白质在免疫系统中作用的科学理解。两条新闻分别代表 UQ 在 AI 应用落地和基础生命科学研究两个维度的国际可见度。
 
 ## 01. WildObs 国家平台发布：AI 识别野生动物图像速度是人工 10 倍
@@ -42,9 +38,7 @@ UQ 在结构生物学和分子免疫研究方向一直保持澳洲领先地位�
 
 > 来源：[UQ News · 2026-05-29](https://news.uq.edu.au/2026-05-uq-researcher-elected-fellow-prestigious-royal-society)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · WildObs AI 平台**：UQ 主导国家级野生动物图像识别平台，AI 分析速度是人工 10 倍；联合 ARDC/QCIF/TERN；托管 Google SpeciesNet + AWC135 等多套模型；Data Science / AI / Ecology 方向有直接落地机会
 - **02 · Prof Kobe 皇家学会院士**：UQ 化学与分子生物科学学院，蛋白质免疫研究方向；5 月 29 日当选全球 90 名新院士之一；英国皇家学会 1660 年成立，历届院士含牛顿达尔文图灵；Biochemistry / Structural Biology 方向申请参考
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

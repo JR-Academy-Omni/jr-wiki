@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-11-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-11-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 Monash 官网发布两条消息：Monash 牵头的 ARC CREST Hub 正式启动，以及 26 位学者入选 Clarivate 2026 高被引学者名单。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 CREST 关键材料研究中心启动
+## 01. CREST 关键材料研究中心启动
 
 **一句话**：11 月 20 日 Monash 官网发布：ARC 关键能源分离材料研究中心（CREST Hub）正式启动，由 Monash 牵头，联合 5 所澳洲大学和 6 家企业。
 
@@ -30,7 +26,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash Newsroom · 2026-11-20](https://www.monash.edu/newsroom/news/2026/monash-led-national-research-hub-to-advance-australias-critical-materials-technologies)
 
-## 02. 02 26 位学者入选 2026 高被引名单
+## 02. 26 位学者入选 2026 高被引名单
 
 **一句话**：11 月 19 日 Monash 官网发布：26 位 Monash 学者入选 Clarivate 2026 Highly Cited Researchers（HiCi）名单。
 
@@ -42,9 +38,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash Newsroom · 2026-11-19](https://www.monash.edu/newsroom/news/2026/monash-researchers-named-among-the-most-influential-in-their-fields)
 
-## 3. 今日速览
+## 今日速览
 
 - CREST Hub 启动：Monash 牵头，5 所大学 + 6 家企业；已招 4 名 PhD，2027 年预计再招 9 名。
 - 26 位 Monash 学者入选 Clarivate 2026 高被引名单，10 个学院中 7 个上榜。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-11-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-11-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 2 日 - 11 月 5 日 Monash 官网发布三条消息：心理服务差距；绝经与心脏；节能融资。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 心理服务差距在拉大：儿童受影响更明显
+## 01. 心理服务差距在拉大：儿童受影响更明显
 
 **一句话**：11 月 5 日 Monash 官网发布：莫大研究发现，澳洲低收入社区的孩子越来越难获得心理服务，贫富家庭之间的差距十年间明显扩大。
 
@@ -32,7 +28,7 @@ Associate Professor Nicole Black 指出，这些人已经看过 GP、拿到了�
 
 > 来源：[Monash News · 2026-11-05](https://www.monash.edu/news/articles/income-divide-in-access-to-psychological-care-widens,-with-children-hardest-hit)
 
-## 02. 02 绝经与心脏健康研究：Heart Foundation 资助
+## 02. 绝经与心脏健康研究：Heart Foundation 资助
 
 **一句话**：11 月 3 日 Monash 官网发布：Monash Institute of Pharmaceutical Sciences（MIPS）分享 Heart Foundation 总额 $14.5 million 的资助池，研究心血管健康。
 
@@ -46,7 +42,7 @@ Professor Rebecca Ritchie 将牵头研究绝经如何改变减重药 Mounjaro �
 
 > 来源：[Monash News · 2026-11-03](https://www.monash.edu/news/articles/mips-research-targets-post-menopause-heart-health)
 
-## 03. 03 房屋节能可以跟房子走：Property Linked Finance
+## 03. 房屋节能可以跟房子走：Property Linked Finance
 
 **一句话**：11 月 2 日 Monash 官网发布：莫大研究称，让房主通过与房产挂钩的费用来支付节能改造的融资模式，三年内可能带来额外 $14.34 billion 的节能支出。
 
@@ -60,10 +56,8 @@ Professor Rebecca Ritchie 将牵头研究绝经如何改变减重药 Mounjaro �
 
 > 来源：[Monash News · 2026-11-02](https://www.monash.edu/news/articles/property-linked-finance-model-could-boost-uptake-of-home-energy-upgrades)
 
-## 4. 今日速览
+## 今日速览
 
 - 莫大研究发现，澳洲低收入社区的孩子越来越难获得心理服务，贫富家庭之间的差距十年间明显扩大。
 - Monash Institute of Pharmaceutical Sciences（MIPS）分享 Heart Foundation 总额 $14.5 million 的资助池，研究心血管健康。
 - 莫大研究称，让房主通过与房产挂钩的费用来支付节能改造的融资模式，三年内可能带来额外 $14.34 billion 的节能支出。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

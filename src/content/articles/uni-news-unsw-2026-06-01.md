@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-06-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-06-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 新南威尔士大学本周三条值得关注：UNSW International Student Award T3 2026 申请截止 6 月 18 日，为国际新生提供 20% 学费补贴（500 字个人陈述即可申请，可与其他奖学金叠加）；5 月 8 日《American Journal of Human Genetics》刊发 Garvan Institute + UNSW 联合研究，分析 125 万个循环免疫细胞，发现 1,000+ 基因开关在男女免疫细胞中运作不同，揭示女性自身免疫病高发的遗传机制；同期，2026 年 QS 世界大学学科排名确认 39 个 UNSW 学科进全球百强（澳洲第一），矿业工程全球第 3，法学全球并列第 13。
 
 ## 01. UNSW T3 2026 国际新生奖学金：20% 学费补贴，6 月 18 日截止申请
@@ -54,10 +50,8 @@ QS 学科排名采用四个主要维度评估：学术声誉（学者问卷）�
 
 > 来源：[UNSW Newsroom · 2026-03](https://www.unsw.edu.au/newsroom/news/2026/03/39-unsw-subjects-in-global-top-100)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · T3 奖学金**：International Student Award T3 2026，20% 学费补贴，截止 6 月 18 日 11:59PM AEST；≤500 字个人陈述；持 T3 Offer 立即检查邀请邮件。
 - **02 · 免疫性别差异研究**：Garvan × UNSW，AJHG 5 月 8 日；1,000+ 基因开关在男女免疫细胞中运作不同；125 万细胞数据集；揭示女性自身免疫病高发的遗传机制。
 - **03 · QS 学科排名**：39 学科全球百强，澳洲第一；矿业工程 #3，法学并列 #13，建筑 #33，数学从 #48 升 #42；三院系均有上榜。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

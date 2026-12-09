@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 18 日，悉尼大学官网发布两条消息：28 位研究者入选 2026 Highly Cited Researchers 名单，以及医学毕业生 Dr Joe Duncan 在乡村行医并带教的故事。下面逐条看，引用的英文都来自官网原文。
 
-## 01. 01 28 位学者入选高被引名单
+## 01. 28 位学者入选高被引名单
 
 **一句话**：11 月 18 日悉尼大学官网发布：28 位研究者入选 2026 Highly Cited Researchers 名单。
 
@@ -30,7 +26,7 @@ Deputy Vice-Chancellor (Research) Professor Mike Ryan 在文中说：Research im
 
 > 来源：[University of Sydney News · 2026-11-18](https://www.sydney.edu.au/news-opinion/news/2026/11/18/sydney-research-excellence-recognised-in-highly-cited-list.html)
 
-## 02. 02 医学毕业生回乡村带教
+## 02. 医学毕业生回乡村带教
 
 **一句话**：11 月 18 日悉尼大学官网发布校友故事：医学毕业生 Dr Joe Duncan 从酿酒行业转到乡村行医，现在在带下一代乡村医生。
 
@@ -42,9 +38,7 @@ Deputy Vice-Chancellor (Research) Professor Mike Ryan 在文中说：Research im
 
 > 来源：[University of Sydney News · 2026-11-18](https://www.sydney.edu.au/news-opinion/news/2026/11/18/from-winemaking-to-rural-practice--medical-grad-training-next-ge.html)
 
-## 3. 今日速览
+## 今日速览
 
 - 28 位悉尼大学研究者入选 2026 Highly Cited Researchers 名单。
 - 医学毕业生 Dr Joe Duncan 从酿酒转到乡村行医，现在带教下一代乡村医生。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

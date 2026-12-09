@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 UNSW 官网发布三条消息：QS 可持续发展排名 2027 结果、光伏学者郝晓静教授获奖，以及乡村临床校区首届全程医学生毕业。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 QS 可持续排名：UNSW 升到全球第 5
+## 01. QS 可持续排名：UNSW 升到全球第 5
 
 **一句话**：11 月 17 日 UNSW 官网发布：在 QS Sustainability Rankings 2027 中，UNSW 上升两位到全球第 5，继续排澳洲第一。
 
@@ -30,7 +26,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-17](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-ranks-first-in-australia-and-fifth-globally-in-qs-sustainability-rankings)
 
-## 02. 02 郝晓静教授获 Hamakawa Award
+## 02. 郝晓静教授获 Hamakawa Award
 
 **一句话**：11 月 18 日 UNSW 官网发布：Scientia Professor 郝晓静（Xiaojing Hao）获得世界光伏能源转换大会的 Hamakawa Award。
 
@@ -42,7 +38,7 @@ Hamakawa Award 由世界光伏能源转换大会颁发，表彰在太阳能转�
 
 > 来源：[UNSW Newsroom · 2026-11-18](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-scientia-professor-xiaojing-hao-wins-prestigious-engineering-award)
 
-## 03. 03 Wagga Wagga 首届全程医学生毕业
+## 03. Wagga Wagga 首届全程医学生毕业
 
 **一句话**：11 月 20 日 UNSW 官网发布：第一批在 Wagga Wagga 乡村临床校区完成全部双学位医学培训的学生毕业。
 
@@ -54,10 +50,8 @@ Ten graduates are set to commence their internships in regional Australia next y
 
 > 来源：[UNSW Newsroom · 2026-11-20](https://www.unsw.edu.au/newsroom/news/2026/11/first-unsw-students-complete-full-medical-program-at-wagga-wagga-campus)
 
-## 4. 今日速览
+## 今日速览
 
 - QS 可持续排名 2027：UNSW 升两位到全球第 5，总分 99.0，Social Impact 并列全球第 2。
 - 郝晓静教授获 Hamakawa Award，是首位获得该奖的澳洲光伏科学家。
 - Wagga Wagga 首届 15 名全程医学生毕业，10 人明年在乡村地区实习。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide 5 月 13 日三条覆盖科研合作、政策解读和校园运营三条线。Adelaide University 携手 Oxford、Stanford 和 ETH Zurich 发现约 10% 人群对 GLP-1 类药物（Ozempic）存在遗传性耗药，发表于 2026 年 5 月 11 日，支持个体化用药方向。2026 年澳洲联邦预算 5 月 12 日正式发布，Adelaide 专家就住房政策、税收结构提供解读，对留学生生活成本规划有直接参考价值。同期，Canvas 全球安全事件 5 月 8 日影响在线学习，学校通告已提前发出，目前进入修复阶段。
 
 ## 01. Adelaide + Oxford + Stanford：GLP-1 药物对约 1/10 人可能无效——遗传变异研究新突破
@@ -54,10 +50,8 @@ Adelaide 在经济政策、土地利用和农业政策研究领域有较高的�
 
 > 来源：[Adelaide University · 2026-05-08](https://adelaide.edu.au/about/news/2026/canvas-security-incident/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · GLP-1 耗药研究**：Adelaide + Oxford + Stanford + ETH Zurich 联合发布；10% 人群遗传变异导致 Ozempic 类药物无效；支持个体化用药；Health Sciences 学生的国际科研合作入口
 - **02 · 联邦预算解读**：2026 年 5 月 12 日发布；Adelaide 专家聚焦住房和税收；租金走向、大学资金、留学生活成本规划的重要参考
 - **03 · Canvas 系统事件**：全球安全故障影响在线学习；学校提前通告，建议离线备份；新生应打通 Canvas + MyAdelaide + Email 三条备份通道
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

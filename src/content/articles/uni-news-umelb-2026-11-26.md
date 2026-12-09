@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-11-26**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-11-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 这次从墨尔本大学官网挑了三条：国际学生转校政策页的临时调整、Pathways to Politics 校友参加维州大选，以及一项濒危珊瑚蛙的基因组研究。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 海外学生转校限制期临时延长到 12 个月
+## 01. 海外学生转校限制期临时延长到 12 个月
 
 **一句话**：墨大学生事务官网的国际学生转校政策页写明：澳洲联邦政府把海外学生转校限制期从 6 个月临时延长到 12 个月。想从墨大转到别的院校，要先读满主修课程 12 个月，或符合页面列出的放行情形。
 
@@ -30,7 +26,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UniMelb Students · International student transfer policy](https://students.unimelb.edu.au/support-and-wellbeing/international-student-support/changing-courses-or-providers/international-student-transfer-policy)
 
-## 02. 02 31 位 Pathways to Politics 校友参加维州大选
+## 02. 31 位 Pathways to Politics 校友参加维州大选
 
 **一句话**：11 月 24 日墨大官网发布：Pathways to Politics for Women 有 31 位校友参加维州州选，是该项目校友在单次州选中参选人数最多的一次，比 2022 年的 19 位多 60%。
 
@@ -42,7 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UniMelb Newsroom · 2026-11-24](https://www.unimelb.edu.au/newsroom/news/2026/november/record-31-pathways-to-politics-alums-contest-victorian-election)
 
-## 03. 03 基因组选育有望帮濒危珊瑚蛙抗壶菌病
+## 03. 基因组选育有望帮濒危珊瑚蛙抗壶菌病
 
 **一句话**：11 月 18 日墨大官网发布：研究团队首次证明，农业常用的基因组选育技术有望帮助南部珊瑚蛙（southern corroboree frog）提高对壶菌病的抵抗力。
 
@@ -54,10 +50,8 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UniMelb Newsroom · 2026-11-18](https://www.unimelb.edu.au/newsroom/news/2026/november/genomic-breakthrough-offers-new-hope-for-southern-corroboree-frog)
 
-## 4. 今日速览
+## 今日速览
 
 - 海外学生转校限制期 2026.10.02 至 2027.06.30 临时从 6 个月延长到 12 个月。
 - 31 位 Pathways to Politics 校友参加维州大选，比 2022 年的 19 位多 60%。
 - 珊瑚蛙基因组研究：模型显示下一代存活时间可能提高约 9%，仍待验证。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

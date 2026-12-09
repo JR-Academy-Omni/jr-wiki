@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-07-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-07-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 2026 年 6 月 18 日，QS 世界大学排名 2027 发布，University of Melbourne 全球第 22、澳洲第 2。真正值得关注的是两个分指标的澳洲双第一：学术声誉（Academic Reputation）全球第 19、得分 99.7/100；雇主声誉（Employer Reputation）澳洲第 1、得分 98.3。这次 UNSW 以全球第 19 首次夺下澳洲第 1，澳洲共 9 所大学进入全球前 100。同期，UMelb Graduate Research Scholarships 博士奖学金项目持续接受 2027 年度申请，国际学生可申，通常涵盖学费豁免与生活津贴。
 
 ## 01. QS 2027 发布：UMelb 全球 22、学术声誉 99.7 分澳洲第一
@@ -42,9 +38,7 @@ UMelb 这次最值得关注的不是综合排名位次，而是两个分指标�
 
 > 来源：[UMelb Graduate Research · 2026](https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · QS 2027 全球第 22**：学术声誉全球 19 / 澳洲 1（99.7/100），雇主声誉澳洲 1（98.3），综合澳洲 2；UNSW 首次拿澳洲第 1（第 19）
 - **02 · 博士奖学金开放**：Graduate Research Scholarships 国际生可申，含学费豁免 + 生活津贴（金额查官网）；Engineering 专项当前开放；2027 Sem 1 最迟 8-9 月提交
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

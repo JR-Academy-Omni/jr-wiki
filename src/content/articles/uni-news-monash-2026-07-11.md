@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-07-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-07-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash 这周两条研究新闻方向完全不同。艺术学院的 Assoc Prof Xin Gu 担任科学负责人，领衔跨六国 11 机构联队斩获 €500 万欧盟 Horizon Europe 资助，启动 CULTURAI 项目，研究 AI 如何在图书馆、档案馆和博物馆等公共文化机构中守护人类创意自主性，9 月 1 日正式开跑。与此同时，Monash 药学研究所的 Assoc Prof Emily Reeve 领衔 SUPPORT-Meds 计划，获联邦卫生部 $500 万澳元资助，7 月正式启动，通过全国知识经纪人网络帮助临床专业人员减少对老年人的有害过量用药。
 
 ## 01. Monash 领衔 11 机构国际联队，CULTURAI 获 €500 万欧盟资助守护 AI 时代人类创意
@@ -42,9 +38,7 @@ SUPPORT-Meds 的实施路径包括：覆盖全国的「知识经纪人」网络�
 
 > 来源：[Monash University News · 2026-07-01](https://www.monash.edu/news/articles/new-national-program-targeting-harmful-and-unnecessary-medicine-use-in-australia)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CULTURAI 国际项目**：Assoc Prof Xin Gu（艺术学院）担任 11 机构联队科学负责人；€500 万欧盟 Horizon Europe 资助；守护 AI 时代人类创意；9 月 1 日启动，4 年期
 - **02 · SUPPORT-Meds**：Assoc Prof Emily Reeve（MIPS）主持；$500 万澳元 QUDTP 资助；聚焦苯二氮䓬类睡眠药和阿片类慢性疼痛药；全国知识经纪人网络 + 在线剂量计算器
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

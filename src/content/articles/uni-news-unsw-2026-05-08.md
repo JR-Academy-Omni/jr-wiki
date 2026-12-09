@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 5 月 8 日两条招生与奖学金更新同步释出。International Student Award 资助比例上调约 5%，2026 年为符合条件的国际新生提供 20% 学费贡献，无需单独申请；更高层级的 International Scientia Coursework Scholarship（全额学费）申请截止日定在 2026 年 6 月 18 日。与此同时，UNSW 已宣布 2026 年 T1 与 T2 国际新生主申请通道全线关闭，本科及授课型研究生大部分专业名额已满，未落实入学计划的同学需提前布局 T3（9–10 月）或 2027 T1（2 月），下一个主申季约 2026 年 8–10 月启动。
 
 ## 01. UNSW 国际生奖学金上调：ISA 提升 5%，Scientia 全额截止 6 月 18 日
@@ -42,9 +38,7 @@ UNSW 官方宣布，2026 年第一学期（T1，2 月开学）及第二学期（
 
 > 来源：[OneU Education · UNSW 2026 招生更新](https://www.oneuedu.com/en-US/news/13121)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 奖学金上调**：ISA 提升 5% 现为 20% 学费贡献，自动受评；Scientia 全额奖学金截止 6 月 18 日，主动申请需顶尖 GPA + 领导力证明；RTP 研究训练计划全额 + 年均 $37,000，走研究生通道
 - **02 · T1/T2 通道关闭**：本科大部分专业满额；仍可申：UAC International / 政府赞助 / pathway 在读；未入学规划：T3（9–10 月）查名额 + 2027 T1（主申季 8 月启动）早准备材料
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

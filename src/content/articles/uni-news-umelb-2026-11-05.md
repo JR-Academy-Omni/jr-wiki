@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-11-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-11-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 10 月 27 日-11 月 4 日，墨尔本大学官网发布三条消息：研究估算按平均房贷 $731,000 计算，借款人每年可能多付约 $6000；Science Advances 论文估计全球有 107,356 个物种被使用和交易；医护人员的女性复杂疼痛课程 11 月首次开课，名额已满。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 房贷定价研究：平均房贷每年可能多付约 $6000
+## 01. 房贷定价研究：平均房贷每年可能多付约 $6000
 
 **一句话**：11 月 4 日 UMelb 官网发布：Piyush Tiwari 教授团队研究 1998-2025 年澳洲房贷定价，发现实际房贷利率与基于资本市场融资成本的基准利率之间存在持续差距。
 
@@ -30,7 +26,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-11-04](https://www.unimelb.edu.au/newsroom/news/2026/november/the-mortgage-mark-up-costing-australian-homebuyers)
 
-## 02. 02 野生动植物贸易：107,356 个物种 · Science Advances
+## 02. 野生动植物贸易：107,356 个物种 · Science Advances
 
 **一句话**：10 月 31 日 UMelb 官网发布：墨大牵头的研究发表在 Science Advances，估计全球至少有 107,356 个物种被使用和交易，此前估计约 50,000 个。
 
@@ -42,7 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-10-31](https://www.unimelb.edu.au/newsroom/news/2026/october/global-wildlife-trade-twice-previous-estimates-but-true-scale-stays-hidden)
 
-## 03. 03 女性疼痛护理课：11 月首次开课 · 名额已满
+## 03. 女性疼痛护理课：11 月首次开课 · 名额已满
 
 **一句话**：10 月 27 日 UMelb 官网发布：墨大开设 Supporting Women with Complex Pain 课程，面向医生、护士和相关医疗人员，由维州政府资助、参与者免费，11 月首次开课。
 
@@ -54,10 +50,8 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-10-27](https://www.unimelb.edu.au/newsroom/news/2026/october/new-course-to-better-equip-health-providers-to-manage-womens-pain)
 
-## 4. 今日速览
+## 今日速览
 
 - UMelb 研究估算，按 $731,000 平均房贷，借款人每年可能比预期多付约 $6000。
 - Alice Hughes 团队在 Science Advances 估计全球至少 107,356 个物种被使用和交易，此前估计约 50,000 个。
 - UMelb 开设女性复杂疼痛课程，面向医护人员、参与者免费，11 月首次开课，名额已满。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

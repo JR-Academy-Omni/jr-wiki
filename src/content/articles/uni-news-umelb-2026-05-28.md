@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 5 月 28 日两条医学科研新闻。一是墨大与放射性药物制造商 Cyclotek 在 Parkville Bio21 园区联合开设 Laboratory for Advanced Radiochemical Science（LARS），整合放射性同位素合成、分析化学、影像评估与学生培训，加速新一代癌症诊断和靶向治疗研发从实验室到临床的转化。二是以墨大为总部的 Australian Centre for Accelerating Diabetes Innovations（ACADI）获澳大利亚政府医疗研究未来基金（MRFF）新一轮多年期资助，这一汇聚超过 60 家机构的虚拟协作网络将持续扩大，同时为在读学生开放 PhD 和 ECR 资助通道。
 
 ## 01. 墨尔本大学 × Cyclotek 开设 LARS 放射化学实验室:新一代癌症诊疗研发的研产一体平台
@@ -42,9 +38,7 @@ ACADI 下设专门的 PhD 资助通道和 ECR（Early Career Researcher）资助
 
 > 来源：[University of Melbourne Newsroom · 2026-05](https://www.unimelb.edu.au/newsroom/news/2026/may/university-of-melbourne-welcomes-new-medical-research-strategy-and-boost-to-funding)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · LARS 放射化学实验室**:墨大 × Cyclotek，Parkville Bio21 园区；研产一体（放射性同位素合成 + 分析化学 + 影像评估 + 学生培训 + 分子靶向疗法制造）；强化澳洲放射性药物本土能力
 - **02 · ACADI 获 MRFF 新资助**:墨大牵头，60+ 机构虚拟网络；MRFF 多年期资助；含 PhD / ECR 专项资助通道；Biomedical / Endocrinology 方向入口
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

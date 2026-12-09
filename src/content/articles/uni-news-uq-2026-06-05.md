@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-06-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-06-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 两条新闻同日出现，方向截然不同但都有分量。6 月 1 日 UQ 宣布与国际检测机构 ITA 合作，成为全球第二个、亚太首个 ITA 学术中心，推出 6 门反兴奋剂专业课程，直接为 Brisbane 2032 奥运会培养人才——ITA 管理超 80 个体育组织（含 IOC）的反兴奋剂项目，也将独立主持 2032 年的奥运反兴奋剂工作。与此同时，UQ 研究员主导的 Wildlife Observatory of Australia（WildObs）6 月正式上线，AI 以比人工识别快 10 倍的速度批量分析全国各地红外相机拍摄的野生动物影像，识别数百种澳洲物种，为研究人员、政府机构和环保组织提供国家级保育数据平台。
 
 ## 01. UQ 与 ITA 合作：全球第二、亚太首个反兴奋剂学术中心
@@ -42,9 +38,7 @@ WildObs 直击澳洲野生动物研究的核心瓶颈：数据量大、处理慢
 
 > 来源：[UQ News · 2026-06](https://news.uq.edu.au/2026-06-ai-rescue-australian-wildlife-research-drowning-data)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · UQ × ITA 亚太首个反兴奋剂学术中心**：全球第二家；6 门课程培养检测官/教育者；UQ Skills 平台；ITA 管理 80+ 体育组织含 IOC；Brisbane 2032 独立主持反兴奋剂项目
 - **02 · WildObs AI 野生动物平台**：UQ 主导；比人工快 10 倍；覆盖数百澳洲物种；Google SpeciesNet + AWC135 等多模型；QCIF + Wageningen + INBO 国际合作；全国科研机构和环保组织共用
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

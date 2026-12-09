@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-11-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-11-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 11 日和 12 日，墨尔本大学官网发布两条消息：一项覆盖 6,000 多名在职者的弹性工作研究，以及在 Oceania Oration 上启动的 Melanesia Bio-Cultural Network。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 弹性工作研究：中年女性想要的和实际有差距
+## 01. 弹性工作研究：中年女性想要的和实际有差距
 
 **一句话**：11 月 12 日墨大官网发布 Working for Women Research Partnership 的新研究，聚焦 40 到 55 岁女性的弹性工作需求。
 
@@ -30,7 +26,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UniMelb Newsroom · 2026-11-12](https://www.unimelb.edu.au/newsroom/news/2026/november/study-finds-mid-life-women-face-unique-need-for-workplace-flexibility)
 
-## 02. 02 Melanesia 保育网络：墨大成为机构依托
+## 02. Melanesia 保育网络：墨大成为机构依托
 
 **一句话**：11 月 11 日墨大官网发布：由原住民主导的 Melanesia Bio-Cultural Network（MBCN）在墨大年度 Oceania Oration 上启动。
 
@@ -42,9 +38,7 @@ MBCN 负责人 Jeffrey Noro 博士：We're building on decades of grassroots act
 
 > 来源：[UniMelb Newsroom · 2026-11-11](https://www.unimelb.edu.au/newsroom/news/2026/november/indigenous-led-network-strengthens-conservation-in-melanesia)
 
-## 3. 今日速览
+## 今日速览
 
 - WFWRP 研究：40–55 岁女性比其他群体更想要也更需要弹性工作，想要的和实际拥有的差距明显。
 - Melanesia Bio-Cultural Network 在墨大 Oceania Oration 上启动，连接所罗门群岛、巴新、瓦努阿图等地 10 个社区组织。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

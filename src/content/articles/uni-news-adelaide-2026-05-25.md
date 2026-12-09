@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 5 月 25 日 Adelaide University 三条值得关注的研究动态：Shi-Zhang Qiao 教授团队在 Nature Energy 发表锂离子电池快充突破（6 分钟充 85%+，240.4 Wh/kg）；2 万余名南澳学生追踪研究揭示高中过渡期幸福感全线下滑且影响超 2 年；Nagelkerken 教授团队实地研究发现海洋酸化导致珊瑚礁鱼群缩减 79%。
 
 ## 01. Adelaide 电池快充突破 Nature Energy：6 分钟充 85%，500 次循环保 76% 容量
@@ -54,10 +50,8 @@ Adelaide University 海洋生物学家 Ivan Nagelkerken 教授领导的团队（
 
 > 来源：[EurekAlert! · 2026-05-22](https://www.eurekalert.org/news-releases/1129283)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 科研突破**：Adelaide Qiao 教授团队 Nature Energy：6 分钟充 85%+，240.4 Wh/kg，500 次循环保 76% 容量
 - **02 · 教育研究**：2 万+ 南澳学生追踪：升高中后幸福感全线跌，影响持续 2+ 年，女生 / 偏远地区学生更受影响
 - **03 · 气候研究**：海洋酸化导致珊瑚礁鱼群缩 79%；机制是栖息地结构破坏的间接效应而非直接生理应激
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

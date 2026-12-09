@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 19 日和 20 日，悉尼大学官网发布两条医学科研新闻：一项州级癌症研究大奖，以及 Charles Perkins Centre 的一项阿尔茨海默临床前研究。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Karen Canfell 获州长癌症研究奖年度最高荣誉
+## 01. Karen Canfell 获州长癌症研究奖年度最高荣誉
 
 **一句话**：11 月 20 日悉大官网发布：流行病学家 Karen Canfell AC 教授获 2026 NSW Premier's Awards for Outstanding Cancer Research 的年度最高荣誉。
 
@@ -30,7 +26,7 @@ Canfell 教授在 Sydney School of Public Health 负责 Cancer Elimination Colla
 
 > 来源：[University of Sydney News · 2026-11-20](https://www.sydney.edu.au/news-opinion/news/2026/11/20/karen-canfell-named-premiers-outstanding-cancer-researcher-of-the-year.html)
 
-## 02. 02 实验性滴鼻剂在小鼠身上改善学习和记忆
+## 02. 实验性滴鼻剂在小鼠身上改善学习和记忆
 
 **一句话**：11 月 19 日悉大官网发布：Charles Perkins Centre 的 Greg Neely 教授团队用滴鼻方式把 BDNF 的 mRNA 送进大脑，在老年小鼠身上改善了学习和记忆。
 
@@ -42,9 +38,7 @@ Canfell 教授在 Sydney School of Public Health 负责 Cancer Elimination Colla
 
 > 来源：[University of Sydney News · 2026-11-19](https://www.sydney.edu.au/news-opinion/news/2026/11/19/experimental-nose-drops-tested-in-mice-could-prevent-alzheimer-s.html)
 
-## 3. 今日速览
+## 今日速览
 
 - Karen Canfell AC 教授获 2026 NSW 州长癌症研究奖年度最高荣誉。
 - Charles Perkins Centre 的 BDNF mRNA 滴鼻剂改善了老年小鼠的学习和记忆，属于临床前研究。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

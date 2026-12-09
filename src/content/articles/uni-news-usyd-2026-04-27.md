@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-04-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-04-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 27 日 USYD 同步明牌三条对中国留学生方向选择有信号的硬料：公共卫生学院 Dr Peter Sarich 团队 4 月 23 日在 British Journal of Cancer 发表新研究，基于 NSW 45 & Up Study 队列 22.5 万人数据，发现酒精导致 4.6% 澳洲癌症（高于此前 2.8-4.1% 估计），数据被 Cancer Institute NSW 采用；物理学院 Dr Dominic Williamson 4 月 8 日在 Nature Physics 发表量子计算纠错新方案，可大幅降低构建大规模容错量子计算机所需的物理 qubit 数量；Sydney Environment Institute 2026 Collaborative Grants Scheme 开放申请，单项 AUD 25,000，跨学科 HDR 学生可参与 co-investigator。三条放一起看，USYD 在公卫、量子、环境三条线一起加码。
 
 ## 01. USYD 公共卫生学院 BJC 论文：22.5 万人队列研究证实酒精致癌高于此前估计
@@ -54,10 +50,8 @@ Sydney Environment Institute (SEI) 4 月正式开放 2026 Collaborative Grants S
 
 > 来源：[USYD SEI · 2026-04](https://www.sydney.edu.au/sydney-environment-institute/news-analysis/news/2025/07/25/the-sydney-environment-institute-s-2026-collaborative-grant-sche.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 公共卫生**：USYD BJC 论文 22.5 万人队列研究，澳洲 4.6% 癌症来自酒精，高于此前估计；MPH / Health Policy 方向 PhD 候选实验室
 - **02 · 科研突破**：物理学院 Dr Dominic Williamson Nature Physics 量子纠错新方案，大幅降低物理 qubit 需求；USYD Master of Quantum Engineering 是澳洲第一个量子工程硕士
 - **03 · 科研基金**：Sydney Environment Institute 2026 协作基金开放 AUD 25,000 / 项；跨学科 HDR 学生可参与 co-investigator；优先气候适应 / 海洋健康 / 原住民治理 / 城市可持续
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

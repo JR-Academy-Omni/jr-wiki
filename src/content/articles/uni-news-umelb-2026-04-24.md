@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-04-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-04-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 24 日墨大同步明牌 2026-2027 学年两条最核心的资助通道——研究生层面的 Graduate Research Scholarship（GRS）开放申请，提供全免学费 + 生活费 AUD 39,500/年 + 差旅津贴的全套资助，约 600 个名额；本科层面的 Melbourne International Undergraduate Scholarship（MIUS）继续提供 25% 学费减免，约 110 个名额自动评估。这两条对比看清楚地回答了一个问题：墨大对走研究路线的国际学生资助力度远高于本科——研究型几乎是「全包」，本科是「打折」。
 
 ## 01. Graduate Research Scholarship 2026-27 开放：$39,500/年 + 全免学费 + 约 600 个名额
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UniMelb Scholarships · 2026-04](https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · GRS 研究生奖**：Graduate Research Scholarship 2026-27 开放，全免学费 + 生活费 AUD 39,500/年 + 差旅津贴，约 600 个名额，PhD 3.5 年 / MRes 2 年覆盖，自动评估走 PhD/MRes 正式申请通道
 - **02 · 本科 MIUS**：Melbourne International Undergraduate Scholarship 继续提供 25% 学费减免（3 年本科约省 AUD 36,000），约 110 个名额，拿到 unconditional offer 即被自动评估，整个本科周期覆盖
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

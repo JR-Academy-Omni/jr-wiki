@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 5 月 25 日 UQ News 同时发布三条值得关注的消息：UQ 主导 Lancet 研究揭示全球超 12 亿人患心理疾病（较 1990 年翻番）；UQ 正式启动原住民 MD 学生专项招生策略，目标 2030 年前翻倍至 100 人；UQ 博士生 Jiaxin Li 在 Tobacco Control 发表研究，指出澳洲近半数反电子烟教育活动缺乏有效行为指引。
 
 ## 01. 全球心理疾病负担翻番：超 12 亿人、UQ 主导 Lancet 大研究
@@ -54,10 +50,8 @@ UQ 国家青少年药物滥用研究中心（National Centre for Youth Substance
 
 > 来源：[UQ News · 2026-05](https://news.uq.edu.au/2026-05-why-some-anti-vaping-campaigns-miss-mark)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 公共健康**：全球超 12 亿人患心理疾病，UQ + QCMHR 主导 Lancet 大研究；心理疾病成全球第 5 大致残因素（1990 年第 12 位）
 - **02 · 招生政策**：UQ MD 原住民学生 2030 年翻倍目标，每年从 2027 年起招 25 名；现状约 4.5% 在读比例
 - **03 · 公共健康**：UQ 研究于 Tobacco Control 发表，澳洲近半数反电子烟教育活动缺行为指引
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 USYD 官网发布两条消息：Student Bursaries Fund 学生紧急补助的故事，以及 2026 总理科学奖获奖情况。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Student Bursaries Fund：最高 $2,000 紧急补助
+## 01. Student Bursaries Fund：最高 $2,000 紧急补助
 
 **一句话**：11 月 24 日 USYD 官网发布学生 Jasmine 的故事，介绍由捐赠支持的 Student Bursaries Fund。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD News · 2026-11-24](https://www.sydney.edu.au/news-opinion/news/2026/11/24/a-helping-hand-when-jasmine-needed-it-most.html)
 
-## 02. 02 USYD 学者获 2026 总理科学奖
+## 02. USYD 学者获 2026 总理科学奖
 
 **一句话**：11 月 24 日 USYD 官网发布：多位 USYD 研究者在 2026 Prime Minister’s Prizes for Science 中获奖。
 
@@ -42,9 +38,7 @@ Georgina Long 教授获 Prime Minister’s Prize for Science，官网称她的�
 
 > 来源：[USYD News · 2026-11-24](https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html)
 
-## 3. 今日速览
+## 今日速览
 
 - Student Bursaries Fund 提供最高 $2,000 紧急资助；3 年内求助学生增长超 60%，约每月 150 人。
 - 2026 总理科学奖中 USYD 是唯一有多人获奖的机构，Georgina Long 教授获 Prime Minister’s Prize for Science。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

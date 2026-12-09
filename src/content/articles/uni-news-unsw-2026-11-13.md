@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 UNSW 官网三条消息：退役 EV 电池快速检测；五位研究者获心脏研究资助；MapAI Explore 上线。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 EV 电池三分钟体检：$1.3 million 项目
+## 01. EV 电池三分钟体检：$1.3 million 项目
 
 **一句话**：11 月 10 日 UNSW 官网发布：UNSW 与 DY New Energy 合作，研发退役 EV 电池快速健康检测平台。
 
@@ -28,7 +24,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-10](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-researchers-working-to-speed-up-ev-battery-health-checks)
 
-## 02. 02 心脏研究获资助：$2.12 million
+## 02. 心脏研究获资助：$2.12 million
 
 **一句话**：11 月 11 日 UNSW 官网发布：五位 UNSW 研究者获 Heart Foundation 共 $2.12 million 资助，研究心脏病预防、检测和治疗。
 
@@ -38,7 +34,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-11](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-researchers-awarded-2m-for-work-in-heart-health)
 
-## 03. 03 MapAI：用自然语言问空间数据
+## 03. MapAI：用自然语言问空间数据
 
 **一句话**：UNSW 官网发布：City Futures Research Centre 研发的 AI 地图平台 MapAI Explore 11 月在澳洲上线。
 
@@ -48,10 +44,8 @@ MapAI Explore 于 11 月在澳洲上线，来自 UNSW City Futures Research Cent
 
 > 来源：[UNSW Newsroom · 2026-11](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-developed-ai-tool-makes-complex-spatial-data-easier-to-use)
 
-## 4. 今日速览
+## 今日速览
 
 - 原型每个电芯不到三分钟估算 EV 电池健康度。
 - 五位 UNSW 研究者获 Heart Foundation $2.12 million。
 - MapAI Explore 11 月在澳洲上线。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

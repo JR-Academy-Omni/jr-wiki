@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 本周三条更新，覆盖校园科研、创业支持和前沿研究三个方向。UNSW 研究团队 4 月推出中英双语 AI 伴侣 Tom 和 Mia，由中国留学生深度参与设计，ARC Laureate 实验室出品，专为留学孤独感和语言障碍问题开发。5 月，UNSW Founders 与 NSW 政府联合启动 $400 万 Impact X 女性创业加速计划，10 周全额资助，面向医疗健康领域创业者，7 月 1 日开放申请。同月，UNSW 演化生物学家参与合著的论文在 PNAS 发表，提出「可进化 AI」有潜力成为地球 40 亿年来第九大演化跃迁。三条横跨校园工具、创业生态和科学前沿，每条对留学生的意义各有侧重。
 
 ## 01. UNSW 推出中英双语 AI 伴侣 Tom & Mia：由中国留学生参与设计，专治留学孤独感
@@ -54,10 +50,8 @@ UNSW 演化生物学家参与合著的论文「Evolvable AI: Threats of a new ma
 
 > 来源：[UNSW Newsroom · May 2026](https://www.unsw.edu.au/newsroom/news/2026/05/evolvable-ai-are-we-on-the-brink-of-the-next-major-evolutionary-transition)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · AI 伴侣 Tom & Mia**：中英双语；由 UNSW 中国留学生参与设计；ARC Laureate 实验室出品；专为留学孤独感设计；「有温柔阻力的朋友」而非应和机器；可直接使用
 - **02 · $400 万 Impact X 女性创业加速**：UNSW × NSW 政府；10 周全免费；医疗健康创新方向；George Institute / Westpac 导师网络；7 月 1 日开放申请
 - **03 · PNAS 可进化 AI 论文**：UNSW 演化生物学家合著；eAI 可达尔文式演化；生态系统 vs 育种两种情景；有潜力成地球第九大演化跃迁；CS/AI/生物信息学 PhD 方向参考
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

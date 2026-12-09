@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学本周两条方向不同但同样值得留意的内容。一条是深度内容：5 月 1 日 USYD 官网发布《A Community of Care》，以真实留学生 Budmi Rajapakse 的经历展示学校国际生支持体系（学生会 + 院系导师网络 + 国际学生顾问）的实际运转，是选校阶段了解 USYD「配套到底实不实」最直接的参考窗口。另一条是奖学金提醒：副校长国际奖学金计划（VCISS）2026 年对全体国际本科和授课型研究生开放，部分获奖者额外追加高达 6 万澳元资助，需要主动申请（不自动评估），建议入学申请时同步提交。
 
 ## 01. USYD 深度报道：一个社区如何实际改变国际留学生的生命轨迹
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD Scholarships · Vice-Chancellor's International Scholarships Scheme](https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 国际生支持报道**：Community of Care 深度记录 USYD 多层支持链（学生会 + 院系导师 + 国际学生顾问）；真实留学生故事作为支撑；选校必读参考
 - **02 · 副校长国际奖学金 2026**：最高追加 6 万澳元；全体国际本科/研究生开放；需主动申请，不自动评估；建议入学申请时同步提交奖学金申请
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

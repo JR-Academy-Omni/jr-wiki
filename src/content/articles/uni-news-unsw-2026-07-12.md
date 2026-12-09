@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-07-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-07-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW Scientia Professor Jane McAdam AO 荣获 2026 年 Gerda Henkel Prize（奖金 €100,000），该奖项是德国 Gerda Henkel 基金会每两年颁发一次的人文社科领域全球顶级荣誉，表彰 McAdam 教授在国际难民法和气候相关人口迁移领域的开创性研究与政策影响。与此同时，UNSW 两位教授 Prof Alec Welsh（临床医学）和 Prof Tracie Barber（机械工程）成功入选美国 ARPA-H 的 Making Obstetrics Care Smart（MOCS）项目，成为全球唯一一支来自美国以外的团队，获资助高达 240 万澳元，用于开发 AI 驱动的无创胎儿监测系统。
 
 ## 01. UNSW 法学权威斩获 €10 万 Gerda Henkel Prize：难民法与气候迁移研究享誉全球
@@ -42,9 +38,7 @@ UNSW 团队是 MOCS 项目中唯一一支来自美国以外的参与团队。MOC
 
 > 来源：[UNSW Newsroom · 2026-07-10](https://www.unsw.edu.au/newsroom/news/2026/07/unsw-teams-secure-funding-to-advance-fetal-monitoring)
 
-## 3. 今日速览
+## 今日速览
 
 - 法学国际大奖：Jane McAdam 教授斩获 Gerda Henkel Prize（€100,000），难民法 + 气候迁移研究获全球人文社科最高荣誉，11 月杜塞尔多夫颁奖
 - ARPA-H 医工资助：UNSW 全球唯一非美团队入选 MOCS 项目，获资助 $A240 万，开发 AI 无创胎儿监测系统，项目总规模 US$9070 万
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

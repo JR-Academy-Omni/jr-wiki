@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 2026 年 5 月 1 日，Adelaide University 正式成立——University of Adelaide 与 University of South Australia（UniSA）完成合并，成为澳大利亚规模最大的大学之一，约 7 万名在读学生。现有在读国际留学生学籍、学分、奖学金默认平移，2026 年第二学期起新录取以新大学名义发放 offer 和 CoE。与此同时，QS 世界大学学科排名 2026 年版公布，Adelaide University 首年参评即以 22 个学科跻身全球前百，工程、矿业、农学、护理、教育等领域排名突出。
 
 ## 01. Adelaide University 5 月 1 日正式成立：7 万学生，国际生学籍默认平移
@@ -42,9 +38,7 @@ QS 世界大学学科排名（QS World University Rankings by Subject）2026 年
 
 > 来源：[Adelaide University News · 2026-04](https://adelaide.edu.au/about/news/2026/adelaide-university-scores-global-subject-recognition-/)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Adelaide University 正式成立**：5 月 1 日 Uni Adelaide + UniSA 完成合并，7 万学生；在读国际生学籍默认平移；2026 S2 起新录取以新大学名义发 offer 和 CoE
 - **02 · QS 学科排名 2026**：Adelaide University 首年参评 22 个学科进全球前百；工程、矿业、农学、护理、教育是主要优势方向；对比同类学校选专业的重要参考
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

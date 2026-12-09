@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 莫纳什大学 5 月迎来两条具有实质意义的新闻：5 月 21 日，澳大利亚研究委员会（ARC）公布 Linkage Projects 2025 Round 2 结果，Monash 主导 8 个校企合作研究项目获批，总额 $5.4M，研究方向涵盖超低能耗半导体、AI 视频安防、聚合物药物递送，以及难民医生在澳获得医学资质的路径研究；同期，Monash 宣布领衔澳洲失智症临床实践指南十余年来的首次重大更新，公众咨询期至 2026 年 7 月 6 日。两条消息一条指向理工科研资源扩张，一条指向医学与公共卫生政策制定，对正在申请 Monash 相关方向的学生均具有直接参考价值。
 
 ## 01. ARC Linkage Projects：Monash 主导 8 项校企合作、斩获 $5.4M
@@ -42,9 +38,7 @@ Monash University 宣布启动澳洲失智症临床实践指南（Dementia Clini
 
 > 来源：[Monash Medicine News · 2026-05-13](https://www.monash.edu/medicine/news/latest/2026-articles/monash-university-calls-for-public-input-on-first-dementia-guidelines-update-in-a-decade)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · ARC Linkage 8 项 $5.4M**：5月21日 ARC 官宣；Monash 主导 8 项校企研究；超低能耗晶体管+AI 安防+聚合物药递送+难民医生资质；全国 $9980 万同批次
 - **02 · 失智症指南 10 年首更新**：Monash 领衔；卫生部委托；5/11–7/6 公众咨询；新疗法+康复+减药+临终照护全覆盖；医疗/公卫/政策方向 PhD 入口
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

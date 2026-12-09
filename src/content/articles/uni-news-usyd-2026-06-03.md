@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-06-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-06-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 3 日，悉尼大学两条重要更新：ARC Linkage 支持 16 项 USYD 主导产学研合作约 $860 万（氢能+农业+塑料循环），以及 MySydney 计划 2022 届首批 158 名学生完成本科学业，3,101 人已受益年均 $8,500 奖学金。
 
 ## 01. 澳洲政府支持 16 项 USYD 产学研合作：ARC Linkage Projects 最新轮 · 氢能 + 农业 + 塑料循环 · 约 $860 万
@@ -42,11 +38,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD News · 2026-05-21](https://www.sydney.edu.au/news-opinion/news/2026/05/21/first-mysydney-scholars-graduate-under-equity-scheme.html)
 
-## 3. 今日速览
+## 今日速览
 
 - ARC Linkage 全国 178 项目 $9980 万 · USYD 获批 16 项约 $860 万
 - 研究方向：氢能系统 / 可持续农业 / 环保塑料循环
 - MySydney 首届 158 名毕业 · 3101 人已受益 · $8500/年最长 5 年
 - 国际生奖学金另见：sydney.edu.au/scholarships/international.html
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

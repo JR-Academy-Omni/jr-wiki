@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-11-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-11-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 10 月 29 日-11 月 3 日，莫纳什大学官网发布三条消息：Monash 与东南大学在苏州迎来首批 288 名本科工程新生，采用 2+2 模式；MIPS 参与 $14.5 million 的 Heart Foundation 资助池；Monash 牵头的研究追踪 7,434 名澳洲人，发现退休前后孤独感没有变化。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 苏州首批本科生：288 名本科 · 2+2 工程项目
+## 01. 苏州首批本科生：288 名本科 · 2+2 工程项目
 
 **一句话**：10 月 29 日 Monash 官网发布：Monash 与东南大学在苏州的联合国际学院迎来首批 288 名本科工程新生和 444 名研究生，本科为 2+2 模式，后两年在墨尔本 Clayton 校区。
 
@@ -30,7 +26,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash News · 2026-10-29](https://www.monash.edu/news/articles/monash-suzhou-welcomes-inaugural-cohort-of-288-undergraduate-engineering-students)
 
-## 02. 02 心脏健康科研：$14.5 million 资助池
+## 02. 心脏健康科研：$14.5 million 资助池
 
 **一句话**：11 月 3 日 Monash 官网发布：MIPS 参与 Heart Foundation 的 $14.5 million 资助池，Rebecca Ritchie 教授将研究绝经如何影响 Mounjaro 对心脏的作用。
 
@@ -42,7 +38,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash News · 2026-11-03](https://www.monash.edu/news/articles/mips-research-targets-post-menopause-heart-health)
 
-## 03. 03 退休与孤独感：追踪 7,434 人近二十年
+## 03. 退休与孤独感：追踪 7,434 人近二十年
 
 **一句话**：11 月 2 日 Monash 官网发布：Monash 牵头的研究追踪 7,434 名 55 至 75 岁的澳洲人近二十年，发现退休前后三年孤独感没有变化。
 
@@ -54,10 +50,8 @@ Dr Kunz 说，孤独感从 60 多岁后期开始持续上升，政策应关注�
 
 > 来源：[Monash News · 2026-11-02](https://www.monash.edu/news/articles/retirement-does-not-make-older-australians-more-lonely)
 
-## 4. 今日速览
+## 今日速览
 
 - Monash 与东南大学苏州联合国际学院迎来首批 288 名本科工程新生，2+2 模式，后两年在 Clayton 校区。
 - MIPS 参与 $14.5 million 的 Heart Foundation 资助池，Rebecca Ritchie 教授研究绝经对 tirzepatide 心脏作用的影响。
 - Monash 研究追踪 7,434 名 55-75 岁澳洲人近二十年，发现退休前后三年孤独感没有变化。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-07-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-07-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 本月两条值得关注的消息。QS 世界大学排名 2027 中，Monash 跃升至全球第 31 位，从上一年第 36 位上升 5 名，创下历史最佳成绩，官方描述为「its strongest performance to date」。与此同时，Monash 医学院 Professor Merlin Thomas 团队与 Monash 旗下 Atisama Therapeutics 联合获得澳大利亚联邦政府医疗研究未来基金（MRFF）逾 1500 万澳元资助，推进吸入式 RNA 疗法 RB042 针对慢性肺病（COPD）的 Phase I 临床试验。一条是机构国际竞争力的直接体现，一条是转化医学「大学→spinout→临床」完整路径的典型案例。
 
 ## 01. Monash 跃升 QS 全球第 31——历史最佳，澳洲前三
@@ -42,9 +38,7 @@ RB042 疗法的机制是通过雾化吸入装置将 RNA 药物直接送入肺部
 
 > 来源：[Monash Medicine News · 2026-07-02](https://www.monash.edu/medicine/news/latest/2026-articles/monash-and-spinout-atisama-therapeutics-secure-$15-million-mrff-grant)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · QS 全球第 31 历史最佳**：从第 36 升 5 名；「its strongest performance to date」；全球前 2.1%；澳洲 QS 2027 前三；在申同学简历背书直接写「全球前 35」
 - **02 · 联邦 1500 万 MRFF 资助**：Prof Merlin Thomas 主导；Atisama Therapeutics 联合；吸入式 RNA 疗法 RB042；COPD Phase I 临床试验；Monash「研究→spinout→临床」完整生态
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

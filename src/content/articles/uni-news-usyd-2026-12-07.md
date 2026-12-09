@@ -12,17 +12,11 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-12-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-12-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 近几天悉尼大学官网的三条消息，逐条整理如下。
 
-## 01. 01 悉大两位博士生拿下 NSW 国际教育奖
+## 01. 悉大两位博士生拿下 NSW 国际教育奖
 
 **一句话**：USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。
-
-USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。
 
 官网原文：Each year, the NSW International Education Awards recognise international students, organisations and programs making meaningful contributions to international education across the state.
 
@@ -32,11 +26,9 @@ OurFutures Institute 由 Matilda Centre 的 Maree Teesson 教授和 Nicola Newto
 
 > 来源：[University of Sydney Student News · 2026-12-01](https://www.sydney.edu.au/study/student-life/student-news/2026/12/01/celebrating-our-2026-nsw-international-education-awards-winners.html)
 
-## 02. 02 悉大两位学者获总理科学奖
+## 02. 悉大两位学者获总理科学奖
 
 **一句话**：USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。
-
-USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。
 
 官网原文：Professor Long’s clinical and scientific breakthroughs have improved survival tenfold for people with stage IV melanoma and 24-fold for those with brain metastases.
 
@@ -46,11 +38,9 @@ Li 副教授的研究把工业 CO2 排放转化为乙烯，官网称其碳效率
 
 > 来源：[University of Sydney News · 2026-11-24](https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html)
 
-## 03. 03 WHO 首席护理官获悉大荣誉博士
+## 03. WHO 首席护理官获悉大荣誉博士
 
 **一句话**：USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。
-
-USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。
 
 官网原文：Dr Amelia Latu Afuhaamango Tuipulotu has been admitted to the degree of Doctor of Nursing (honoris causa), in recognition of her outstanding leadership and contributions to global healthcare.
 
@@ -60,10 +50,8 @@ USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tui
 
 > 来源：[University of Sydney News · 2026-12-04](https://www.sydney.edu.au/news-opinion/news/2026/12/04/dr-amelia-latu-afuhaamango-tuipulotu-receives-honorary-doctorate.html)
 
-## 4. 今日速览
+## 今日速览
 
 - USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。
 - USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。
 - USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

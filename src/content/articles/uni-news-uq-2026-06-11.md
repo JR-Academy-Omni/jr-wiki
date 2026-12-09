@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-06-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-06-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 11 日 UQ News 发布三条值得关注的消息：皮肤科专家 Professor H. Peter Soyer 在 2026 年国王生日荣誉中荣获 AO 勋章，表彰其在 3D 皮肤成像与 AI 黑色素瘤检测领域的长期贡献；UQ 牵头建设的 WildObs 平台正式上线，用 AI 帮助保育研究者处理海量野外摄像头照片，速度比人工快 10 倍；UQ 与 ITA 正式合作成为全球第 2 个 ITA 学术中心，推出 6 门反兴奋剂认证课，师生可享折扣。
 
 ## 01. 皮肤科专家 Prof. Soyer 荣获 AO 勋章，3D 成像 + AI 黑色素瘤研究全球领先
@@ -54,10 +50,8 @@ UQ 与国际检测机构（ITA）正式确立合作协议，成为全球第二�
 
 > 来源：[UQ News · 2026-06](https://news.uq.edu.au/2026-06-uq-track-secure-australias-clean-sport-future)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 学术荣誉**：Frazer Institute 皮肤科中心主任 Prof. Soyer 荣获澳洲 AO 勋章；3D 成像 + AI 皮肤镜黑色素瘤研究全球领先
 - **02 · 科研合作**：UQ 主导 WildObs 平台上线；AI 识别速度比人工快 10 倍；ARDC + TERN 联建；保育研究效率大幅提升
 - **03 · 课程开放**：UQ 成全球第 2 ITA 学术中心；6 门反兴奋剂认证课面向师生；2032 布里斯班奥运会重要布局
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

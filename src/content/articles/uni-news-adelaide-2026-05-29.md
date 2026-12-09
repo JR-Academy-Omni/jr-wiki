@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-29**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-29` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 阿德莱德大学本周两条动态：5 月 25 日，2026 年 Playford Memorial Trust 向 45 名学生颁发奖学金，覆盖精准农业、工程技术、航天产业、农村教育等南澳战略方向，来自区域的学生占比较高；5 月 26 日，Sam Schulz 副教授与 Sarah McDonald 博士的研究发表于《Gender and Education》，指出网络男权圈子（manosphere）算法正在加速澳洲课堂的性别暴力现象，女教师成为主要受冲击群体，现有政策框架明显滞后。两条横跨奖学金支持与教育公平研究——任何考虑 Adelaide 的同学都值得读完。
 
 ## 01. Playford Memorial Trust 2026 颁奖：45 名学生、农业工程航天全覆盖
@@ -42,9 +38,7 @@ Schulz 副教授在研究中指出：「性别歧视和厌女在学校并不是�
 
 > 来源：[Gender and Education · 阿德莱德大学 · 2026-05-26](https://www.tandfonline.com/doi/full/10.1080/09540253.2026.2617572)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Playford 奖学金 2026**：45 名阿大学生获颁；覆盖精准农业/工程/航天/农村教育；来自区域学生为重点资助群体；每年 8-9 月开放申请
 - **02 · 网络男权与课堂安全**：Sam Schulz + McDonald 研究刊登《Gender and Education》；manosphere 算法把 10-12 岁男孩纳入用户池；女教师受冲击最明显；政策框架严重滞后
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

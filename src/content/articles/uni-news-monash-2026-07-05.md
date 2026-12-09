@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-07-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-07-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 近期两条重要消息同步落地。其一，Monash 在 US News 2026-2027 最佳全球大学排名中位列全球第 38，与来自 105 个国家逾 2,250 所高校同台，自 2021 年起连续锚定全球前 40，研究影响力维度稳固。其二，Monash 完成研究领导层重组：Professor Christina Twomey 已于 6 月 29 日出任 Pro Vice-Chancellor（Researcher Development），Professor Antoine van Oijen 将于 8 月 10 日接任 Pro Vice-Chancellor（Research），两位新任副校长分别来自澳大利亚研究委员会高层和哈佛医学院背景，标志着 Monash 科研战略进入新阶段。
 
 ## 01. Monash 全球第 38：US News 2026-2027 连续锚定前 40
@@ -42,9 +38,7 @@ Professor Antoine van Oijen 将于 2026 年 8 月 10 日正式接任 Pro Vice-Ch
 
 > 来源：[Monash University News · 2026-05](https://www.monash.edu/news/articles/monash-university-appoints-new-senior-leaders-in-research)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · US News 全球第 38**：2026-2027 年度；2250+ 所高校 105 国同场；自 2021 年连续锚定前 40；研究影响力 + 国际合作频次主导评估
 - **02 · 研究副校长双新任**：Twomey（ARC 首席研究官背景）6/29 接任研究员发展 PVC；van Oijen（哈佛医学院 + 25 年分子生物物理经验）8/10 接任研究 PVC；PhD 申请咨询 8 月后由新团队主导
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

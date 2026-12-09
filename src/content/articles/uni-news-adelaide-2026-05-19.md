@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 University of Adelaide 本周集中开放三个面向国际生的奖学金截止窗口。Adelaide Launch Your Future ASEAN Scholarship（50%学费+10,000澳元现金补贴）与 Global Academic Excellence Scholarship（50%学费）同日截止于2026年5月22日，适用于S2 2026新生；两个奖学金均通过学位申请自动评估，无需单独申请。Research Training Program（RTP）科研奖学金面向研究型硕士/博士，截止2026年6月7日，支持全额学费豁免 + 年度补贴36,500澳元 + OSHC医疗保险全覆盖。三个窗口均在未来三周内关闭，对正在评估S2入学或研究型学位选项的国际生来说，是近期最集中的奖学金申请机会。
 
 ## 01. ASEAN Scholarship + Global Academic Excellence：同日5月22日截止，提交学位申请即自动评估
@@ -54,10 +50,8 @@ Adelaide在哪些方向具有竞争优势？从研究生态来看，能源工程
 
 > 来源：[Adelaide University · Research Training Program Scholarship 2026](https://international.adelaide.edu.au/admissions/scholarships)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · ASEAN Scholarship**：东南亚11国学生；50%学费+$10,000现金补贴；5月22日截止；提交学位申请自动评估，无需单独申请
 - **02 · Global Academic Excellence**：所有国际生；50%学费；5月22日截止；提交学位申请自动评估；与ASEAN不可叠加
 - **03 · RTP科研奖学金**：研究型硕士/博士；全额学费+36,500澳元/年+OSHC；6月7日截止；先联系导师确认名额再正式申请
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

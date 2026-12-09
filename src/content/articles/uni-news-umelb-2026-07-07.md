@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-07-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-07-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UMelb 今天两条方向截然不同。第一条，Baillieu 图书馆档案与特别馆藏部门通过 Pitt Bequest 基金入藏一部 1494 年版《女巫之锤》（Malleus Maleficarum），成为澳大利亚公立馆藏中该书最早的版本，9 月 10 日将在 Spotlight 系列中公开展示。第二条，University of Melbourne 联合皇家儿童医院、Monash Medical Centre 和 Austin Health 完成一项 12 个月多中心真实世界研究，追踪了 103 名耐药儿童癫痫患者接受 CBD 治疗的情况，发现坚持治疗患儿中 77% 出现改善，成果发表于《Epilepsy and Behavior》期刊。
 
 ## 01. 1494 年版《女巫之锤》入藏 UMelb Baillieu 图书馆：澳洲公立馆藏最早版本
@@ -42,9 +38,7 @@ University of Melbourne、皇家儿童医院（The Royal Children's Hospital）�
 
 > 来源：[UMelb Newsroom · 2026-07](https://www.unimelb.edu.au/newsroom/news/2026/july/advancement-in-drug-resistant-paediatric-epilepsy-treatment)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 《女巫之锤》1494 年版入藏**：澳洲公立馆最早版本；Anton Koberger 印本；Pitt Bequest 购置用于历史学教学；9 月 10 日 Spotlight 系列展览
 - **02 · CBD 儿童癫痫多中心研究**：103 名患儿 / 12 个月 / 77% 改善；UMelb + 皇家儿童医院 + Monash + Austin Health；Dr Daniel Perkins 领衔；《Epilepsy and Behavior》发表
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

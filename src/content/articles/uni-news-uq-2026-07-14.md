@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-07-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-07-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 本周三条新闻方向各异但都值得留意。听觉研究中心主任 Prof Piers Dawes 在世界误音恐惧症意识日（7 月 9 日）发布研究，将这种对特定声音的过度反应定义为可识别的神经科学状况；7 月 10 日，UQ 生态学家 Dr Christopher Lawson 联合全球 16 家机构发布公民科学 10 条改进建议，直指这个领域的可持续性危机；7 月 13 日，UQ 第 15 任校监 Prof Mary O'Kane AC 正式就任，成为 UQ 建校以来首位女性校监。三条分别对应听觉神经科学、生态研究方法、机构治理三条线，任何一条都值得在选专业前看一遍。
 
 ## 01. 嫌弃咀嚼声是病——误音恐惧症不是矫情，是神经科学
@@ -54,10 +50,8 @@ UQ 本周三条新闻方向各异但都值得留意。听觉研究中心主任 P
 
 > 来源：[UQ News · 2026-07-13](https://news.uq.edu.au/2026-07-uq-honours-outgoing-chancellor-eve-leadership-change)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 误音恐惧症研究**：Prof Piers Dawes + 印度 AIISH 合作；对特定声音过度反应是神经科学状况，不是矫情；走 Audiology / Psychology 值得关注 UQ 听觉中心
 - **02 · 公民科学 16 机构**：Dr Lawson 主导 10 条建议；「靠无偿志愿者在运转，不可持续」；走 Ecology / Environmental Science 方向的研究方法入口
 - **03 · 首位女性校监**：Prof Mary O'Kane AC 7 月 13 日就任第 15 任校监；UQ 建校以来首位女性校监；Senate 选举产生
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

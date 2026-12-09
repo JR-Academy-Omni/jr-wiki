@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-11-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 19 日和 20 日，昆士兰大学官网发布两条科研新闻：一条是利用引力场传递信息的实验，一条是本科毕业班学生参与的农业工程项目。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 用引力场隔墙传出单词 Gravity
+## 01. 用引力场隔墙传出单词 Gravity
 
 **一句话**：11 月 19 日 UQ 官网发布：物理团队在 Parnell Building 隔着砖墙，用引力场变化传出了单词 Gravity。
 
@@ -30,7 +26,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-11-19](https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity)
 
-## 02. 02 机械工程毕业班为草莓育种做测量设备
+## 02. 机械工程毕业班为草莓育种做测量设备
 
 **一句话**：11 月 20 日 UQ 官网发布：机械工程大四学生为昆州 Department of Primary Industries 的草莓育种项目做了测表皮强度的原型工具。
 
@@ -42,9 +38,7 @@ DPI 育种人员的评价：The new device takes a bit longer than the manual wa
 
 > 来源：[UQ News · 2026-11-20](https://news.uq.edu.au/2026-11-strawberry-skins-strength-measured-student-device)
 
-## 3. 今日速览
+## 今日速览
 
 - UQ 物理团队移动 1.8 吨电梯配重改变引力场，隔墙传出单词 Gravity，速率每分钟 1 bit。
 - 机械工程毕业班学生为昆州草莓育种项目做出测表皮强度的原型设备。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

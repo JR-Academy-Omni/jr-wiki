@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-07-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-07-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学这周两条新闻方向截然不同，但都在讲「合作与开放」。一条是 7 月 5 日与印度泰米尔纳德邦 TIDCO 签署 MoU，将在泰米尔纳德知识城共建新兴技术中心，聚焦量子计算与农业科技；另一条是墨大主办的 Asialink 宣布换帅，贸易外交老将 Bruce Gosper AM 接任咨询委员会主席。两条合在一起，墨大在「澳洲 × 亚洲」科技合作与外交人才方向上的布局这周都迈出了实质性的一步。
 
 ## 01. UMelb × TIDCO：量子计算 + 农业科技中心落地泰米尔纳德知识城
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-07](https://www.unimelb.edu.au/newsroom/news/2026/july/bruce-gosper-am-appointed-new-chair-of-asialink-council)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · UMelb × TIDCO MoU**：7 月 5 日签署；泰米尔纳德知识城 20,000 sq ft 新兴技术中心；量子计算 + 农业科技双线；基础 / 应用 / 转化研究 + 联合 R&D + 原型测试 + 课程开发四大方向
 - **02 · Asialink 新主席**：Bruce Gosper AM（前 Austrade CEO / 前驻新加坡高专 / 亚开行副总裁）接任咨询委员会主席；接棒 Peter Varghese AO（在任 2021 起）；Australia-Asia Leadership Fellowship 是入圈通道
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

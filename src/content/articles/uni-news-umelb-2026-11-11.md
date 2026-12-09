@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-11-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-11-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 4 日 - 11 月 9 日 UMelb 官网发布两条消息：COP31 代表团；房贷利率研究。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 墨大代表团去 COP31：土耳其安塔利亚
+## 01. 墨大代表团去 COP31：土耳其安塔利亚
 
 **一句话**：11 月 9 日 UMelb 官网发布：墨大代表团参加在土耳其安塔利亚开幕的联合国年度气候大会 COP31。
 
@@ -32,7 +28,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-11-09](https://www.unimelb.edu.au/newsroom/news/2026/november/melbourne-experts-strengthening-climate-partnerships-and-policy-at-cop31)
 
-## 02. 02 澳洲房贷每年多付 $6000：International Review of Finance
+## 02. 澳洲房贷每年多付 $6000：International Review of Finance
 
 **一句话**：11 月 4 日 UMelb 官网发布：墨大研究发现，澳洲房贷利率长期高于按资本市场融资成本推算的基准。
 
@@ -46,9 +42,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-11-04](https://www.unimelb.edu.au/newsroom/news/2026/november/the-mortgage-mark-up-costing-australian-homebuyers)
 
-## 3. 今日速览
+## 今日速览
 
 - 墨大代表团参加在土耳其安塔利亚开幕的联合国年度气候大会 COP31。
 - 墨大研究发现，澳洲房贷利率长期高于按资本市场融资成本推算的基准。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

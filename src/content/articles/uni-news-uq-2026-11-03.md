@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-11-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 10 月 30 日-11 月 2 日，UQ 官网发布三条消息：UQ Medical School 迎来第 90 年，累计 18,000 名毕业生，1939 年起设在 Herston；Xiwang Zhang 团队在 Science 发表分子分离膜，分离精度比标准过滤膜提升十倍；UQ 参与 Lockheed Martin 牵头的高速飞行移动发射项目，昆州政府投入 $6.38 million。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 医学院 90 周年：累计 18,000 名毕业生
+## 01. 医学院 90 周年：累计 18,000 名毕业生
 
 **一句话**：10 月 30 日 UQ 官网发布：UQ Medical School 迎来第 90 年，院长谈到 AI 等技术进入医疗后，医生提供的人文关怀仍是医学核心。
 
@@ -30,7 +26,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-10-30](https://news.uq.edu.au/2026-10-shaping-future-medicine-uq-medical-school-turns-90)
 
-## 02. 02 分子分离膜：Science 论文 · 精度提升十倍
+## 02. 分子分离膜：Science 论文 · 精度提升十倍
 
 **一句话**：10 月 30 日 UQ 官网发布：Xiwang Zhang 教授团队的新型分离膜发表在 Science，与标准过滤膜相比分离精度提升十倍。
 
@@ -42,7 +38,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-10-30](https://news.uq.edu.au/2026-10-supercharged-molecule-highway-could-transform-industrial-processing)
 
-## 03. 03 移动发射平台：昆州政府投入 $6.38 million
+## 03. 移动发射平台：昆州政府投入 $6.38 million
 
 **一句话**：11 月 2 日 UQ 官网发布：UQ 将参与一个昆州政府资助的联盟，在昆州开发高速飞行研发测试用的移动发射能力。
 
@@ -54,10 +50,8 @@ UQ 的 Dr Michael Heitzmann 提到两个优势：昆州纬度带来 launch effic
 
 > 来源：[UQ News · 2026-11-02](https://news.uq.edu.au/2026-10-uq-support-development-mobile-launcher-high-speed-flight-r-and-d)
 
-## 4. 今日速览
+## 今日速览
 
 - UQ Medical School 迎来第 90 年，累计 18,000 名毕业生，1939 年起设在 Herston。
 - Xiwang Zhang 团队在 Science 发表分子分离膜，分离精度比标准过滤膜提升十倍。
 - UQ 参与 Lockheed Martin 牵头的高速飞行移动发射项目，昆州政府投入 $6.38 million。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

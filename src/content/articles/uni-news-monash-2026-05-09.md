@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 近期两条重要更新。2026 年新哥伦比亚计划（NCP）21 名 Monash 学生获政府奖学金赴中国、日本、马来西亚和韩国，是 Monash 自 2014 年参与该计划以来规模最大的一届，涵盖法律、工程、生物医学、IT 和人文专业；2027 年 NCP 奖学金申请截止日期为 2026 年 5 月 19 日 16:00 AEST，距今约 10 天，所有在读本科生均可申请。同时，Monash 面向全体在校学生（含国际学生）推出支持包：最高 $50 预付卡、免费流感疫苗、交通优惠和校园免费食物，覆盖澳洲所有校区。
 
 ## 01. NCP 2026：21 名 Monash 学生赴华日韩，2014 以来最大规模；2027 申请截止 5 月 19 日
@@ -42,9 +38,7 @@ Monash University 面向澳洲本部全体在读学生（含国际学生）推�
 
 > 来源：[Monash · Student Support](https://www.monash.edu/students/support/international)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · NCP 2026 · 21 人赴华日韩**：2014 以来最大规模；涵盖法律 / 工程 / 生物医学 / IT / 人文；**2027 申请截止 5 月 19 日 16:00 AEST**——10 天倒计时，Monash 在读本科生均可申请
 - **02 · 全校学生福利包**：$50 预付卡 + 免费流感疫苗 + 交通优惠 + 免费食物；覆盖澳洲所有校区；含国际学生；5 月流感季正是接种好时机
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

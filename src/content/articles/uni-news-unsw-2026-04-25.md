@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-04-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-04-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 4 月一连串研究和招生动作把工程、医学、国际化三条线一起点亮：化学学院团队把氢燃料电池功率推高 75%，目标货运和航空清洁能源；多名研究人员获 NHMRC 重磅奖项，UNSW 在澳洲医学研究排名稳定前 3；面向国际学生（含中国留学生）的奖学金组合再次加码，Scientia 全奖、20% 学费减免、AUD 10,000 一次性可叠加申请，截止时间已延至 04-24。三条放一起看，是 UNSW 在科研投入和国际生支持上的最新一组明牌动作。
 
 ## 01. UNSW 氢能燃料电池新设计 +75% 功率：清洁能源货运、航空的实质性推进
@@ -54,10 +50,8 @@ UNSW 4 月推出（含此前已有项目的延期和加码）针对国际学生�
 
 > 来源：[studyabroadprogramguides.com · UNSW Scholarships](https://www.scholarships.unsw.edu.au/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 工程突破**：UNSW 化学学院氢能燃料电池新设计 +75% 功率；目标货运 + 航空清洁能源；Chemical / Materials Eng 方向利好
 - **02 · 学术荣誉**：UNSW 多名研究人员获 NHMRC 重磅奖项；UNSW Medicine 稳定澳洲前 3；走医学 PhD 的同学导师资源好
 - **03 · 国际生支持**：UNSW 国际生奖学金组合加码——Scientia 全奖 / 20% 学费减 / AUD 10,000 一次性可叠加；截止 04-24
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

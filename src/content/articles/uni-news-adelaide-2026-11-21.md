@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 19 日和 20 日，阿德莱德大学官网发布两条研究新闻，一条关于虚假信息感知与民主信任，一条关于蝙蝠传播疾病。下面逐条看，引用的英文都来自官网原文。
 
-## 01. 01 虚假信息感知影响民主信任
+## 01. 虚假信息感知影响民主信任
 
 **一句话**：11 月 20 日 Adelaide University 官网发布一项新研究：研究者请 123 名有投票资格的选民追踪自己感知到的虚假信息接触情况。
 
@@ -30,7 +26,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-20](https://adelaide.edu.au/about/news/2026/misinformation-perception-shapes-support-of-democracy/)
 
-## 02. 02 蝙蝠传播疾病与气候变化
+## 02. 蝙蝠传播疾病与气候变化
 
 **一句话**：11 月 19 日 Adelaide University 官网发布：研究者梳理了蝙蝠传播疾病的传播、预防和管理，指出气候变化和栖息地流失正在给蝙蝠种群带来压力。
 
@@ -42,9 +38,7 @@ School of Animal and Veterinary Sciences 的 Associate Professor Wayne Boardman 
 
 > 来源：[Adelaide University News · 2026-11-19](https://adelaide.edu.au/about/news/2026/climate-change-and-habitat-loss-could-fuel-deadly-bat-borne-dise/)
 
-## 3. 今日速览
+## 今日速览
 
 - 123 名选民追踪虚假信息感知；超过 50% 表示看到过自己认为是虚假信息的内容。
 - 气候变化和栖息地流失给蝙蝠种群加压；极端高温可能增加蝙蝠排出的病毒量。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

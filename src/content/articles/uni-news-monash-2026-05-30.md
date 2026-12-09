@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 研究团队 5 月 22 日在澳大利亚研究委员会（ARC）Linkage Projects 2025 Round 2 中获得 540 万澳元，8 个项目横跨超低能耗晶体管、AI 视频异常检测、生物药物缓释和难民医生注册路径，参与本轮总额 9980 万澳元的国家科研投资。与此同时，2026 年度 John Monash Scholarship 揭晓，全国 18 位顶尖澳洲毕业生入选，Monash 校友 Georgia Leak 获此殊荣，将获每年 $100,000 澳元、最长 3 年的资助前往全球顶尖机构攻读研究生学位。
 
 ## 01. Monash 斩获 ARC Linkage $5.4M：8 项目覆盖医疗 AI 半导体法律
@@ -42,9 +38,7 @@ Monash University 研究团队 5 月 22 日在澳大利亚研究委员会（ARC�
 
 > 来源：[Monash University News · 2026](https://www.monash.edu/news/articles/monash-alumna-awarded-prestigious-john-monash-scholarship-2026)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · ARC $5.4M 科研资助**：8 项目 · 超低能耗晶体管（半导体）+ 视频异常检测（AI）+ 生物药物缓释（药学）+ 难民医生注册路径（法律）· ARC 2025 Round 2 总额 $9980 万
 - **02 · John Monash Scholarship 2026**：全国 18 人 · Monash 校友 Georgia Leak 获选 · 每年 $100,000 澳元 · 最长 3 年 · 资助全球顶尖机构研究生深造
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

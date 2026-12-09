@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 本周三条研究值得留意。其一：化学工程学院 Prof. Shi-Zhang Qiao 团队5月21日在《Nature Energy》发表快充电池研究，软包电池6分钟充至85%以上电量，能量密度240.4 Wh/kg，500次快充循环后保留76%容量，为电动车应用铺路。其二：研究团队追踪超过2万名南澳学生从小学升中学全过程，发现快乐感、乐观感、坚持度等所有心理测量维度同步下滑，影响持续超两年，女生和偏远地区学生更为明显。其三：Prof. Nancy Arthur 团队揭示澳洲建筑业61%技能缺口背后，女性不入行的核心障碍不是薪资，而是职场文化与职业晋升可见度——三条研究横跨能源材料、教育心理、劳动力研究三条线。
 
 ## 01. Adelaide Nature Energy论文：6分钟快充达85%，240Wh/kg，电动车范式有了新路径
@@ -54,10 +50,8 @@ Adelaide University 商法学院 Prof. Nancy Arthur 团队在《Construction Man
 
 > 来源：[Adelaide University News · 2026-05-15](https://adelaide.edu.au/about/news/2026/attracting-young-women-to-careers-in-construction/)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Nature Energy 快充电池**：Qiao 团队6分钟充至85%，240.4 Wh/kg，500次循环76%保留；界面阴离子还原催化解决硅负极难题；ARC Industry Laureate Fellow 带队；化学工程/材料/新能源 PhD 入口
 - **02 · 升学心理健康下滑**：2万+南澳学生追踪；所有正向心理维度全面下滑；女生和偏远地区更严重；影响超两年；挑战「青春期情绪低落正常论」；教育/心理/公卫方向方法论参考
 - **03 · 建筑业女性劳动力**：女性13%/技术工种3%；61%技能缺口；文化+灵活安排+晋升通道比薪资更关键；建筑管理/工程管理/HR方向应用性研究，政策资金稳定
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

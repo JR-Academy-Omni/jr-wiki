@@ -498,7 +498,20 @@ function sourceToMarkdown(label: string, url?: string): string {
 	return `[${label}](${normalized})`;
 }
 
-function renderBlogMarkdown(data: UniNewsData, brand: BrandEntry): string {
+/**
+ * 去掉标题开头与序号重复的编号：mp.newsBodies[].h2 常写成 "01 标题"，
+ * 而 blog 标题本身会加 "01."，不去掉会显示成 "01. 01 标题"。
+ * 只去掉完全等于 idx 且后跟空格的前缀，"2 万+ 学生" 这类数字开头的正文标题不受影响。
+ */
+function stripLeadingIdx(h2: string, idx: string): string {
+	return h2.startsWith(`${idx} `) ? h2.slice(idx.length).trimStart() : h2;
+}
+
+function sameText(a: string, b: string): boolean {
+	return a.replace(/\s+/g, '') === b.replace(/\s+/g, '');
+}
+
+export function renderBlogMarkdown(data: UniNewsData, brand: BrandEntry): string {
 	const mp = data.mp || {};
 	const title = stripHtml(mp.title || `${brand.nameCn} ${data.date}：${data.summary.subLines.join(' + ')}`);
 	const description = stripHtml(mp.lead || `${brand.nameCn} ${data.date} 校园动态：${data.summary.subLines.join('、')}。`);
@@ -507,8 +520,6 @@ function renderBlogMarkdown(data: UniNewsData, brand: BrandEntry): string {
 	const newsBodies = mp.newsBodies || [];
 	const tags = Array.from(new Set(['uni-news', data.school, brand.code.toLowerCase(), brand.nameCn, brand.nameEn]));
 	const keywords = `${brand.nameCn}, ${brand.nameEn}, ${brand.code}, 澳洲留学, 大学新闻, 奖学金, 校园动态`;
-	const articleSlug = `uni-news-${data.school}-${data.date}`;
-	const articleUrl = `https://jiangren.com.au/blog/${articleSlug}`;
 
 	const sections: string[] = [];
 	sections.push('---');
@@ -521,16 +532,13 @@ function renderBlogMarkdown(data: UniNewsData, brand: BrandEntry): string {
 	sections.push(`keywords: ${quoteYaml(keywords)}`);
 	sections.push('---');
 	sections.push('');
-	sections.push(`> 学校：**${brand.nameCn} / ${brand.nameEn}**`);
-	sections.push(`> 日期：**${data.date}**`);
-	sections.push(`> 同步素材：公众号发稿页见 \`${articleUrl}\` 对应运营链路，官网 blog 为这篇 markdown 正文。`);
-	sections.push('');
+	// 学校与日期已在标题、tags 和 publishDate 中，正文直接从导语开始，不放运营备注。
 	sections.push(htmlToMarkdown(mp.lead || `${brand.nameCn} ${data.date} 的重点消息是：${data.summary.subLines.join('、')}。`));
 	sections.push('');
 
 	data.news.forEach((news, index) => {
 		const body = newsBodies[index] || {};
-		const h2 = stripHtml(body.h2 || `${news.h2Main}${news.h2Sub ? '：' + news.h2Sub : ''}`);
+		const h2 = stripLeadingIdx(stripHtml(body.h2 || `${news.h2Main}${news.h2Sub ? '：' + news.h2Sub : ''}`), news.idx);
 		const paragraphs = body.paragraphs || [
 			`**${news.bullets[0]?.k || '关键数据'}**：${news.bullets[0]?.v || ''}`,
 			`**${news.bullets[1]?.k || '背景'}**：${news.bullets[1]?.v || ''}`,
@@ -539,23 +547,25 @@ function renderBlogMarkdown(data: UniNewsData, brand: BrandEntry): string {
 
 		sections.push(`## ${news.idx}. ${h2}`);
 		sections.push('');
-		sections.push(`**一句话**：${htmlToMarkdown(news.lead)}`);
+		const lead = htmlToMarkdown(news.lead);
+		sections.push(`**一句话**：${lead}`);
 		sections.push('');
 		for (const p of paragraphs) {
-			sections.push(htmlToMarkdown(p));
+			const paragraph = htmlToMarkdown(p);
+			// 正文第一段常与“一句话”完全相同，重复的那段不再输出。
+			if (sameText(paragraph, lead)) continue;
+			sections.push(paragraph);
 			sections.push('');
 		}
 		sections.push(`> 来源：${sourceToMarkdown(news.source, news.sourceUrl)}`);
 		sections.push('');
 	});
 
-	sections.push(`## ${data.news.length + 1}. 今日速览`);
+	sections.push('## 今日速览');
 	sections.push('');
 	for (const item of qvItems) {
 		sections.push(`- ${htmlToMarkdown(item)}`);
 	}
-	sections.push('');
-	sections.push(`如果你在看 ${brand.code} 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。`);
 	sections.push('');
 
 	return sections.join('\n');

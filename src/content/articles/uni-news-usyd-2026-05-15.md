@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学 5 月 15 日三条更新方向各异。5 月 6 日校方确认 Canvas 供应商 Instructure 遭遇全球网络攻击，USYD 用户数据受波及，全球约 9000 所教育机构同样受影响，平台已恢复且无学生受学业影响。5 月 10 日 USYD 宣布投入 7400 万澳元建设建筑与设计学院新综合楼，覆盖建筑学、城市规划、工业设计、景观建筑四个专业，配备数字制作实验室全套设施。5 月 12 日 USYD 研究团队在《Aging Cell》发表论文，证实 4 周短期饮食干预可显著降低 65-75 岁老年人的生物标记物生理年龄，两种方式——减脂和减动物蛋白——均有效。三条分别关系到在读生数据安全、建筑设计专业申请决策和营养生命科学研究方向。
 
 ## 01. USYD Canvas 第三方网络安全事件：学生数据受波及，平台已恢复
@@ -54,10 +50,8 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD News · 2026-05-12](https://www.sydney.edu.au/news-opinion/news/2026/05/12/dietary-changes-in-older-people-can-improve--biological-age-.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Canvas 安全事件**：Instructure 全球漏洞波及约 9000 机构；USYD 数据受影响；平台已恢复；收到以 Canvas 为名验证账户的邮件直联学校 IT；学业影响全部处理
 - **02 · 7400 万建筑投资**：USYD 建筑与设计学院新综合楼；数字制作实验室 + 大型模型工作坊 + 展示空间；建筑/城规/工设/景观四方向受益；AACA 注册实践学时有保障
 - **03 · 饮食降生理年龄**：《Aging Cell》高分 SCI；65-75 岁 / 仅 4 周干预 / 减脂或减动物蛋白均显著有效；挑战「生理年龄短期难改变」传统假设；Nutrition / Ageing PhD 好切入点
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

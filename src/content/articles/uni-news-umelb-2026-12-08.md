@@ -12,17 +12,11 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-12-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-12-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 近几天墨尔本大学官网的三条消息，逐条整理如下。
 
-## 01. 01 墨大报告：澳洲 AI 数据中心缺全国监管
+## 01. 墨大报告：澳洲 AI 数据中心缺全国监管
 
 **一句话**：UMelb 官网 12 月 7 日发布：墨大法学院 Christine Parker 教授与 UNSW 学者的新报告指出，澳洲目前没有全国性的 AI 数据中心监管法律体系。
-
-UMelb 官网 12 月 7 日发布：墨大法学院 Christine Parker 教授与 UNSW 学者的新报告指出，澳洲目前没有全国性的 AI 数据中心监管法律体系。
 
 官网原文：Australia has about 165 AI data centres already working, and another 225 are proposed, mostly in Melbourne and Western Sydney.
 
@@ -34,11 +28,9 @@ Parker 教授在官网中说，澳洲这方面的投资预计到 2030 年达到 
 
 > 来源：[University of Melbourne Newsroom · 2026-12-07](https://www.unimelb.edu.au/newsroom/news/2026/december/unregulated-data-centres-put-australians-at-risk-new-research)
 
-## 02. 02 六个墨大项目获 MRFF 逾 1200 万澳元
+## 02. 六个墨大项目获 MRFF 逾 1200 万澳元
 
 **一句话**：UMelb 官网 12 月 7 日发布：由墨大研究者及合作机构牵头的六个项目，从 Medical Research Future Fund（MRFF）获得合计超过 1200 万澳元资助。
-
-UMelb 官网 12 月 7 日发布：由墨大研究者及合作机构牵头的六个项目，从 Medical Research Future Fund（MRFF）获得合计超过 1200 万澳元资助。
 
 官网原文：Six projects led by University of Melbourne researchers and partner organisations have received a combined total of more than $12 million from the Medical Research Future Fund (MRFF).
 
@@ -50,11 +42,9 @@ Dharmage 教授来自 Melbourne School of Public Health，她的 LUNG-life 项�
 
 > 来源：[University of Melbourne Newsroom · 2026-12-07](https://www.unimelb.edu.au/newsroom/news/2026/december/six-projects-awarded-$12-million-from-the-medical-research-future-fund)
 
-## 03. 03 墨大研究：气候变化让这次 El Niño 概率高约六倍
+## 03. 墨大研究：气候变化让这次 El Niño 概率高约六倍
 
 **一句话**：UMelb 官网 12 月 2 日发布：发表在 Environmental Research Letters 的研究发现，人为气候变化让 2026 年 El Niño 出现的可能性提高约六倍，强度也明显更大。
-
-UMelb 官网 12 月 2 日发布：发表在 Environmental Research Letters 的研究发现，人为气候变化让 2026 年 El Niño 出现的可能性提高约六倍，强度也明显更大。
 
 官网原文：Human-caused climate change has made the potentially record-breaking 2026 El Niño around six times more likely and significantly more intense than it would have been in a pre-industrial climate, according to new research.
 
@@ -66,10 +56,8 @@ Sengupta 在官网中说，这种强度的 El Niño 在工业化前气候下大�
 
 > 来源：[University of Melbourne Newsroom · 2026-12-02](https://www.unimelb.edu.au/newsroom/news/2026/december/climate-change-made-record-breaking-el-nino-six-times-more-likely,-study-finds)
 
-## 4. 今日速览
+## 今日速览
 
 - UMelb 官网 12 月 7 日发布：墨大法学院 Christine Parker 教授与 UNSW 学者的新报告指出，澳洲目前没有全国性的 AI 数据中心监管法律体系。
 - UMelb 官网 12 月 7 日发布：由墨大研究者及合作机构牵头的六个项目，从 Medical Research Future Fund（MRFF）获得合计超过 1200 万澳元资助。
 - UMelb 官网 12 月 2 日发布：发表在 Environmental Research Letters 的研究发现，人为气候变化让 2026 年 El Niño 出现的可能性提高约六倍，强度也明显更大。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

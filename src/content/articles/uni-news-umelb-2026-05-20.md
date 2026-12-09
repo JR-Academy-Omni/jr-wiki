@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-20**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-20` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 5 月 20 日三条关键动态：Canvas LMS 数据泄露事件波及全球 50 个国家 8,809 所机构，UMelb 学生用户名和邮箱外泄，5 月 7 日全球平台关闭隔离处置，UMelb 同步延长受影响作业截止日期，目前密码和财务信息未见外泄；与非营利组织 Asha 合作于 5 月 13 日宣布开放 Melbourne Welcoming Universities Scholarship，为德里贫民窟社区学生提供全额硕士留学通道，覆盖学费 + 住宿 + 生活费 + OSHC，是澳洲高校首批此类结构化项目；2025 年度报告发布，Prof Richard Robson 获 2025 年诺贝尔化学奖（MOF），研究生论文提交量达 1,026 篇创单年历史最高，全校实现 100% 可再生电力供应（G8 首个）。
 
 ## 01. Canvas LMS 网络安全事件：全球 8809 所机构受波及，UMelb 学生邮箱外泄
@@ -54,10 +50,8 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-05](https://www.unimelb.edu.au/newsroom/news/2026/may/university-of-melbourne-releases-2025-annual-report)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · Canvas 数据泄露**：全球 50 国 8809 所机构受波及；UMelb 学生邮箱/用户名外泄；密码和财务信息暂未波及；作业顺延；建议立即开启双因素验证防钓鱼
 - **02 · Delhi 贫民窟全额硕士奖学金**：UMelb × Asha 合作；覆盖学费 + 住宿 + 生活费 + OSHC；澳洲首个此类结构化项目；5 月 13 日正式宣布
 - **03 · 2025 年报三大里程碑**：Prof Robson 诺贝尔化学奖（MOF）；1026 篇研究生论文单年最高；全校 100% 可再生电力（G8 首个）；运营亏损 1.24 亿澳元
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

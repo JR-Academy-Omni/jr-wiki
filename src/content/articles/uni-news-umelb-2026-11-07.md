@@ -12,13 +12,9 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-11-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-11-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 10 月 27 日 - 11 月 2 日UMelb 官网发布三条消息：Fulbright 访学；南极中层水；毕业季演出。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 AI 专家来墨大访学：Fulbright 学者
+## 01. AI 专家来墨大访学：Fulbright 学者
 
 **一句话**：11 月 2 日 UMelb 官网发布：Fulbright 学者、AI 专家 Professor William C Regli 将到墨大 Melbourne National Security and Defence（MNSD）访学。
 
@@ -30,7 +26,7 @@ Regli 目前是 University of Maryland 计算机科学教授，此前担任该�
 
 > 来源：[UMelb Newsroom · 2026-11-02](https://www.unimelb.edu.au/newsroom/news/2026/november/fulbright-scholar-to-strengthen-research-ties-with-the-united-states)
 
-## 02. 02 南极中层水突然变咸：Nature Climate Change
+## 02. 南极中层水突然变咸：Nature Climate Change
 
 **一句话**：10 月 28 日 UMelb 官网发布：墨大与印度科学研究所（IISc）牵头的研究发现，南极中层水（AAIW）的盐度和密度长期趋势出现快速逆转。
 
@@ -42,7 +38,7 @@ Gayen 副教授说，AAIW 上一次转变是在约 13 万年前的末次间冰�
 
 > 来源：[UMelb Newsroom · 2026-10-28](https://www.unimelb.edu.au/newsroom/news/2026/october/antarctic-sea-ice-loss-batters-oceans-freshwater-engine)
 
-## 03. 03 Southbank 毕业季开幕：10-11 月 低价或免费
+## 03. Southbank 毕业季开幕：10-11 月 低价或免费
 
 **一句话**：10 月 27 日 UMelb 官网发布：10 月下旬到 11 月，墨大 Southbank 校区举办 2026 Graduating Season，有公开音乐会、沉浸式装置、现场戏剧和艺术设计展。
 
@@ -54,10 +50,8 @@ Faculty of Fine Arts and Music 院长 Professor Marie Sierra 表示，Graduating
 
 > 来源：[UMelb Newsroom · 2026-10-27](https://www.unimelb.edu.au/newsroom/news/2026/october/celebration-of-artistic-excellence-premieres-at-southbank-campus)
 
-## 4. 今日速览
+## 今日速览
 
 - Fulbright 学者、AI 专家 Professor William C Regli 将到墨大 Melbourne National Security and Defence（MNSD）访学。
 - 墨大与印度科学研究所（IISc）牵头的研究发现，南极中层水（AAIW）的盐度和密度长期趋势出现快速逆转。
 - 10 月下旬到 11 月，墨大 Southbank 校区举办 2026 Graduating Season，有公开音乐会、沉浸式装置、现场戏剧和艺术设计展。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

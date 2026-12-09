@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 5 月 18 日，悉尼大学宣布将于 2027 年起提供 Doctor of Medicine 兼读（part-time）选项，是澳洲第一所做这件事的高校。Year 3 学生可将一年课程延展为两年完成，课程内容和考核与全日制完全相同，6 月开放申请窗口。同日，USYD 发布 2025 年年度报告：整体盈余 $1.94 亿，明显低于 2024 年的 $5.5 亿，但国际学生收入逆势增长 7% 至逾 $17 亿，2026 学年国际新生配额 NOSC 维持澳洲第一（11,900 人）。
 
 ## 01. 澳洲首创：USYD 2027 年起提供兼读制 Doctor of Medicine
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD 2025 Annual Report · 2026-05-19](https://www.sydney.edu.au/news-opinion/news/2026/05/19/2025-financial-results.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 兼读制 MD 澳洲首创**：2027年起开放 Year 3；一年课程可延展为两年；课程同全日制；Westmead & Dubbo 首发；6月开放申请窗口
 - **02 · 2025 财报**：整体盈余 $1.94 亿（低于 2024 年 $5.5 亿）；国际生收入增 7% 超 $17 亿；NOSC 11,900 澳洲第一；核心运营亏 $1.76 亿
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

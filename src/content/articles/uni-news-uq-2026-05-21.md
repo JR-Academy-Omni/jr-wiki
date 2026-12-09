@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 本周两条方向完全不同但同样值得留意的消息。一条是研究突破：UQ 团队 5 月发布新成果，靶向疗法能重新激活线粒体裂变，在实验室阶段有效抑制耐药菌，对生物医学、药学、公共卫生方向的学生是重要参考。另一条是时间节点提醒：UQ Graduate Research School Scholarships（UQGRSS，涵盖 RTP）2026 年截止 8 月 31 日，奖学金自动评估无需单独申请，但优先评估需要提前锁导师意向书——现在（5 月）联系导师是最合理的时间窗口。
 
 ## 01. UQ 研究团队发现靶向疗法有望对抗耐药菌
@@ -42,9 +38,7 @@ UQ Graduate Research School Scholarships（UQGRSS）——涵盖澳大利亚政�
 
 > 来源：[UQ Scholarships · 截止 2026-08-31](https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 耐药菌研究**：UQ 5 月新成果：靶向疗法激活线粒体裂变，实验室阶段有效抑制耐药菌；感染病 × 细胞生物学交叉方向 PhD 申请重点关注 IMB 和 School of Pharmacy
 - **02 · UQGRSS 奖学金**：PhD/MPhil 研究学位申请自动进奖学金池；3.75 万/年免税；7 月 1 日起评估，8 月 31 日截止；现在联系导师获意向书是最优先的事
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

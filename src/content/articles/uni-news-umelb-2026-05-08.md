@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 5 月 8 日两条更新同步释出。UMelb-CSC 联合奖学金 2026 年度名额正式开放申请，面向有意赴墨大攻读博士或研究型硕士的中国国家公派留学生，综合资助最高约 AUD $120,000（墨大全额学费豁免 + CSC 生活费 + 往返机票），名额有限须先取得院系导师书面同意。与此同时，Prof Carolyn Evans 于 5 月 4 日正式接任墨大副校长，来自格里菲斯大学副校长岗，宪法与人权法学者背景，战略方向延续 UMelb 全球研究合作与国际生支持路线，短期内招生及奖学金政策保持稳定。
 
 ## 01. UMelb-CSC 联合奖学金 2026 开放：最高约 $120,000 综合资助，名额有限先联导师
@@ -42,9 +38,7 @@ Evans 在公开表态中强调希望继续强化墨大在全球范围内的研�
 
 > 来源：[University of Melbourne · Newsroom · May 4 2026](https://www.unimelb.edu.au/newsroom)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · UMelb-CSC 联合奖学金**：2026 年度名额开放，最高约 $120,000 澳元综合资助（全免学费 + CSC 生活费机票）；须先取得院系导师 LoA，再通过 CSC 平台申报；名额有限，5 月内行动
 - **02 · 新副校长接棒**：Prof Carolyn Evans 5 月 4 日正式上任；格里菲斯大学副校长出身，宪法与人权法学者；延续 UMelb 国际化合作与奖学金扩张方向，短期政策稳定
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

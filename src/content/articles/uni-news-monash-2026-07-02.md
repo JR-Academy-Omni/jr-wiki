@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-07-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-07-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University Indonesia 三个全新本科项目（Digital Business / IT / Design）申请截止 7 月 8 日，距今仅 6 天，新生 7 月 27 日正式开课。同期，Monash 在 US News and World Report 2026-2027 全球最佳大学排名中维持第 38 位，连续 6 年稳守前 40，校长 Prof Sharon Pickering 称「这是 Monash 研究质量与全球影响力的持续证明」。两条合并来看：一条紧急（申请截止）、一条长线（排名背书）——无论你是在规划本科入学路径还是在做择校决策，今天的内容都有参考价值。
 
 ## 01. Monash Indonesia 首届本科生申请 7 月 8 日截止：三个项目、3 年制、两种路径
@@ -42,9 +38,7 @@ USNWR 的评估体系与 QS 和泰晤士高等教育（THE）侧重略有不同�
 
 > 来源：[Monash News · 2026-06](https://www.monash.edu/news/articles/monash-maintains-global-position-in-us-news-and-world-report-2026-2027-best-global-universities-rankings)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Monash Indonesia 本科申请截止 7 月 8 日**：3 个项目（数字商业 / IT / Design）；3 年制 BSD Campus；雅思 6.5；可选赴澳完成；开课 7 月 27 日——今天就准备
 - **02 · US News 2026-2027 全球第 38**：2250+ 所大学参评；连续 6 年前 40；Business / Engineering / Pharmacy 方向排名突出；VC：「enduring quality, depth and world-changing impact」
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-06-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-06-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 6 月末连发三条值得关注的信号。Biosustainability Hub 的 Dr Denys Villa-Gomez 团队 6 月 24 日发布成果，用适应性进化培育的「超级真菌」可以在矿山废料中提取钒和钪，无需强酸强碱；Centre for Superbug Solutions 的 Dr Abdulmujeeb Onawole 团队 6 月 26 日在《Journal of Cheminformatics》发表框架，量化了三款 AI 在解释抗生素研发推理上的差异，直接攻克了制约 AI 在新药研发中应用的「黑盒」障碍；同期，UQGRSS 研究生院奖学金本轮国际 offer 已于 6 月 15 日发出，年薪 AUD $37,500 免税，接受截止为 7 月 20 日。三条横跨科研突破与奖学金动态，走环境工程、生物制药、CS+Health 或考虑 UQ PhD 的同学都值得细读。
 
 ## 01. UQ 工程师培育超级真菌：矿山废料中提取关键矿物
@@ -54,10 +50,8 @@ UQ 研究生院奖学金（UQGRSS，含澳大利亚联邦研究培训项目 RTP�
 
 > 来源：[UQ Scholarships · 2026-06-15 发出 offer](https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 超级真菌回收矿物**：Dr Villa-Gomez 团队 6 月 24 日发布；适应性实验室进化培育超级真菌株；有机酸无酸提取钒和钪；UQ Biosustainability Hub 新设，PhD 口开放
 - **02 · AI 攻克抗生素黑盒**：Dr Onawole 团队 Journal of Cheminformatics 6 月 26 日发表；3 款 AI 识别结构差不多，「解释原因」能力差距大；量化框架帮助筛选可信 AI 工具
 - **03 · UQGRSS 博士奖学金截止**：6 月 15 日 offer 已发，7 月 20 日截止接受；年薪 $37,500 免税 + OSHC；国际生先拿 stipend offer 才配套学费
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

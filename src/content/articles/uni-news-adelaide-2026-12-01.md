@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-12-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-12-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 Adelaide University 官网三条消息：一项国家科学奖、一份葡萄酒经济研究和一项教师教育研究。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Anthony Thomas 教授获总理科学奖
+## 01. Anthony Thomas 教授获总理科学奖
 
 **一句话**：Adelaide 官网 11 月 25 日发布：Elder Chair of Physics 的 Anthony Thomas 教授获 Prime Minister’s Prize for Science，表彰他在物质基本构成研究上的终身贡献。
 
@@ -30,7 +26,7 @@ Thomas 教授担任 Adelaide University 的 Elder Chair of Physics，在堪培�
 
 > 来源：[Adelaide University News · 2026-11-25](https://adelaide.edu.au/about/news/2026/adelaide-university-physicist-wins-australia-s-top-prize-for-sci/)
 
-## 02. 02 全球葡萄酒危机有出路吗
+## 02. 全球葡萄酒危机有出路吗
 
 **一句话**：Adelaide 官网 11 月 25 日发布：经济学院 Kym Anderson 教授在 Journal of Wine Economics 发表研究，分析这轮全球葡萄酒危机为何不同于以往周期。
 
@@ -42,7 +38,7 @@ Anderson 教授指出，这次危机同时出现在所有主要产酒国，而�
 
 > 来源：[Adelaide University News · 2026-11-25](https://adelaide.edu.au/about/news/2026/is-there-a-way-out-of-the-current-global-wine-crisis-/)
 
-## 03. 03 残障师范生的实习障碍
+## 03. 残障师范生的实习障碍
 
 **一句话**：Adelaide 官网 11 月 30 日发布：Leanne Longfellow 博士团队梳理 70 项国际研究，发现残障师范生在学校实习中可能遇到明显障碍。
 
@@ -54,10 +50,8 @@ Longfellow 博士提到，师范生担心实习中得不到合理调整，也担
 
 > 来源：[Adelaide University News · 2026-11-30](https://adelaide.edu.au/about/news/2026/policy--practice-and-culture-create-barriers-for-disabled-pre-se/)
 
-## 4. 今日速览
+## 今日速览
 
 - Anthony Thomas 教授获 $250,000 Prime Minister’s Prize for Science。
 - 全球葡萄酒消费自 1960 年代下降四分之一，啤酒和烈酒消费量各自翻倍。
 - 70 项国际研究梳理：残障师范生在学校实习中可能遇到明显障碍。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

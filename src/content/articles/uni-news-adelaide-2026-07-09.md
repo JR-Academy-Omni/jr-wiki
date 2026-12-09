@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-07-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-07-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 阿德莱德大学今日两项研究：一是地球化学团队通过分析 31 亿年前的澳洲古岩石，证明地表水远比学界认知更早进入地球内部深处；二是药学团队揭示超 90% 澳洲消费者对 Black Triangle 药品安全标识毫不知情，用药安全存在重大知识盲区。
 
 ## 01. 31 亿年前水已进入地球深部：Pilbara 古岩石改写地球演化史
@@ -42,9 +38,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[British Journal of Clinical Pharmacology · 2026-07](https://bpspubs.onlinelibrary.wiley.com/doi/10.1002/bcp.70633)
 
-## 3. 今日速览
+## 今日速览
 
 - 地质科学：Pilbara 古岩石证明水在 31 亿年前已渗入地球深部，发表于 Nature Communications
 - 药品安全：超 90% 澳洲消费者不识 Black Triangle 标识，用药安全监测存在重大知识盲区
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

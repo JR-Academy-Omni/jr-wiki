@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-11-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-11-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 13 日和 18 日，莫纳什大学官网发布两条消息：QS 可持续发展排名 2027 的最好成绩，以及两名医学生同获 Rhodes Scholarship。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 QS 可持续排名：上升 16 位到全球第 21
+## 01. QS 可持续排名：上升 16 位到全球第 21
 
 **一句话**：11 月 18 日 Monash 官网发布：在 QS World University Rankings: Sustainability 2027 中，Monash 上升 16 位到全球第 21。
 
@@ -30,7 +26,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash Newsroom · 2026-11-18](https://www.monash.edu/newsroom/news/2026/monash-achieves-best-performance-to-date-in-qs-world-university-rankings-sustainability-2027)
 
-## 02. 02 两名医学生同获 2027 Rhodes Scholarship
+## 02. 两名医学生同获 2027 Rhodes Scholarship
 
 **一句话**：11 月 13 日 Monash 官网发布：医学生 Chen Wang 和 Eliza O'Sullivan 同获 2027 Rhodes Scholarship，将去牛津读研。
 
@@ -44,9 +40,7 @@ Eliza 联合创办了 Rural Rounds，帮助弱势的乡村高中生走向医学�
 
 > 来源：[Monash Newsroom · 2026-11-13](https://www.monash.edu/newsroom/news/2026/two-monash-medical-students-named-rhodes-scholars)
 
-## 3. 今日速览
+## 今日速览
 
 - QS 可持续排名 2027：Monash 上升 16 位到全球第 21，历史最好；Social Impact 全球并列第二。
 - 医学生 Chen Wang 和 Eliza O'Sullivan 同获 2027 Rhodes Scholarship，澳洲每年只选 9 人。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

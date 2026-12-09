@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 10 月 29 日-11 月 4 日，新南威尔士大学官网发布三条消息：UNSW 与 CATL 签署谅解备忘录，拟在西悉尼建立可再生能源培训与创新中心；UNSW 在 SCOPR 调查中连续第五年居全澳大学创业与衍生公司榜首；XPRIZE Connect 项目扩展到印度和印尼。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 与 CATL 合作：西悉尼拟建 CIRETI 中心
+## 01. 与 CATL 合作：西悉尼拟建 CIRETI 中心
 
 **一句话**：10 月 29 日 UNSW 官网发布：UNSW 与宁德时代（CATL）签署谅解备忘录，合作发展清洁能源转型所需技能，并拟在西悉尼建立可再生能源综合培训与创新中心。
 
@@ -30,7 +26,7 @@ CATL Australia and New Zealand 总经理 Zane Zhou 表示，未来澳洲清洁�
 
 > 来源：[UNSW Newsroom · 2026-10-29](https://www.unsw.edu.au/newsroom/news/2026/10/catl-and-unsw-to-invigorate-australias-clean-energy-transition)
 
-## 02. 02 衍生公司榜首：连续第五年 · 25 家衍生公司
+## 02. 衍生公司榜首：连续第五年 · 25 家衍生公司
 
 **一句话**：10 月 29 日 UNSW 官网发布：UNSW 在 SCOPR 调查中连续第五年居全澳大学创业与衍生公司榜首，2025 年有 25 家衍生公司，专利申请 75 件。
 
@@ -42,7 +38,7 @@ CATL Australia and New Zealand 总经理 Zane Zhou 表示，未来澳洲清洁�
 
 > 来源：[UNSW Newsroom · 2026-10-29](https://www.unsw.edu.au/newsroom/news/2026/10/unsw-ranked-number-one-for-spinouts-for-the-fifth-year-in-a-row)
 
-## 03. 03 XPRIZE Connect 扩展：进入印度和印尼的高中
+## 03. XPRIZE Connect 扩展：进入印度和印尼的高中
 
 **一句话**：11 月 4 日 UNSW 官网发布：UNSW 与非营利机构 XPRIZE 的合作扩展，把 XPRIZE Connect 学术拓展项目带到印度和印尼的高中。
 
@@ -54,10 +50,8 @@ CATL Australia and New Zealand 总经理 Zane Zhou 表示，未来澳洲清洁�
 
 > 来源：[UNSW Newsroom · 2026-11-04](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-sydney-expands-xprize-connect-program-to-india-and-indonesia)
 
-## 4. 今日速览
+## 今日速览
 
 - UNSW 与 CATL 签署谅解备忘录，拟在西悉尼建立可再生能源培训与创新中心，初期聚焦电池储能。
 - UNSW 在 SCOPR 调查中连续第五年居全澳大学衍生公司榜首，2025 年有 25 家衍生公司。
 - UNSW 把 XPRIZE Connect 高中项目扩展到印度和印尼，2024 年澳洲试点有 238 名学生参加。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

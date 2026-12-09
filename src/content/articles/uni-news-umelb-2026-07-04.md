@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-07-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-07-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UMelb 这周两条方向不同的新闻都值得看。一是 University of Melbourne 与印度 Tamil Nadu Industrial Development Corporation（TIDCO）正式签署 MoU，在泰米尔纳德邦知识城（Tamil Nadu Knowledge City, Tiruvallur）共建「墨尔本新兴技术中心」，聚焦量子计算和农业科技，配备约 20,000 平方英尺研究教学设施，涵盖联合研发、双认证课程和交流项目。二是首届墨尔本冬季学校（Melbourne Winter School 2026）6 月 28 日在 Parkville 校区开幕，来自亚太地区 9 所合作高校的 75 名学生，在维州政府「欢迎国际学生基金」（YISF）支持下参与为期两周的 UN SDGs 跨学科项目。
 
 ## 01. UMelb × TIDCO：量子计算 + 农业科技合作落地印度，约 20,000 sqft 新兴技术中心开建
@@ -42,9 +38,7 @@ University of Melbourne 于 2026 年 6 月 28 日正式开启首届墨尔本冬�
 
 > 来源：[UMelb Newsroom · 2026-06-28](https://www.unimelb.edu.au/newsroom/news/2026/june/university-of-melbourne-launches-melbourne-winter-school-2026)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 澳印量子 + 农业科技合作**：UMelb × TIDCO MoU，Tamil Nadu 知识城约 20,000 sqft 新兴技术中心；量子计算 + 农业科技；双认证课程 + 联合研发 + 交流项目
 - **02 · 首届冬季学校开幕**：75 名亚太 9 校学生进驻 Parkville；6 月 28 日至 7 月 10 日；UN SDGs 跨学科课题；大师班 + 原住民文化学习；维州 YISF 资助
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

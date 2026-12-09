@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周三条方向各异的消息同步落地：AWS 战略合作框架签署，学生可接触 AWS Training and Certification 体系和云资源补贴；2700 万澳元 Point Nepean 研究与文化教育中心由 UMelb + Monash + 联邦政府联建，覆盖环境 / 海洋 / 生态 / 原住民文化多条研究线；2026 年 Graduate Research Scholarships 年度生活补贴升至 39,500 澳元，全额学费减免，国际生可申。三条横跨科技合作、科研设施、奖学金三个维度。
 
 ## 01. UMelb × AWS 战略合作：云基础设施升级，学生可拿 AWS 认证
@@ -54,10 +50,8 @@ Point Nepean 的地理价值在于它同时具备三类不可替代的资源：�
 
 > 来源：[University of Melbourne · Graduate Research Scholarships 2026](https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · UMelb × AWS 战略合作**：4 月签署意向书；AWS 云资源补贴 + AWS Training and Certification 对学生开放；CS / 数据科学 / AI 方向最直接受益；Innovation Programs 接通学校和产业创业资源
 - **02 · 2700 万 Point Nepean 研究中心**：UMelb + Monash + 联邦政府联建；海洋 / 环境 / 生态 / 原住民文化三线并举；双校共享野外研究站；申 Environmental Science 等方向可列为选校论据
 - **03 · GRS 奖学金 2026 新标准**：生活补贴 $39,500/年 + 全额学费减免；申 PhD / Master by Research 录取时同步被考虑；国际生可申；2026 年标准有所提升
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-06-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-06-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 11 日 Monash University 发布三条重要消息：3 位博士生入选 2026 年 Westpac Future Leaders Scholarship，全澳 18 名得主中 Monash 占 3 席；印尼校区宣布 7 月迎来首届本科生，开设 IT、数字商业、设计三个方向，学生可选在印尼读完或转至澳洲主校区；QS 2026 世界大学排名 Monash 跃升至全球第 36，创历史最佳成绩。
 
 ## 01. 3 位 Monash 博士生摘 Westpac Future Leaders Scholarship 2026
@@ -54,10 +50,8 @@ Monash University 在 2026 年 QS 世界大学排名中取得全球第 36 位（
 
 > 来源：[Monash University News · 2026](https://www.monash.edu/news/articles/monash-records-best-ever-result-in-the-qs-world-university-rankings-2026)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 奖学金**：3 位博士生入选 2026 年 Westpac Future Leaders Scholarship；全澳 18 名 / $3.45M 总奖金；干细胞研究 + 纳米颗粒靶向疗法
 - **02 · 招生**：Monash Indonesia 7 月迎首届本科生；IT / 数字商业 / 设计三专业；可在印尼读完或转澳洲 Clayton 校区完成学位
 - **03 · 学科排名**：QS 2026 全球第 36，史上最佳；Pharmacy 全球第 2；10 项 UN SDG 贡献前五澳校
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

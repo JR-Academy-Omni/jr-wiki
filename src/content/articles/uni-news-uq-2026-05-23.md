@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 昆士兰大学 5 月 23 日三条关键动态：UQ Medical School 公布 First Nations 医学生招生新目标——到 2030 年累计在读的 Aboriginal 与 Torres Strait Islander 医学生达到 100 人，2027 年起每年新增 25 名，Indigenous-led interview panels 将被嵌入入学路径以维护公平性和文化完整性；UQ School of Public Health 与 Queensland Centre for Mental Health Research 主导的 Global Burden of Diseases 2023 精神疾病分册在《The Lancet》发表，2023 年全球精神疾病患者人数接近 12 亿，约为 1990 年的两倍，精神疾病在 DALYs 排名上从 1990 年的第 12 位上升到 2023 年的第 5 位，青少年与女性是负担最重的人群；UQ Bachelor of Veterinary Technology 自 2000 年开办、至今 26 年，作为缓解澳大利亚兽医劳动力短缺的结构化路径，UQ vet techs 在专科实践特别是急诊和重症护理领域表现突出。
 
 ## 01. UQ Medical School 公布 First Nations 医学生 2030 目标：100 人，2027 年起每年招 25 名
@@ -54,10 +50,8 @@ UQ School of Veterinary Science 副教授 Associate Professor Rebekah Scotney �
 
 > 来源：[UQ News · 2026-05-15](https://news.uq.edu.au/2026-05-uq-degree-helping-address-veterinary-workforce-shortages)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · First Nations 医学生 100 by 2030**：UQ Medical School 2027 年起每年招 25 名 First Nations 医学生；Indigenous-led interview panels 嵌入入学路径；Prof Parker / Partanen / Murphy 联合宣布；面向 First Nations 学生群体
 - **02 · Lancet 全球精神疾病研究**：UQ School of Public Health + QCMHR 主导 GBD 2023；2023 年患者近 12 亿（约 1990 两倍）；DALYs 排名升至第 5；青少年与女性负担最重；Santomauro / Ferrari 为主要作者
 - **03 · Vet Tech 学位 26 年**：UQ Bachelor of Veterinary Technology 自 2000 年开办；Dr Scotney 与 Dr Clarke 呼吁行业法律改革给 vet tech 更多操作权；急诊重症等专科领域出路明确
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

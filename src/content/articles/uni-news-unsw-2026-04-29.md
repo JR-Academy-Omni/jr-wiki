@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-04-29**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-04-29` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 新南威尔士大学 2026-04-29 的重点消息是：Snow Foundation 双 Fellowship · 每人 8 年 $800 万 · 医学研究最高荣誉、氢燃料电池微通道新设计 · 功率提升 75% · 清洁航空目标、NDIS 新政资格收紧 · UNSW 专家解读残障社区影响。
 
 ## 01. UNSW 医学双星各获 Snow Foundation $800 万 Fellowship：Dr Deborah Burnett + Dr Ira Deveson · 8 年稳定资助 · 疫苗 + 基因组双线
@@ -54,10 +50,8 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-04](https://www.unsw.edu.au/newsroom/news/2026/04/NDIS-changes-tightened-eligibility-cuts-plans)
 
-## 4. 今日速览
+## 今日速览
 
 - **Snow 医学 Fellowship × 2**：Dr Burnett（自免疫疫苗）+ Dr Deveson（基因组测序）各获 8 年 $800 万；Snow Foundation 全澳最顶级连续资助
 - **氢燃料电池 +75%**：100µm 侧向旁路通道破解积水难题；铂用量降低；低空飞行器首要商业化目标；Applied Catalysis B 发表
 - **NDIS 资格收紧落地**：年支出 $420 亿后政府收紧准入；部分残障支持缩水；UNSW 专家倡导早期干预才是真正可持续路径
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

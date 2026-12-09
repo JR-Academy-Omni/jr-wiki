@@ -12,17 +12,11 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-12-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-12-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周悉尼大学官网的三条消息，逐条整理如下。
 
-## 01. 01 六位悉大学者入选 STEM 计划
+## 01. 六位悉大学者入选 STEM 计划
 
 **一句话**：USYD 官网 12 月 2 日发布：六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。
-
-USYD 官网 12 月 2 日发布：六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。
 
 官网原文：Six researchers from the University of Sydney have been named in Science & Technology Australia's 2027-28 Superstars of STEM cohort
 
@@ -32,11 +26,9 @@ USYD 官网 12 月 2 日发布：六位悉大研究者入选 Science & Technolog
 
 > 来源：[University of Sydney News · 2026-12-02](https://www.sydney.edu.au/news-opinion/news/2026/12/02/six-sydney-researchers-named-among-australias-newest-superstars-of-stem.html)
 
-## 02. 02 Gaia 发布二十亿颗恒星数据
+## 02. Gaia 发布二十亿颗恒星数据
 
 **一句话**：USYD 官网 12 月 3 日发布：欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。
-
-USYD 官网 12 月 3 日发布：欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。
 
 官网原文：The dataset captures detailed observations of two billion stars
 
@@ -46,11 +38,9 @@ Bland-Hawthorn 教授说，这些数据提供了银河系 130 亿年间如何形
 
 > 来源：[University of Sydney News · 2026-12-03](https://www.sydney.edu.au/news-opinion/news/2026/12/03/astronomers-unveil-galaxy-map-esa-gaia-dr4.html)
 
-## 03. 03 SCA 毕业展 12 月 3 日开展
+## 03. SCA 毕业展 12 月 3 日开展
 
 **一句话**：USYD 官网 12 月 4 日发布：Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。
-
-USYD 官网 12 月 4 日发布：Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。
 
 官网原文：from Thursday 3 December to Saturday 12 December at the Old Teachers’ College on the University of Sydney campus
 
@@ -60,10 +50,8 @@ USYD 官网 12 月 4 日发布：Sydney College of the Arts 的 New Contemporari
 
 > 来源：[University of Sydney News · 2026-12-04](https://www.sydney.edu.au/news-opinion/news/2026/12/04/sydneys-graduating-artists-present-new-contemporaries-2026.html)
 
-## 4. 今日速览
+## 今日速览
 
 - 六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。
 - 欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。
 - Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

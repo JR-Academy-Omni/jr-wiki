@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-29**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-29` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW Sydney 本周两条动态：5 月 27 日，Holly Seale 教授发布研究指出澳洲疫苗接种率整体下滑，CALD（文化语言多元）社群因信息获取障碍和缺乏可信社区声音面临更高住院风险，NSW 政府 2025 年起注资 1500 万澳元并建立 Community Connectors 体系应对；同期，UNSW Law & Justice 学生 Amos Taylor 获颁 2026 年澳洲法律学院（AAL）原住民奖学金，奖金 AUD $6,000 并配备 AAL 研究员导师，研究方向为空天法律框架内的原住民权利保护。两条横跨公共卫生研究和法学奖学金生态。
 
 ## 01. 澳洲疫苗接种率下滑：Holly Seale 教授研究揭示 CALD 社群的系统性障碍
@@ -42,9 +38,7 @@ UNSW Law & Justice 学院院长在颁奖声明中评价：「Amos 是一位杰�
 
 > 来源：[UNSW Newsroom · 2026-05](https://www.unsw.edu.au/newsroom/news/2026/05/among-the-stars-unsw-law-student-awarded-prestigious-scholarship)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CALD 疫苗接种研究**：Holly Seale 教授：CALD 社群因系统性信息障碍面临更高住院风险；NSW $1500 万四年注资；Community Connectors 可信社区渠道模型正在推进
 - **02 · AAL 原住民奖学金**：Amos Taylor 获 2026 年 AAL First Nations Scholarship；AUD $6,000 + AAL 研究员导师；专注空天法律框架内原住民权利研究
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

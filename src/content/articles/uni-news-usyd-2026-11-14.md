@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 11 日和 13 日，悉尼大学官网发布两条消息：ATEC 首任首席专员 Barney Glover 在 Bradley Oration 谈国际教育；建筑、设计与规划学院新楼 Rothwell Building 确定主建筑师。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 ATEC 主委谈国际教育：短期内不会再大幅增长
+## 01. ATEC 主委谈国际教育：短期内不会再大幅增长
 
 **一句话**：11 月 13 日悉大官网发布 2026 Bradley Oration 报道：澳洲高等教育委员会（ATEC）首任首席专员 Barney Glover 谈国际教育和高校前景。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-11-13](https://www.sydney.edu.au/news-opinion/news/2026/11/13/bradley-oration-2026-barney-glover-on-the-new-atec-era-of-higher-education.html)
 
-## 02. 02 Rothwell Building 定主建筑师：$50M 设计学院新楼
+## 02. Rothwell Building 定主建筑师：$50M 设计学院新楼
 
 **一句话**：11 月 11 日悉大官网发布：Smart Design Studio 被任命为 Rothwell Building 的主建筑师，这是建筑、设计与规划学院（ADP）在 Darlington 校区的新楼。
 
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-11-11](https://www.sydney.edu.au/news-opinion/news/2026/11/11/smart-design-studio-appointed-lead-architect-for-the-rothwell-bu.html)
 
-## 3. 今日速览
+## 今日速览
 
 - Barney Glover：国际教育短期内不会再大幅增长，呼吁签证处理和政策更可预期。
 - ADP 学院 Rothwell Building 由 Smart Design Studio 设计，Rothwell Family Foundation 捐 $40M。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

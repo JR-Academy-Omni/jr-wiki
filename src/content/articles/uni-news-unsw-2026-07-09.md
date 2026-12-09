@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-07-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-07-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW Scientia Professor Andrew Martin 团队用 1,451 名学生的数据证明：心理图像能力弱不是定局，结构化教学可让成绩提升约 20%。另一位 UNSW 教授则在 Nature Reviews Clean Technology 发出警告：靠不断增加空调来应对气候变化，只会制造更深的碳排放死循环。
 
 ## 01. 视觉化弱不代表学不好：LRI 教学让成绩提升约 20%
@@ -42,9 +38,7 @@ UNSW Professor Mat Santamouris AM 在《Nature Reviews Clean Technology》发表
 
 > 来源：[UNSW Newsroom · 2026-07-09](https://www.unsw.edu.au/newsroom/news/2026/07/we-cant-air-condition-our-way-out-of-a-hotter-future-says-unsw-expert)
 
-## 3. 今日速览
+## 今日速览
 
 - LRI 结构化教学：1,451 名学生实证，心理图像能力弱的学生成绩提升约 20%
 - 被动冷却综述：辐射冷却 + 蒸发冷却 + 智能通风，必须成为城市气候适应标准基础设施
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

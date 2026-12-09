@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 5 月 7 日三条新闻方向完全不同但都很实用。化工团队 Dr Miaoqiang Lyu 和 Prof Lianzhou Wang 发布研究成果，通过新制备工艺消除钙钛矿太阳能电池的有毒铅和有害溶剂，首次实现室内安全应用。UQ 最新公共健康研究发现产后 2 周为女性重度抑郁患病率最高时段，比通常关注的 6 周产检窗口更早，对护理助产公共卫生方向的临床干预策略有直接影响。RTP 国际轮研究奖学金 10 月 19 日截止，年生活补贴 $37,500 免税加全额学费豁免，现在 5 月是联系导师准备 proposal 的黄金期。三条横跨工程科研、临床研究和奖学金申请，任意一条都值得细看。
 
 ## 01. UQ 化工突破：无铅钙钛矿太阳能电池可安全引入室内
@@ -54,10 +50,8 @@ UQ Graduate Research School Scholarships（UQGSS）/ Research Training Program�
 
 > 来源：[UQ Scholarships · 2026](https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 无铅钙钛矿太阳能**：Dr Lyu + Prof Wang 新工艺同时去除铅毒和有害溶剂；高效太阳能电池首次可安全引入室内；化工 / 材料 / BIPV 方向直接利好
 - **02 · 产后 2 周抑郁高峰**：UQ 研究确认分娩后第 2 周为女性重度抑郁峰值；现行 6 周筛查存在系统性窗口盲区；护理 / 助产 / 公卫方向的关键临床依据
 - **03 · RTP 国际奖学金截止**：10 月 19 日申请截止；$37,500 年补贴免税 + 学费全免 + OSHC；现在 5 月是联系导师、备 proposal 的最佳时机
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

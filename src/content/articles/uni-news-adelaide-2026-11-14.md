@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-11-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 12 日阿德莱德大学官网发布两条消息：阿大牵头的全国颈痛试验 ReconNECKt 招募参与者；疫苗学教授 Helen Marshall 获任南澳首席科学家。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 ReconNECKt 颈痛试验：12 周免费远程治疗
+## 01. ReconNECKt 颈痛试验：12 周免费远程治疗
 
 **一句话**：11 月 12 日阿大官网发布：阿大牵头全国试验 ReconNECKt，比较两种慢性颈痛治疗方式。
 
@@ -32,7 +28,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-12](https://adelaide.edu.au/about/news/2026/a-pain-in-the-neck--new-adelaide-university-trial-offers-hope/)
 
-## 02. 02 Helen Marshall 获任南澳首席科学家
+## 02. Helen Marshall 获任南澳首席科学家
 
 **一句话**：11 月 12 日阿大官网发布：疫苗学教授 Helen Marshall AM 获任南澳大利亚州首席科学家，任期三年。
 
@@ -44,9 +40,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-11-12](https://adelaide.edu.au/about/news/2026/adelaide-university-researcher-named-sa-chief-scientist/)
 
-## 3. 今日速览
+## 今日速览
 
 - ReconNECKt 颈痛试验：12 周免费远程治疗，随访 12 个月，18 岁以上、颈痛至少三个月可参加。
 - 疫苗学教授 Helen Marshall 获任南澳首席科学家，2027 年 3 月 1 日起任期三年。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

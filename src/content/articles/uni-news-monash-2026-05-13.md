@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash 5 月 13 日三条覆盖科研合作、基础研究突破和资金窗口三条线。Monash × The Alfred 联合成立 CDIO（Australian Cancer Research Foundation Centre for Dynamic Immuno-Oncology），专攻免疫肿瘤学，是 Biomedical / Immunology 方向的新科研入口。Monash Science 团队发布「混沌设计」光学研究，证明无序结构可提升下一代光学器件性能，横跨 Applied Physics / Photonics / Engineering 三条方向。Monash Graduate Research Scholarships 申请期 5 月 4 日至 7 月 31 日开放，年补贴 $37,145 + 全额学费，现在是套磁窗口期。
 
 ## 01. Monash × The Alfred 成立 CDIO：癌症免疫肿瘤学新研究中心
@@ -54,10 +50,8 @@ Monash University Graduate Research Scholarships 2026 年的申请期从 5 月 4
 
 > 来源：[Monash Graduate Research · 2026-05-04](https://www.monash.edu/graduate-research/study/scholarships)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · CDIO 癌症免疫中心**：Monash × The Alfred 联合成立；聚焦免疫肿瘤学和黑色素瘤研究；Biomedical / Immunology / Clinical Research 学生的新科研入口
 - **02 · 混沌光学器件突破**：无序结构反而提升光子性能；应用于光通信、传感器、光子集成电路；Applied Physics / Photonics / Engineering 方向活跃赛道
 - **03 · 研究生奖学金开放**：$37,145/年 + 全额学费；RTP + CMGS 双轨；截止 7 月 31 日；先套磁再申请，本周启动不算早
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

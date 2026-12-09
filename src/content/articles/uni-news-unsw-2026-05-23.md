@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 5 月两条新闻，一条看全球布局，一条看校园文化。UNSW Bengaluru 于 2026 年 8 月在印度班加罗尔 Manyata Tech Park 正式开幕，首届招生开放 CS / 商科 / 数据科学 / 网络安全四个学位，首任 Rector Prof Payyazhi Vadakkekara Jayashree 7 月上任，拥有超过二十年跨国高等教育管理经验。5 月 18 日，UNSW 另外宣布提前达成学生多元入学目标，每四名国内本科新生中就有一名来自低收入背景、原住民群体或 Gateway 合作高中；Gateway 计划覆盖全澳 190+ 所高中。两条放在一起，能看到 UNSW 在全球扩张和包容性校园文化两个维度的持续投入。
 
 ## 01. UNSW Bengaluru 8 月开幕:印度班加罗尔首个海外校区、四个学位首届招生
@@ -42,9 +38,7 @@ UNSW Sydney 宣布，其位于印度班加罗尔 Manyata Tech Park 的首个海�
 
 > 来源：[UNSW Newsroom · 2026-05-18](https://www.unsw.edu.au/newsroom/news/2026/05/gateway-to-success-unsw-celebrates-student-equity-milestone)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · UNSW Bengaluru 8 月开幕**:班加罗尔 Manyata Tech Park；CS/商科/数据科学/网络安全首届四学位；Prof Payyazhi 7 月就任 Rector；全球前 20 教育体系延伸至印度创新中心
 - **02 · 入学公平里程碑**:每四名国内本科新生就有一名来自弱势背景；Gateway 计划 190+ 合作高中；提前达成多元入学目标；UNSW 包容性校园文化信号
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

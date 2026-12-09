@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周三条更新方向各异。2025 年度报告显示，年内提交研究生论文 1026 篇，创墨大历史上单年最高纪录，同年全部校区实现 100% 可再生电力覆盖，Semester 2（7 月入学）申请截止日期为 5 月 31 日。医学研究方面，墨大团队在《Genome Medicine》发表成果，首次锁定与严重老年性黄斑变性高风险显著关联的生物特征，为精准早期干预提供基础。国际合作方面，墨大与澳大利亚非营利机构 Asha 的德里青年教育合作项目更新进展，墨大研究人员直接参与教学指导。三条各有落点，分别指向研究规模、医学突破、国际教育实践三个维度。
 
 ## 01. 2025 年度报告：1026 篇论文创纪录 + 全校区 100% 可再生电力
@@ -54,10 +50,8 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[University of Melbourne Newsroom · May 2026](https://www.unimelb.edu.au/newsroom/news/2026/may/new-partnership-empowering-delhis-youth-for-a-brighter-future)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 2025 年报创纪录**：1026 篇研究生论文单年提交，历史最高；全校区 100% 可再生电力达成；Semester 2（7 月入学）申请截止 5 月 31 日
 - **02 · AMD 眼科研究**：黄斑变性高风险生物特征首次锁定；《Genome Medicine》发表；CERA 平台 PhD 持续招生；精准医学 / 遗传学方向利好
 - **03 · 德里教育公益合作**：墨大 × Asha 联手助力德里低收入社区青年进入高等教育；研究人员直接参与教学；教育政策 / 国际发展方向田野研究入口
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

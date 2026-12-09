@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 5-6 日 USYD 官网发布三条消息：PhD 75 年；驻校艺术家；公益短课。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 悉大 PhD 学位 75 年：从 1951 年的第一位女博士说起
+## 01. 悉大 PhD 学位 75 年：从 1951 年的第一位女博士说起
 
 **一句话**：11 月 6 日悉大官网发布：学校纪念 PhD 学位授予 75 周年，回顾 Eleanor Clara Gyarfas 的故事。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD News · 2026-11-06](https://www.sydney.edu.au/news-opinion/news/2026/11/06/pioneering-the-phd.html)
 
-## 02. 02 Archibald 奖得主 Blak Douglas 到悉尼音乐学院教迪吉里杜管
+## 02. Archibald 奖得主 Blak Douglas 到悉尼音乐学院教迪吉里杜管
 
 **一句话**：11 月 5 日悉大官网发布：Blak Douglas 受聘为 Sydney Conservatorium of Music 的原住民驻校艺术家。
 
@@ -42,7 +38,7 @@ Sydney Conservatorium of Music 院长是 Professor Anna Reid。
 
 > 来源：[USYD News · 2026-11-05](https://www.sydney.edu.au/news-opinion/news/2026/11/05/archibald-winner-blak-douglas-didgeridoo-sydney-con-music-indigenous.html)
 
-## 03. 03 悉大向 7 家慈善机构捐赠价值超 $50,000 的高管教育课程
+## 03. 悉大向 7 家慈善机构捐赠价值超 $50,000 的高管教育课程
 
 **一句话**：11 月 6 日悉大官网发布：7 家慈善机构将获得 40 个 Sydney Executive Plus 短课名额。
 
@@ -54,10 +50,8 @@ Sydney Conservatorium of Music 院长是 Professor Anna Reid。
 
 > 来源：[USYD News · 2026-11-06](https://www.sydney.edu.au/news-opinion/news/2026/11/06/university-of-sydney-donates-50000-plus-skills-package-to-charities.html)
 
-## 4. 今日速览
+## 今日速览
 
 - 悉大纪念 PhD 授予 75 周年：1951 年 5 月 2 日 Eleanor Clara Gyarfas 获得 PhD。
 - 2022 年 Archibald Prize 得主 Blak Douglas 受聘为悉尼音乐学院原住民驻校艺术家，教迪吉里杜管。
 - 悉大给 7 家慈善机构捐了 40 个 Sydney Executive Plus 线上短课名额，总价值超过 $50,000。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-26**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 本周三条硬料：$600万捐款设立 HMJ Sassafras Scholarship，为难民/寻求庇护者背景的临时签证学生提供全额学费+住宿+生活费，6月18日截止申请T3本科入学；ARC Linkage向UNSW牵头的16个研究项目拨款超$910万，覆盖量子计算、生物安全、可持续农业三学院并跑；UNSW提前一年完成25%公平入学目标，今年约1800名Gateway学生入读创历史新高，91.3%课程通过率，新10年策略同步发布。
 
 ## 01. UNSW $600万难民全额奖学金：6月18日截止，T3本科新生可申
@@ -54,10 +50,8 @@ UNSW 同步发布为期 10 年的《拓宽参与策略》，将公平机制延�
 
 > 来源：[UNSW Newsroom · 2026-05](https://www.unsw.edu.au/newsroom/news/2026/05/gateway-to-success-unsw-celebrates-student-equity-milestone)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · HMJ Sassafras奖学金**：$600万捐款；全额学费+住宿+生活费至本科毕业；难民/寻求庇护者背景临时签证持有者可申；6月18日截止，T3本科入学
 - **02 · ARC $910万科研经费**：16项UNSW牵头研究；量子计算+生物安全+可持续农业+灾害韧性；工程/理学/艺设建筑三学院；全国$9,980万总池
 - **03 · Gateway公平入学里程碑**：25%目标提前一年完成；今年1800人创纪录；累计6800+；91.3%通过率；新10年策略同步发布
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

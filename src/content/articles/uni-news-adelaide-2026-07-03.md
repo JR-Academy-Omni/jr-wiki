@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-07-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-07-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 阿德莱德大学今日（2026-07-01/02）连发三项研究成果：慢性腰痛非侵入疗法评估、运动干预提升戒烟成功率、以及与 CSIRO 合作的气候韧性道路基础设施项目，涵盖医学与环境两大前沿领域。
 
 ## 01. 慢性腰痛：非侵入疗法短期有效，长期存疑
@@ -54,10 +50,8 @@ CSIRO 联合阿德莱德大学及 Value Advisory Partners，启动 ERAD（Enhanc
 
 > 来源：[Adelaide University Research News · 2026-07-02](https://www.adelaide.edu.au/about/news/)
 
-## 4. 今日速览
+## 今日速览
 
 - 慢性腰痛非侵入疗法：短期有效，长期证据不足
 - 运动助戒烟：59 项 RCT 证实成功率+15%，30 分钟即时抑制烟瘾
 - ERAD 气候韧性道路项目：CSIRO + 阿德莱德大学获灾害基金资助，评估极端天气下道路韧性
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

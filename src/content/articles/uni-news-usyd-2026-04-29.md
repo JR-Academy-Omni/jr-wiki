@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-04-29**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-04-29` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学 2026-04-29 的重点消息是：上海中心迁入新址开幕 · 扩大在华学生与校友服务、与印尼签署赞助奖学金协议 · 支持重点领域留学、NSW 考拉哨兵计划 · 六地种群基因与疾病长期追踪。
 
 ## 01. 悉尼大学上海中心正式迁入新址开幕：扩大在华学生、校友与教育科研合作服务 · 4 月 22 日举行庆典
@@ -54,10 +50,8 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-04-17](https://www.sydney.edu.au/news-opinion/news/2026/04/17/nsw-koala-sentinel-program-narrandera-research.html)
 
-## 4. 今日速览
+## 今日速览
 
 - **上海中心新址开幕**：4-22 正式迁入上海；扩大在华学生、校友与合作伙伴服务；对申请前咨询和在读回国对接都有帮助
 - **印尼赞助奖学金协议**：USYD 与印尼签署双边奖学金协议；覆盖本科和研究生；重点优先发展领域；东南亚多元化布局持续深化
 - **NSW 考拉哨兵计划**：六地种群基因 + 疾病长期追踪；USYD + ANU + WSU + Taronga 联合；考拉列为濒危物种后的核心保护科研
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

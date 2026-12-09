@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-31**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-31` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 化工学院 Prof Xiwang Zhang 团队开发电化学发生器，用 CO₂+水+电就地生产工业甲酸盐，彻底省掉危化品运输储存。UQ 同期宣布原住民医学生战略：2030 年将 Aboriginal and Torres Strait Islander 医学生翻倍至 100 名，从 2027 年起每年录取 25 名进入 4 年制 Doctor of Medicine。UQ 主导的《柳叶刀精神病学》系统综述（780 项研究 / 200 万+女性）揭示产后 2 周是全球重度抑郁峰值（8.3%），为产后心理健康筛查政策提供了新的关键时间节点。
 
 ## 01. UQ 化工新技术：CO₂ + 水 + 电 就地生产工业甲酸盐
@@ -54,10 +50,8 @@ UQ 发布原住民医学生招生战略，正式承诺到 2030 年将 Aboriginal
 
 > 来源：[The Lancet Psychiatry · UQ · 2026-05](https://news.uq.edu.au/2026-05-major-depression-women-and-girls-peaks-2-weeks-after-giving-birth)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · CO₂→工业甲酸盐**：Prof Zhang 团队电化学发生器；CO₂+水+电就地生产 formate；省掉危化品运输；农业/纺织/制药广泛应用；UQ 化工 Honours/PhD 直接对接
 - **02 · 土著医学生 2030 翻倍**：100 名 4 年 MD 目标；2027 起每年 25 名；现状 ~4.5%；Graduate + Provisional 两条通道；文化安全学习环境
 - **03 · 产后抑郁《Lancet Psychiatry》**：780 项研究 / 200 万+女性；产后 2 周峰值 8.3%；孕期 6.2%；全球基线 4.3%；高收入亚太最低；政策建议：筛查需提前至产后 2 周
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

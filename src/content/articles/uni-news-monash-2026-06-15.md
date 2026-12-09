@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-06-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-06-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 15 日 Monash University 两条重要消息：艺术设计与建筑学院 MADA 正式启动 Transforming Cities Hub，聚焦印太城市气候与社会压力研究，东南亚城市化率预计从 2021 年 51% 增至 2050 年 66%；Duke Law School 向 4 位 Monash 法学生提供 50% 学费奖学金参加荷兰海牙 6 月 22 日开课的 Duke-Leiden 全球与跨国法律学院，本科法学 WAM ≥75%、研究生 72 学分即可申请。
 
 ## 01. Monash MADA 启动 Transforming Cities Hub，应对印太城市气候危机
@@ -42,9 +38,7 @@ Duke Law School 向 Monash Law 学生提供了 4 个专属名额和 50% 学费�
 
 > 来源：[Monash Law CLARS · 2026-06](https://www.monash.edu/law/research/excellence/clars/news/2026/win-a-50-scholarship-to-study-international-and-comparative-law-in-the-hague-this-june)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 城市研究**：Monash MADA 启动 Transforming Cities Hub；应对印太城市不平等 / 气候变化 / 环境退化；建筑 / 城规 / 环境管理博士研究入口
 - **02 · 法学奖学金**：Duke Law School 给 4 个 Monash 专属名额 50% 学费减免；荷兰海牙 6 月 22 日 – 7 月 22 日；本科法学 WAM ≥75% / 研究生 72 学分
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

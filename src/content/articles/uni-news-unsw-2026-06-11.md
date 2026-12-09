@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-06-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-06-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 11 日 UNSW Newsroom 发布三条值得关注的消息：Associate Professor Erin Howden 主导的 RESTORE 试验获 Wellcome Leap VISIBLE 项目支持，专注女性冠状微血管功能障碍（CMD）这一「隐形心脏病」；Green Fellowships 计划首批院士上岗，以太阳能先驱 Martin Green 命名，吸引 58 国 400 份申请；$600 万 Sassafras Scholarship 为难民背景本科生提供全额学费 + 住宿 + 生活费资助，2026 T3 申请截止 6 月 18 日。
 
 ## 01. UNSW 主导 RESTORE 试验，Wellcome Leap $75M+ 资助攻克女性「隐形心脏病」
@@ -54,10 +50,8 @@ Sassafras Scholarship 的全额资助内容覆盖了留学成本最高的三大�
 
 > 来源：[UNSW Newsroom · 2026-05](https://www.unsw.edu.au/newsroom/news/2026/05/6m-gift-to-unsw-opens-the-door-to-university-for-refugee-students)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 科研合作**：UNSW 主导 RESTORE 试验；Wellcome Leap $75M+ 资助；专攻女性「隐形心脏病」冠状微血管功能障碍
 - **02 · 科研合作**：Green Fellowships 首批上岗；58 国 400 申请；关键矿产 + 宪法 + 公卫 + 可持续建筑顶尖学者加盟
 - **03 · 奖学金**：$600 万 Sassafras Scholarship；全额学费 + 住宿 + 生活费；难民背景本科新生；T3 截止 6 月 18 日
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

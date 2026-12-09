@@ -12,10 +12,6 @@ keywords: "西澳大学, University of Western Australia, UWA, 澳洲留学, 大
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**西澳大学 / University of Western Australia**
-> 日期：**2026-04-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uwa-2026-04-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 24 日 UWA 三条线索同步明牌——2 名 UWA 本科生入选首届 Westpac Australia-Asia Fellowship（全澳 35 个名额），将参加 9 个月领导力培训 + 东南亚游学；UWA 食品科学团队发布研究证实「全程无塑包装」饮食 1 周内可显著降低体内 BPA 和塑化剂浓度；国际母婴健康顶级学者 Caroline Homer AO 7 月 20 日出任 The Kids Research Institute 执行总监 + UWA Centre for Child Health Research 主任。三条分别影响学生 leadership 培养、留学党日常健康、和走 health science 路线的研究生。
 
 ## 01. 2 名 UWA 本科生入选首届 Westpac Australia-Asia Fellowship
@@ -54,10 +50,8 @@ UWA 4 月宣布——国际知名公共卫生专家 Professor Caroline Homer AO 
 
 > 来源：[UWA News · 2026-04](https://www.uwa.edu.au/news/article/2026/april/internationally-renowned-researcher-named-new-executive-director-at-the-kids)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 学生荣誉**：2 名 UWA 本科生入选首届 Westpac Australia-Asia Fellowship（全澳 35 个名额拿到 2 个）；9 个月领导力 + 东南亚游学；国际生持学签可申，中国学生亚太背景反而是优势
 - **02 · 环境健康**：UWA 食品科学研究证实「全程无塑包装」饮食 1 周内可显著降低 BPA + 塑化剂；澳洲留学党外卖塑料盒暴露量高，改用玻璃饭盒等措施 1 周就有可观改善
 - **03 · 学院升级**：Caroline Homer AO 7 月 20 日出任 The Kids 执行总监 + UWA Child Health Research 主任；UWA 妇幼健康方向 PhD scholarship 和 supervision 资源全面扩容
-
-如果你在看 UWA 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

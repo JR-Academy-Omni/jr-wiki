@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-04-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-04-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 22 日 UQ News 同一天放了三条足以影响专业选择和学术方向的消息：Sports-Related Subjects QS 2026 全澳第 1 全球第 2（连续 6 年）并成为全球第二个 ITA 反兴奋剂学术中心；商学院教授解读 Claude Mythos 自动找漏洞对企业修补节奏的系统性冲击；以及 IML 首次开设斯瓦希里语课程——UQ 历史上第一个非洲语言。这三条分别把体育科学、AI 安全、非通用语种三条赛道的 UQ 投入明确了。
 
 ## 01. UQ 体育科学 QS 2026 全球第 2，ITA 反兴奋剂中心全球第二家落地
@@ -54,10 +50,8 @@ UQ 现代语言学院（Institute of Modern Languages, IML）4 月 17 日宣布�
 
 > 来源：[UQ News · 2026-04-17](https://news.uq.edu.au/2026-04-speaking-swahili-african-language-joins-uq-course-offerings)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 学科排名**：UQ Sports-Related Subjects QS 2026 全澳第 1 全球第 2（连续 6 年）+ 全球第二家 ITA Academic Centre
 - **02 · 科研合作**：UQ 教授解读 Claude Mythos 自动找漏洞对企业修补节奏的冲击；UQ Cyber Research Centre + AusCERT 自动修补项目已在跑
 - **03 · 课程开放**：UQ 首开非洲语言斯瓦希里语 10 周初级班，无前置无考试，所有人可报
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

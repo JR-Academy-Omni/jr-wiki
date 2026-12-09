@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-05-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-05-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 本周两条分量相当的消息。环境学院 Assoc Prof Jonathan Tyler 团队从袋鼠岛 Lashmars Lagoon 提取 7 米沉积核，通过花粉和木炭多指标分析，重建了过去 7000 年的气候与野火历史，发现约 5000 年前气候干燥化（而非人类管理缺失）才是野火爆发的核心驱动因素，研究发表于《Global and Planetary Change》。与此同时，Adelaide University 2026 年最新全球学科排名结果显示，多个学科领域获得国际认可。作为 2026 年由 University of Adelaide 和 UniSA 合并成立的综合性新大学，Adelaide University 整合了两校资源，为 Engineering / Sciences / Business 方向学生提供了更丰富的入读路径。
 
 ## 01. 袋鼠岛 7000 年野火历史：Adelaide 团队用湖泥沉积核证明气候变化才是真正推手
@@ -42,9 +38,7 @@ Adelaide University 2026 年全球学科排名结果显示，多个学科领域�
 
 > 来源：[Adelaide University · 2026-05](https://adelaide.edu.au/about/news/2026/adelaide-university-scores-global-subject-recognition-/)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 袋鼠岛野火研究**：Adelaide 环境学院 7 米沉积核重建 7000 年历史，气候干燥化（非人类管理缺失）驱动野火；发表于 Global and Planetary Change；Environmental Science PhD 入口
 - **02 · 全球学科排名**：Adelaide University 2026 合并版多学科获国际认可；工程 / 农食 / 地球科学积累深；Engineering / Sciences / Business 方向参考
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-12-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-12-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 Monash 官网三条消息：一项血压研究、一份关于 AI 与虚假信息的研究合集，以及演艺中心 2027 演出季。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 膳食纤维为什么能降血压
+## 01. 膳食纤维为什么能降血压
 
 **一句话**：Monash 官网 11 月 30 日发布：Francine Marques 教授团队发现，杀伤性 T 细胞能感知纤维分解后肠道变酸，并据此关掉推高血压的炎症。
 
@@ -30,7 +26,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash Newsroom · 2026-11-30](https://www.monash.edu/newsroom/news/2026/gut-acidity-confirms-dietary-fibre-is-key-to-lower-blood-pressure,-study-finds)
 
-## 02. 02 AI pink slop 冲击选举信息
+## 02. AI pink slop 冲击选举信息
 
 **一句话**：Monash 官网 11 月 26 日发布：Australian Democracy and Disinformation 2026 研讨会的研究合集指出，自动化程序抓取澳洲主流媒体文章，再和党派内容一起重新包装。
 
@@ -42,7 +38,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash Newsroom · 2026-11-26](https://www.monash.edu/newsroom/news/2026/how-ai-pink-slop-is-hijacking-australian-news-and-threatening-election-integrity)
 
-## 03. 03 MPAC 公布 2027 演出季
+## 03. MPAC 公布 2027 演出季
 
 **一句话**：Monash 官网 11 月 27 日发布：Monash University Performing Arts Centres（MPAC）公布 2027 演出季，涵盖首演、委约作品、原住民主导的作品和公共艺术活动。
 
@@ -54,10 +50,8 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[Monash Newsroom · 2026-11-27](https://www.monash.edu/newsroom/news/2026/mpac-unveils-ambitious-2027-season-of-premieres,-partnerships-and-public-experiences)
 
-## 4. 今日速览
+## 今日速览
 
 - 肠道酸度研究：T 细胞感知纤维分解后的酸度信号，关掉推高血压的炎症。
 - 研讨会研究合集：AI 程序搬运主流媒体文章，与党派内容一起重新包装。
 - MPAC 2027 演出季：David Li Sound Gallery 六场音乐会。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

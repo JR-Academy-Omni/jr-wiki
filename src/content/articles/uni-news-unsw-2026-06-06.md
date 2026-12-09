@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-06-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-06-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 新南威尔士大学 6 月 6 日三条更新，两条紧急、一条前沿。Term 3, 2026 国际留学生奖学金申请窗口仅剩 12 天（6 月 18 日截止），International Student Award 提供 20% 学费减免，Scientia Coursework Scholarship 提供全额学费或每年 $20,000；同日截止的 $600 万 HMJ Sassafras Scholarship 面向难民/流亡背景本科生，提供全额学费+住宿+生活费全覆盖。与此同时，UNSW 光伏研究领军人物 Prof Martin Green 最新表示，其团队正在悉尼北部海岸进行钙钛矿/硅叠层太阳能电池的室外耐久性实地测试，下一代商业化竞争核心已从效率纪录转为真实环境稳定性。
 
 ## 01. UNSW Term 3 2026 奖学金：6月18日截止，还有12天
@@ -48,10 +44,8 @@ UNSW Scientia Professor Martin Green 近日更新了其团队的研究进展。G
 
 > 来源：[UNSW Newsroom · 2026-06](https://www.unsw.edu.au/newsroom/news/2026/06/father-of-modern-solar-approaches-the-next-frontier)
 
-## 4. 今日速览
+## 今日速览
 
 - Term 3 奖学金截止 6月18日（倒计12天）· International Award 20%学费 + Scientia 全免或$2万 · 500字陈述
 - $600万HMJ Sassafras奖学金 · 全额学费+住宿+生活 · 面向难民/流亡背景本科生 · 同截止6月18日
 - Prof Martin Green团队：钙钛矿/硅叠层太阳能进入室外耐久测试 · Engineering/EnergySci HDR参考主线
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

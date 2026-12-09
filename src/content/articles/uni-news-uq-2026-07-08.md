@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-07-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-07-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 这周两条研究新闻方向截然不同却同样值得在选专业前看一遍。公共卫生学院 Dr Mehwish Nisar 团队在《Diabetes/Metabolism Research and Reviews》发表系统综述，揭示全球约 1/4 糖尿病患者——约 1.3 亿人——正在经历严重听力损失，风险是非糖尿病人群的 2 倍以上，研究团队称之为「隐形流行病」，呼吁将听力测试纳入糖尿病常规检查。同期，UQ Gatton 生殖生物学家 Dr Andres Gambini 与史密森尼国家动物园等机构合作，在昆州政府专项资助下建立昆州首个考拉精子与卵子库，为面临栖息地丧失和疾病双重压力的考拉种群储存基因多样性。两条分别切入公共卫生政策研究和野生动物保育两个领域——任意一条都值得在申专业前了解一遍 UQ 的研究生态。
 
 ## 01. UQ 公共卫生研究：1/4 糖尿病患者正在经历严重听力损失
@@ -42,9 +38,7 @@ UQ 在有袋类动物生殖保育技术领域已积累深厚：2025 年完成全
 
 > 来源：[UQ News · 2026-07-02](https://news.uq.edu.au/2026-07-uq-banking-future-koala-diversity)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 糖尿病听力损失**：Dr Mehwish Nisar 团队系统综述（29 项研究 / 1.7 万参与者）；1/4 成年糖尿病患者有严重听力损失；风险是非糖尿病人群 2 倍以上；呼吁纳入常规检查
 - **02 · 考拉精卵库**：Dr Andres Gambini 主持；UQ Gatton 液氮储存；Currumbin + RSPCA + 史密森尼合作；昆州政府专项资助；昆州首个系统性考拉基因库
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

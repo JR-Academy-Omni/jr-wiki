@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-11-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-11-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 5 日Monash 官网发布三条消息：量子安全；金融科技合作；物种恢复。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 量子安全 ARC Hub：约 $5 million
+## 01. 量子安全 ARC Hub：约 $5 million
 
 **一句话**：11 月 5 日 Monash 官网发布：包括 Monash 网络安全专家在内的国际团队获得近 $5 million 的 ARC 资助，研究如何防范量子计算带来的安全威胁。
 
@@ -30,7 +26,7 @@ Monash 的后量子密码团队在这一方向做了二十年，相关工作对�
 
 > 来源：[Monash News · 2026-11-05](https://www.monash.edu/news/articles/tested-in-australia-monash-joins-$4.9-million-arc-hub-to-strengthen-quantum-safety)
 
-## 02. 02 莫大签金融科技合作：与 GFTN 签 MoU
+## 02. 莫大签金融科技合作：与 GFTN 签 MoU
 
 **一句话**：11 月 5 日 Monash 官网发布：Monash、Monash 马来西亚校区与 Global Finance & Technology Network（GFTN）签署谅解备忘录，覆盖金融科技教育、科研转化和创业。
 
@@ -42,7 +38,7 @@ GFTN 是非营利组织，连接金融、政府和科技领域，联合主办 Si
 
 > 来源：[Monash News · 2026-11-05](https://www.monash.edu/news/articles/monash-and-global-financial-technology-network-to-collaborate-on-financial-technology-education-and-entrepreneurship-across-indo-pacific)
 
-## 03. 03 小种群也能救回来：61% 恢复到 100 只以上
+## 03. 小种群也能救回来：61% 恢复到 100 只以上
 
 **一句话**：11 月 5 日 Monash 官网发布：Monash 与伦敦动物学会合作研究发现，野外不足 50 只的物种并不必然灭绝，主动保护能让它们恢复。
 
@@ -54,10 +50,8 @@ GFTN 是非营利组织，连接金融、政府和科技领域，联合主办 Si
 
 > 来源：[Monash News · 2026-11-05](https://www.monash.edu/news/articles/small-populations,-big-potential-new-research-overturns-extinction-assumptions)
 
-## 4. 今日速览
+## 今日速览
 
 - 包括 Monash 网络安全专家在内的国际团队获得近 $5 million 的 ARC 资助，研究如何防范量子计算带来的安全威胁。
 - Monash、Monash 马来西亚校区与 Global Finance & Technology Network（GFTN）签署谅解备忘录，覆盖金融科技教育、科研转化和创业。
 - Monash 与伦敦动物学会合作研究发现，野外不足 50 只的物种并不必然灭绝，主动保护能让它们恢复。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

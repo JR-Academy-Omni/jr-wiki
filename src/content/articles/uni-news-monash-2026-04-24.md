@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-04-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-04-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 24 日 Monash 同步明牌三条对中国留学生科研路径有信号的硬料：澳洲 Research Council 公布 2026 年度 DECRA 和 LIEF 评审结果，Monash 拿 25 个 DECRA + AUD 12.9M 全澳第一，比第二名 USYD 多 7 个奖，MNHS 一个学院就拿到 AUD 3.2M+；4 月 15 日 Monash 与 Ear Science Institute Australia 正式签署 Affiliation Agreement，把听力科学研究和教育合作升级为官方层面；同日 Monash Civil Engineering 的 Prof Jayantha Kodikara 团队出版全球首本系统性水管资产管理参考书《Renewal Assessment of Deteriorated Water Pipelines》，整合 Sydney Water + WRF + UKWIR 三大产业方十年实测数据。三条放在一起看，Monash 在青年学者经费、跨机构合作、学术影响力上都明确在加码。
 
 ## 01. ARC 2026 DECRA 全澳第一：Monash 拿 25 个 + AUD 12.9M，整体 Discovery 资助 $11M+
@@ -54,10 +50,8 @@ Affiliation 给学生的实际价值有三个层面。第一，联合 PhD 项目
 
 > 来源：[Monash Engineering · 2026-04-15](https://www.monash.edu/engineering/about/news/articles/2026/new-book-offers-roadmap-for-resilient-pipeline-systems)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · ARC DECRA 全澳第一**：Monash 拿 25 个 + AUD 12.9M，比 USYD 多 7 个；MNHS 一个学院 $3.2M+；整体 Discovery 资助 $11M+ 78 个项目
 - **02 · ESIA Affiliation**：Monash + Ear Science Institute Australia 4/15 正式合作；联合 PhD 通道 + Audiology / ENT 临床实习；hearing loss 是 NHMRC funding 前 5
 - **03 · 水管资产管理新书**：Prof Kodikara 团队出版全球首本系统性参考书；整合 Sydney Water + WRF + UKWIR 10 年数据；Civil Eng / 基础设施 PhD 候选实验室
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

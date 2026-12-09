@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-06-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-06-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周两条：2026 年国王生日荣誉勋章 6 月 8 日公布，墨大荣誉高级研究员 Joanna Mendelssohn 副教授获颁澳大利亚勋章（AM），表彰其数十年美术史研究与写作贡献；与此同时，City of Melbourne 为由墨大国际生发起的跨代际融入项目 Being a Melburnian 注资 $121,930，项目将从 2026 年 7 月持续至 2028 年 6 月，8–9 月新一期面向大墨尔本地区所有高校国际生开放报名。
 
 ## 01. 2026 国王生日荣誉：墨大学者入选，Joanna Mendelssohn 副教授获 AM
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[UMelb Newsroom · 2026-05](https://www.unimelb.edu.au/newsroom/news/2026/may/new-program-fosters-intergenerational-friendships)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 国王生日荣誉 AM**：Joanna Mendelssohn 副教授（墨大荣誉高级研究员）获 AM · 美术史研究数十年 · 949 人获表彰 · 6 月 8 日公布
 - **02 · Being a Melburnian 续命**：City of Melbourne $121,930 注资 · 2026 年 7 月–2028 年 6 月 · 8–9 月新一期 · 全墨尔本高校国际生均可参与
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

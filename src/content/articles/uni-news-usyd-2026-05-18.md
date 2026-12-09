@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学本周两条值得关注：5 月 10 日，建筑师夫妇 Susan 和 Garry Rothwell 通过 Rothwell 家族基金会向 USYD 捐赠 4000 万澳元，与大学配套形成 7400 万澳元共投，用于建设专属 Sydney School of Architecture, Design and Planning 的教学大楼。5 月 12 日，Dr Caitlin Andrews 团队在《Aging Cell》发表研究，证实 65–75 岁老年人通过 4 周饮食干预（减少膳食脂肪或动物性蛋白摄入）可在生物标记物层面实现生理年龄下降。两条消息分别指向建筑设计和生命科学方向，对有意申请 USYD 的同学提供了直接参考。
 
 ## 01. USYD 7400 万共投建筑设计新楼：建筑师夫妇 Rothwell 捐赠 4000 万
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-05-12](https://www.sydney.edu.au/news-opinion/news/2026/05/12/dietary-changes-in-older-people-can-improve--biological-age-.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 7400 万建筑设计新楼**：Rothwell 家族基金会捐 4000 万 + USYD 配套，共投 7400 万；专属 Sydney Architecture School；建筑 / 设计 / 城规方向国际生受益；USYD 近年最大单笔私人教育捐款
 - **02 · 4 周饮食降生理年龄**：Dr Caitlin Andrews 团队 · 《Aging Cell》 5 月 12 日；减脂或减动物蛋白均有效；生物标记物组合评估；Life Sciences / Nutrition / Public Health 方向 PhD 参考
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

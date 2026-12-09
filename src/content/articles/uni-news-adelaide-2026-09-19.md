@@ -12,13 +12,9 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-09-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-09-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 9 月 14 日到 16 日，Adelaide University News 发了两条健康研究新闻：一个 18 毫秒给出结果的 AI 诊断工具，以及一个专门研究年轻人肠癌上升原因的研究中心。下面逐条拆，数字全部对着官网原文核过。
 
-## 01. 01 AI 工具 EndoFusion：一次扫描辅助诊断子宫内膜异位症
+## 01. AI 工具 EndoFusion：一次扫描辅助诊断子宫内膜异位症
 
 **一句话**：9 月 16 日 Adelaide University News：AI 工具 **EndoFusion** 可以通过**一次简单扫描**检测子宫内膜异位症迹象，用时约 **18 毫秒**，正确诊断率 **83%**。
 
@@ -30,7 +26,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-09-16](https://adelaide.edu.au/about/news/2026/promising-ai-tool-to-speed-up-endometriosis-diagnosis/)
 
-## 02. 02 年轻人肠癌快速上升，CRE ARTEMIS 开始找原因
+## 02. 年轻人肠癌快速上升，CRE ARTEMIS 开始找原因
 
 **一句话**：9 月 14 日 Adelaide University News：研究中心 **CRE ARTEMIS** 获得 **$5.8 million**，研究肠道菌群与早发性肠癌的关系。官方数据：澳洲确诊肠癌的人里，**每 8 人有 1 人不到 50 岁**。
 
@@ -42,9 +38,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 来源：[Adelaide University News · 2026-09-14](https://adelaide.edu.au/about/news/2026/search-for-causes-of-rapid-rise-in-bowel-cancer-in-young-people/)
 
-## 3. 今日速览
+## 今日速览
 
 - EndoFusion：一次扫描约 18 毫秒，正确诊断率 83%，发表于 Artificial Intelligence in Medicine。
 - CRE ARTEMIS 获 $5.8 million 研究早发性肠癌；澳洲确诊肠癌者每 8 人有 1 人不到 50 岁。
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

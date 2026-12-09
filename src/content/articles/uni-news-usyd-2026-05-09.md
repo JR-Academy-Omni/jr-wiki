@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 USYD 近期两条重要更新。Canvas 母公司 Instructure 5 月 6 日确认，一起第三方网络安全事件导致全球约 9000 所教育机构数据受影响，USYD 在列，学生应立即更改 UniKey 密码并开启双重认证。同时，支撑 USYD 数千项研究十年的高性能计算系统 Artemis 于 5 月 4 日正式退役，继任系统将为科研方向学生提供更强算力支持。一条是立即操作项，一条是科研利好。
 
 ## 01. Canvas 第三方网络安全事件：USYD 学生数据受波及，应立即检查账户安全
@@ -42,9 +38,7 @@ Artemis 的退役并不意味着 USYD 科研算力的中断，而是一次有计
 
 > 来源：[USYD News · 2026-05-04](https://www.sydney.edu.au/news-opinion/news/2026/05/04/farewell-to-artemis.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Canvas 数据事件**：Instructure 确认第三方安全事件，全球 9000+ 机构受波及，USYD 在列；立即更改 UniKey 密码 + 开启 2FA + 警惕钓鱼邮件；走 Cyber 方向的同学可用作供应链攻击案例
 - **02 · Artemis 超算退役**：十年驱动数千项 USYD 跨学科研究后正式退役；继任 HPC 接棒提供更强算力；CS / 工程 / 生命科学 / 医学研究方向同学关注新系统
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

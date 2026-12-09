@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 本周两条值得关注的消息：作曲家 Assoc. Prof. Eve Klein 与天体物理学家 Prof. Tamara Davis 共同创立 CREATE Lab，将宇宙学以交响乐形式呈现，成为 2026 Music by the Lakes 节目压轴——这是 UQ 正式推进艺理交叉科研的标志性动作。同期，UQ 理学院 Science International Scholarship 申请窗口将于 2026 年 6 月 1 日 10am AEST 截止——这一项不是自动评估，需要单独提交奖学金申请并附 personal statement，金额是一次性 AUD $5,000 学费减免（仅 1 学期）。两条消息一个关乎 UQ 的科研方向布局，一个是要主动准备材料的奖学金节点。
 
 ## 01. UQ CREATE Lab：天体物理学家与作曲家联手，宇宙学变成可以听见的交响曲
@@ -42,9 +38,7 @@ UQ 理学院（Faculty of Science）面向国际学生开放的 Science Internat
 
 > 来源：[UQ Scholarships · 2026](https://scholarships.uq.edu.au/scholarship/science-international-scholarships)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · CREATE Lab 艺理跨界**：天体物理学家 Prof. Tamara Davis × 作曲家 Assoc. Prof. Eve Klein 联手成立；《宇宙历史交响曲》Music by the Lakes 压轴；Fine Arts / Physics / Music 同学的跨院系科研入口
 - **02 · 理科国际奖学金截止**：6 月 1 日 10am AEST 截止；**需单独申请 + personal statement**（不是自动评估）；AUD $5,000 一次性减免（仅首个学期）；资格 = Faculty of Science 首次入学国际生
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

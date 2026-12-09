@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-06-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-06-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ 本周两条各自覆盖不同研究方向。PhD 生 Pooja Lakhey 主导的 UQ × University of Exeter 联合研究 6 月 10 日发表于《Nature Water》，首次证明抗生素降解产物能在与原药相当的暴露水平下诱导细菌产生耐药性，废水处理厂被指是「隐形生物活性储库」；同期，UQ 商学院微出行研究团队（Prof Jonathan Corcoran + Dr Wendy Pham）6 月 12 日发布与布里斯班市议会、iMOVE Australia 合作的 8 个月 Albion 火车站实地试验成果：专用停放站点 + 1 澳元统一票价令共享电动滑板车日均出行量从约 15 次升至 26 次，约半数行程覆盖 1-4 公里的「最后一公里」区间。
 
 ## 01. 废水「隐形耐药推手」：抗生素降解产物与原药同样危险
@@ -42,9 +38,7 @@ UQ 商学院微出行研究团队——Professor Jonathan Corcoran、Dr Wendy Ph
 
 > 来源：[UQ News · 2026-06-12](https://news.uq.edu.au/2026-06-can-e-scooters-and-e-bikes-help-more-people-use-public-transport)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 废水抗生素 Nature Water**：PhD 生 Pooja Lakhey 主导 · UQ × 埃克塞特 · 3 类抗生素降解产物与原药同样驱动耐药性 · 废水处理厂是「隐形生物活性储库」 · 建议纳入常规监测
 - **02 · 布里斯班微出行试验**：Albion 站 8 个月 · 专用停车 + 1 澳元票价 · 日出行 15→26 次 · 50% 覆盖 1-4km · 市议会 + iMOVE + Lime + Neuron
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

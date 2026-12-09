@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 悉尼大学 5 月迎来两条实质性利好：5 月 21 日，澳大利亚研究委员会（ARC）公布 Linkage Projects 2025 Round 2 资助结果，USYD 主导 16 个校企合作研究项目获批，总额 $8.6M，研究方向涵盖氢能系统、塑料废物催化回收、社会公平教育，以及家禽养殖改良。同期，5 月 10 日，Rothwell 家族基金会宣布联合出资 $74M，为建筑、设计与规划学院建造全新教学大楼。两条消息一条指向科研资源扩张，一条指向教学硬件升级，对正在申请 USYD 工程和建筑设计方向的学生来说，是值得深入了解的信号。
 
 ## 01. ARC Linkage Projects：USYD 主导 16 项校企合作、斩获 $8.6M
@@ -42,9 +38,7 @@ USYD 这轮 16 项目横跨多个对国家具有战略意义的领域：氢能�
 
 > 来源：[USYD News · 2026-05-10](https://www.sydney.edu.au/news-opinion/news/2026/05/10/-74-million-investment-to-benefit-architecture-and-design-studen.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · ARC Linkage 16 项 $8.6M**：5月21日 ARC 官宣；USYD 主导 16 项校企研究；全国 $9980 万总资助中获批规模名列前茅；氢能/塑料回收/农业/社会公平多赛道
 - **02 · Rothwell $74M 建筑新楼**：Rothwell 家族基金会联合出资；建筑/规划/室内/景观/工业设计全系受益；数字制造实验室+工作室+展演空间；全球领先建筑设计教育机构定位
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

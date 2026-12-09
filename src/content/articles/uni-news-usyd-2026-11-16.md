@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 10 日和 13 日，悉尼大学官网发布两条消息：药学院一项关于 pregabalin 的 BMJ 研究，以及 China Studies Centre 新主任任命。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 Pregabalin 滥用回落：中毒来电比预期少 47%
+## 01. Pregabalin 滥用回落：中毒来电比预期少 47%
 
 **一句话**：11 月 13 日悉尼大学官网发布药学院 Rose Cairns 副教授团队的 BMJ 研究：对比此前趋势，pregabalin 处方和故意中毒来电都明显低于预期。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-11-13](https://www.sydney.edu.au/news-opinion/news/2026/11/13/pregabalin-misuse-declines-in-australia.html)
 
-## 02. 02 China Studies Centre 新主任：Ying Zhang 教授
+## 02. China Studies Centre 新主任：Ying Zhang 教授
 
 **一句话**：11 月 10 日悉尼大学官网宣布：公共卫生学院 Ying Zhang 教授出任 China Studies Centre 主任，研究方向是气候变化与健康、社区韧性和全球健康。
 
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-11-10](https://www.sydney.edu.au/news-opinion/news/2026/11/10/new-director-appointed-to-the-china-studies-centre.html)
 
-## 3. 今日速览
+## 今日速览
 
 - Pregabalin：处方比预期低 25%，故意中毒来电比预期低 47%。
 - China Studies Centre：Ying Zhang 教授接任主任。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

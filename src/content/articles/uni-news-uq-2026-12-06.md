@@ -12,17 +12,11 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-12-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-12-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周昆士兰大学官网的三条消息，逐条整理如下。
 
-## 01. 01 UQ 遥控昆虫进入搜救测试
+## 01. UQ 遥控昆虫进入搜救测试
 
 **一句话**：UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。
-
-UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。
 
 官网原文：Remote controlled ‘cyborg’ insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).
 
@@ -32,11 +26,9 @@ UQ 生物机器人学者 Thang Vo-Doan 博士表示，长远设想是把成群�
 
 > 来源：[UQ News · 2026-12-04](https://news.uq.edu.au/2026-12-uqs-cyborg-insects-selected-field-trials-fire-and-rescue-nsw)
 
-## 02. 02 高温天订单涨，配送员在扛
+## 02. 高温天订单涨，配送员在扛
 
 **一句话**：UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。
-
-UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。
 
 官网原文：To deliver goods on-demand, workers must navigate the worst effects of climate change, such as heatwaves, floods and toxic air.
 
@@ -46,11 +38,9 @@ UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上�
 
 > 来源：[UQ News · 2026-12-03](https://news.uq.edu.au/2026-12-online-food-and-shopping-orders-surge-when-its-boiling-hot-delivery-workers-pay-price)
 
-## 03. 03 数字注意义务法案已通过
+## 03. 数字注意义务法案已通过
 
 **一句话**：UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。
-
-UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。
 
 官网原文：online services have a 12-month transition period before it comes into effect.
 
@@ -60,10 +50,8 @@ UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过
 
 > 来源：[UQ News · 2026-12-02](https://news.uq.edu.au/2026-12-legislating-safer-online-world)
 
-## 4. 今日速览
+## 今日速览
 
 - UQ 官网 12 月 4 日发布：UQ 研发的遥控昆虫将在与 Fire and Rescue NSW 的新研究协议下，接受模拟搜救场景测试。
 - UQ 官网 12 月 3 日刊出学者文章：气温飙升时人们更依赖网上平台下单，而配送员要直面热浪、洪水和污染空气。
 - UQ 官网 12 月 2 日刊出 Nicholas Carah 教授解读：联邦政府已通过 Digital Duty of Care 立法，网络服务有 12 个月过渡期。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

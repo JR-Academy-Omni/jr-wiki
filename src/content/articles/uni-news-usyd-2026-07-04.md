@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-07-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-07-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 USyd 这周两条研究新闻方向完全不同但都值得关注。一是 Charles Perkins Centre 博士候选人 Kangchao Wu 领衔，7 月 1 日在《PAIN》期刊发表系统综述与 meta 分析，纳入 23 个 RCT 共 2028 名参与者数据，发现褪黑素使慢性肌骨骼疼痛评分下降约 9-10/100 分，效果与 NSAIDs、阿片类药物及扑热息痛处于同一量级，短期低剂量情况下安全性良好。二是 6 月 30 日发表在《Marine Geology》的 IODP 探险 325 综合报告，整合 40 机构、12 国近 20 年研究，基于 34 个大堡礁外侧岩心，系统还原大堡礁近 3 万年在多重气候压力下反复崩塌、重建与迁移的历史，为预测当代全球变暖对大堡礁命运的影响提供深时基准。
 
 ## 01. 褪黑素缓解慢性肌骨骼疼痛：USyd 研究发现效果与 NSAIDs 同量级，短期安全
@@ -42,9 +38,7 @@ USyd 参与的研究团队于 6 月 30 日在《Marine Geology》发表 IODP 探
 
 > 来源：[USyd News · 2026-06-30](https://www.sydney.edu.au/news-opinion/news/2026/06/30/landmark-study-iodp-325-expedition-great-barrier-reef.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 褪黑素镇痛研究**：23 RCT / 2028 人 / 多国数据；疼痛评分下降 9-10/100 分，效果与 NSAIDs 同量级；短期低剂量安全；Kangchao Wu 团队；《PAIN》2026
 - **02 · 大堡礁 3 万年档案**：IODP 325 综合报告；34 岩心 / 17 站点 / 水深 46-170m；40 机构 12 国；50+ 论文；大堡礁反复崩塌重建；《Marine Geology》2026
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

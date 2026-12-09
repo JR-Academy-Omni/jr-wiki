@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-06-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-06-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 15 日 University of Melbourne 两条重要消息：2025 年可持续发展报告发布，确认实现所有校区 100% 可再生电力、获澳大利亚政府 Climate Active 碳中和认证、QS 可持续排名全球并列第 11（澳洲高校最高）；Science Gallery Melbourne 的 EMERGENCE[Y] 展览已于 6 月 6 日开幕，清华大学 Dr Wang Zhigang 的 Tuengel 在此完成澳洲首演，Patricia Piccinini 在干细胞实验室驻留一年后的委任新作同期展出，展期至 12 月 5 日，免费入场。
 
 ## 01. UMelb 2025 可持续报告：100% 可再生电力、碳中和认证、QS 全球第 11
@@ -42,9 +38,7 @@ University of Melbourne 旗下 Science Gallery Melbourne 的 EMERGENCE[Y] 展览
 
 > 来源：[UMelb Newsroom · 2026-06](https://www.unimelb.edu.au/newsroom/news/2026/june/new-exhibition-examines-adaptation-in-era-of-change)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 可持续报告**：UMelb 2025 全年 100% 可再生电力 / Climate Active 碳中和认证 / QS 可持续全球并列第 11（澳洲第一）/ Sustainability Plan 2030 目标 72% 达成或推进 / 6,398 份 UN SDG 研究产出
 - **02 · EMERGENCE[Y] 展览**：Science Gallery Melbourne · Melbourne Connect · 6 月 6 日 – 12 月 5 日 · 免费 · 周三至周六 11am-5pm · 清华 Dr Wang Zhigang 作品澳洲首演 · Patricia Piccinini 干细胞驻留创作 · 垂直农场实时装置
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

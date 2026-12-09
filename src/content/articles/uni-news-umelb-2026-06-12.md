@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-06-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-06-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 6 月 12 日三条：2025 可持续发展报告发布，UMelb 在 2026 年 QS 全球大学可持续发展排名中取得全球第 11 名（并列），自 2022 年起 6,398 项研究成果与 SDGs 对齐，27 个活跃可持续研究项目持续推进；ConnectUp App 于 6 月 7 日正式上线 Apple 和 Android 平台，由 Associate Professor Dominika Kwasnicka 领衔，为残障人士和照护者提供社交连接与活动组织工具，$200 万政府注资、完全免费；EMERGENCE[Y] 全球跨学科展览 6 月 6 日世界环境日开幕，汇集全球艺术家、科学家、设计师探索生态韧性与生命未来。三条横跨可持续发展排名、健康科技应用和校园文化三个维度，呈现 UMelb 当周的多元面貌。
 
 ## 01. 2025 可持续发展报告发布：UMelb 在 QS 全球可持续排名中位列第 11
@@ -54,10 +50,8 @@ EMERGENCE[Y] 打破了传统「科学展览」或「艺术展览」的单一边�
 
 > 来源：[University of Melbourne Newsroom · 2026-06-06](https://www.unimelb.edu.au/newsroom/news/2026/june/new-exhibition-examines-adaptation-in-an-era-of-change)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · QS 可持续发展 Top 11**：2025 报告发布；6,398 项 SDG 对齐研究；27 个活跃可持续研究项目；Sustainability Plan 2030 中期节点；QS 2026 全球并列第 11
 - **02 · ConnectUp App 上线**：6 月 7 日；残障人士 + 照护者；co-design 共同设计；$200 万政府注资；Apple/Android 免费；无障碍设施标注
 - **03 · EMERGENCE[Y] 展览**：6 月 6 日世界环境日开幕；全球艺术 + 科学 + 设计 + 生物技术；探索生态韧性与生命未来
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

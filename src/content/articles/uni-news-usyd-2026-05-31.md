@@ -12,10 +12,6 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-05-31**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-05-31` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 5 月 21 日，悉尼大学宣布 16 项 USYD 主导的产学研合作获澳洲政府 ARC Linkage Projects 最新轮认定，合计获批约 $860 万，研究方向涵盖氢能系统、可持续农业和环保塑料循环。此前 5 月 10 日，USYD 宣布建筑设计学院校友 Susan 和 Garry Rothwell（均为 AM）捐赠 $4000 万，学校自配 $3400 万，共建 2000m² 的 Rothwell Building，每届约 300 名建筑、设计与规划学生受益。两条消息合看，USYD 在产研合作资金和建筑设计硬件两条线均有重大投入。
 
 ## 01. 澳洲政府 ARC Linkage：支持 USYD 主导 16 项产学研合作
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[USYD News · 2026-05-10](https://www.sydney.edu.au/news-opinion/news/2026/05/10/-74-million-investment-to-benefit-architecture-and-design-studen.html)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · ARC Linkage 16 项产学研**：USYD $860 万；ARC 总 $9980 万给 178 项；氢能+农业+塑料循环；行业共同出资模式；Engineering/EnvSci/Materials PhD 直接对接
 - **02 · Rothwell Building $7400 万**：校友捐 $4000 万+USYD $3400 万；2000m²；约 300 名 ADP 学生；fabrication labs；紧邻 Cadigal Green；与 Wilkinson 相连
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

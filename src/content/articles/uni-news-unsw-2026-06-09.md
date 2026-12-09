@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-06-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-06-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UNSW 公布 Green Fellowships 首届入选名单，来自全球 58 个国家 400 份申请中脱颖而出的顶尖学者将在批判矿产资源、宪法韧性、人口健康与可持续建筑四大方向加盟 UNSW。Professor Gautam Bhatia（宪法韧性）和 Professor Saleem Ali（批判矿产资源）已正式确认。与此同时，UNSW 班加罗尔校区将于 8 月 10 日迎接首批学生，成为 Go8 八校联盟首个境外校区，颁发与悉尼本校完全相同的 UNSW 学位。两条消息合看，UNSW 的全球人才引进与全球校区布局在 2026 年 6 月同步落地，进一步强化其世界级研究型大学定位。
 
 ## 01. Green Fellowships 首届精英：宪法韧性 + 批判矿产 + 人口健康 + 可持续建筑
@@ -42,9 +38,7 @@ UNSW 将于 2026 年 8 月 10 日在印度班加罗尔 Manyata Business Park 迎
 
 > 来源：[UNSW Bengaluru · 2026](https://www.unsw.edu.au/bengaluru)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · Green Fellowships 首届精英**：全球 58 国 400 份申请；Prof. Gautam Bhatia（宪法韧性 / 金达尔法学院）+ Prof. Saleem Ali（批判矿产资源）+ 人口健康 + 可持续建筑；以 Scientia Prof. Martin Green 命名；四大方向学者正式加盟 UNSW
 - **02 · 班加罗尔校区 8 月开学**：8 月 10 日首届新生；Go8 首个境外校区；商科 + CS + 数据科学 + 网络安全硕士；颁发与悉尼本校完全相同的 UNSW 学位；Manyata Business Park · LEED 认证校园
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

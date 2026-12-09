@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-06-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-06-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Monash University 本周两条科研合作硬料：在 ARC Linkage Projects 2025 Round 2 中斩获 $540 万资助，分布于 8 个与产业界联合执行的跨学科课题，横跨半导体、AI、医疗健康、先进制造、教育、法律访问六方向，Prof Michael Fuhrer 超低功耗晶体管项目领衔；同期与苏州工业园区续签第二个五年协议（2026–2030），MSRI 续航，维多利亚州长 Professor Margaret Gardner AC 亲临见证，延续气候变化 / 能源可持续 / 公共卫生三大研究主轴。
 
 ## 01. Monash ARC Linkage $540 万：8 个产学研联合课题横跨六大方向
@@ -42,9 +38,7 @@ MSRI 是 Monash 在中国注册的非营利实体，作为「中国战略计划�
 
 > 来源：[Monash News · 2026](https://www.monash.edu/news/articles/monash-university-and-suzhou-industrial-park-renew-five-year-partnership-for-scientific-excellence-in-the-presence-of-her-excellency-the-governor-of-victoria)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · ARC Linkage $540 万**：8 个跨学科课题（半导体 / AI / 医疗 / 先进制造 / 教育 / 法律）；Prof Fuhrer 超低功耗晶体管领衔；全联合产业执行；Engineering / CS / Biomedical 方向直接受益
 - **02 · 苏州科研基地续签**：MSRI 第二个五年协议 2026-2030；维州长 Prof Margaret Gardner 亲临见证；主轴气候 + 能源 + 公卫；中澳双边科研通道稳定运行至 2030
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

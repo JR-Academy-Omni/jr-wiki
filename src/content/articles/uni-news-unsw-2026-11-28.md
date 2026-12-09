@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周新南威尔士大学官网发布两条消息。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 三位教授获 NSW Premier's Prizes
+## 01. 三位教授获 NSW Premier's Prizes
 
 **一句话**：UNSW 官网本周发布：Scientia Professors Justin Gooding、Richard Kingsford、Brian Uy 获 2026 NSW Premier's Prizes for Science & Engineering。
 
@@ -30,7 +26,7 @@ Uy 教授来自 School of Civil and Environmental Engineering，获 Excellence i
 
 > 来源：[UNSW Newsroom · 2026-11-28](https://www.unsw.edu.au/newsroom/news/2026/11/three-unsw-researchers-honoured-with-2026-nsw-premiers-prizes-for-science-engineering)
 
-## 02. 02 学生拿手机在校园找物种
+## 02. 学生拿手机在校园找物种
 
 **一句话**：UNSW 官网本周发布：学生与 TRE Lab 合作举办第二次校园 BioBlitz，45 名参与者记录了 653 条观察、366 个物种。
 
@@ -42,9 +38,7 @@ UNSW 官网本周发布：一群学生与 Threatened, Rare and Endemic Species�
 
 > 来源：[UNSW Newsroom · 2026-11-28](https://www.unsw.edu.au/newsroom/news/2026/11/why-are-these-UNSW-students-waving-their-phones-at-plants)
 
-## 3. 今日速览
+## 今日速览
 
 - Scientia Professors Justin Gooding、Richard Kingsford、Brian Uy 获 2026 NSW Premier's Prizes for Science & Engineering。
 - 学生与 TRE Lab 合作举办第二次校园 BioBlitz，45 名参与者记录了 653 条观察、366 个物种。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

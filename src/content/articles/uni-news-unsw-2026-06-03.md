@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-06-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-06-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 6 月 3 日，新南威尔士大学三条重大更新：Green Fellows 计划首批学者公布，58 国 400 份申请中三位领军人物加盟（宪法法学/人口健康/可持续建筑）；Dzurak、Schmidt、Boyer 三位 UNSW 学者当选 2026 年澳洲科学院院士；ARC Linkage 再获 $9.1m 支持 16 项跨领域产研合作。
 
 ## 01. UNSW Green Fellows 首批亮相：58 国 400 申请：宪法法学 + 人口健康 + 可持续建筑 · 最长 2 年 + 转正机制
@@ -54,11 +50,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-05](https://www.unsw.edu.au/newsroom/news/2026/05/backing-australias-priorities-unsw-projects-awarded-9m-in-arc-grants)
 
-## 4. 今日速览
+## 今日速览
 
 - Green Fellows 首批 · 58 国 400 申请 · 宪法法学+人口健康+可持续建筑三领域
 - Dzurak（量子计算）+ Schmidt（太阳能）+ Boyer（聚合物）入选澳洲科学院院士
 - ARC Linkage $9.1m · 16 项产研 · 生物安全+农业+防灾+量子
 - Engineering / CS / Law / Chemistry / Architecture HDR 申请者关注新导师与课题
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

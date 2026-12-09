@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-05-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-05-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 5 月 22–23 日前后三条新闻方向完全不同但都很硬。Laboratory for Advanced Radiochemical Science（LARS）在 Parkville 校区开幕，是 UMelb 与放射性药物制造商 Cyclotek 的联合实验室，把前沿研究、学生培训与精准分子疗法制造整合在一起；国家糖尿病研究中心 ACADI 获得联邦 MRFF $14.6 million 四年资助，60+ 机构协作以 UMelb 为总部；5 月 20 日皇家维多利亚学会颁授 2026 年度院士，21 位中 UMelb 占 8 席，涵盖粒子物理、气候科学、病毒学等核心方向。三条横跨科研合作、国家级大额资助、学术荣誉，任意一条都值得在选校和选研究方向前看一遍。
 
 ## 01. UMelb × Cyclotek：LARS 放射化学联合实验室在 Parkville 开幕
@@ -54,10 +50,8 @@ ACADI 的核心使命是开发糖尿病及其并发症「更早诊断、预防�
 
 > 来源：[UMelb About · 2026-05-20](https://about.unimelb.edu.au/news-resources/awards-and-achievements/announcements/university-of-melbourne-science-leaders-honoured-as-royal-society-of-victoria-2026-fellows)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · LARS 放射化学实验室**:5 月 22 日 Parkville 开幕；UMelb × Cyclotek；研究 + 学生培训 + 工业级放射性药物制造整合；加速癌症诊断与靶向治疗临床转化
 - **02 · ACADI 糖尿病 $1460 万**:联邦 MRFF $14.6M 四年续期；UMelb 主导 60+ 机构协作；Prof Elif Ekinci 掌舵；PhD + ECR Grant 每年 6 月开放
 - **03 · RSV 2026 院士**:21 位中 UMelb 占 8 席；5 月 20 日典礼；粒子物理 / 气候科学 / 病毒学覆盖；Honours / PhD supervisor 参考索引刚更新
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-04-29**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-04-29` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学 2026–2027 Graduate Research Scholarships 开放申请，提供全免学费（博士最多 4 年）+ 每年 3.95 万澳元生活津贴（博士最多 3.5 年）+ 国际生搬迁补贴 3,000 澳元，约 600 个名额，申请研究型学位时自动考量无需单独申请，截止 2026 年 10 月 31 日。与此同时，墨大 2026 年招生政策多处调整利好国际生：教育学院 Master of Education/TESOL 英语要求从 7.0 降至 6.5，商学院多个课程同步调整，文学院和设计学院本科国际保证入学 ATAR 从 85 降至 83，巴西 ENEM 正式获认可为直接入学资格。
 
 ## 01. 墨尔本大学 2026–2027 Graduate Research Scholarships：600 个名额、全额资助、申请时自动考量
@@ -42,9 +38,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 来源：[One U Education · 2026](https://www.oneuedu.com/en-US/news/13085)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · 研究生全额奖学金**：全免学费（博士 4 年）+ 3.95 万/年生活费（博士 3.5 年）+ 搬迁补贴 3,000 澳元；约 600 个名额；申请学位时自动考量无需单独填表；截止 2026 年 10 月 31 日
 - **02 · 2026 录取门槛下调**：教育学院 / 商学院 IELTS 7.0 → 6.5；本科 ATAR 85 → 83；ENEM 新增入学资格；此前未录取申请将按新标准重新考量
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

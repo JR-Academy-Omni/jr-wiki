@@ -12,10 +12,6 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-05-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-05-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 莫纳什大学本周三条消息覆盖医学科研、奖学金和政策三条线。CDIO 免疫肿瘤学研究中心在 Alfred 医院正式启动，聚焦实时监测癌症患者的免疫响应，配备 2400 万澳元 Quadra PET/CT；3 名 Monash 研究生摘得 Westpac 未来领导力奖学金，合计获颁至多 36 万澳元、附产学人脉网络；联邦 2026-27 预算今日出炉，Monash 专家就 RTP 奖学金经费、AI 研发投入和技能移民配额提供第一时间解读。
 
 ## 01. CDIO 免疫肿瘤学研究中心正式启动：Alfred 医院 + Monash 联手攻克免疫疗法最难问题
@@ -54,10 +50,8 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 来源：[News Hub · Monash experts Federal budget 2026](https://newshub.medianet.com.au/2026/05/monash-experts-federal-government-budget/152475/)
 
-## 4. 今日速览
+## 今日速览
 
 - **CDIO · 免疫疗法新中心**：Alfred 医院 + Monash 联建，实时监测免疫响应、配 2400 万 Quadra PET/CT；MBBS / Cancer Biology PhD / Biomedical Science 入口直接对应
 - **Westpac奖学金 · 3人获奖**：全澳 18 人共 345 万，每人最高 12 万 + 导师 + 人脉网络；6-9 月申请窗口，评审看「研究解决真实问题」
 - **联邦预算 · AI与教育资金**：RTP 奖学金经费、国际生招生弹性、毕业后移民配额——三点直接影响留学规划，Monash 专家实时解读比自己啃原文快
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

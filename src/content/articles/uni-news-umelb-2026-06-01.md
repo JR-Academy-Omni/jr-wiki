@@ -12,10 +12,6 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**墨尔本大学 / University of Melbourne**
-> 日期：**2026-06-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-06-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 墨尔本大学本周三条值得关注：Graduate Research Scholarships 2026 开放申请，年生活补贴 AUD $39,500（全额免学费，PhD 最长 3.5 年，截止 10 月 31 日）；英语要求正式新增 IELTS One Skill Retake、LanguageCert Academic 及 Michigan English Test，差一项成绩不必重刷全套；同期，5 月 12 日《Genome Medicine》刊发 UMelb × CERA × Garvan 联合研究，发现 AMD 并非「一种病」，为靶向亚型治疗奠定基础。
 
 ## 01. UMelb 科研研究生奖学金：$39,500/年补贴 + 全额学费豁免，截止 10 月 31 日
@@ -54,10 +50,8 @@ University of Melbourne 已更新英语语言要求，正式新增 IELTS One Ski
 
 > 来源：[UMelb Newsroom · 2026-05-12](https://www.unimelb.edu.au/newsroom/news/2026/may/new-findings-provide-clues-for-severe-age-related-macular-degeneration)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 科研奖学金**：$39,500/年 + 全额学费豁免；PhD 最长 3.5 年；约 600 名额；截止 10 月 31 日——先联系导师，再递申请。
 - **02 · 英语要求更新**：IELTS One Skill Retake 正式认可（机考后 60 天内单补一科）；新增 LanguageCert Academic + MET；中年 2026 起强制新要求。
 - **03 · AMD 基因亚型研究**：「AMD 并非一种病」—— Prof Pébay 带队；Genome Medicine 5 月刊；100+ 患者活检揭示分子差异；为靶向亚型治疗铺路。
-
-如果你在看 UMELB 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

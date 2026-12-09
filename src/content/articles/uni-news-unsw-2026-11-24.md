@@ -12,13 +12,9 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-11-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-11-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 UNSW 官网发布两条消息：在堪培拉城市校区成立 Graduate School of Public Policy，以及理论物理学家 Victor Flambaum 获美国物理学会 2027 Norman F. Ramsey Prize。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 UNSW 成立公共政策研究生院
+## 01. UNSW 成立公共政策研究生院
 
 **一句话**：11 月 23 日 UNSW 官网发布：UNSW Graduate School of Public Policy 成立，设在 UNSW 新的 Canberra City Campus。
 
@@ -30,7 +26,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-23](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-launches-graduate-school-of-public-policy-for-the-nations-future-leaders)
 
-## 02. 02 Victor Flambaum 获 2027 Ramsey 奖
+## 02. Victor Flambaum 获 2027 Ramsey 奖
 
 **一句话**：11 月 19 日 UNSW 官网发布：理论物理学家 Victor Flambaum 获美国物理学会 2027 Norman F. Ramsey Prize。
 
@@ -42,9 +38,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 来源：[UNSW Newsroom · 2026-11-19](https://www.unsw.edu.au/newsroom/news/2026/11/unsw-physicist-wins-norman-f-ramsey-prize)
 
-## 3. 今日速览
+## 今日速览
 
 - UNSW Graduate School of Public Policy 成立，设在堪培拉城市校区，首批公开课程 2027 年开课。
 - Victor Flambaum 获美国物理学会 2027 Norman F. Ramsey Prize。
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

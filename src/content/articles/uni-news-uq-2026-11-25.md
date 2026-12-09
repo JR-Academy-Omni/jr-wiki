@@ -12,13 +12,9 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-11-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 UQ 官网发布两条排名消息：QS 可持续排名升至全球第 28，以及 The Australian 2027 Research Magazine 结果。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 QS 可持续排名升 22 位
+## 01. QS 可持续排名升 22 位
 
 **一句话**：11 月 19 日 UQ 官网发布：UQ 在 2027 QS Sustainability Rankings 上升 22 位，排名全球第 28。
 
@@ -30,7 +26,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 来源：[UQ News · 2026-11-19](https://news.uq.edu.au/2026-11-uq-rises-22-places-2027-qs-sustainability-rankings)
 
-## 02. 02 27 个研究领域全澳第一
+## 02. 27 个研究领域全澳第一
 
 **一句话**：11 月 25 日 UQ 官网发布：在 The Australian 2027 Research Magazine 中，UQ 在 27 个研究领域位列全澳领先机构。
 
@@ -42,9 +38,7 @@ UQ 在 27 个研究领域被评为全澳领先机构。另外官网原文：UQ p
 
 > 来源：[UQ News · 2026-11-25](https://news.uq.edu.au/2026-11-uq-recognised-among-australias-research-leaders-australians-2027-research-magazine)
 
-## 3. 今日速览
+## 今日速览
 
 - UQ 在 2027 QS Sustainability Rankings 上升 22 位，排名全球第 28。
 - 在 The Australian 2027 Research Magazine 中，UQ 在 27 个研究领域位列全澳领先机构。
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,17 +12,11 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-12-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-12-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 近几天莫纳什大学官网的两条消息，逐条整理如下。
 
-## 01. 01 Gaia DR4 发布：二十亿颗恒星的银河系星图
+## 01. Gaia DR4 发布：二十亿颗恒星的银河系星图
 
 **一句话**：Monash 官网 12 月 3 日发布：欧洲航天局（ESA）发布 Gaia DR4 数据，覆盖二十亿颗恒星的详细观测，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。
-
-Monash 官网 12 月 3 日发布：欧洲航天局（ESA）发布 Gaia DR4 数据，覆盖二十亿颗恒星的详细观测，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。
 
 官网原文：Instead of only having access to snapshots of the Milky Way, we now have access to 142 billion detections across 2.8 billion astronomical sources spanning five-and-a-half years of observing.
 
@@ -34,11 +28,9 @@ Gaia 望远镜 2013 年 12 月发射，原计划巡天十亿颗恒星，去年�
 
 > 来源：[Monash University Newsroom · 2026-12-03](https://www.monash.edu/newsroom/news/2026/astronomers-unveil-most-ambitious-map-of-our-galaxy-ever-made)
 
-## 02. 02 Jack Corbett 教授出任 Monash 文学院院长
+## 02. Jack Corbett 教授出任 Monash 文学院院长
 
 **一句话**：Monash 官网 12 月 4 日发布：经全球招聘，Jack Corbett 教授出任 Monash 文学院（Faculty of Arts）院长，12 月 7 日（周一）起生效。
-
-Monash 官网 12 月 4 日发布：经全球招聘，Jack Corbett 教授出任 Monash 文学院（Faculty of Arts）院长，12 月 7 日（周一）起生效。
 
 官网原文：Following an extensive global search, Professor Jack Corbett has been appointed as Monash University’s new Dean, Faculty of Arts, effective Monday 7 December.
 
@@ -48,9 +40,7 @@ Corbett 教授 2023 年加入 Monash，任社会科学学院院长兼政治学�
 
 > 来源：[Monash University Newsroom · 2026-12-04](https://www.monash.edu/newsroom/news/2026/professor-jack-corbett-appointed-monash-universitys-next-dean,-faculty-of-arts)
 
-## 3. 今日速览
+## 今日速览
 
 - Monash 官网 12 月 3 日发布：欧洲航天局（ESA）发布 Gaia DR4 数据，覆盖二十亿颗恒星的详细观测，Monash 的 Thavisha Dharmawardena 博士是澳洲 Gaia 联盟成员。
 - Monash 官网 12 月 4 日发布：经全球招聘，Jack Corbett 教授出任 Monash 文学院（Faculty of Arts）院长，12 月 7 日（周一）起生效。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

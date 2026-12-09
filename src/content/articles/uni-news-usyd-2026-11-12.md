@@ -12,13 +12,9 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**悉尼大学 / University of Sydney**
-> 日期：**2026-11-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-11-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 11 月 6 日悉尼大学官网发布两条消息：NSW 警方模拟训练向大学生开放；副校长 Adam Bridgeman 谈 AI 时代的教学和考核。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 警方模拟训练向学生开放：35 名学生参加
+## 01. 警方模拟训练向学生开放：35 名学生参加
 
 **一句话**：11 月 6 日悉大官网发布：NSW 警方的模拟训练向大学生开放，35 名来自不同学科的悉大学生参加。
 
@@ -30,7 +26,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-11-06](https://www.sydney.edu.au/news-opinion/news/2026/11/06/nsw-police-open-simulation-training-to-university-students.html)
 
-## 02. 02 AI 时代怎么考核：两条车道
+## 02. AI 时代怎么考核：两条车道
 
 **一句话**：11 月 6 日悉大官网刊出副校长（教学）Adam Bridgeman 的专访：悉大对 AI 的做法是从限制使用转向培养学生的判断力。
 
@@ -42,9 +38,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 来源：[University of Sydney News · 2026-11-06](https://www.sydney.edu.au/news-opinion/news/2026/11/06/from-learning-to-leadership.html)
 
-## 3. 今日速览
+## 今日速览
 
 - NSW 警方模拟训练向大学生开放，35 名悉大学生参加，面向所有学位，明年继续。
 - 悉大考核分两条车道：有人监考、AI 受控的线下考核，以及允许使用 AI 的考核。
-
-如果你在看 USYD 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

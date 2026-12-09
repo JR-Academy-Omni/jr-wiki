@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-05-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-05-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 UQ Graduate School Scholarships（UQGSS，含 RTP）已于 4 月 28 日向申请人发送录取通知，所有接受步骤须在 5 月 31 日前完成。UQGSS 覆盖 Masters by Research 和 PhD，提供 100% 学费全免加税前生活补贴，是澳洲含金量最高的研究生研究奖学金之一，已收到 offer 的申请人需立即核对附带条件。同日，UQ 研究团队 4 月 29 日发布食物浪费研究，切入点是「实验室数据解决不了真实厨房里的浪费问题」——团队直接进入餐饮服务业真实运营厨房采集数据，研究实际生产压力下浪费发生的触发机制，走 Food Science / Environmental Management 方向的学生值得关注这条研究线及其背后的 ARC Linkage 产学合作路径。
 
 ## 01. UQGSS 奖学金 4 月 28 日发录取通知：5 月 31 日前必须接受
@@ -42,9 +38,7 @@ UQ 研究团队 4 月 29 日发布研究，切入当前食物浪费干预手段�
 
 > 来源：[UQ News · 2026-04-29](https://news.uq.edu.au/2026-04-research-real-kitchens-key-stopping-food-waste)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · UQGSS 奖学金录取通知**：4 月 28 日已发出；接受截止 5 月 31 日；100% 学费全免 + RTP 生活补贴约 3.25 万澳元/年；已收到立即核对附带条件；未收到查垃圾邮件 + my.UQ 状态
 - **02 · 真实厨房食物浪费研究**：UQ 4 月 29 日发布；进真实餐饮厨房采集数据替代实验室模型；Food Science × Environmental Management × Hospitality 交叉；ARC Linkage 产学合作路径；毕业就业方向清晰
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-06-02**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-06-02` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 2026 年 QS 世界大学学科排名揭晓，新合并首年即有 22 个科目进入全球前 100，五大宽学科领域工程与技术、生命科学与医学、艺术与人文、自然科学、社会科学与管理全线入榜，计算机科学方向也进入全球百强。与此同时，Centre for Cancer Biology 与 SAHMRI 的 Dr Nirmal Robinson 将把活体癌细胞搭载亚轨道火箭从瑞典升空，在约 10-12 分钟微重力环境中研究癌细胞如何在极端条件下生存，有望找到全新的癌症治疗靶点。
 
 ## 01. QS 学科排名 2026：Adelaide University 首年 22 科目进全球百强
@@ -42,9 +38,7 @@ Adelaide University 在这个研究方向的独特优势在于跨学科资源的
 
 > 来源：[Adelaide University Newsroom · 2026](https://adelaide.edu.au/about/news/2026/rocket-powered-research-to-provide-new-insights-into-cancer-/)
 
-## 3. 今日速览
+## 今日速览
 
 - **01 · QS 学科排名 2026**：合并首年 22 科目进全球前 100；5 大宽学科领域全线入榜；CS / 工程 / 生命科学均在百强；另 21 科目进全球前 200
 - **02 · 太空癌症实验**：Dr Nirmal Robinson（Centre for Cancer Biology + SAHMRI）；活体癌细胞搭载亚轨道火箭；瑞典 SSC Space 合作；10-12 分钟微重力窗口；目标：找到新癌症治疗靶点
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

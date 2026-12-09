@@ -12,10 +12,6 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**阿德莱德大学 / University of Adelaide**
-> 日期：**2026-06-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-06-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 Adelaide University 6 月三条集中呈现这所 2026 年新校建立的研究与国际形象。QS 2027 世界大学排名中，Adelaide University 全球第 79（上升 3 位）、澳洲第 8，国际研究网络维度澳洲第 2——这是 2026 年 1 月由南澳大学和阿德莱德大学合并成立的新校第二次参与全球排名，校长 Prof Nicola Phillips 表示排名印证了学校在研究、教育和全球参与上的实力。QS 学科排名方面，22 个学科进入全球前 100，覆盖工程、农业食品、健康科学、社会科学多个方向，南澳州的葡萄酒学、农业科学、矿业工程优势在学科层面得以体现。同期，国际院士奖（International Fellows Award）首届 13 位学者入选，来自 7 个国家和地区的顶尖研究机构，将于 2026 年全年赴阿德莱德开展公开讲座、学生互动和联合研究。
 
 ## 01. Adelaide University QS 2027 全球第 79 澳洲第 8：国际研究网络澳洲第 2 · 合并新校第二次参评 · 6 月 18 日发布
@@ -54,10 +50,8 @@ Adelaide University 6 月三条集中呈现这所 2026 年新校建立的研究�
 
 > 来源：[Adelaide University · 2026 International Fellows Award](https://adelaide.edu.au/partners-and-community/global-partnerships/how-to-partner-with-us/international-fellows-award/2026-international-fellows-award-recipients/)
 
-## 4. 今日速览
+## 今日速览
 
 - **QS 2027 全球第 79**：澳洲第 8；国际研究网络澳洲第 2；合并新校第二次参评上升 3 位；VC Phillips 称排名证实了学校在研究、教育和全球参与上的实力
 - **22 专业全球前 100**：QS 学科排名新校首年即 22 专业入榜；覆盖工程、农业食品、健康科学、社会科学；南澳在葡萄酒学、农业、矿业工程有产业优势
 - **国际院士首届 13 位**：7 国顶尖学者 2026 全年到访；癌症代谢、牛津医学统计、港中大教育 AI 等领域；公开讲座 + 学生互动 + 联合研究
-
-如果你在看 ADELAIDE 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

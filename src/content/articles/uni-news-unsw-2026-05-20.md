@@ -12,10 +12,6 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**新南威尔士大学 / UNSW Sydney**
-> 日期：**2026-05-20**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-05-20` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 新南威尔士大学 5 月 20 日三条关键动态：UNSW 研究团队开发纳米级光子上转换器件，将废弃红外光和红光转化为可见光，实现 8.2% 光子转换效率，为同类超薄分子器件架构中最高，成果发表于《Nature Photonics》，潜在应用覆盖太阳能板效率提升、夜视技术和 3D 打印；UNSW Founders 获 NSW 政府 $400 万澳元 Impact X 专项资助，推出女性创始人商业加速计划，覆盖从 idea 到 go-to-market 的完整支持链条，是澳洲高校规模最大的同类项目之一；UNSW 发布 Gateway to Success 报告，宣布多元背景学生学业表现已达全校整体卓越水平，多年公平教育体系投入取得阶段性成果。
 
 ## 01. 纳米器件将废弃红外光转化为可用能量，8.2% 效率登 Nature Photonics
@@ -54,10 +50,8 @@ UNSW 5 月发布 Gateway to Success 年度报告，宣布学校多年来在公�
 
 > 来源：[UNSW Newsroom · 2026-05](https://www.unsw.edu.au/newsroom/news/2026/05/gateway-to-success-unsw-celebrates-student-equity-milestone)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · 红外光纳米器件 Nature Photonics**：8.2% 光子转换效率创同类最高；应用：太阳能 + 夜视 + 3D 打印；UNSW 太阳能研究顶级传统延续
 - **02 · $4M NSW 女性创业 Impact X**：UNSW Founders 执行；商业加速 + 导师网络 + 市场准入；澳洲高校最大同类项目之一；女性创始人专属
 - **03 · 学生公平里程碑**：多元背景学生学业表现达全校整体卓越水平；十年系统投入奖学金 + 桥接课程 + 学业支持见成效
-
-如果你在看 UNSW 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

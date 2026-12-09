@@ -12,10 +12,6 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**昆士兰大学 / University of Queensland**
-> 日期：**2026-04-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-04-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 4 月 23 日 UQ News 同一天放出三条方向完全不同的研究新闻：商学院信息系统团队发现 persona prompt 会让 AI 内容审核立场出现显著漂移；ATSIS Unit 与全国性 NGO CareerTrackers 合作把原住民学生从在校到全职就业的通道完全打通；健康与康复学院的 telehealth 研究证明在线治疗对偏远昆州中风后失语症患者效果与面诊相当。三条横跨 AI 安全、原住民教育、远程医疗——任意一条都值得在申专业前看一遍。
 
 ## 01. UQ AI persona 偏见研究：内容审核立场会被「人格设定」带歪
@@ -54,10 +50,8 @@ UQ 团队的方案设计是把传统面诊治疗的核心环节——评估、�
 
 > 来源：[UQ News · 2026-04-23](https://news.uq.edu.au/2026-04-online-treatment-improve-quality-life-remote-post-stroke-aphasia-patients)
 
-## 4. 今日速览
+## 今日速览
 
 - **01 · AI 安全研究**：UQ 发现 persona prompt 让 AI 内容审核立场显著漂移；prompt 工程师必读，部署前要做漂移测试
 - **02 · 原住民职业通道**：UQ ATSIS Unit × CareerTrackers 战略合作；多年期带薪实习 + 导师制 + 全职转化；高校 EDI 实操样本
 - **03 · 远程康复医学**：UQ telehealth 研究证明在线治疗对偏远昆州中风后失语症患者效果与面诊相当；Speech Pathology 方向利好
-
-如果你在看 UQ 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。

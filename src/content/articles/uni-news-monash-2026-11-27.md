@@ -12,13 +12,9 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
-> 学校：**莫纳什大学 / Monash University**
-> 日期：**2026-11-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-11-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
-
 本周 Monash 官网发布两条消息：The Australian 2027 Research Magazine 研究榜单结果，以及商学院 ACRS 的黑五购物报告。下面逐条拆，原文都对着官网核过。
 
-## 01. 01 连续第三年获评澳洲研究第一
+## 01. 连续第三年获评澳洲研究第一
 
 **一句话**：11 月 25 日 Monash 官网发布：在 The Australian 2027 Research Magazine 中，Monash 连续第三年被评为澳洲领先的研究型大学。
 
@@ -30,7 +26,7 @@ Monash 同时入选 Translation Readiness Index 评出的澳洲 25 家最具发�
 
 > 来源：[Monash Newsroom · 2026-11-25](https://www.monash.edu/newsroom/news/2026/monash-again-named-australias-top-institution-in-the-australian-research-magazine-2027)
 
-## 02. 02 黑五购物报告：参与率升至 50%
+## 02. 黑五购物报告：参与率升至 50%
 
 **一句话**：11 月 25 日 Monash 商学院 ACRS 发布 Black Friday Spotlight 报告，调查澳洲消费者对黑五、Cyber Monday 和 Boxing Day 的购物打算。
 
@@ -42,9 +38,7 @@ Monash 同时入选 Translation Readiness Index 评出的澳洲 25 家最具发�
 
 > 来源：[Monash Newsroom · 2026-11-25](https://www.monash.edu/newsroom/news/2026/black-friday-cements-itself-as-australias-top-sales-event)
 
-## 3. 今日速览
+## 今日速览
 
 - The Australian 2027 研究榜：Monash 250 个领域中 43 个第一，33 位学者为各自领域澳洲第一。
 - Monash 商学院 ACRS：计划参与黑五的购物者升至 50%，Boxing Day 降至 29%。
-
-如果你在看 MONASH 的申请、奖学金或研究机会，这篇可以直接当作今天的速查版。
