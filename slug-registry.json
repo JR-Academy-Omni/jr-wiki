@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-10T01:05:15.476Z",
+  "lockedAt": "2026-12-10T23:37:46.819Z",
   "version": 1,
   "slugs": [
     {
@@ -549,6 +549,10 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-12-10"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-11"
     },
     {
       "type": "article",
@@ -1284,6 +1288,10 @@
     },
     {
       "type": "article",
+      "slug": "it-daily-2026-12-11"
+    },
+    {
+      "type": "article",
       "slug": "kmart-nail-glue-button-battery-accc-case-2026"
     },
     {
@@ -1756,6 +1764,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-monash-2026-12-11"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-umelb-2026-04-24"
     },
     {
@@ -1933,6 +1945,10 @@
     {
       "type": "article",
       "slug": "uni-news-umelb-2026-12-08"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-umelb-2026-12-11"
     },
     {
       "type": "article",
@@ -2409,6 +2425,10 @@
     {
       "type": "article",
       "slug": "uni-news-uq-2026-12-09"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-uq-2026-12-11"
     },
     {
       "type": "article",
@@ -3730,18 +3750,6 @@
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-umelb-2026-12-11"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-monash-2026-12-11"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-uq-2026-12-11"
     }
   ]
 }
