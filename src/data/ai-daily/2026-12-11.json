@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "summary": {
+    "hook": [
+      { "text": "微软布拉德·史密斯：请国会2027年上半年通过AI安全法" },
+      { "text": "英国CMA调查Meta：WhatsApp是否封堵第三方AI智能体" },
+      { "text": "Claude不到五小时在公开望远镜数据里找到矮行星候选" }
+    ],
+    "sub": "周五三条：微软总裁公开要求给前沿模型上发布前评估和叫停权；英国竞争监管机构因WhatsApp限制第三方AI智能体对Meta立案；一名博士生让Claude自己写搜索程序，在TESS数据里找到一颗矮行星候选。",
+    "items": [
+      { "num": "01", "cat": "AI政策", "numColor": "#EF4444", "t": "微软提出五步AI安全方案，要政府有权叫停危险模型发布" },
+      { "num": "02", "cat": "AI监管", "numColor": "#3B82F6", "t": "英国CMA就WhatsApp限制第三方AI智能体调查Meta" },
+      { "num": "03", "cat": "AI科研", "numColor": "#10B981", "t": "Claude在TESS公开数据中找到直径700–900公里的矮行星候选" }
+    ]
+  },
+  "mp": {
+    "title": "微软要国会2027年上半年通过AI安全法，英国CMA调查Meta封堵WhatsApp第三方AI智能体，Claude找到矮行星候选"
+  },
+  "news": [
+    {
+      "slug": "01-microsoft-ai-safety-cant-wait",
+      "idx": "01",
+      "catText": "AI政策",
+      "accent": "#EF4444",
+      "bg": { "top": "AI政策", "mid": "AI安全不能等", "bot": "2026.12.11", "topRight": "" },
+      "title": [ { "text": "微软总裁要求国会2027年上半年通过AI安全立法" } ],
+      "oneline": [ { "text": "五步方案：限制最危险能力、前沿模型发布前政府评估、智能体按内部风险管理。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "布拉德·史密斯发文，请国会两党在2027年上半年通过全面的AI安全立法。" },
+        { "k": "为什么重要", "v": "提议政府拥有明确法律授权，可叫停或推迟被认定过于危险的模型发布。" },
+        { "k": "对你的影响", "v": "部署智能体的团队，应先给每个智能体独立身份、明确权限和可随时暂停的开关。" }
+      ],
+      "src": "📎 blogs.microsoft.com · cnbc.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Microsoft", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/", "claim": "微软请国会在2027年上半年通过AI安全立法", "quote": "ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027." },
+        { "type": "primary", "publisher": "Microsoft", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/", "claim": "政府应有权叫停或推迟危险模型发布", "quote": "explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous" },
+        { "type": "primary", "publisher": "Microsoft", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/", "claim": "AI智能体应按潜在内部风险治理", "quote": "AI agents should be governed like potential insider risks." },
+        { "type": "independent", "publisher": "CNBC", "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html", "claim": "史密斯称微软在发出更强警报", "quote": "We're sounding more of an alarm bell right now," }
+      ]
+    },
+    {
+      "slug": "02-uk-cma-meta-whatsapp-ai-agents",
+      "idx": "02",
+      "catText": "AI监管",
+      "accent": "#3B82F6",
+      "bg": { "top": "AI监管", "mid": "WhatsApp智能体", "bot": "2026.12.11", "topRight": "" },
+      "title": [ { "text": "英国CMA调查Meta：WhatsApp是否在封堵第三方AI智能体" } ],
+      "oneline": [ { "text": "Meta 11月23日在英国上线自家Muse，同时收紧竞品接入，CMA考虑先下临时措施。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "12月9日CMA依据《1998年竞争法》立案，怀疑Meta滥用支配地位。" },
+        { "k": "为什么重要", "v": "若实施临时措施，Meta须恢复此前条款，让其他AI智能体在调查期间继续运行。" },
+        { "k": "对你的影响", "v": "把业务押在WhatsApp Business API上的AI产品，要准备第二个分发渠道。" }
+      ],
+      "src": "📎 gov.uk · engadget.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "UK Competition and Markets Authority", "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp", "claim": "CMA依据竞争法立案", "quote": "The CMA is using its powers under the Competition Act 1998 to investigate these concerns." },
+        { "type": "primary", "publisher": "UK Competition and Markets Authority", "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp", "claim": "Meta于11月23日在英国上线Muse", "quote": "Meta launched its own AI agent, Muse, in the UK on 23 November 2026" },
+        { "type": "primary", "publisher": "UK Competition and Markets Authority", "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp", "claim": "临时措施要求恢复此前条款", "quote": "they would require Meta to offer the same terms and conditions that were previously in place" },
+        { "type": "primary", "publisher": "UK Competition and Markets Authority", "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp", "claim": "尚未认定违法", "quote": "As this is the start of the CMA's investigation, no decision has yet been made on whether Meta has broken the law." },
+        { "type": "independent", "publisher": "Engadget", "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp", "claim": "Meta回应称CMA没有理由介入", "quote": "The facts are that there is no reason for the CMA to intervene in the WhatsApp Business API," }
+      ]
+    },
+    {
+      "slug": "03-claude-dwarf-planet-candidate",
+      "idx": "03",
+      "catText": "AI科研",
+      "accent": "#10B981",
+      "bg": { "top": "AI科研", "mid": "矮行星候选", "bot": "2026.12.11", "topRight": "" },
+      "title": [ { "text": "Claude不到五小时，在公开望远镜数据里找到矮行星候选" } ],
+      "oneline": [ { "text": "不是第九行星，估计直径700–900公里；MIT团队独立发现了同一天体。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "多伦多大学博士生让Claude自写叠加搜索程序，在TESS图像中找到候选天体。" },
+        { "k": "为什么重要", "v": "Claude用没参与轨道计算的Subaru图像做了验证，候选在预测位置出现。" },
+        { "k": "对你的影响", "v": "让AI跑长时间搜索可以，但要像他一样设多次独立检测，防住假阳性。" }
+      ],
+      "src": "📎 anthropic.com · theneuron.ai",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "claim": "不到五小时找到矮行星候选", "quote": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate." },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "claim": "不是第九行星，体量约排第20", "quote": "It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates." },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "claim": "估计直径700–900公里", "quote": "we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is." },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "claim": "已提交小行星中心", "quote": "I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries." },
+        { "type": "independent", "publisher": "The Neuron", "url": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/", "claim": "分类尚未确定", "quote": "The object's classification remains unresolved." }
+      ]
+    }
+  ]
+}
