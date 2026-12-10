@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-09T23:37:18.727Z",
+  "lockedAt": "2026-12-10T01:05:15.476Z",
   "version": 1,
   "slugs": [
     {
@@ -3327,6 +3327,16 @@
       "type": "chapter",
       "book": "manus-guide",
       "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "manus-guide",
+      "slug": "06-manus-2-new-architecture"
+    },
+    {
+      "type": "chapter",
+      "book": "manus-guide",
+      "slug": "07-mcp-connectors-integrations"
     },
     {
       "type": "chapter",
