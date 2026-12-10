@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-11",
+  "school": "monash",
+  "summary": {
+    "hookMain": "莫纳什大学 Monash",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "61 名 Monash 学生获 New Colombo Plan 奖学金，去年为 21 人。",
+      "Monash 更新种族歧视定义，纳入 Respect at Monash 模块。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "NCP 奖学金",
+        "data": "61 人"
+      },
+      {
+        "num": "02",
+        "title": "反歧视定义",
+        "data": "政策更新"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "奖学金",
+      "h2Main": "61 名 Monash 学生获 New Colombo Plan 奖学金",
+      "h2Sub": "去年 21 人，今年接近三倍；另获 90 万澳元以上 2027 交换资助",
+      "h2Highlight": "61 名",
+      "lead": "Monash 官网 12 月 7 日发布：61 名 Monash 学生获澳洲政府 New Colombo Plan（NCP）奖学金，去年为 21 人。",
+      "bullets": [
+        {
+          "k": "人数",
+          "v": "61 人，去年 21 人"
+        },
+        {
+          "k": "内容",
+          "v": "在印太地区学习、语言培训和工作实习，时长一学期到 19 个月"
+        },
+        {
+          "k": "2027 资助",
+          "v": "5 个项目、90 万澳元以上，支持另外 73 名学生 2027–2028 年去中国、韩国、马来西亚"
+        },
+        {
+          "k": "累计",
+          "v": "2014 年以来 Monash NCP 学者共 157 名"
+        }
+      ],
+      "sourceQuote": "61 Monash students offered prestigious NCP Scholarships – nearly triple the University’s previous record cohort of 21 scholars set last year",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/monash-celebrates-record-breaking-61-new-colombo-plan-scholarships-alongside-major-2027-funding",
+      "source": "Monash Newsroom · 2026-12-07"
+    },
+    {
+      "idx": "02",
+      "category": "校园动态",
+      "h2Main": "Monash 发布更新后的种族歧视定义",
+      "h2Sub": "写入反歧视政策，纳入 Respect at Monash 模块",
+      "h2Highlight": "Respect at Monash",
+      "lead": "Monash 官网 12 月 9 日发布：学校更新了种族歧视的定义，依据 Higher Education Standards Framework (Threshold Standards) 2026 的要求。",
+      "bullets": [
+        {
+          "k": "首次采用",
+          "v": "2023 年初"
+        },
+        {
+          "k": "依据",
+          "v": "Higher Education Standards Framework (Threshold Standards) 2026"
+        },
+        {
+          "k": "写入",
+          "v": "Equity, Diversity and Anti-Discrimination Policy"
+        },
+        {
+          "k": "学生相关",
+          "v": "将纳入 Respect at Monash 模块"
+        },
+        {
+          "k": "举报渠道",
+          "v": "Safer Community Unit"
+        }
+      ],
+      "sourceQuote": "These definitions have been embedded in the University’s Equity, Diversity and Anti-Discrimination Policy and will form part of the University’s Respect at Monash module.",
+      "sourceUrl": "https://www.monash.edu/newsroom/news/2026/monash-university-releases-updated-definitions-of-racism",
+      "source": "Monash Newsroom · 2026-12-09"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Monash 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "NCP 奖学金 61 人",
+        "body": "去年 21 人；另有 90 万澳元以上资助 73 名学生 2027–2028 年去中国、韩国、马来西亚。"
+      },
+      {
+        "n": "02",
+        "title": "更新种族歧视定义",
+        "body": "写入反歧视政策，纳入 Respect at Monash 模块。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/11"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Monash 官网这周两条",
+      "body": "Monash 官网 12/07 和 12/09 各发了一条，我对着原文整理了。\n\n一条是 New Colombo Plan 奖学金，一条是学校更新反歧视定义。\n\n后面一张图说一条。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "Monash 61 人拿了 NCP 🌏",
+      "body": "12/07 Monash 官网：61 名 Monash 学生获 New Colombo Plan 奖学金，去年是 21 人。\n\n这个奖学金资助去印太地区学习、学语言和实习，时长一学期到 19 个月。\n\n申请资格请看 NCP 官网，别看我。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #澳洲大学 #留学生"
+    },
+    "p3": {
+      "title": "交换资助 90 万+ ✈️",
+      "body": "同一条新闻里还有一个：Monash 在 2027 轮拿到 5 个项目、90 万澳元以上资助，支持另外 73 名学生 2027–2028 年去中国、韩国、马来西亚学习。\n\n我一直在犹豫要不要申一学期交换，怕回来学分对不上，打算先去问 course advisor。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "Monash 更新反歧视定义",
+      "body": "12/09 Monash 官网：学校更新了种族歧视的定义，写进反歧视政策，之后会放进 Respect at Monash 模块。\n\n在校遇到这类事，可以找 Safer Community Unit 报告。\n\n有点像入学时那个必修 module，大家还记得做过吗？",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "Monash 日报 评论区聊聊",
+      "body": "假期在墨尔本的同学扣 1 🙌\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#莫纳什大学 #Monash #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "61 名 Monash 学生获 New Colombo Plan 奖学金、Monash 更新种族歧视定义",
+    "lead": "近几天莫纳什大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "Monash 官网 12 月 7 日发布：61 名 Monash 学生获澳洲政府 New Colombo Plan（NCP）奖学金，去年为 21 人。",
+        "Monash 官网 12 月 9 日发布：学校更新了种族歧视的定义，依据 Higher Education Standards Framework (Threshold Standards) 2026 的要求。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 61 名 Monash 学生获 New Colombo Plan 奖学金",
+        "paragraphs": [
+          "Monash 官网 12 月 7 日发布：在澳洲政府最新一轮 New Colombo Plan（NCP）中，61 名 Monash 学生获得 NCP 奖学金，去年这个数字是 21。",
+          "官网原文：61 Monash students offered prestigious NCP Scholarships – nearly triple the University’s previous record cohort of 21 scholars set last year.",
+          "同时，Monash 在 2027 NCP 轮次中通过 NCP Semester 和 Mobility 项目获得 5 个项目、90 万澳元以上资助，将支持另外 73 名学生在 2027 和 2028 年去中国、韩国、马来西亚学习。",
+          "官网介绍，NCP 奖学金资助短期和学期制学习、亚洲语言培训和工作实习，项目时长从一学期到 19 个月。2014 年项目启动以来，Monash 的 NCP 学者累计 157 名。申请资格以 NCP 官方说明为准。"
+        ],
+        "sourceHtml": "Monash Newsroom · 2026-12-07 · <a href=\"https://www.monash.edu/newsroom/news/2026/monash-celebrates-record-breaking-61-new-colombo-plan-scholarships-alongside-major-2027-funding\">monash.edu</a>"
+      },
+      {
+        "h2": "02 Monash 发布更新后的种族歧视定义",
+        "paragraphs": [
+          "Monash 官网 12 月 9 日发布：学校在全校范围征询意见后，更新了种族歧视的定义。Monash 2023 年初首次采用相关定义，这次按 Higher Education Standards Framework (Threshold Standards) 2026 的要求更新。",
+          "官网原文：These definitions have been embedded in the University’s Equity, Diversity and Anti-Discrimination Policy and will form part of the University’s Respect at Monash module.",
+          "更新后包括一个总体定义和若干具体形式的定义。Monash 2025 年发布过首份种族歧视事件披露与处理年报，涉及的是向 Safer Community Unit 报告的事件。在校遇到相关问题，可以通过 Safer Community Unit 报告。"
+        ],
+        "sourceHtml": "Monash Newsroom · 2026-12-09 · <a href=\"https://www.monash.edu/newsroom/news/2026/monash-university-releases-updated-definitions-of-racism\">monash.edu</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Monash 官网 12/07 和 12/09 各发了一条，我对着原文整理了。\n\n一条是 New Colombo Plan 奖学金，一条是学校更新反歧视定义。\n\n第1条：去年 21 人；另有 90 万澳元以上资助 73 名学生 2027–2028 年去中国、韩国、马来西亚。\n\n第2条：写入反歧视政策，纳入 Respect at Monash 模块。\n\n假期在墨尔本的同学扣 1 🙌",
+        "tags": [
+          "#莫纳什大学",
+          "#Monash",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

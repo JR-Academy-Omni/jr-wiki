@@ -177,7 +177,8 @@ for s in $SCHOOLS; do
   jq -r '.news[] | select(.category | test("奖学金|招生|学费|课程|签证|学位")) | "\(.category)|\(.sourceQuote // "")|\(.sourceUrl // "")"' $F | \
   while IFS='|' read -r cat quote url; do
     [ -n "$quote" ] || { echo "❌ news.category=$cat 缺 sourceQuote · agent 没读官方原文就编细节"; exit 1; }
-    [ -n "$url" ] && [[ "$url" == *".edu.au"* ]] || { echo "❌ news.category=$cat 的 sourceUrl 不是 *.edu.au 官方域名: $url"; exit 1; }
+    # Monash 官方域名是 monash.edu（无 .au），同样算官方源
+    [ -n "$url" ] && { [[ "$url" == *".edu.au"* ]] || [[ "$url" == "https://www.monash.edu/"* ]]; } || { echo "❌ news.category=$cat 的 sourceUrl 不是学校官方域名: $url"; exit 1; }
   done
 
   # 3.6. 反幻觉 gate · description / lead / h2Sub 不准出现"必命中 sourceQuote 的事实词" 但 sourceQuote 没出现

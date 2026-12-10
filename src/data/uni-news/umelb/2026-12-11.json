@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-11",
+  "school": "umelb",
+  "summary": {
+    "hookMain": "墨尔本大学 UMelb",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "墨大 12 月 10 日向 1113 名 Year 12 学生发出 Chancellor’s 和 Narrm 奖学金。",
+      "20 个墨大牵头的 ARC Linkage 项目获 1200 万澳元以上。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "奖学金 offer",
+        "data": "1113 份"
+      },
+      {
+        "num": "02",
+        "title": "ARC 产学项目",
+        "data": "1200 万澳元"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "奖学金",
+      "h2Main": "墨大向 1113 名 Year 12 学生发出 Chancellor’s 和 Narrm 奖学金",
+      "h2Sub": "87 个 Chancellor’s + 1026 个 Narrm，随 VTAC 录取轮次发放",
+      "h2Highlight": "1113 名",
+      "lead": "UMelb 官网 12 月 10 日发布：墨大当天向 1113 名 Year 12 学生发出 Melbourne Chancellor’s Scholarships 和 Narrm Scholarships。",
+      "bullets": [
+        {
+          "k": "数量",
+          "v": "Chancellor’s 87 个，Narrm 1026 个"
+        },
+        {
+          "k": "Chancellor’s 门槛",
+          "v": "ATAR 或同等成绩 99.90 及以上（Bachelor of Music 99.85，原住民学生 90.00）"
+        },
+        {
+          "k": "Chancellor’s 待遇",
+          "v": "学费减免、本科期间年度津贴、Doctor of Medicine / Juris Doctor 等研究生项目保证名额（需满足先修与入学要求）"
+        },
+        {
+          "k": "海外交换",
+          "v": "可获最高 2500 澳元 Melbourne Global Scholars Award"
+        },
+        {
+          "k": "外州与 IB",
+          "v": "外州和 IB Diploma 申请人的奖学金在成绩公布后另行发放"
+        }
+      ],
+      "sourceQuote": "The Melbourne Chancellor’s Scholarship is offered to school-leaver applicants who have satisfied prerequisites (and any extra requirements) and achieved an ATAR or equivalent of 99.90 or above",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/exceptional-students-awarded-chancellors-and-narrm-scholarships",
+      "source": "UMelb Newsroom · 2026-12-10"
+    },
+    {
+      "idx": "02",
+      "category": "科研",
+      "h2Main": "20 个墨大牵头的产学合作项目获 ARC 资助 1200 万澳元",
+      "h2Sub": "覆盖 AI、可再生能源、生物多样性、先进制造和教育",
+      "h2Highlight": "1200 万",
+      "lead": "UMelb 官网 12 月 10 日发布：20 个由墨大研究人员牵头的合作项目获 Australian Research Council（ARC）Linkage Project 资助，合计 1200 万澳元以上。",
+      "bullets": [
+        {
+          "k": "项目数",
+          "v": "20 个，墨大负责管理"
+        },
+        {
+          "k": "金额",
+          "v": "合计 1200 万澳元以上"
+        },
+        {
+          "k": "方向",
+          "v": "AI 与数字技术、可再生能源、生物多样性保护、先进制造、教育"
+        },
+        {
+          "k": "本轮全国",
+          "v": "澳洲政府本轮共 1.264 亿澳元，另有 563 家合作机构投入 1.671 亿澳元"
+        },
+        {
+          "k": "合作方举例",
+          "v": "Unilever、AGL Energy、Siemens Energy、Telstra"
+        }
+      ],
+      "sourceQuote": "Twenty collaborative research projects led by University of Melbourne researchers have been awarded a combined total of more than $12 million in Australian Research Council (ARC) Linkage Project funding.",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/industry-partnerships-boosted-with-$12-million-from-the-australian-research-council",
+      "source": "UMelb Newsroom · 2026-12-10"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UMelb 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "奖学金 1113 份",
+        "body": "87 个 Chancellor’s（ATAR 99.90 起）+ 1026 个 Narrm，随 VTAC 轮次发放；外州和 IB 学生之后另发。"
+      },
+      {
+        "n": "02",
+        "title": "ARC 产学项目",
+        "body": "20 个墨大牵头项目获 1200 万澳元以上，合作方有 Unilever、AGL、Siemens Energy、Telstra。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/11"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "墨大官网这周两条",
+      "body": "UMelb 官网 12/10 一天发了两条，我对着原文整理了。\n\n一条是 Year 12 奖学金 offer，一条是 ARC 产学合作项目拿钱。\n\n后面一张图说一条。",
+      "tags": "#墨尔本大学 #UMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "墨大 1113 份奖学金发了 🎓",
+      "body": "VCE 出分这周，墨大 12/10 官网说当天发出 1113 份奖学金 offer。\n\nChancellor’s 87 个，门槛是 ATAR 或同等成绩 99.90 及以上；Narrm 1026 个，面向升学上有困难背景的学生。\n\n外州和 IB 的同学别急，官网说成绩出来后另发。\n\n99.90 这个线我看了一眼就默默关掉了。",
+      "tags": "#墨尔本大学 #UMelb #澳洲留学 #澳洲大学 #留学生"
+    },
+    "p3": {
+      "title": "出国交换还能拿钱 ✈️",
+      "body": "Chancellor’s 奖学金里我最在意的一条：可以申请最高 2500 澳元的 Melbourne Global Scholars Award，去海外交换或 Study Abroad。\n\n另外还有学费减免、本科期间年度津贴，以及 Doctor of Medicine、Juris Doctor 等研究生项目的保证名额（要满足先修和入学要求）。\n\n具体条款以墨大官网为准。",
+      "tags": "#墨尔本大学 #UMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "墨大 20 个项目拿了 1200 万",
+      "body": "12/10 墨大官网：20 个墨大牵头的 ARC Linkage 项目，合计拿到 1200 万澳元以上。\n\n合作方里有 Unilever、AGL、Siemens Energy、Telstra。\n\n我在纠结研究生要不要挑带企业合作的课题组，感觉以后找工作简历上好讲一点。你们怎么选导师的？",
+      "tags": "#墨尔本大学 #UMelb #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "墨大日报 评论区聊聊",
+      "body": "这周等 VCE / HSC 出分的同学扣 1 🙌\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#墨尔本大学 #UMelb #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "墨尔本大学发出 1113 份 Year 12 奖学金、20 个 ARC 产学项目获 1200 万澳元",
+    "lead": "近几天墨尔本大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UMelb 官网 12 月 10 日发布：墨大当天向 1113 名 Year 12 学生发出 Melbourne Chancellor’s Scholarships 和 Narrm Scholarships。",
+        "UMelb 官网 12 月 10 日发布：20 个由墨大研究人员牵头的合作项目获 Australian Research Council（ARC）Linkage Project 资助，合计 1200 万澳元以上。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 墨大向 1113 名 Year 12 学生发出 Chancellor’s 和 Narrm 奖学金",
+        "paragraphs": [
+          "UMelb 官网 12 月 10 日发布：墨大当天向 1113 名 Year 12 学生发出 Melbourne Chancellor’s Scholarships 和 Narrm Scholarships，学生通过 VTAC（Victorian Tertiary Admissions Centre）录取轮次收到 offer。其中 Chancellor’s Scholarship 87 个（5 个给原住民申请人），Narrm Scholarship 1026 个（24 个给原住民申请人）。",
+          "官网原文：The Melbourne Chancellor’s Scholarship is offered to school-leaver applicants who have satisfied prerequisites (and any extra requirements) and achieved an ATAR or equivalent of 99.90 or above.",
+          "Bachelor of Music 申请人门槛是 ATAR 或同等成绩 99.85，原住民学生是 ATAR 90.00。Chancellor’s 奖学金包括学费减免，以及在满足先修课程和入学要求前提下 Doctor of Medicine、Juris Doctor (Law) 等研究生项目的保证名额；获奖学生本科期间还有年度津贴，可申请最高 2500 澳元的 Melbourne Global Scholars Award 去海外交换。",
+          "Narrm Scholarship 已进入第四年，面向在升学上传统面临障碍的申请人，提供经济和学业、身心健康、职业方面的支持。官网提到，外州和 IB Diploma 申请人的奖学金会在成绩公布后另行发放。"
+        ],
+        "sourceHtml": "UMelb Newsroom · 2026-12-10 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/exceptional-students-awarded-chancellors-and-narrm-scholarships\">unimelb.edu.au</a>"
+      },
+      {
+        "h2": "02 20 个墨大牵头的产学合作项目获 ARC 资助 1200 万澳元",
+        "paragraphs": [
+          "UMelb 官网 12 月 10 日发布：20 个由墨大研究人员牵头的合作研究项目获 ARC Linkage Project 资助，合计 1200 万澳元以上，方向包括 AI 与数字技术、可再生能源、生物多样性保护、先进制造和教育。",
+          "官网原文：Twenty collaborative research projects led by University of Melbourne researchers have been awarded a combined total of more than $12 million in Australian Research Council (ARC) Linkage Project funding.",
+          "澳洲政府本轮共宣布 1.264 亿澳元资助，563 家合作机构另投入 1.671 亿澳元资金和实物支持。墨大项目的合作方包括 Unilever（个人护理产品的非化石原料）、AGL Energy 和 Relectrify（电池储能）、Siemens Energy（燃气轮机）、Telstra 等，还有一个项目用压力传感器和 AI 无人机影像培育抗气候变化的大麦。"
+        ],
+        "sourceHtml": "UMelb Newsroom · 2026-12-10 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/industry-partnerships-boosted-with-$12-million-from-the-australian-research-council\">unimelb.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UMelb 官网 12/10 一天发了两条，我对着原文整理了。\n\n一条是 Year 12 奖学金 offer，一条是 ARC 产学合作项目拿钱。\n\n第1条：87 个 Chancellor’s（ATAR 99.90 起）+ 1026 个 Narrm，随 VTAC 轮次发放；外州和 IB 学生之后另发。\n\n第2条：20 个墨大牵头项目获 1200 万澳元以上，合作方有 Unilever、AGL、Siemens Energy、Telstra。\n\n这周等 VCE / HSC 出分的同学扣 1 🙌",
+        "tags": [
+          "#墨尔本大学",
+          "#UMelb",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

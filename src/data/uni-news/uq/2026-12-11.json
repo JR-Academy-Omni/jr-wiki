@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-11",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "AIBN 两项 PFAS 去除技术授权纽交所上市公司 Onterris。",
+      "校友 Jack Clayton Test 首秀 109 分未出局；11 名研究人员当选院士。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "PFAS 技术",
+        "data": "捕获率 95%+"
+      },
+      {
+        "num": "02",
+        "title": "校友 Test 首秀",
+        "data": "109 分"
+      },
+      {
+        "num": "03",
+        "title": "学术院院士",
+        "data": "11 人"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研",
+      "h2Main": "UQ 两项 PFAS 去除技术授权上市公司 Onterris",
+      "h2Sub": "AIBN 研发，实验中部分超短链 PFAS 捕获率超 95%",
+      "h2Highlight": "PFAS",
+      "lead": "UQ 官网 12 月 10 日发布：UQ 研究人员开发的两项去除 PFAS（永久化学品）的技术，经 UniQuest 授权给纽交所上市公司 Onterris。",
+      "bullets": [
+        {
+          "k": "研发",
+          "v": "UQ AIBN，Associate Professor Cheng Zhang"
+        },
+        {
+          "k": "技术",
+          "v": "可再生吸附材料，处理受污染的水和废弃物"
+        },
+        {
+          "k": "效果",
+          "v": "实验室和小规模柱实验中，部分超短链 PFAS 捕获率超过 95%"
+        },
+        {
+          "k": "授权",
+          "v": "UniQuest 授权给 Onterris"
+        },
+        {
+          "k": "发布场合",
+          "v": "2026 National PFAS symposium"
+        }
+      ],
+      "sourceQuote": "UQ research has demonstrated the technologies in laboratory testing and small-scale column systems,",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-technologies-target-stubborn-forever-chemicals-water-and-waste",
+      "source": "UQ News · 2026-12-10"
+    },
+    {
+      "idx": "02",
+      "category": "校友",
+      "h2Main": "UQ 运动科学校友 Jack Clayton Test 首秀打出百分",
+      "h2Sub": "珀斯对新西兰首日 109 分未出局",
+      "h2Highlight": "109",
+      "lead": "UQ 官网 12 月 10 日发布：27 岁的 UQ 校友 Jack Clayton 在珀斯对新西兰的 Test 首秀中打出百分。",
+      "bullets": [
+        {
+          "k": "比赛",
+          "v": "澳洲对新西兰首个 Test，Perth Stadium"
+        },
+        {
+          "k": "成绩",
+          "v": "首日澳洲 6-294，Clayton 109 分未出局"
+        },
+        {
+          "k": "纪录",
+          "v": "1995 年 Greg Blewett 之后，澳洲本土首秀打出百分的球员"
+        },
+        {
+          "k": "学历",
+          "v": "2022 年在 UQ 完成 Bachelor of Exercise and Sport Sciences (Honours)"
+        },
+        {
+          "k": "本赛季",
+          "v": "代表昆士兰 9 局平均 74 分"
+        }
+      ],
+      "sourceQuote": "The left-hander has averaged 74 for Queensland this season, scoring a century and 4 half-centuries in 9 innings.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-consistent-and-methodical-uq-graduate-jack-clayton-make-australian-test-cricket-debut",
+      "source": "UQ News · 2026-12-10"
+    },
+    {
+      "idx": "03",
+      "category": "科研",
+      "h2Main": "11 名 UQ 研究人员当选六个学术院院士",
+      "h2Sub": "覆盖科学、健康、人文、工程和农业",
+      "h2Highlight": "11 名",
+      "lead": "UQ 官网 12 月 7 日发布：11 名 UQ 研究人员当选六个学术院的 Fellow。",
+      "bullets": [
+        {
+          "k": "人数",
+          "v": "11 人，六个学术院"
+        },
+        {
+          "k": "ATSE",
+          "v": "4 人"
+        },
+        {
+          "k": "社科院 / 健康医学院",
+          "v": "各 2 人"
+        },
+        {
+          "k": "科学院 / 人文学院 / ANZSOG",
+          "v": "各 1 人"
+        }
+      ],
+      "sourceQuote": "Eleven University of Queensland researchers have been elected Fellows of six prestigious learned academies",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-researchers-elected-fellows-across-sciences-health-humanities-engineering-and-ag",
+      "source": "UQ News · 2026-12-07"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "PFAS 技术授权",
+        "body": "AIBN 两项去除永久化学品技术授权 Onterris，实验中部分超短链 PFAS 捕获率超 95%。"
+      },
+      {
+        "n": "02",
+        "title": "校友 Test 首秀百分",
+        "body": "运动科学荣誉学士校友 Jack Clayton 首日 109 分未出局。"
+      },
+      {
+        "n": "03",
+        "title": "11 人当选院士",
+        "body": "六个学术院，ATSE 占 4 人。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/11"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 官网这几天三条",
+      "body": "UQ 官网 12/07 到 12/10 有三条我觉得值得看，对着原文整理了。\n\n一条科研转化，一条校友打板球，一条院士名单。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "UQ 技术卖给上市公司了 💧",
+      "body": "12/10 UQ 官网：AIBN 的 Cheng Zhang 团队做了两项去除 PFAS（永久化学品）的技术，UniQuest 授权给了纽交所上市公司 Onterris。\n\n实验室和小规模柱实验里，部分超短链 PFAS 捕获率超过 95%。\n\n读化工、环境的同学可以关注一下 AIBN。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #澳洲大学 #留学生"
+    },
+    "p3": {
+      "title": "UQ 校友 Test 首秀打百分 🏏",
+      "body": "12/10 UQ 官网：27 岁的 Jack Clayton 在珀斯对新西兰 Test 首秀，首日 109 分未出局。\n\n他 2022 年在 UQ 读完 Bachelor of Exercise and Sport Sciences (Honours)。\n\n读书和运动两头都没落下，我连早八都起不来。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "UQ 11 人当选院士",
+      "body": "12/07 UQ 官网：11 名 UQ 研究人员当选六个学术院的 Fellow，ATSE（技术科学与工程院）占 4 个。\n\n我在想申研究型硕士时，要不要先看一下导师有没有这类头衔，还是课题更重要？你们怎么挑的？",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "假期留在布里斯班的同学扣 1 ☀️\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#昆士兰大学 #UQ #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ PFAS 去除技术授权上市公司、校友 Test 首秀打出百分、11 名学者当选院士",
+    "lead": "近几天昆士兰大学官网的三条消息，逐条整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "UQ 官网 12 月 10 日发布：UQ 研究人员开发的两项去除 PFAS（永久化学品）的技术，经 UniQuest 授权给纽交所上市公司 Onterris。",
+        "UQ 官网 12 月 10 日发布：27 岁的 UQ 校友 Jack Clayton 在珀斯对新西兰的 Test 首秀中打出百分。",
+        "UQ 官网 12 月 7 日发布：11 名 UQ 研究人员当选六个学术院的 Fellow。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 两项 PFAS 去除技术授权上市公司 Onterris",
+        "paragraphs": [
+          "UQ 官网 12 月 10 日发布：UQ Australian Institute for Bioengineering and Nanotechnology（AIBN）的 Associate Professor Cheng Zhang 团队开发了两项可再生吸附技术，用来去除受污染水和废弃物中的 PFAS。UQ 商业化公司 UniQuest 已把两项技术授权给纽交所上市公司 Onterris。",
+          "官网原文：UQ research has demonstrated the technologies in laboratory testing and small-scale column systems.",
+          "官网提到，在实验室和小规模柱实验中，部分超短链 PFAS 的捕获率超过 95%。合作在 2026 National PFAS symposium 上宣布。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-10 · <a href=\"https://news.uq.edu.au/2026-12-uq-technologies-target-stubborn-forever-chemicals-water-and-waste\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 运动科学校友 Jack Clayton Test 首秀打出百分",
+        "paragraphs": [
+          "UQ 官网 12 月 10 日发布：27 岁的 UQ 校友 Jack Clayton 在珀斯对新西兰的 Test 系列赛首日完成首秀，打出百分，首日结束时澳洲 6-294，他 109 分未出局。官网称他是 1995 年 Greg Blewett 之后又一位在澳洲本土 Test 首秀打出百分的球员。",
+          "官网原文：The left-hander has averaged 74 for Queensland this season, scoring a century and 4 half-centuries in 9 innings.",
+          "Clayton 2022 年在 UQ 完成 Bachelor of Exercise and Sport Sciences (Honours)，也曾效力 UQ 板球俱乐部。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-10 · <a href=\"https://news.uq.edu.au/2026-12-consistent-and-methodical-uq-graduate-jack-clayton-make-australian-test-cricket-debut\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "03 11 名 UQ 研究人员当选六个学术院院士",
+        "paragraphs": [
+          "UQ 官网 12 月 7 日发布：11 名 UQ 研究人员当选六个学术院的 Fellow，领域包括健康、工程、农业和科学。",
+          "官网原文：Eleven University of Queensland researchers have been elected Fellows of six prestigious learned academies.",
+          "其中 Australian Academy of Technological Sciences and Engineering 4 人，Academy of the Social Sciences in Australia 和 Australian Academy of Health and Medical Sciences 各 2 人，Australian Academy of Science、Australian Academy of the Humanities 和 Australian and New Zealand School of Government 各 1 人。当选者包括结构工程方向的 Professor Rebecca Gravina 和 Institute for Molecular Bioscience 的 Professor Alpha Yap。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-07 · <a href=\"https://news.uq.edu.au/2026-12-uq-researchers-elected-fellows-across-sciences-health-humanities-engineering-and-ag\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "UQ 官网 12/07 到 12/10 有三条我觉得值得看，对着原文整理了。\n\n一条科研转化，一条校友打板球，一条院士名单。\n\n第1条：AIBN 两项去除永久化学品技术授权 Onterris，实验中部分超短链 PFAS 捕获率超 95%。\n\n第2条：运动科学荣誉学士校友 Jack Clayton 首日 109 分未出局。\n\n第3条：六个学术院，ATSE 占 4 人。\n\n假期留在布里斯班的同学扣 1 ☀️",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

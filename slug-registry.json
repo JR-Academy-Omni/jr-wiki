@@ -3730,6 +3730,18 @@
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-umelb-2026-12-11"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-monash-2026-12-11"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-uq-2026-12-11"
     }
   ]
 }
