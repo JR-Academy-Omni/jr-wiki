@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-12",
+  "summary": {
+    "hook": [
+      { "text": "Exa融资5亿美元，估值70亿：给AI智能体做搜索" },
+      { "text": "Google AI Ultra订阅可在OpenCode等七款编程智能体里用Gemini 4" },
+      { "text": "Claude上线Explore：同事做的artifact可以直接复制改用" }
+    ],
+    "sub": "周六三条：AI智能体搜索公司Exa七个月内估值翻三倍多；Google试点让Ultra订阅者在第三方编程智能体里调用Gemini 4；Anthropic给Team和Enterprise加了一个公司内部的artifact库。",
+    "items": [
+      { "num": "01", "cat": "AI融资", "numColor": "#F59E0B", "t": "Exa完成5亿美元D轮，估值70亿美元，Menlo Ventures领投" },
+      { "num": "02", "cat": "AI编程", "numColor": "#3B82F6", "t": "Google AI Ultra试点：七款第三方编程智能体可直接用Gemini 4" },
+      { "num": "03", "cat": "AI办公", "numColor": "#10B981", "t": "Claude Explore测试版：浏览、复制同事分享的artifact" }
+    ]
+  },
+  "mp": {
+    "title": "Exa估值70亿美元，Google Ultra订阅开放给第三方编程智能体，Claude上线Explore团队作品库"
+  },
+  "news": [
+    {
+      "slug": "01-exa-series-d-500m",
+      "idx": "01",
+      "catText": "AI融资",
+      "accent": "#F59E0B",
+      "bg": { "top": "AI融资", "mid": "智能体的搜索引擎", "bot": "2026.12.12", "topRight": "" },
+      "title": [ { "text": "Exa融资5亿美元，估值70亿美元" } ],
+      "oneline": [ { "text": "专做AI智能体搜索的Exa，七个月前C轮估值22亿美元，这次D轮70亿。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Exa宣布完成5亿美元D轮，估值70亿美元，Menlo Ventures领投。" },
+        { "k": "为什么重要", "v": "资本在押注：智能体需要的搜索和给人用的搜索不是一回事。" },
+        { "k": "对你的影响", "v": "做RAG或智能体的团队，检索层可以买，不一定自己从爬虫做起。" }
+      ],
+      "src": "📎 exa.ai · techcrunch.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Exa", "url": "https://exa.ai/blog/announcing-series-d", "claim": "Exa以70亿美元估值融资5亿美元，Menlo Ventures领投", "quote": "We just raised $500M at a $7B valuation led by Menlo Ventures to organize all of the world's information." },
+        { "type": "primary", "publisher": "Exa", "url": "https://exa.ai/blog/announcing-series-d", "claim": "超过100万开发者和8000家公司使用Exa", "quote": "More than a million developers and 8,000 companies already build on Exa" },
+        { "type": "independent", "publisher": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/", "claim": "上一轮为2.5亿美元C轮，估值22亿美元", "quote": "raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz." }
+      ]
+    },
+    {
+      "slug": "02-google-ai-ultra-coding-agents",
+      "idx": "02",
+      "catText": "AI编程",
+      "accent": "#3B82F6",
+      "bg": { "top": "AI编程", "mid": "订阅进第三方工具", "bot": "2026.12.12", "topRight": "" },
+      "title": [ { "text": "Google AI Ultra订阅可在第三方编程智能体里用Gemini 4" } ],
+      "oneline": [ { "text": "试点到2027年1月9日，覆盖Amp、OpenCode、OpenClaw等七款工具，单独计额度。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Ultra订阅者在七款第三方编程智能体里登录后，可直接调用Gemini 4系列模型。" },
+        { "k": "为什么重要", "v": "订阅额度不再只锁在自家App里，第三方工具可以直接用订阅跑模型。" },
+        { "k": "对你的影响", "v": "已有Ultra的开发者，试点期内可以在常用智能体里试Gemini 4，不必另配API key。" }
+      ],
+      "src": "📎 blog.google · 9to5google.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "claim": "试点持续到2027年1月9日", "quote": "through January 9, 2027" },
+        { "type": "primary", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "claim": "连接只授予推理权限", "quote": "inference-only permissions" },
+        { "type": "independent", "publisher": "9to5Google", "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/", "claim": "Ultra订阅者获得单独的月度额度", "quote": "will get a separate monthly allowance to use Gemini 4 Carbon, Hydrogen, and Neon" }
+      ]
+    },
+    {
+      "slug": "03-claude-explore-artifacts",
+      "idx": "03",
+      "catText": "AI办公",
+      "accent": "#10B981",
+      "bg": { "top": "AI办公", "mid": "公司内的作品库", "bot": "2026.12.12", "topRight": "" },
+      "title": [ { "text": "Claude上线Explore：浏览并复制同事分享的artifact" } ],
+      "oneline": [ { "text": "Team和Enterprise有公司专属页面，网页和桌面端测试中，公开页不在欧盟和英国开放。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Anthropic推出Explore测试版，员工可浏览同事分享的artifact并复制一份自己改。" },
+        { "k": "为什么重要", "v": "一个人做好的小工具，能变成全公司复用的模板，不用每人重做。" },
+        { "k": "对你的影响", "v": "Team默认开启，Enterprise要管理员手动打开；分享前确认没有敏感数据。" }
+      ],
+      "src": "📎 claude.com · techcrunch.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Anthropic", "url": "https://claude.com/blog/explore-artifacts", "claim": "Team和Enterprise有公司专属Explore页面", "quote": "Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one." },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://claude.com/blog/explore-artifacts", "claim": "Enterprise需管理员手动开启", "quote": "On Enterprise, it’s off until an owner turns it on." },
+        { "type": "independent", "publisher": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "claim": "Explore在网页和桌面端测试", "quote": "The new Explore page is in beta on the web and desktop." }
+      ]
+    }
+  ]
+}
