@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-12",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "23 岁的 Ethan Samuels 凭社交机器人 Mio 拿下 Genesis 大奖和人气奖。",
+      "10 支科研团队入选 2027 PERIscope 商业化奖。",
+      "文章：典型 AI 模型学语言要听的词，是婴儿的 5 万倍。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "Genesis 创业",
+        "data": "3 万澳元大奖"
+      },
+      {
+        "num": "02",
+        "title": "PERIscope",
+        "data": "10 支团队"
+      },
+      {
+        "num": "03",
+        "title": "婴儿 vs AI",
+        "data": "5 万倍"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "社交机器人拿下悉大 Genesis 创业项目双奖",
+      "h2Sub": "3 万澳元大奖 + 人气奖，下一期 2027 年初开始，现已开放申请",
+      "h2Highlight": "双奖",
+      "lead": "悉尼大学官网 12 月 9 日发布：23 岁的 Ethan Samuels 在 Sydney Genesis Cohort 38 决赛中拿下两个奖项。",
+      "bullets": [
+        {
+          "k": "获奖",
+          "v": "Grand Prize 3 万澳元 + People's Choice 1000 澳元（项目 Mio）"
+        },
+        {
+          "k": "做法",
+          "v": "用 3D 打印机和现成电脑零件做原型机器人"
+        },
+        {
+          "k": "其他获奖",
+          "v": "RSM Financial Excellence Prize 5000 澳元（Ludolio）"
+        },
+        {
+          "k": "Genesis",
+          "v": "2008 年成立，已支持 1500 多名学生、教职工和校友"
+        },
+        {
+          "k": "下一期",
+          "v": "2027 年初开始，现已开放申请"
+        }
+      ],
+      "sourceQuote": "Applications are open now for the next cohort commencing in early 2027.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/09/social-robot-wins-double-in-genesis-startup-program.html",
+      "source": "University of Sydney News · 2026-12-09"
+    },
+    {
+      "idx": "02",
+      "category": "科研",
+      "h2Main": "10 支悉大科研团队入选 2027 PERIscope 商业化奖",
+      "h2Sub": "每队一名项目负责人 + 一名创业负责人，把研究推向市场",
+      "h2Highlight": "10 支",
+      "lead": "悉尼大学官网 12 月 8 日发布：10 支悉大科研团队入选 2027 PERIscope Commercialisation Award。",
+      "bullets": [
+        {
+          "k": "团队",
+          "v": "10 支"
+        },
+        {
+          "k": "组织方",
+          "v": "Sydney Knowledge Hub"
+        },
+        {
+          "k": "组成",
+          "v": "每队一名 project principal + 一名 entrepreneur lead"
+        },
+        {
+          "k": "支持",
+          "v": "专门时间做市场调研；资金用于替代创业负责人的科研和教学工作"
+        },
+        {
+          "k": "项目举例",
+          "v": "OptoSwift 光子神经网络、Voltammonia 偏远农业氨能发电"
+        }
+      ],
+      "sourceQuote": "Each PERIscope team comprises a project principal and an entrepreneur lead.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/08/university-backs-10-teams-to-take-research-beyond-the-lab.html",
+      "source": "University of Sydney News · 2026-12-08"
+    },
+    {
+      "idx": "03",
+      "category": "科研",
+      "h2Main": "婴儿学语言比 AI 高效得多",
+      "h2Sub": "AI 模型要听的词约是婴儿的 5 万倍",
+      "h2Highlight": "5 万倍",
+      "lead": "悉尼大学官网 12 月 7 日发布：一篇文章对比了婴儿和 AI 模型学语言的效率，并介绍 BabyLM Challenge。",
+      "bullets": [
+        {
+          "k": "词量",
+          "v": "典型 AI 模型要听的词约是婴儿的 5 万倍"
+        },
+        {
+          "k": "碳排放",
+          "v": "训练一个模型相当于把 15 个婴儿养大成人"
+        },
+        {
+          "k": "BabyLM",
+          "v": "刻意反对「多加数据就行」的思路"
+        },
+        {
+          "k": "成绩",
+          "v": "2025 年部分表现低于 2023 年水平"
+        }
+      ],
+      "sourceQuote": "Just training the model – leaving aside using it – has the same carbon impact as raising 15 babies to adulthood.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/07/human-babies-are-better-than-ai-at-learning-language.html",
+      "source": "University of Sydney News · 2026-12-07"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "Genesis 创业双奖",
+        "body": "Mio 拿下 3 万澳元大奖和人气奖；下一期 2027 年初开始，现已开放申请。"
+      },
+      {
+        "n": "02",
+        "title": "PERIscope 10 支团队",
+        "body": "每队一名项目负责人加一名创业负责人，项目包括光子神经网络、氨能发电等。"
+      },
+      {
+        "n": "03",
+        "title": "婴儿 vs AI 学语言",
+        "body": "训练一个模型的碳排放相当于把 15 个婴儿养大成人；文章介绍 BabyLM Challenge。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/12"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 官网这周三条",
+      "body": "悉大官网 12/07 到 12/09 发了三条，我对着原文整理了。\n\n一条学生创业拿奖，一条科研商业化，一条婴儿和 AI 谁学语言快。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "23 岁做机器人拿 3 万 🤖",
+      "body": "12/09 悉大官网：23 岁的 Ethan Samuels 做了社交机器人 Mio，拿下 Genesis 3 万澳元大奖和人气奖。\n\n起因是想多陪陪祖父母，原型是 3D 打印加现成电脑零件拼的。\n\n官网说下一期 2027 年初开始，现在开放申请。我有点心动，但还没想好点子。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "10 支团队把研究拿去卖 🔬",
+      "body": "12/08 悉大官网：10 支科研团队入选 2027 PERIscope 商业化奖。\n\n每队一个项目负责人加一个创业负责人，项目有光子神经网络、偏远农业氨能发电。\n\n读研想走产业路线的同学可以看看原文。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "婴儿学语言完胜 AI 👶",
+      "body": "12/07 悉大官网文章：典型 AI 模型学语言要听的词，约是婴儿的 5 万倍。\n\n训练一个模型的碳排放，相当于把 15 个婴儿养大成人。\n\n学 NLP 的我看完有点被扎心。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "假期留在悉尼的同学扣 1 🙌\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#悉尼大学 #USYD #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "社交机器人拿下悉大 Genesis 创业双奖、10 支科研团队获 PERIscope 商业化奖、婴儿学语言比 AI 高效",
+    "lead": "近几天悉尼大学官网的三条消息，逐条整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "悉尼大学官网 12 月 9 日发布：23 岁的 Ethan Samuels 在 Sydney Genesis Cohort 38 决赛中拿下两个奖项。",
+        "悉尼大学官网 12 月 8 日发布：10 支悉大科研团队入选 2027 PERIscope Commercialisation Award。",
+        "悉尼大学官网 12 月 7 日发布：一篇文章对比了婴儿和 AI 模型学语言的效率，并介绍 BabyLM Challenge。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 社交机器人拿下悉大 Genesis 创业项目双奖",
+        "paragraphs": [
+          "悉尼大学官网 12 月 9 日发布：因为想多陪陪祖父母，23 岁的 Ethan Samuels 做了社交机器人 Mio，在 Sydney Genesis Cohort 38 决赛中拿下 3 万澳元 Grand Prize 和 1000 澳元 People's Choice Award。",
+          "他用 3D 打印机和现成的电脑零件做出了原型机器人。同场其他获奖项目包括拿下 5000 澳元 RSM Financial Excellence Prize 的 Ludolio，以及帮地产开发商快速评估开发地块的 CivicPilot。",
+          "Genesis 2008 年成立，是悉大运行时间最长的创业加速器，已支持 1500 多名学生、教职工和校友。",
+          "官网原文：Applications are open now for the next cohort commencing in early 2027. 申请条件以 Genesis 官网为准。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-09 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/09/social-robot-wins-double-in-genesis-startup-program.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 10 支悉大科研团队入选 2027 PERIscope 商业化奖",
+        "paragraphs": [
+          "悉尼大学官网 12 月 8 日发布：10 支悉大科研团队入选 2027 PERIscope Commercialisation Award，项目由 Sydney Knowledge Hub 负责。",
+          "官网原文：Each PERIscope team comprises a project principal and an entrepreneur lead.",
+          "团队会获得专门时间做深入的市场调研，资金用于替代创业负责人原本的科研和教学工作。项目举例：OptoSwift 做高通量、低功耗的光子神经网络计算，Voltammonia 研究为偏远农业提供氨能发电。",
+          "官网介绍，项目往届成员有人创办了新公司、拿到了行业合作。文章没有写资助金额和项目时长。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-08 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/08/university-backs-10-teams-to-take-research-beyond-the-lab.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "03 婴儿学语言比 AI 高效得多",
+        "paragraphs": [
+          "悉尼大学官网 12 月 7 日发布的一篇文章，讨论能不能用 AI 模型来模拟婴儿学语言。文章的回答是：The short answer is no; it would be far more efficient to just have a baby.",
+          "文章称，典型 AI 模型学一门语言要听的词约是婴儿的 5 万倍。官网原文：Just training the model – leaving aside using it – has the same carbon impact as raising 15 babies to adulthood.",
+          "文章介绍的 BabyLM Challenge 刻意反对「多加数据就行」的做法，限制模型的训练数据量。文章提到，2025 年部分表现反而低于 2023 年水平。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-07 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/07/human-babies-are-better-than-ai-at-learning-language.html\">sydney.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "悉大官网 12/07 到 12/09 发了三条，我对着原文整理了。\n\n一条学生创业拿奖，一条科研商业化，一条婴儿和 AI 谁学语言快。\n\n后面一张图说一条。\n\n第1条：Mio 拿下 3 万澳元大奖和人气奖；下一期 2027 年初开始，现已开放申请。\n\n第2条：每队一名项目负责人加一名创业负责人，项目包括光子神经网络、氨能发电等。\n\n第3条：训练一个模型的碳排放相当于把 15 个婴儿养大成人；文章介绍 BabyLM Challenge。\n\n假期留在悉尼的同学扣 1 🙌",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

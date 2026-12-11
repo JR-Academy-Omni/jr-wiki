@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-10T23:37:46.819Z",
+  "lockedAt": "2026-12-11T19:06:43.389Z",
   "version": 1,
   "slugs": [
     {
@@ -3750,6 +3750,22 @@
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-12"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-adelaide-2026-12-12"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-unsw-2026-12-12"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-usyd-2026-12-12"
     }
   ]
 }

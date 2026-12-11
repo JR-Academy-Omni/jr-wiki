@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-12",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "13 名 Adelaide 学生获 2027 New Colombo Plan 奖学金，去六个地方学习。",
+      "葡萄酒商业与旅游高管项目开放 2027 申请，共 20 个名额。",
+      "研究分析 41 起澳洲野生动物犯罪案件，只有 14 起用到额外法证证据。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "NCP 奖学金",
+        "data": "13 人"
+      },
+      {
+        "num": "02",
+        "title": "葡萄酒商业项目",
+        "data": "20 个名额"
+      },
+      {
+        "num": "03",
+        "title": "野生动物犯罪",
+        "data": "41 起案件"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "奖学金",
+      "h2Main": "13 名 Adelaide 学生获 2027 New Colombo Plan 奖学金",
+      "h2Sub": "去香港、印尼、日本、新加坡、台湾、越南六地学习",
+      "h2Highlight": "13 名",
+      "lead": "Adelaide University 官网 12 月 11 日发布：13 名学生获 2027 年 New Colombo Plan（NCP）奖学金。",
+      "bullets": [
+        {
+          "k": "人数",
+          "v": "13 名 Adelaide University 学生"
+        },
+        {
+          "k": "目的地",
+          "v": "香港、印尼、日本、新加坡、台湾、越南"
+        },
+        {
+          "k": "内容",
+          "v": "在印太地区学习、语言培训、实习和工作经验"
+        },
+        {
+          "k": "申请对象",
+          "v": "符合条件、正在澳洲大学就读的澳洲本科生"
+        },
+        {
+          "k": "校内支持",
+          "v": "Global Learning 团队负责协调"
+        }
+      ],
+      "sourceQuote": "Successful recipients for 2027 at Adelaide University will undertake their studies across six host locations: Hong Kong, Indonesia, Japan, Singapore, Taiwan and Vietnam.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/students-take-their-studies-abroad-through-competitive-scholarsh/",
+      "source": "Adelaide University News · 2026-12-11"
+    },
+    {
+      "idx": "02",
+      "category": "课程",
+      "h2Main": "葡萄酒商业与旅游高管项目开放 2027 年申请",
+      "h2Sub": "20 个名额，最多 12 个奖学金名额只给南澳申请人",
+      "h2Highlight": "20 个名额",
+      "lead": "Adelaide University 官网 12 月 9 日发布：Great Wine Capitals Executive Wine Business and Tourism Program 开放 2027 年申请。",
+      "bullets": [
+        {
+          "k": "名额",
+          "v": "2027 年 20 个，含最多 12 个南澳申请人奖学金"
+        },
+        {
+          "k": "时间",
+          "v": "2027 年 3 月到 5 月"
+        },
+        {
+          "k": "形式",
+          "v": "线上 + 面授"
+        },
+        {
+          "k": "对象",
+          "v": "葡萄酒和旅游行业早中期职业人士"
+        },
+        {
+          "k": "海外申请",
+          "v": "欢迎州外和海外从业者申请，但奖学金仅限符合条件的南澳申请人"
+        }
+      ],
+      "sourceQuote": "Delivered by Adelaide University, The Great Wine Capitals Executive Wine Business and Tourism Program will offer 20 places in 2027, including up to 12 scholarships for outstanding South Australian applicants.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/applications-open-for-third-edition-of-wine-business-and-tourism/",
+      "source": "Adelaide University News · 2026-12-09"
+    },
+    {
+      "idx": "03",
+      "category": "科研",
+      "h2Main": "研究：DNA 证据可帮助打击野生动物走私",
+      "h2Sub": "分析 41 起澳洲案件，只有 14 起用到 DNA 等额外法证证据",
+      "h2Highlight": "41 起",
+      "lead": "Adelaide University 官网 12 月 10 日发布：Adelaide University 与澳洲博物馆的研究分析了 41 起澳洲野生动物犯罪案件。",
+      "bullets": [
+        {
+          "k": "案件",
+          "v": "41 起，涉及走私、非法持有和生物安全"
+        },
+        {
+          "k": "动物数量",
+          "v": "判决书中识别出 1753 只澳洲本土动物"
+        },
+        {
+          "k": "最常被盯上",
+          "v": "爬行动物和鸟类"
+        },
+        {
+          "k": "法证证据",
+          "v": "只有 14 起案件用到 DNA 分析等额外证据"
+        },
+        {
+          "k": "发表",
+          "v": "Australian Journal of Forensic Sciences"
+        }
+      ],
+      "sourceQuote": "The study found that most court cases relied on experts identifying animals by their physical appearance, with additional forensic evidence, including DNA analysis and expert witness statements, reported in just 14 cases.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/wildlife-crime--dna-evidence-could-help-catch-traffickers-and-pr/",
+      "source": "Adelaide University News · 2026-12-10"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "NCP 奖学金 13 人",
+        "body": "2027 年去香港、印尼、日本、新加坡、台湾、越南学习；该奖学金面向符合条件的澳洲本科生。"
+      },
+      {
+        "n": "02",
+        "title": "葡萄酒商业项目开放申请",
+        "body": "2027 年 3 月到 5 月线上加线下；州外和海外从业者可申请，奖学金只给符合条件的南澳申请人。"
+      },
+      {
+        "n": "03",
+        "title": "DNA 打击野生动物走私",
+        "body": "41 起案件涉及 1753 只本土动物，爬行动物和鸟类最常被盯上。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/12"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 官网这周三条",
+      "body": "Adelaide 官网 12/09 到 12/11 发了三条，我对着原文整理了。\n\n一条 NCP 奖学金，一条葡萄酒商业项目招生，一条野生动物走私研究。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "Adelaide 13 人拿了 NCP 🌏",
+      "body": "12/11 Adelaide 官网：13 名学生获 2027 New Colombo Plan 奖学金，去香港、印尼、日本、新加坡、台湾、越南学习。\n\n先说清楚：官网写的是面向符合条件的澳洲本科生，国际学生申不了。\n\n身边有本地同学想去亚洲交换的，可以转给他们。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "葡萄酒商业项目招人 🍷",
+      "body": "12/09 Adelaide 官网：葡萄酒商业与旅游高管项目开放 2027 申请，20 个名额，3 月到 5 月线上加面授。\n\n海外从业者也能申请，但奖学金只给符合条件的南澳申请人。\n\n读酒学的朋友我在犹豫要不要推给她，她才刚毕业，不确定算不算早期职业。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "DNA 抓野生动物走私 🦎",
+      "body": "12/10 Adelaide 官网：研究看了 41 起澳洲野生动物犯罪案件，涉及 1753 只本土动物，爬行动物和鸟类最多。\n\n只有 14 起案件用到 DNA 等额外法证证据。\n\n学生物和法医方向的同学可以去看原文。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "假期留在阿德莱德的同学扣 1 🙌\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#阿德莱德大学 #Adelaide #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "13 名 Adelaide 学生获 New Colombo Plan 奖学金、葡萄酒商业项目开放申请、DNA 证据打击野生动物走私",
+    "lead": "近几天阿德莱德大学官网的三条消息，逐条整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "Adelaide University 官网 12 月 11 日发布：13 名学生获 2027 年 New Colombo Plan（NCP）奖学金。",
+        "Adelaide University 官网 12 月 9 日发布：Great Wine Capitals Executive Wine Business and Tourism Program 开放 2027 年申请。",
+        "Adelaide University 官网 12 月 10 日发布：Adelaide University 与澳洲博物馆的研究分析了 41 起澳洲野生动物犯罪案件。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 13 名 Adelaide 学生获 2027 New Colombo Plan 奖学金",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 11 日发布：13 名学生获 2027 年 New Colombo Plan（NCP）奖学金。",
+          "官网原文：Successful recipients for 2027 at Adelaide University will undertake their studies across six host locations: Hong Kong, Indonesia, Japan, Singapore, Taiwan and Vietnam.",
+          "NCP 是澳洲联邦政府项目，资助澳洲本科生在印太地区学习、语言培训、实习和积累工作经验。官网写明：NCP scholarships are open to eligible Australian undergraduates currently studying at Australian universities. 国际学生不在申请范围内。",
+          "校内由 Global Learning 团队协调 NCP，并在整个奖学金期间为学生提供支持。官网没有写奖学金金额和申请截止日期，具体以 NCP 官方说明为准。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-11 · <a href=\"https://adelaide.edu.au/about/news/2026/students-take-their-studies-abroad-through-competitive-scholarsh/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 葡萄酒商业与旅游高管项目开放 2027 年申请",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 9 日发布：Great Wine Capitals Executive Wine Business and Tourism Program 开放 2027 年申请，这是该项目第三期。",
+          "官网原文：Delivered by Adelaide University, The Great Wine Capitals Executive Wine Business and Tourism Program will offer 20 places in 2027, including up to 12 scholarships for outstanding South Australian applicants.",
+          "项目 2027 年 3 月到 5 月以线上加面授形式进行，面向葡萄酒和旅游行业的早中期职业人士。官网写明欢迎州外和海外的葡萄酒行业从业者申请，但奖学金只给符合条件的南澳申请人。",
+          "官网称 2026 年那一期有 97% 的参与者给出高评价。项目费用和申请截止日期请以官网项目页为准。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-09 · <a href=\"https://adelaide.edu.au/about/news/2026/applications-open-for-third-edition-of-wine-business-and-tourism/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "03 研究：DNA 证据可帮助打击野生动物走私",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 10 日发布：Adelaide University 与澳洲博物馆的研究分析了 41 起涉及野生动物走私、非法持有和生物安全的澳洲法院案件，发现爬行动物和鸟类最常被盯上。",
+          "官网原文：The study found that most court cases relied on experts identifying animals by their physical appearance, with additional forensic evidence, including DNA analysis and expert witness statements, reported in just 14 cases.",
+          "研究人员在公开判决书中识别出 1753 只澳洲本土动物，并提醒实际数量可能高得多。研究者 Dr Tiedge 提到，澳洲 90% 以上的爬行和两栖动物是本土特有物种，在非法宠物交易中很抢手。",
+          "研究认为，经费有限、专业法证服务难获得，是这些技术没能常规用于野生动物调查的原因。成果发表在 Australian Journal of Forensic Sciences。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-10 · <a href=\"https://adelaide.edu.au/about/news/2026/wildlife-crime--dna-evidence-could-help-catch-traffickers-and-pr/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "Adelaide 官网 12/09 到 12/11 发了三条，我对着原文整理了。\n\n一条 NCP 奖学金，一条葡萄酒商业项目招生，一条野生动物走私研究。\n\n后面一张图说一条。\n\n第1条：2027 年去香港、印尼、日本、新加坡、台湾、越南学习；该奖学金面向符合条件的澳洲本科生。\n\n第2条：2027 年 3 月到 5 月线上加线下；州外和海外从业者可申请，奖学金只给符合条件的南澳申请人。\n\n第3条：41 起案件涉及 1753 只本土动物，爬行动物和鸟类最常被盯上。\n\n假期留在阿德莱德的同学扣 1 🙌",
+        "tags": [
+          "#阿德莱德大学",
+          "#Adelaide",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

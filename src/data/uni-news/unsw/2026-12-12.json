@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-12",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "UNSW 管理的 Liverpool Study Hub 开放一年，迎来 600 多名学生。",
+      "The Annual 2026 展出 160 多位新锐艺术家和设计师作品，展到 12 月 13 日。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "Liverpool 学习中心",
+        "data": "600+ 学生"
+      },
+      {
+        "num": "02",
+        "title": "艺术设计展",
+        "data": "展到 12/13"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "Liverpool 学习中心开放一年，迎来 600 多名学生",
+      "h2Sub": "UNSW 管理，来自 26 家院校的学生在这里学习",
+      "h2Highlight": "600 多名",
+      "lead": "UNSW 官网 12 月 9 日发布：UNSW 管理的 Liverpool Study Hub 2025 年 12 月开放，至今已迎来 600 多名学生。",
+      "bullets": [
+        {
+          "k": "开放",
+          "v": "2025 年 12 月"
+        },
+        {
+          "k": "学生",
+          "v": "600 多名，来自 26 家院校"
+        },
+        {
+          "k": "设施",
+          "v": "约 50 个学习位、电脑、Wi-Fi、视频会议和会议室"
+        },
+        {
+          "k": "专业分布",
+          "v": "约 40% 读健康相关课程"
+        },
+        {
+          "k": "项目",
+          "v": "澳洲政府 Suburban University Study Hubs 计划的一部分"
+        }
+      ],
+      "sourceQuote": "Since opening in December 2025, the Hub has welcomed more than 600 students studying at 26 different providers",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/liverpool-study-hub-quadruples-first-year-expectations",
+      "source": "UNSW Newsroom · 2026-12-09"
+    },
+    {
+      "idx": "02",
+      "category": "校园活动",
+      "h2Main": "The Annual 2026 艺术设计毕业展，展到 12 月 13 日",
+      "h2Sub": "160 多位新锐艺术家、设计师和创作者参展",
+      "h2Highlight": "12 月 13 日",
+      "lead": "UNSW 官网 12 月发布：The Annual 2026 展出 160 多位新锐艺术家、设计师和创作者的新作品。",
+      "bullets": [
+        {
+          "k": "参展",
+          "v": "160 多位新锐艺术家、设计师和创作者"
+        },
+        {
+          "k": "学历",
+          "v": "从本科到博士的毕业生"
+        },
+        {
+          "k": "地点",
+          "v": "UNSW Paddington 校区，部分作品可在线看"
+        },
+        {
+          "k": "展期",
+          "v": "到 12 月 13 日"
+        },
+        {
+          "k": "奖项",
+          "v": "Gene Sherman 国际时装与纺织奖 1.5 万澳元（首届）"
+        }
+      ],
+      "sourceQuote": "The exhibition is on display across the UNSW Paddington campus until 13 December, with selected work also available online.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/emerging-artists-and-designers-celebrated-at-australias-largest-art-and-design-showcase",
+      "source": "UNSW Newsroom · 2026-12"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "Liverpool 学习中心一年",
+        "body": "约 50 个学习位，600 多名学生来自 26 家院校，约 40% 读健康相关课程。"
+      },
+      {
+        "n": "02",
+        "title": "The Annual 2026",
+        "body": "Paddington 校区展到 12 月 13 日，部分作品可在线看。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/12"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 官网这周两条",
+      "body": "UNSW 官网 12 月发了两条，我对着原文整理了。\n\n一条 Liverpool 学习中心满一年，一条艺术设计毕业展。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p2": {
+      "title": "Liverpool 学习中心满一年 📚",
+      "body": "12/09 UNSW 官网：UNSW 管理的 Liverpool Study Hub 开放一年，来了 600 多名学生，来自 26 家院校。\n\n有约 50 个学习位、电脑、Wi-Fi 和会议室。\n\n文章没说国际学生能不能用，住西南边的同学可以先问问中心。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p3": {
+      "title": "160 多人的毕业展 🎨",
+      "body": "UNSW 官网：The Annual 2026 展出 160 多位新锐艺术家和设计师作品，从本科到博士都有。\n\nPaddington 校区展到 12 月 13 日，部分作品能在线看。\n\n我在纠结这周末是去看展还是补觉。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p4": {
+      "title": "毕业展里的奖项 🏆",
+      "body": "同一条新闻里：Rosabelle Waller Dupuy 拿了首届 1.5 万澳元 Gene Sherman 国际时装与纺织奖。\n\nHenry Heppekausen 拿了 3000 澳元 Frost* Design Prize。\n\n学设计的同学可以去现场看看获奖作品。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "假期留在悉尼的同学扣 1 🙌\n\n想看哪类学校新闻也可以留言。",
+      "tags": "#新南威尔士大学 #UNSW #澳洲留学 #留学日常 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW Liverpool 学习中心一年迎来 600 多名学生、The Annual 2026 艺术设计毕业展开到 12 月 13 日",
+    "lead": "近几天新南威尔士大学官网的两条消息，逐条整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UNSW 官网 12 月 9 日发布：UNSW 管理的 Liverpool Study Hub 2025 年 12 月开放，至今已迎来 600 多名学生。",
+        "UNSW 官网 12 月发布：The Annual 2026 展出 160 多位新锐艺术家、设计师和创作者的新作品。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 Liverpool 学习中心开放一年，迎来 600 多名学生",
+        "paragraphs": [
+          "UNSW 官网 12 月 9 日发布：由 UNSW 管理的 Liverpool Study Hub 2025 年 12 月开放，一年来接待的学生数大大超过第一年预期。",
+          "官网原文：Since opening in December 2025, the Hub has welcomed more than 600 students studying at 26 different providers.",
+          "中心有约 50 个学习位，提供电脑、Wi-Fi、视频会议设施和会议室，约 40% 的成员读健康相关课程。官网提到，有学生过去每天要通勤三到四小时才能用上学习设施。",
+          "Liverpool Study Hub 属于澳洲政府 Suburban University Study Hubs 计划。文章没有说明国际学生能否使用，想去的同学请先向中心确认。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-09 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/liverpool-study-hub-quadruples-first-year-expectations\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 The Annual 2026 艺术设计毕业展，展到 12 月 13 日",
+        "paragraphs": [
+          "UNSW 官网 12 月发布：The Annual 2026 展出 160 多位新锐艺术家、设计师和创作者的新作品，参展的是从本科到博士项目的毕业生。",
+          "官网原文：The exhibition is on display across the UNSW Paddington campus until 13 December, with selected work also available online.",
+          "Rosabelle Waller Dupuy 拿到首届 1.5 万澳元 Gene Sherman International Fashion and Textile Award，Henry Heppekausen 拿到 3000 澳元 Frost* Design Prize。",
+          "官网文章没有写开放时间和是否收费，去之前请先查 UNSW Paddington 校区的展览信息。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/emerging-artists-and-designers-celebrated-at-australias-largest-art-and-design-showcase\">unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12 月发了两条，我对着原文整理了。\n\n一条 Liverpool 学习中心满一年，一条艺术设计毕业展。\n\n后面一张图说一条。\n\n第1条：约 50 个学习位，600 多名学生来自 26 家院校，约 40% 读健康相关课程。\n\n第2条：Paddington 校区展到 12 月 13 日，部分作品可在线看。\n\n假期留在悉尼的同学扣 1 🙌",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#澳洲留学",
+          "#留学日常",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先其次 / 值得注意的是 / 综上所述",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
