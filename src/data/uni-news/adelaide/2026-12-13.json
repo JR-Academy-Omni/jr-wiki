@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-13",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "南澳 10 个户外健身点，一年被用了 17,437 小时。",
+      "Adelaide 实验室给儿童医院做了一款三人太空飞行游戏。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "户外健身",
+        "data": "17,437 小时"
+      },
+      {
+        "num": "02",
+        "title": "医院互动装置",
+        "data": "3 人游戏"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "研究",
+      "h2Main": "南澳 10 个户外健身点一年用了 17,437 小时",
+      "h2Sub": "周六人多，下午 2 点到 5 点用得频繁",
+      "h2Highlight": "17,437 小时",
+      "lead": "Adelaide University 官网 12 月 11 日发布：研究团队在 2025 年 5 月到 2026 年 4 月间监测了南澳 10 个市政户外健身点，记录到超过 26.5 万次使用，合计 17,437 小时。",
+      "bullets": [
+        {
+          "k": "监测时间",
+          "v": "2025 年 5 月到 2026 年 4 月"
+        },
+        {
+          "k": "使用次数",
+          "v": "超过 26.5 万次，平均每个点约 2.7 万次"
+        },
+        {
+          "k": "使用高峰",
+          "v": "周六；一天里是下午 2 点到 5 点"
+        },
+        {
+          "k": "偏好",
+          "v": "力量器材比有氧器材用得多"
+        },
+        {
+          "k": "南澳总量",
+          "v": "200 多个户外健身点"
+        }
+      ],
+      "sourceQuote": "The study recorded more than 265,000 distinct equipment-use events, totalling 17,437 hours.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/south-australians-clock-up-17-000-hours-on-council-outdoor-gyms/",
+      "source": "Adelaide University News · 2026-12-11"
+    },
+    {
+      "idx": "02",
+      "category": "校园项目",
+      "h2Main": "Adelaide 实验室给住院孩子做了一款太空飞行游戏",
+      "h2Sub": "三人一起画火箭，再飞上天收集流星",
+      "h2Highlight": "太空飞行游戏",
+      "lead": "Adelaide University 官网 12 月 10 日发布：学校的 Adelaide Lab for Immersive Technologies（ALIT）为 Women’s and Children’s Hospital 的 Starlight Express Room 做了一款互动装置，限时开放给住院的孩子玩。",
+      "bullets": [
+        {
+          "k": "游戏名",
+          "v": "Captain Starlight Space Flight，三人同玩"
+        },
+        {
+          "k": "玩法",
+          "v": "给自己的火箭上色，再飞进太空收集流星"
+        },
+        {
+          "k": "地点",
+          "v": "阿德莱德 Women’s and Children’s Hospital"
+        },
+        {
+          "k": "开发团队",
+          "v": "Adelaide Lab for Immersive Technologies（ALIT）"
+        },
+        {
+          "k": "合作方",
+          "v": "Starlight Children’s Foundation"
+        }
+      ],
+      "sourceQuote": "In the three-player Captain Starlight Space Flight game, participants are guided by a virtual Captain Starlight to paint their own rocket ship before blasting off into the skies amongst the planets to collect shooting stars.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/lighting-up-the-starlight-express-room-for-sick-kids/",
+      "source": "Adelaide University News · 2026-12-10"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "户外健身器材",
+        "body": "一年超过 26.5 万次使用，周六和下午 2 到 5 点用得多，力量器材更受欢迎。"
+      },
+      {
+        "n": "02",
+        "title": "医院里的太空游戏",
+        "body": "孩子先画火箭再飞上天，由学校沉浸式技术实验室和 Starlight 基金会合作完成。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/13"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 官网这两天两条",
+      "body": "Adelaide 官网 12/10 和 12/11 发的，我对着原文整理了。\n\n一条是户外健身器材到底有没有人用，一条是给住院孩子做的游戏。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #Adelaide #南澳留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "南澳公园健身器材真有人用",
+      "body": "公园里那些免费健身器材，Adelaide 的老师真去统计了。\n\n10 个点，监测一年，超过 26.5 万次使用，加起来 17,437 小时。\n\n周六人多，下午 2 点到 5 点用得频繁。想避开人就换个时间。\n\n健身房会员费我一直在犹豫要不要续 😂",
+      "tags": "#阿德莱德大学 #Adelaide #南澳留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "给住院孩子做的太空游戏 🚀",
+      "body": "12/10 官网这条看着挺暖。\n\nAdelaide 的沉浸式技术实验室给儿童医院做了个三人游戏，孩子先给自己的火箭上色，再飞上天收集流星。\n\n带队老师说，团队平时做的多是严肃模拟和培训项目。\n\n学游戏、媒体的同学，这种项目你们想参与吗？",
+      "tags": "#阿德莱德大学 #Adelaide #南澳留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "南澳有 200 多个户外健身点",
+      "body": "还是户外健身器材那份研究。官网提到南澳有 200 多个户外健身点，都是免费的。\n\n力量器材比有氧的受欢迎。有人是听了医生建议才开始练，有人是被朋友拉去，练着练着就认识了人。\n\n刚来南澳想认识人的，这算个不花钱的办法。你家附近有吗？",
+      "tags": "#阿德莱德大学 #Adelaide #南澳留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "在南澳常去公园健身的扣 1 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#阿德莱德大学 #Adelaide #南澳留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "阿德莱德大学：南澳户外健身器材一年用了 1.7 万小时、给住院孩子做的太空飞行游戏",
+    "lead": "Adelaide University 官网 12 月 10 日和 11 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "一年超过 26.5 万次使用，周六和下午 2 到 5 点用得多，力量器材更受欢迎。",
+        "孩子先画火箭再飞上天，由学校沉浸式技术实验室和 Starlight 基金会合作完成。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 南澳 10 个户外健身点一年用了 17,437 小时",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 11 日发布：研究团队在 2025 年 5 月到 2026 年 4 月间监测了南澳 10 个市政户外健身点，记录到超过 26.5 万次使用，合计 17,437 小时。",
+          "官网原文：The study recorded more than 265,000 distinct equipment-use events, totalling 17,437 hours.",
+          "力量器材比有氧器材用得多，上肢和功能性力量器材更受欢迎。一周里周六用的人多，一天里集中在下午 2 点到 5 点。使用频率最高的点是 Holdfast Bay 市的 Wigley Reserve。",
+          "研究由 LGA South Australia 的研究发展计划资助，结果写进了一份给市政府的户外健身器材规划指南。参与的 Alyson Crozier 博士说，超过 70% 的澳洲成年人肌肉力量锻炼不足，南澳有 200 多个户外健身点可以利用。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-11 · <a href=\"https://adelaide.edu.au/about/news/2026/south-australians-clock-up-17-000-hours-on-council-outdoor-gyms/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 Adelaide 实验室给住院孩子做了一款太空飞行游戏",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 10 日发布：学校的 Adelaide Lab for Immersive Technologies（ALIT）为 Women’s and Children’s Hospital 的 Starlight Express Room 做了一款互动装置，限时开放给住院的孩子玩。",
+          "官网原文：In the three-player Captain Starlight Space Flight game, participants are guided by a virtual Captain Starlight to paint their own rocket ship before blasting off into the skies amongst the planets to collect shooting stars.",
+          "游戏叫 Captain Starlight Space Flight，三个人一起玩。孩子先给自己的火箭上色，再飞进太空收集流星。团队在去年的互动展品 Neon Canvas 上加了完整的游戏玩法，Starlight Children’s Foundation 看过那个展品后提出合作。",
+          "Starlight Express Room 是儿童医院里不做医疗的活动空间，孩子可以在那里玩游戏、听音乐、陪家人。项目由传播、媒体与新闻学院的 Steve Cook 带队，他说团队平时多做严肃模拟、数据采集和培训类项目。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-10 · <a href=\"https://adelaide.edu.au/about/news/2026/lighting-up-the-starlight-express-room-for-sick-kids/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Adelaide 官网 12/10 和 12/11 发的，我对着原文整理了。\n\n一条是户外健身器材到底有没有人用，一条是给住院孩子做的游戏。\n\n第1条：一年超过 26.5 万次使用，周六和下午 2 到 5 点用得多，力量器材更受欢迎。\n\n第2条：孩子先画火箭再飞上天，由学校沉浸式技术实验室和 Starlight 基金会合作完成。\n\n在南澳常去公园健身的扣 1 🙌",
+        "tags": [
+          "#阿德莱德大学",
+          "#Adelaide",
+          "#南澳留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

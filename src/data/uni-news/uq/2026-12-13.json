@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-13",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "39 名 UQ 学生获 2027 New Colombo Plan 奖学金，去八个地方学习。",
+      "UQ 牵头更新 2 型糖尿病运动指南，个人方案代替一刀切。",
+      "UQ 学者在 Nature 发文，谈从电子垃圾回收关键金属。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "NCP 奖学金",
+        "data": "39 人"
+      },
+      {
+        "num": "02",
+        "title": "运动指南",
+        "data": "14 年后更新"
+      },
+      {
+        "num": "03",
+        "title": "电子垃圾",
+        "data": "6200 万吨"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "奖学金",
+      "h2Main": "39 名 UQ 学生获 2027 New Colombo Plan 奖学金",
+      "h2Sub": "去八个地方学习、实习、练语言",
+      "h2Highlight": "39 名",
+      "lead": "UQ 官网 12 月 11 日发布：39 名学生获 2027 年 New Colombo Plan（NCP）奖学金，明年去印太地区学习、实习和提升语言能力，是 2014 年项目启动以来 UQ 人数最多的一届。",
+      "bullets": [
+        {
+          "k": "人数",
+          "v": "39 名，是 2014 年项目启动以来 UQ 人数最多的一届"
+        },
+        {
+          "k": "去哪里",
+          "v": "中国内地、香港、印尼、日本、韩国、新加坡、台湾、越南"
+        },
+        {
+          "k": "学校举例",
+          "v": "新加坡国立大学、北京大学、东京大学、延世大学、Gadjah Mada 大学"
+        },
+        {
+          "k": "另有资助",
+          "v": "5 个 Semester 项目支持 31 人，2 个 Mobility 项目支持 30 人"
+        },
+        {
+          "k": "全国",
+          "v": "2027 轮共 400 名澳洲本科生获 NCP 奖学金"
+        }
+      ],
+      "sourceQuote": "A record 39 University of Queensland students will study, undertake internships and develop language skills across the Indo-Pacific in 2027 after being named New Colombo Plan (NCP) scholars.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-record-number-uq-new-colombo-plan-scholars-bound-indo-pacific",
+      "source": "UQ News · 2026-12-11"
+    },
+    {
+      "idx": "02",
+      "category": "健康研究",
+      "h2Main": "UQ 牵头更新 2 型糖尿病运动指南：只走路不够",
+      "h2Sub": "澳洲这份指南 14 年来的一次大更新",
+      "h2Highlight": "只走路不够",
+      "lead": "UQ 官网 12 月 11 日发布：由 Jeff Coombes 教授牵头的研究更新了 Exercise and Sports Science Australia（ESSA）关于 2 型糖尿病的立场声明，这是澳洲运动指南 14 年来在这方面的首次重大更新。",
+      "bullets": [
+        {
+          "k": "建议",
+          "v": "按每位患者的情况制定个人运动方案"
+        },
+        {
+          "k": "可以包含",
+          "v": "有氧、力量、高强度间歇，以及瑜伽、太极等"
+        },
+        {
+          "k": "和药物关系",
+          "v": "新的 GLP-1 药物不能替代运动"
+        },
+        {
+          "k": "患者规模",
+          "v": "澳洲约 120 万人，每年新确诊约 4.5 万人"
+        },
+        {
+          "k": "牵头人",
+          "v": "UQ 人类运动与营养科学学院 Jeff Coombes 教授"
+        }
+      ],
+      "sourceQuote": "People with type 2 diabetes should be prescribed individual exercise programs, according to the first major update to Australian exercise guidelines in 14 years.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-walking-not-enough-new-exercise-guidelines-type-2-diabetes",
+      "source": "UQ News · 2026-12-11"
+    },
+    {
+      "idx": "03",
+      "category": "科研",
+      "h2Main": "UQ 学者：用生物技术从电子垃圾里回收关键金属",
+      "h2Sub": "三位学者在 Nature 发文，呼吁政府和企业投资",
+      "h2Highlight": "关键金属",
+      "lead": "UQ 官网 12 月 10 日发布：三位 UQ 学者在 Nature 发文，认为生物和仿生技术已经可以在回收关键金属上发挥作用，前提是政府和企业愿意投资。",
+      "bullets": [
+        {
+          "k": "问题",
+          "v": "2022 年全球电子垃圾约 6200 万吨，正规回收约 22%"
+        },
+        {
+          "k": "目标金属",
+          "v": "从锂到稀土元素"
+        },
+        {
+          "k": "建议一",
+          "v": "在矿区和回收中心附近建共享试验设施"
+        },
+        {
+          "k": "建议二",
+          "v": "扩大公私投资机制，降低早期商业项目风险"
+        },
+        {
+          "k": "建议三",
+          "v": "明确监管框架和数据共享标准"
+        }
+      ],
+      "sourceQuote": "An estimated 62 million tonnes of electronic waste was generated globally in 2022, yet only around 22 per cent was formally collected and recycled.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-call-investment-boost-critical-mineral-supplies-waste",
+      "source": "UQ News · 2026-12-10"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "NCP 奖学金",
+        "body": "39 名学生明年去中国内地、香港、日本、新加坡等八个地方，另有 61 人获学期和短期项目支持。"
+      },
+      {
+        "n": "02",
+        "title": "运动指南更新",
+        "body": "2 型糖尿病患者应有个人运动方案，可组合有氧、力量、间歇训练和太极瑜伽。"
+      },
+      {
+        "n": "03",
+        "title": "废料回收金属",
+        "body": "全球电子垃圾只有约 22% 被正规回收，UQ 学者提出三条投资与监管建议。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/13"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 官网这两天三条",
+      "body": "UQ 官网 12/10 和 12/11 发的，我对着原文整理了三条。\n\n一条 NCP 奖学金名单，一条糖尿病运动指南，一条从电子垃圾里回收金属。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UQ 39 人拿到 NCP 奖学金 ✈️",
+      "body": "12/11 UQ 官网出了 2027 New Colombo Plan 名单，39 个人。\n\n去的地方有八个：中国内地、香港、印尼、日本、韩国、新加坡、台湾、越南。学校里有新加坡国立、北大、东京大学、延世。\n\n这个项目是澳洲政府给澳洲本科生的，国际生想出去交换，建议直接问学校的交换办公室。\n\n换我的话，会在新加坡和东京之间纠结很久。你们选哪个？",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "UQ 新指南说只走路不够 🏃",
+      "body": "12/11 的一条，UQ 教授牵头更新了澳洲 2 型糖尿病的运动指南，上一版是 14 年前的。\n\n核心就一句：每个人的方案要单独定。可以混着来，有氧、力量、间歇训练，瑜伽和太极也算。\n\n官网还提到，澳洲约 120 万人有 2 型糖尿病。\n\n家里有长辈的可以转过去看看，具体怎么练还是问医生。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "电子垃圾里也能捞金属",
+      "body": "UQ 三位学者在 Nature 发了篇文章，12/10 官网有介绍。\n\n2022 年全球电子垃圾约 6200 万吨，正规回收的只有约 22%。他们想用微生物和生物分子，把锂、稀土这些从废料里捞出来。\n\n技术基础有了，缺的是试验设施和投资。\n\n学化工、生物的同学，这个方向你们会考虑吗？",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "想去新加坡交换的扣 1，想去日本的扣 2 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：39 名学生获 New Colombo Plan 奖学金、2 型糖尿病运动指南更新、从废料回收关键矿产",
+    "lead": "UQ 官网 12 月 10 日到 11 日的三条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "39 名学生明年去中国内地、香港、日本、新加坡等八个地方，另有 61 人获学期和短期项目支持。",
+        "2 型糖尿病患者应有个人运动方案，可组合有氧、力量、间歇训练和太极瑜伽。",
+        "全球电子垃圾只有约 22% 被正规回收，UQ 学者提出三条投资与监管建议。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 39 名 UQ 学生获 2027 New Colombo Plan 奖学金",
+        "paragraphs": [
+          "UQ 官网 12 月 11 日发布：39 名学生获 2027 年 New Colombo Plan（NCP）奖学金，明年去印太地区学习、实习和提升语言能力，是 2014 年项目启动以来 UQ 人数最多的一届。",
+          "官网原文：A record 39 University of Queensland students will study, undertake internships and develop language skills across the Indo-Pacific in 2027 after being named New Colombo Plan (NCP) scholars.",
+          "目的地有八个：中国内地、香港、印尼、日本、韩国、新加坡、台湾和越南。学生来自工程、经济、法律、国际研究、理科、商科和人文等专业，去的学校包括新加坡国立大学、北京大学、东京大学、延世大学和印尼 Gadjah Mada 大学。",
+          "UQ 还拿到 5 个 NCP Semester 项目（支持 31 名学生）和 2 个 Mobility 项目（支持 30 名学生）的资助。全国范围内，2027 轮有 400 名澳洲本科生获得奖学金，预计 95% 的获奖者会学习一门重点亚洲语言。",
+          "NCP 是澳洲政府面向澳洲本科生的项目。UQ 这篇新闻没有写奖学金金额、申请条件和截止日期，想申请的同学以 NCP 官方说明为准。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-11 · <a href=\"https://news.uq.edu.au/2026-12-record-number-uq-new-colombo-plan-scholars-bound-indo-pacific\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 牵头更新 2 型糖尿病运动指南：只走路不够",
+        "paragraphs": [
+          "UQ 官网 12 月 11 日发布：由 Jeff Coombes 教授牵头的研究更新了 Exercise and Sports Science Australia（ESSA）关于 2 型糖尿病的立场声明，这是澳洲运动指南 14 年来在这方面的首次重大更新。",
+          "官网原文：People with type 2 diabetes should be prescribed individual exercise programs, according to the first major update to Australian exercise guidelines in 14 years.",
+          "新指南不再用一套方案对所有人，而是按患者的需要和目标来定，可以组合有氧、力量训练、高强度间歇训练，以及瑜伽、太极这类身心练习。Coombes 教授说，新的 GLP-1 药物改变了 2 型糖尿病的管理方式，但不能替代运动。",
+          "澳洲约有 120 万人患 2 型糖尿病，每年新确诊约 4.5 万人。研究团队建议全科医生考虑把患者转介给有资质的运动专业人士。论文发表在 Journal of Science and Medicine in Sport。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-11 · <a href=\"https://news.uq.edu.au/2026-12-walking-not-enough-new-exercise-guidelines-type-2-diabetes\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "03 UQ 学者：用生物技术从电子垃圾里回收关键金属",
+        "paragraphs": [
+          "UQ 官网 12 月 10 日发布：三位 UQ 学者在 Nature 发文，认为生物和仿生技术已经可以在回收关键金属上发挥作用，前提是政府和企业愿意投资。",
+          "官网原文：An estimated 62 million tonnes of electronic waste was generated globally in 2022, yet only around 22 per cent was formally collected and recycled.",
+          "他们针对的是电子垃圾、工业废料和采矿尾料。官网给出的数据是，2022 年全球产生约 6200 万吨电子垃圾，只有约 22% 被正规收集和回收。随着高品位矿减少，开采同样多的金属要耗更多能源和水。",
+          "三条建议分别是：在矿区和回收中心附近建共享的试验与示范设施；扩大公私投资机制；制定更清楚的监管框架和数据共享标准。作者是 Sue Harrison 教授、Gary Schenk 教授和 Paul Evans 博士。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-10 · <a href=\"https://news.uq.edu.au/2026-12-call-investment-boost-critical-mineral-supplies-waste\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "UQ 官网 12/10 和 12/11 发的，我对着原文整理了三条。\n\n一条 NCP 奖学金名单，一条糖尿病运动指南，一条从电子垃圾里回收金属。\n\n第1条：39 名学生明年去中国内地、香港、日本、新加坡等八个地方，另有 61 人获学期和短期项目支持。\n\n第2条：2 型糖尿病患者应有个人运动方案，可组合有氧、力量、间歇训练和太极瑜伽。\n\n第3条：全球电子垃圾只有约 22% 被正规回收，UQ 学者提出三条投资与监管建议。\n\n想去新加坡交换的扣 1，想去日本的扣 2 🙌",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

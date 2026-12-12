@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-13",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "三名 UNSW 本科生凭核聚变监管研究，在维也纳 IAEA 研讨会获奖。",
+      "四位 UNSW 学者获 2026 年 Royal Society of NSW 奖项。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "IAEA 学生奖",
+        "data": "3 名本科生"
+      },
+      {
+        "num": "02",
+        "title": "RSNSW 奖项",
+        "data": "4 位学者"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "学生成果",
+      "h2Main": "三名 UNSW 本科生在维也纳 IAEA 研讨会获奖",
+      "h2Sub": "工程和法律一起研究核聚变反应堆怎么监管",
+      "h2Highlight": "三名 UNSW 本科生",
+      "lead": "UNSW 官网 12 月 10 日发布：本科生 Samuel Lee、Casey Thomas 和 Dharma Yuartha 在维也纳举行的第 15 届国际保障监督研讨会上，获得学生论文竞赛的 Best Oral Presentation Award。这个研讨会由国际原子能机构（IAEA）每四年办一次。",
+      "bullets": [
+        {
+          "k": "奖项",
+          "v": "学生论文竞赛 Best Oral Presentation Award"
+        },
+        {
+          "k": "场合",
+          "v": "第 15 届国际保障监督研讨会，2026 年 11 月，维也纳"
+        },
+        {
+          "k": "研究内容",
+          "v": "比较近 12 种托卡马克设计，估算改装后可产生多少钚"
+        },
+        {
+          "k": "结论",
+          "v": "监管力度应和每个设施的风险相称"
+        },
+        {
+          "k": "来自",
+          "v": "UNSW 学生核聚变项目 AtomCraft"
+        }
+      ],
+      "sourceQuote": "UNSW undergraduate students Samuel Lee, Casey Thomas and Dharma Yuartha won the Best Oral Presentation Award in the student paper competition at the 15th Symposium on International Safeguards held in Vienna, Austria, in November 2026.",
+      "sourceUrl": "https://www.unsw.edu.au/news/2026/12/unsw-students-win-international-award-for-research-on-the-peaceful-use-of-nuclear-technology",
+      "source": "UNSW News · 2026-12-10"
+    },
+    {
+      "idx": "02",
+      "category": "学术荣誉",
+      "h2Main": "四位 UNSW 学者获 2026 年 Royal Society of NSW 奖项",
+      "h2Sub": "AI 学者 Toby Walsh 获新设的计算机奖",
+      "h2Highlight": "四位 UNSW 学者",
+      "lead": "UNSW 官网 12 月 8 日发布：四位 UNSW 学者获得 2026 年 Royal Society of New South Wales 奖项。",
+      "bullets": [
+        {
+          "k": "James Cook Medal",
+          "v": "荣休教授 Trevor McDougall，物理海洋学"
+        },
+        {
+          "k": "计算机与 IT 奖",
+          "v": "Toby Walsh 教授，AI，本奖项今年新设"
+        },
+        {
+          "k": "Clarke Medal",
+          "v": "Steven Sherwood 教授，大气科学"
+        },
+        {
+          "k": "Ida Browne 奖章",
+          "v": "Tian Wang 博士，心血管研究，早期职业奖"
+        },
+        {
+          "k": "协会历史",
+          "v": "Royal Society of NSW 始于 1821 年"
+        }
+      ],
+      "sourceQuote": "UNSW researchers have taken out four Royal Society of New South Wales Awards in 2026, including the prestigious James Cook Medal and a newly created award in Computer Science and Information Technology.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/four-unsw-academics-recognised-in-the-2026-royal-society-of-nsw-awards",
+      "source": "UNSW Newsroom · 2026-12-08"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "本科生 IAEA 获奖",
+        "body": "三名学生比较近 12 种托卡马克设计，提出监管力度应和设施风险相称。"
+      },
+      {
+        "n": "02",
+        "title": "四位学者获奖",
+        "body": "海洋学、大气科学、心血管研究和 AI 各一位，AI 学者 Toby Walsh 拿到新设的计算机奖。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/13"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 官网这周两条",
+      "body": "UNSW 官网 12/08 和 12/10 发的，我对着原文整理了。\n\n一条是本科生去维也纳拿奖，一条是四位学者获奖。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UNSW 本科生去维也纳拿奖了",
+      "body": "12/10 UNSW 官网：三个本科生在维也纳的 IAEA 研讨会上拿了学生论文的口头报告奖。\n\n研究的是核聚变反应堆该怎么监管。他们比了近 12 种托卡马克设计，算改装后能产生多少钚。\n\n三个人里两个读工程，一个读法律 + 电气双学位。\n\n我看完在想，双学位到底值不值得多读那几年 😂",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "UNSW 四位老师拿了奖",
+      "body": "12/08 官网：四位 UNSW 学者拿到今年的 Royal Society of NSW 奖。\n\n海洋学、大气科学、心血管、AI 各一位。\n\nAI 那位是 Toby Walsh，他说 2027 年会看到聊天机器人转向自主智能体、数据中心能耗被重新算账、政府监管变严。\n\n学 CS 的可以去翻原文。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "UNSW 学生自己造核聚变装置",
+      "body": "去维也纳拿奖的那篇论文，出自 AtomCraft，UNSW 的本科生项目。目标是学生自己设计、建造、运行一台托卡马克。\n\n托卡马克就是用磁场把高温等离子体关住的装置。\n\n官网说指导老师里既有核创新中心的，也有法学院的。\n\n你们学校有这种学生项目吗？评论区说说。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "读双学位的同学扣 1，聊聊后不后悔 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "新南威尔士大学：本科生在维也纳 IAEA 研讨会获奖、四位学者获 Royal Society of NSW 奖项",
+    "lead": "UNSW 官网 12 月 8 日和 10 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "三名学生比较近 12 种托卡马克设计，提出监管力度应和设施风险相称。",
+        "海洋学、大气科学、心血管研究和 AI 各一位，AI 学者 Toby Walsh 拿到新设的计算机奖。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 三名 UNSW 本科生在维也纳 IAEA 研讨会获奖",
+        "paragraphs": [
+          "UNSW 官网 12 月 10 日发布：本科生 Samuel Lee、Casey Thomas 和 Dharma Yuartha 在维也纳举行的第 15 届国际保障监督研讨会上，获得学生论文竞赛的 Best Oral Presentation Award。这个研讨会由国际原子能机构（IAEA）每四年办一次。",
+          "官网原文：UNSW undergraduate students Samuel Lee, Casey Thomas and Dharma Yuartha won the Best Oral Presentation Award in the student paper competition at the 15th Symposium on International Safeguards held in Vienna, Austria, in November 2026.",
+          "他们的论文比较了近 12 种已有和规划中的托卡马克（用磁场约束等离子体的核聚变装置），估算这些装置如果被改装，能产生多少钚。一个主要结论是，监管力度应该和每个设施的风险相称。",
+          "论文出自 AtomCraft，这是 UNSW 的本科生项目，目标是由学生团队自己设计、建造和运行一台托卡马克。三人中两人读工程，一人读法律与电气工程双学位，由 UNSW Nuclear Innovation Centre 和 UNSW Law & Justice 的老师共同指导。"
+        ],
+        "sourceHtml": "UNSW News · 2026-12-10 · <a href=\"https://www.unsw.edu.au/news/2026/12/unsw-students-win-international-award-for-research-on-the-peaceful-use-of-nuclear-technology\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 四位 UNSW 学者获 2026 年 Royal Society of NSW 奖项",
+        "paragraphs": [
+          "UNSW 官网 12 月 8 日发布：四位 UNSW 学者获得 2026 年 Royal Society of New South Wales 奖项。",
+          "官网原文：UNSW researchers have taken out four Royal Society of New South Wales Awards in 2026, including the prestigious James Cook Medal and a newly created award in Computer Science and Information Technology.",
+          "荣休教授 Trevor McDougall 获 James Cook Medal，表彰他在物理海洋学上的终身贡献；Steven Sherwood 教授获 Clarke Medal，他研究大气物理与气候；Tian Wang 博士获 Ida Browne Early Career Medal，研究方向是高血压和心血管疾病预防。",
+          "AI 学者 Toby Walsh 教授获得今年新设的 Computer Science and Information Technology 奖。他预计 2027 年 AI 有三个变化：从被动聊天机器人转向自主智能体；重新审视大型数据中心的能耗和投资回报；政府加强监管。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-08 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/four-unsw-academics-recognised-in-the-2026-royal-society-of-nsw-awards\">unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12/08 和 12/10 发的，我对着原文整理了。\n\n一条是本科生去维也纳拿奖，一条是四位学者获奖。\n\n第1条：三名学生比较近 12 种托卡马克设计，提出监管力度应和设施风险相称。\n\n第2条：海洋学、大气科学、心血管研究和 AI 各一位，AI 学者 Toby Walsh 拿到新设的计算机奖。\n\n读双学位的同学扣 1，聊聊后不后悔 🙌",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
