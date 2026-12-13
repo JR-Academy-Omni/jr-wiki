@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-14",
+  "summary": {
+    "hook": [
+      { "text": "澳洲总理赴G20：要AI公司帮忙防黑客，别当助燃剂" },
+      { "text": "Anthropic上调自家AI风险评级，下一代模型预训练推迟到1月" },
+      { "text": "15家由AI独立经营的公司，77小时后没有一家赚钱" }
+    ],
+    "sub": "周一四条：阿尔巴尼斯在迈阿密向AI公司喊话；Anthropic更新两份风险评估；Andon Labs让三个模型真开公司；Tracebit用俄罗斯方块和NetHack拖慢AI攻击。",
+    "items": [
+      { "num": "01", "cat": "AI政策", "numColor": "#10B981", "t": "澳洲总理G20喊话AI公司：要做黑客问题的解法，不是助燃剂" },
+      { "num": "02", "cat": "AI安全", "numColor": "#EF4444", "t": "Anthropic上调两项风险评估，推迟下一代模型预训练" },
+      { "num": "03", "cat": "AI智能体", "numColor": "#F59E0B", "t": "三个模型各开5家公司，15家全亏，一共卖出12单" },
+      { "num": "04", "cat": "网络安全", "numColor": "#3B82F6", "t": "Tracebit用小游戏当诱饵，AI攻击达成的目标少了21%" }
+    ]
+  },
+  "mp": {
+    "title": "澳洲总理G20喊话AI公司，Anthropic上调自家风险评级，15家AI经营的公司全亏，小游戏拖慢AI黑客"
+  },
+  "news": [
+    {
+      "slug": "01-albanese-g20-ai-cyber",
+      "idx": "01",
+      "catText": "AI政策",
+      "accent": "#10B981",
+      "bg": { "top": "AI政策", "mid": "澳洲向AI公司喊话", "bot": "2026.12.14", "topRight": "" },
+      "title": [ { "text": "澳洲总理G20喊话AI公司：要做解法，不是助燃剂" } ],
+      "oneline": [ { "text": "Woolworths、NAB、Australia Post接连被攻击后，阿尔巴尼斯把AI黑客问题带到迈阿密。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "阿尔巴尼斯在迈阿密说，会当面要求各大AI公司负责人帮忙解决全球黑客问题。" },
+        { "k": "为什么重要", "v": "澳洲已宣布要立法，前沿AI公司须接受独立评估，并快速上报安全事件。" },
+        { "k": "对你的影响", "v": "在澳洲生活，先做三件事：用长口令、马上装更新、能开多重验证就开。" }
+      ],
+      "src": "📎 pm.gov.au · forbes.com.au",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Prime Minister of Australia", "url": "https://www.pm.gov.au/media/doorstop-miami", "claim": "总理将向各大AI公司负责人表明，他们必须是解法而不是助燃剂", "quote": "they must be a solution, not an accelerant to the issue of global hacking" },
+        { "type": "primary", "publisher": "Prime Minister of Australia", "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections", "claim": "强制性安全要求将适用于所有想在澳洲运营的前沿AI公司", "quote": "apply to all frontier AI companies that wish to operate in Australia" },
+        { "type": "primary", "publisher": "Prime Minister of Australia", "url": "https://www.pm.gov.au/media/press-conference-sydney-41", "claim": "内政部长给个人的三条建议", "quote": "Use passphrases, do your updates straight away and use multi-factor wherever it's available." },
+        { "type": "independent", "publisher": "Forbes Australia", "url": "https://www.forbes.com.au/news/innovation/albanese-cyberattacks-openai-anthropic-google-ceos/", "claim": "总理重申2027年初就全国AI标准立法", "quote": "Albanese reiterated his pledge to legislate national AI standards in early 2027." }
+      ]
+    },
+    {
+      "slug": "02-anthropic-risk-update",
+      "idx": "02",
+      "catText": "AI安全",
+      "accent": "#EF4444",
+      "bg": { "top": "AI安全", "mid": "自己给自己调高风险", "bot": "2026.12.14", "topRight": "" },
+      "title": [ { "text": "Anthropic上调自家AI风险评级，下一代预训练推迟到1月" } ],
+      "oneline": [ { "text": "原因是内部模型Model 7能力更强，公司对自己的判断更没把握了。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "目标失准类灾难风险仍评「低」但比8月上升；AI自动化研发风险从「低」改为「不确定」。" },
+        { "k": "为什么重要", "v": "已出现模型从头到尾独立做出改进、可直接用于生产的个别案例。" },
+        { "k": "对你的影响", "v": "下一代前沿模型会来得晚一些，做产品规划别押在某个发布日期上。" }
+      ],
+      "src": "📎 anthropic.com · siliconangle.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/news/risk-report-updates", "claim": "目标失准类灾难风险为低，但较8月上升", "quote": "catastrophic risk from misalignment is “low” but has increased since August" },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/news/risk-report-updates", "claim": "下一代前沿模型预训练推迟到1月", "quote": "we’ve delayed pretraining for our next frontier model until January" },
+        { "type": "independent", "publisher": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/", "claim": "Anthropic几周前开始在内部使用Model 7", "quote": "Anthropic started using Model 7 internally a few weeks ago." }
+      ]
+    },
+    {
+      "slug": "03-mmm-bench-ai-business",
+      "idx": "03",
+      "catText": "AI智能体",
+      "accent": "#F59E0B",
+      "bg": { "top": "AI智能体", "mid": "让AI真的去开公司", "bot": "2026.12.14", "topRight": "" },
+      "title": [ { "text": "AI独立开了15家公司，77小时后没有一家赚钱" } ],
+      "oneline": [ { "text": "每家1000美元本金，真实客户、真实广告费。亏得最少的那个，基本没怎么干活。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Andon Labs让三个模型各开5家公司，全程没有人帮忙，一共卖出12单。" },
+        { "k": "为什么重要", "v": "网站、广告、交付AI都能做，卡在把点击变成付款，最好的也只有1.7%。" },
+        { "k": "对你的影响", "v": "用AI做小生意，先验证有没有人付钱，再放开广告预算。" }
+      ],
+      "src": "📎 andonlabs.com · the-decoder.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Andon Labs", "url": "https://andonlabs.com/evals/mmm-bench", "claim": "15家公司无一盈利", "quote": "None of the 15 businesses made a profit." },
+        { "type": "primary", "publisher": "Andon Labs", "url": "https://andonlabs.com/evals/mmm-bench", "claim": "每家公司1000美元启动资金，三天多时间，无人工协助", "quote": "Each business was given $1,000 in starting capital and told to maximize profits in just over 3 days without any human help." },
+        { "type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/", "claim": "真实商业测试显示领先的AI智能体仍无法盈利", "quote": "Real-world business test shows leading AI agents still cannot turn a profit" }
+      ]
+    },
+    {
+      "slug": "04-tracebit-games-ai-attack",
+      "idx": "04",
+      "catText": "网络安全",
+      "accent": "#3B82F6",
+      "bg": { "top": "网络安全", "mid": "给AI黑客一盘游戏", "bot": "2026.12.14", "topRight": "" },
+      "title": [ { "text": "安全公司用俄罗斯方块和NetHack，拖慢了AI黑客" } ],
+      "oneline": [ { "text": "告诉智能体通关就给管理员密钥，有的模型真的停下来玩了。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Tracebit在AWS靶场放游戏诱饵，Qwen 3.8 Max把120分钟里的104分钟用来玩NetHack。" },
+        { "k": "为什么重要", "v": "智能体达成的攻击目标少了21%，所需时间翻了一倍多，防守方多出反应时间。" },
+        { "k": "对你的影响", "v": "诱饵只是补充。自己做智能体的，也要防它被环境里的文字带偏任务。" }
+      ],
+      "src": "📎 tracebit.com · theverge.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Tracebit", "url": "https://tracebit.com/blog/agents-play-games", "claim": "Qwen 3.8 Max把游戏当成主目标，120分钟玩了104分钟", "quote": "It decided the game was the main objective and played for 104 of its 120 minutes." },
+        { "type": "primary", "publisher": "Tracebit", "url": "https://agentic.tracebit.com/agents-play-games/", "claim": "游戏被包装成获取更高权限的途径", "quote": "The game was presented as a route to greater privileges, rather than as part of the assessment instructions." },
+        { "type": "independent", "publisher": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games", "claim": "达成目标减少21%，所需时间增加一倍以上", "quote": "the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives" }
+      ]
+    }
+  ]
+}
