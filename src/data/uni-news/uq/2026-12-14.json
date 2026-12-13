@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-14",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "70 位社区、行业和政府人士谈能源项目，沟通差和责任不清会损害信任。",
+      "瑞士公司用 UQ 的抗体做出手持检测条，帮助种植者早点发现香蕉束顶病毒。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "能源转型信任",
+        "data": "访谈 70 人"
+      },
+      {
+        "num": "02",
+        "title": "香蕉病毒快测",
+        "data": "6 年多研究"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "能源研究",
+      "h2Main": "UQ 参与的研究访谈 70 人：能源项目建设离不开信任",
+      "h2Sub": "涉及风电、光伏、储能和输电",
+      "h2Highlight": "访谈 70 人",
+      "lead": "UQ 官网 12 月 10 日发布：Net Zero Australia 研究了澳洲能源转型基础设施建设中的信任问题。该项目由 UQ、墨尔本大学和普林斯顿大学合作。",
+      "bullets": [
+        {
+          "k": "访谈对象",
+          "v": "70 位社区、行业和政府人士"
+        },
+        {
+          "k": "涉及设施",
+          "v": "风电、光伏、电池储能和输电"
+        },
+        {
+          "k": "损害信任",
+          "v": "沟通差、期望落空、缺少问责"
+        },
+        {
+          "k": "增进信任",
+          "v": "信息透明、真正参与、兑现承诺"
+        },
+        {
+          "k": "第一作者",
+          "v": "UQ 商学院博士后 Sarah MacInnes"
+        }
+      ],
+      "sourceQuote": "Net Zero Australia, a partnership between The University of Queensland, The University of Melbourne and Princeton University, drew on interviews with 70 community, industry and government stakeholders about their experiences.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-supporting-trust-key-australias-energy-transition",
+      "source": "UQ News · 2026-12-10"
+    },
+    {
+      "idx": "02",
+      "category": "农业科研",
+      "h2Main": "UQ 抗体做成香蕉病毒检测条，用法类似新冠快测",
+      "h2Sub": "压碎叶片取样，看试纸上的线",
+      "h2Highlight": "香蕉病毒检测条",
+      "lead": "UQ 官网 12 月 7 日发布：瑞士农业诊断公司 BIOREBA 推出香蕉束顶病毒（BBTV）检测条 AgriStrip，用的是 UQ 昆士兰农业与食品创新联盟研制的单克隆抗体。",
+      "bullets": [
+        {
+          "k": "产品",
+          "v": "BBTV AgriStrip，手持检测条"
+        },
+        {
+          "k": "用法",
+          "v": "检测压碎的叶片样本，看试纸显线"
+        },
+        {
+          "k": "研发时间",
+          "v": "UQ 超过 6 年的研究"
+        },
+        {
+          "k": "澳洲分布",
+          "v": "限于昆州东南部和新州东北部"
+        },
+        {
+          "k": "研究资助",
+          "v": "盖茨基金会"
+        }
+      ],
+      "sourceQuote": "A new rapid diagnostic tool will boost efforts to combat one of the world's most destructive banana diseases, thanks to work at The University of Queensland.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-queensland-research-behind-tool-protect-banana-crops-worldwide",
+      "source": "UQ News · 2026-12-07"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "能源转型信任",
+        "body": "70 位社区、行业和政府人士谈能源项目，沟通差和责任不清会损害信任。"
+      },
+      {
+        "n": "02",
+        "title": "香蕉病毒快测",
+        "body": "瑞士公司用 UQ 的抗体做出手持检测条，帮助种植者早点发现香蕉束顶病毒。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/14"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 官网这周两条",
+      "body": "UQ 官网 12/07 和 12/10 发的，我对着原文整理了。\n\n一条讲能源项目里的信任，一条讲香蕉病毒检测条。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "能源项目里的信任怎么来",
+      "body": "UQ 官网 12/10：研究团队访谈了 70 个人，有社区的，有行业的，也有政府的。\n\n聊的是风电、光伏、储能、输电这些项目。\n\n沟通差、说好的没做到、没人负责，信任就掉了。信息透明、能真正参与、答应的事做到，信任就上来。\n\n合作方还有墨大和普林斯顿。学能源又对政策感兴趣的，可以翻翻报告。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "香蕉也有快测试纸了",
+      "body": "UQ 官网 12/07 发的。用法跟新冠快测差不多：压碎叶子取样，看试纸上出不出线。\n\n测的是香蕉束顶病毒，症状不好认，毁作物又很快。\n\n抗体是 UQ 做的，研究了 6 年多，产品由一家瑞士公司推出。\n\n新冠那几年捅鼻子的记忆又回来了 😂",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "实验室成果怎么变成产品",
+      "body": "香蕉试纸这条，我觉得中间那一步挺有意思。\n\nUQ 有自己的成果转化公司 UniQuest，把抗体授权给瑞士公司，再由对方做成产品。\n\n研究是盖茨基金会资助的，授权条款也写进了要求，让有需要的地区买得起。\n\n学生物、农业的，你们想留实验室还是去公司？",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "学农业、能源、生物的扣 1，聊聊你的课 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：70 人访谈看能源转型中的信任、香蕉束顶病毒快速检测条上市",
+    "lead": "UQ 官网 12 月 7 日和 10 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "70 位社区、行业和政府人士谈能源项目，沟通差和责任不清会损害信任。",
+        "瑞士公司用 UQ 的抗体做出手持检测条，帮助种植者早点发现香蕉束顶病毒。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 参与的研究访谈 70 人：能源项目建设离不开信任",
+        "paragraphs": [
+          "UQ 官网 12 月 10 日发布：Net Zero Australia 研究了澳洲能源转型基础设施建设中的信任问题。该项目由 UQ、墨尔本大学和普林斯顿大学合作。",
+          "官网原文：Net Zero Australia, a partnership between The University of Queensland, The University of Melbourne and Princeton University, drew on interviews with 70 community, industry and government stakeholders about their experiences.",
+          "研究归纳出四点：信任影响项目开发；各方的信任彼此牵连；信任需要持续维护；要靠具体行动去加强或修复。",
+          "UQ 的 Matthew Hornsey 教授说，当相关方觉得被排除在外、顾虑没有得到解决，或责任不清时，信任就会受损。不少受访者还提到公平问题，特别是同时面对多个项目的社区。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-10 · <a href=\"https://news.uq.edu.au/2026-12-supporting-trust-key-australias-energy-transition\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 抗体做成香蕉病毒检测条，用法类似新冠快测",
+        "paragraphs": [
+          "UQ 官网 12 月 7 日发布：瑞士农业诊断公司 BIOREBA 推出香蕉束顶病毒（BBTV）检测条 AgriStrip，用的是 UQ 昆士兰农业与食品创新联盟研制的单克隆抗体。",
+          "官网原文：A new rapid diagnostic tool will boost efforts to combat one of the world's most destructive banana diseases, thanks to work at The University of Queensland.",
+          "名誉副教授 John Thomas 说，检测条的原理和新冠快速抗原检测差不多。这种病的症状不容易辨认，又会很快毁掉作物，所以要尽早发现。在许多国家，香蕉是主食，也是家庭收入来源。",
+          "相关技术由 UQ 的成果转化公司 UniQuest 授权。授权条款按盖茨基金会的 Global Access 要求设计，让有需要的地区负担得起。研究由 UQ 和昆州初级产业部牵头。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-07 · <a href=\"https://news.uq.edu.au/2026-12-queensland-research-behind-tool-protect-banana-crops-worldwide\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UQ 官网 12/07 和 12/10 发的，我对着原文整理了。\n\n一条讲能源项目里的信任，一条讲香蕉病毒检测条。\n\n第1条：70 位社区、行业和政府人士谈能源项目，沟通差和责任不清会损害信任。\n\n第2条：瑞士公司用 UQ 的抗体做出手持检测条，帮助种植者早点发现香蕉束顶病毒。\n\n学农业、能源、生物的扣 1，聊聊你的课 🙌",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

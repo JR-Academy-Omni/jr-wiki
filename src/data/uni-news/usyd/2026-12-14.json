@@ -1,0 +1,286 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-14",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三条",
+    "subLines": [
+      "成绩周三发到学校邮箱，24 小时后可在 Sydney Student 查看。",
+      "九成受访幼教认为托幼评分系统需要大改或重做，主要不满是文书太多。",
+      "柬埔寨制衣车间测到 34 至 38°C，受访工会负责人说检查安排在凉季。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "出成绩时间",
+        "data": "12 月 16 日"
+      },
+      {
+        "num": "02",
+        "title": "幼教评分调查",
+        "data": "近 400 人"
+      },
+      {
+        "num": "03",
+        "title": "制衣厂高温",
+        "data": "34 至 38°C"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "学生通知",
+      "h2Main": "悉尼大学第二学期成绩 12 月 16 日发到学生邮箱",
+      "h2Sub": "24 小时后可在 Sydney Student 查看",
+      "h2Highlight": "12 月 16 日",
+      "lead": "悉尼大学学生通知页写明：第二学期成绩会在 12 月 16 日（周三）发到学生的学校邮箱。",
+      "bullets": [
+        {
+          "k": "发放日期",
+          "v": "2026 年 12 月 16 日，周三"
+        },
+        {
+          "k": "发到哪里",
+          "v": "学校的学生邮箱"
+        },
+        {
+          "k": "系统查询",
+          "v": "24 小时后在 Sydney Student 可查"
+        },
+        {
+          "k": "明年继续读",
+          "v": "现在可选课；收齐成绩后要完成 re-enrolment 并确认课程"
+        }
+      ],
+      "sourceQuote": "Your results will be emailed to your University student email account on Wednesday 16 December. After 24 hours, your results will then be available in Sydney Student.",
+      "sourceUrl": "https://www.sydney.edu.au/students/news/notices.html",
+      "source": "University of Sydney Notices · 2026-12-07"
+    },
+    {
+      "idx": "02",
+      "category": "教育研究",
+      "h2Main": "近 400 名澳洲幼教受访，九成认为评分系统要大改",
+      "h2Sub": "不到五分之一认为评分反映真实质量",
+      "h2Highlight": "九成",
+      "lead": "悉尼大学官网 12 月 10 日发布：一项全国研究调查了近 400 名幼儿教育工作者，了解他们对澳洲托幼机构评估评级系统（Assessment and Rating，简称 A&R）的看法。",
+      "bullets": [
+        {
+          "k": "调查对象",
+          "v": "近 400 名幼儿教育教师"
+        },
+        {
+          "k": "认为评分真实",
+          "v": "不到五分之一"
+        },
+        {
+          "k": "认为妨碍工作",
+          "v": "超过五分之四，原因是文书要求过多"
+        },
+        {
+          "k": "主动避开高评级",
+          "v": "超过 30% 说所在机构这样做"
+        },
+        {
+          "k": "要求大改",
+          "v": "十人中有九人"
+        }
+      ],
+      "sourceQuote": "In our research, fewer than one in five educators agreed the current A&R system is a realistic reflection of service quality, and fewer than a third said it improves teaching and learning.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/10/australias-childcare-rating-system-is-broken-educators-say.html",
+      "source": "University of Sydney News · 2026-12-10"
+    },
+    {
+      "idx": "03",
+      "category": "社会研究",
+      "h2Main": "研究者走访柬埔寨制衣工：车间高温，审核没看到",
+      "h2Sub": "有工会负责人说检查安排在凉季",
+      "h2Highlight": "车间高温",
+      "lead": "悉尼大学官网 12 月 7 日刊出 Alice Payne、Justine Honeybeer 和 Martijn Boersma 的文章，讲柬埔寨制衣工人的高温处境，以及品牌审核为什么没有发现问题。",
+      "bullets": [
+        {
+          "k": "车间温度",
+          "v": "2026 年工人记录到 34 至 38°C"
+        },
+        {
+          "k": "湿度",
+          "v": "其中一家工厂超过 80%"
+        },
+        {
+          "k": "调研方式",
+          "v": "2025 年两名成员在金边访谈十天"
+        },
+        {
+          "k": "工人规模",
+          "v": "柬埔寨约 90 万制衣工人"
+        },
+        {
+          "k": "作者建议",
+          "v": "把高温限制写进供应商合同"
+        }
+      ],
+      "sourceQuote": "In 2026, workers on factory floors recorded temperatures of 34 to 38°C, with humidity above 80% in one factory.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/07/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-ch.html",
+      "source": "University of Sydney News · 2026-12-07"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "出成绩时间",
+        "body": "成绩周三发到学校邮箱，24 小时后可在 Sydney Student 查看。"
+      },
+      {
+        "n": "02",
+        "title": "幼教评分调查",
+        "body": "九成受访幼教认为托幼评分系统需要大改或重做，主要不满是文书太多。"
+      },
+      {
+        "n": "03",
+        "title": "制衣厂高温",
+        "body": "柬埔寨制衣车间测到 34 至 38°C，受访工会负责人说检查安排在凉季。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/14"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 周三出成绩",
+      "body": "悉尼大学的通知：第二学期成绩 12/16 周三发。\n\n另外两条是研究，一条问了近 400 名幼教，一条去了柬埔寨制衣厂。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "USYD 出成绩时间定了",
+      "body": "学校通知写的是 12/16 周三，发到学校邮箱。\n\nSydney Student 里要再等 24 小时才看得到，周三刷不出来先别慌，去翻邮箱。\n\n明年还要读的，现在可以选课。成绩收齐以后，还要做 re-enrolment 和确认课程，这步别漏。\n\n等成绩的这两天打算干嘛？😂",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "想学幼教的看看这个调查",
+      "body": "USYD 官网 12/10 发的：近 400 名澳洲幼教老师聊托幼评分系统。\n\n十个人里有九个说要大改。\n\n超过五分之四的人说文书太多，影响照顾孩子。还有超过 30% 说，自己的机构会故意不去冲高评级，省下写材料的时间。\n\n打算读幼教的，去实习时可以问问老师每天写多少材料。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "衣服背后的车间有多热",
+      "body": "USYD 官网 12/07 的文章，研究者在金边访谈了十天。\n\n工人今年在车间里记到 34 到 38°C，有一家湿度超过 80%。\n\n一位工会负责人说，品牌来检查是在凉季，不是热季。\n\n学时尚、供应链、商科的，这篇拿来写 essay 选题挺合适。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "USYD 日报 评论区聊聊",
+      "body": "等成绩的同学扣 1，一起等周三 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "悉尼大学：12 月 16 日出第二学期成绩、近 400 名幼教评价评分系统、柬埔寨制衣厂高温调查",
+    "lead": "USYD 官网 12 月 7 日和 10 日的三条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "成绩周三发到学校邮箱，24 小时后可在 Sydney Student 查看。",
+        "九成受访幼教认为托幼评分系统需要大改或重做，主要不满是文书太多。",
+        "柬埔寨制衣车间测到 34 至 38°C，受访工会负责人说检查安排在凉季。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 悉尼大学第二学期成绩 12 月 16 日发到学生邮箱",
+        "paragraphs": [
+          "悉尼大学学生通知页写明：第二学期成绩会在 12 月 16 日（周三）发到学生的学校邮箱。",
+          "官网原文：Your results will be emailed to your University student email account on Wednesday 16 December. After 24 hours, your results will then be available in Sydney Student.",
+          "明年继续读的同学，现在就可以在 Sydney Student 里选课。收齐全部成绩之后，还需要完成 re-enrolment（重新注册）并确认课程。",
+          "已经读完的同学，通知里附了 2027 年毕业的相关信息入口。具体安排以学校邮件和官网为准。"
+        ],
+        "sourceHtml": "University of Sydney Notices · 2026-12-07 · <a href=\"https://www.sydney.edu.au/students/news/notices.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 近 400 名澳洲幼教受访，九成认为评分系统要大改",
+        "paragraphs": [
+          "悉尼大学官网 12 月 10 日发布：一项全国研究调查了近 400 名幼儿教育工作者，了解他们对澳洲托幼机构评估评级系统（Assessment and Rating，简称 A&R）的看法。",
+          "官网原文：In our research, fewer than one in five educators agreed the current A&R system is a realistic reflection of service quality, and fewer than a third said it improves teaching and learning.",
+          "论文发表在 The Australian Educational Researcher。第一作者 Erin Harper 博士来自悉尼大学教育与社会工作学院，她说受访者常提到评分过度依赖文书，两次评估之间有时隔到 10 年。",
+          "受访者希望评估员更频繁地突击到访、多看实际教学少看材料，并在评估中提供辅导。合作者 Rachel Wilson 教授来自悉尼科技大学商学院。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-10 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/10/australias-childcare-rating-system-is-broken-educators-say.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "03 研究者走访柬埔寨制衣工：车间高温，审核没看到",
+        "paragraphs": [
+          "悉尼大学官网 12 月 7 日刊出 Alice Payne、Justine Honeybeer 和 Martijn Boersma 的文章，讲柬埔寨制衣工人的高温处境，以及品牌审核为什么没有发现问题。",
+          "官网原文：In 2026, workers on factory floors recorded temperatures of 34 to 38°C, with humidity above 80% in one factory.",
+          "文章引用国际劳工组织的估计：在 33 至 34°C 下做中等强度的工作，人会失去一半的工作能力。按件计酬的工人，收入也会跟着减少。",
+          "一位工会负责人告诉研究者，检查是在凉季做的，不是热季。作者建议品牌检视自己的采购做法，出资改善工厂通风和降温。文章原载于 The Conversation。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-07 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/07/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-ch.html\">sydney.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 三条合集（主推）",
+        "body": "悉尼大学的通知：第二学期成绩 12/16 周三发。\n\n另外两条是研究，一条问了近 400 名幼教，一条去了柬埔寨制衣厂。\n\n第1条：成绩周三发到学校邮箱，24 小时后可在 Sydney Student 查看。\n\n第2条：九成受访幼教认为托幼评分系统需要大改或重做，主要不满是文书太多。\n\n第3条：柬埔寨制衣车间测到 34 至 38°C，受访工会负责人说检查安排在凉季。\n\n等成绩的同学扣 1，一起等周三 🙌",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-14",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "姐妹俩同读电气工程，一人将去潜艇公司，一人在面试电力行业岗位。",
+      "65 岁以上的人幸福感打分更高，澳洲的年龄差距在 22 国里居首。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "双胞胎毕业生",
+        "data": "同读 4 年"
+      },
+      {
+        "num": "02",
+        "title": "代际幸福感",
+        "data": "22 个国家"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "毕业生故事",
+      "h2Main": "双胞胎姐妹一起读完四年电气工程，毕业去向不同",
+      "h2Sub": "一个偏电力系统，一个偏通信系统",
+      "h2Highlight": "双胞胎姐妹",
+      "lead": "UNSW 官网 12 月 9 日发布：双胞胎姐妹 Mariya 和 Anna Anil Thadamuriyil 在 UNSW Canberra 一起读了四年电气工程，即将毕业。",
+      "bullets": [
+        {
+          "k": "专业",
+          "v": "电气工程，UNSW Canberra"
+        },
+        {
+          "k": "Anna 的方向",
+          "v": "电力系统，毕业论文探索神经网络在电力系统中的应用"
+        },
+        {
+          "k": "Mariya 的方向",
+          "v": "通信系统，毕业项目是优化隐蔽通信"
+        },
+        {
+          "k": "实习",
+          "v": "两人都去过国防科技公司"
+        },
+        {
+          "k": "去向",
+          "v": "Mariya 去 Australian Submarine Corporation；Anna 在面试应届岗位"
+        }
+      ],
+      "sourceQuote": "Mariya and Anna Anil Thadamuriyil have spent four years studying electrical engineering side by side at UNSW Canberra.",
+      "sourceUrl": "https://www.unsw.edu.au/news/2026/12/graduation-2026-twin-sisters-chart-their-own-paths-in-engineering",
+      "source": "UNSW News · 2026-12-09"
+    },
+    {
+      "idx": "02",
+      "category": "健康研究",
+      "h2Main": "22 国研究：澳洲长者和年轻人的幸福感差距居首",
+      "h2Sub": "65 岁以上的人打分更高",
+      "h2Highlight": "22 国研究",
+      "lead": "UNSW 官网 12 月 7 日发布：UNSW 健康脑老化中心（CHeBA）牵头的研究发现，在 22 个国家里，澳洲长者与年轻人在幸福感和生活满意度上的差距居首。",
+      "bullets": [
+        {
+          "k": "样本",
+          "v": "22 国 202,838 名成年人"
+        },
+        {
+          "k": "65 岁以上",
+          "v": "全球平均 7.31 分（满分 10 分）"
+        },
+        {
+          "k": "其余人群",
+          "v": "全球平均 6.82 分"
+        },
+        {
+          "k": "关联较强的因素",
+          "v": "意义感和目标感，在长者中关联强度居首"
+        },
+        {
+          "k": "限制",
+          "v": "研究发现的是关联，不是因果"
+        }
+      ],
+      "sourceQuote": "Older Australians are significantly happier than younger generations, with a major international study of more than 200,000 people across 22 countries revealing Australia has the largest age-related gap in happiness and life satisfaction.",
+      "sourceUrl": "https://www.unsw.edu.au/news/2026/12/Australia-records-worlds-largest-generational-happiness-gap-global-study-finds",
+      "source": "UNSW News · 2026-12-07"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "双胞胎毕业生",
+        "body": "姐妹俩同读电气工程，一人将去潜艇公司，一人在面试电力行业岗位。"
+      },
+      {
+        "n": "02",
+        "title": "代际幸福感",
+        "body": "65 岁以上的人幸福感打分更高，澳洲的年龄差距在 22 国里居首。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/14"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 官网这周两条",
+      "body": "UNSW 官网 12/07 和 12/09 发的，我对着原文整理了。\n\n一条是双胞胎一起读完电气工程，一条是 22 个国家的幸福感研究。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "双胞胎一起读完电气工程",
+      "body": "12/09 UNSW 官网：姐妹俩在堪培拉校区读了四年电气工程，课一起上，小组作业一起做。\n\n方向倒是分开了。Anna 喜欢电力系统，Mariya 喜欢通信。\n\nMariya 毕业后去潜艇公司做应届电气工程师，Anna 还在面试，想进电力行业。\n\n有个固定学习搭子真的会轻松点吧 😂",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "澳洲年轻人没长辈开心？",
+      "body": "UNSW 牵头的研究，12/07 官网发的，22 个国家，超过 20 万人。\n\n65 岁以上平均打 7.31 分，其他人 6.82 分，满分 10 分。\n\n澳洲的老少差距在这 22 个国家里排在前头。\n\n研究员说，年轻人的幸福感跟教育、就业、早年经历都有关。官网也写了，这是关联，不是因果。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "读工科的课外都在干嘛",
+      "body": "还是那对双胞胎。我看完更在意她们的课外。\n\nMariya 当过学生会的本科生副主席，Anna 管了四年羽毛球活动，两个人都是 Engineers Australia 学生大使，也都去国防科技公司实习过。\n\nAnna 的建议是多认识人，找一位导师。\n\n你们课外在忙什么？评论区说说。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "读工科的扣 1，说说你的方向 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "新南威尔士大学：双胞胎姐妹电气工程毕业、22 国研究看澳洲代际幸福感差距",
+    "lead": "UNSW 官网 12 月 7 日和 9 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "姐妹俩同读电气工程，一人将去潜艇公司，一人在面试电力行业岗位。",
+        "65 岁以上的人幸福感打分更高，澳洲的年龄差距在 22 国里居首。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 双胞胎姐妹一起读完四年电气工程，毕业去向不同",
+        "paragraphs": [
+          "UNSW 官网 12 月 9 日发布：双胞胎姐妹 Mariya 和 Anna Anil Thadamuriyil 在 UNSW Canberra 一起读了四年电气工程，即将毕业。",
+          "官网原文：Mariya and Anna Anil Thadamuriyil have spent four years studying electrical engineering side by side at UNSW Canberra.",
+          "两人一起上课、做小组项目，碰到难懂的概念互相问。Anna 受邀继续做研究，并在毕业项目展示会上报告。",
+          "课外，Mariya 在 2025 年担任 Arc Canberra 的本科生副主席，Anna 做了四年羽毛球活动协调人，两人都是 Engineers Australia 学生大使。Anna 给后来人的建议是盯住目标、多认识人、找一位导师。"
+        ],
+        "sourceHtml": "UNSW News · 2026-12-09 · <a href=\"https://www.unsw.edu.au/news/2026/12/graduation-2026-twin-sisters-chart-their-own-paths-in-engineering\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 22 国研究：澳洲长者和年轻人的幸福感差距居首",
+        "paragraphs": [
+          "UNSW 官网 12 月 7 日发布：UNSW 健康脑老化中心（CHeBA）牵头的研究发现，在 22 个国家里，澳洲长者与年轻人在幸福感和生活满意度上的差距居首。",
+          "官网原文：Older Australians are significantly happier than younger generations, with a major international study of more than 200,000 people across 22 countries revealing Australia has the largest age-related gap in happiness and life satisfaction.",
+          "论文发表在 International Psychogeriatrics，数据来自 Global Flourishing Study。在长者中，有五个因素与幸福感显著相关：意义感和目标感、亲密的社会关系、身体健康、没有身体疼痛、财务稳定。",
+          "第一研究员 Matthew Lennon 博士说，年轻人的幸福感受更多因素影响，包括教育、就业和早年经历。官网也说明，这项研究找到的是关联，不能说明因果。"
+        ],
+        "sourceHtml": "UNSW News · 2026-12-07 · <a href=\"https://www.unsw.edu.au/news/2026/12/Australia-records-worlds-largest-generational-happiness-gap-global-study-finds\">unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12/07 和 12/09 发的，我对着原文整理了。\n\n一条是双胞胎一起读完电气工程，一条是 22 个国家的幸福感研究。\n\n第1条：姐妹俩同读电气工程，一人将去潜艇公司，一人在面试电力行业岗位。\n\n第2条：65 岁以上的人幸福感打分更高，澳洲的年龄差距在 22 国里居首。\n\n读工科的扣 1，说说你的方向 🙌",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
