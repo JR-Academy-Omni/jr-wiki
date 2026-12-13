@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-13T19:07:15.000Z",
+  "lockedAt": "2026-12-13T23:38:07.811Z",
   "version": 1,
   "slugs": [
     {
@@ -557,6 +557,10 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-12-12"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-14"
     },
     {
       "type": "article",
@@ -1300,6 +1304,14 @@
     },
     {
       "type": "article",
+      "slug": "it-daily-2026-12-13"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-14"
+    },
+    {
+      "type": "article",
       "slug": "kmart-nail-glue-button-battery-accc-case-2026"
     },
     {
@@ -1577,6 +1589,10 @@
     {
       "type": "article",
       "slug": "uni-news-adelaide-2026-12-12"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-adelaide-2026-12-13"
     },
     {
       "type": "article",
@@ -2200,6 +2216,14 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-unsw-2026-12-13"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-unsw-2026-12-14"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-uq-2026-04-22"
     },
     {
@@ -2448,6 +2472,14 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-uq-2026-12-13"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-uq-2026-12-14"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-usyd-2026-04-22"
     },
     {
@@ -2665,6 +2697,10 @@
     {
       "type": "article",
       "slug": "uni-news-usyd-2026-12-12"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-usyd-2026-12-14"
     },
     {
       "type": "article",
@@ -3770,30 +3806,6 @@
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-adelaide-2026-12-13"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-unsw-2026-12-13"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-uq-2026-12-13"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-unsw-2026-12-14"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-uq-2026-12-14"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-usyd-2026-12-14"
     }
   ]
 }
