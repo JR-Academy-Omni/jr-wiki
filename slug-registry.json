@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-13T23:38:07.811Z",
+  "lockedAt": "2026-12-14T19:08:00.568Z",
   "version": 1,
   "slugs": [
     {
@@ -1596,6 +1596,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-adelaide-2026-12-15"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-monash-2026-04-21"
     },
     {
@@ -2224,6 +2228,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-unsw-2026-12-15"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-uq-2026-04-22"
     },
     {
@@ -2477,6 +2485,10 @@
     {
       "type": "article",
       "slug": "uni-news-uq-2026-12-14"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-uq-2026-12-15"
     },
     {
       "type": "article",

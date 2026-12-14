@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-15",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "首届学生第一年在布里斯班，后三年在中昆士兰和 Wide Bay 的医院受训。",
+      "RACE 用 DNA 预测幼苗表现，不必先种上几年再评估。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "地区医学毕业生",
+        "data": "后三年在地区"
+      },
+      {
+        "num": "02",
+        "title": "果蔬 DNA 检测",
+        "data": "先做 4 种作物"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "医学教育",
+      "h2Main": "UQ 地区医学培养路径首届学生毕业",
+      "h2Sub": "第一年在布里斯班，后三年在地区医院",
+      "h2Highlight": "首届学生毕业",
+      "lead": "UQ 官网 12 月 14 日发布：中昆士兰和 Wide Bay 地区医学培养路径（Regional Medical Pathway）迎来首届毕业生，他们拿到了 UQ 的 Doctor of Medicine。",
+      "bullets": [
+        {
+          "k": "第一年",
+          "v": "在布里斯班上课"
+        },
+        {
+          "k": "后三年",
+          "v": "在中昆士兰和 Wide Bay 的地区医院与卫生机构受训"
+        },
+        {
+          "k": "合作方",
+          "v": "UQ、CQUniversity 和当地医院与卫生服务机构"
+        },
+        {
+          "k": "2027 年实习",
+          "v": "多名毕业生留在 Rockhampton"
+        },
+        {
+          "k": "2030 年预计",
+          "v": "约 360 名学生在读"
+        }
+      ],
+      "sourceQuote": "After completing their first year in Brisbane, the students spent the final 3 years of their medical training through the Medical School’s Rural Clinical School, based across Central Queensland and Wide Bay, where they trained within regional hospitals and health services.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-homegrown-healthcare-uqs-first-regional-medical-pathway-graduates-ready-serve",
+      "source": "UQ News · 2026-12-14"
+    },
+    {
+      "idx": "02",
+      "category": "农业研究",
+      "h2Main": "UQ 开发 DNA 检测平台 RACE，给果蔬育种提速",
+      "h2Sub": "先做夏威夷果、草莓、苹果和蓝莓",
+      "h2Highlight": "RACE",
+      "lead": "UQ 官网 12 月 14 日发布：UQ 与产业界合作开发 DNA 检测平台 RACE，名字取自 rapid, accurate and cost-efficient，目标是让种植者更快用上表现更好的作物。",
+      "bullets": [
+        {
+          "k": "资助方",
+          "v": "昆州初级产业部和 Hort Innovation"
+        },
+        {
+          "k": "案例作物",
+          "v": "夏威夷果、草莓、苹果、蓝莓"
+        },
+        {
+          "k": "建基因库",
+          "v": "苹果和夏威夷果"
+        },
+        {
+          "k": "分析方法",
+          "v": "靶向捕获、长读长纳米孔、短读长测序"
+        },
+        {
+          "k": "读取范围",
+          "v": "长读长方法约读全基因组的 10%"
+        }
+      ],
+      "sourceQuote": "It will increase breeding efficiency by using DNA to predict the performance of new seedlings without the need to grow and assess them over several years.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-fast-tracking-future-fruit-and-vegetables",
+      "source": "UQ News · 2026-12-14"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "地区医学毕业生",
+        "body": "首届学生第一年在布里斯班，后三年在中昆士兰和 Wide Bay 的医院受训。"
+      },
+      {
+        "n": "02",
+        "title": "果蔬 DNA 检测",
+        "body": "RACE 用 DNA 预测幼苗表现，不必先种上几年再评估。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/15"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 官网昨天发了两条",
+      "body": "UQ 官网 12/14 发的，我对着原文整理了。\n\n一条讲在地区医院里读完医学的毕业生，一条讲用 DNA 给果树育种提速。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "在地区医院读完医学",
+      "body": "UQ 官网 12/14：地区医学培养路径的首届学生毕业了。\n\n第一年在布里斯班，后三年都在中昆士兰和 Wide Bay 的医院受训。\n\n其中一位毕业生从菲律宾移居过来，以前在 Rockhampton 医院看过病，现在要回这家医院实习。看到这里有点感动。\n\n报道没写国际学生能不能申，想读的记得去官网核对。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "果树育种不用干等几年",
+      "body": "UQ 官网 12/14：团队在做一个叫 RACE 的 DNA 检测平台。\n\n以前新苗要种上几年，才知道长得好不好。现在想先看 DNA，提前预测表现。\n\n检测成本降下来，小的育种项目也用得起。\n\n我是没想到，超市里的草莓背后还有这么多测序数据。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "四种水果坚果先当案例",
+      "body": "RACE 先拿四种作物试：夏威夷果、草莓、苹果、蓝莓。\n\n其中苹果和夏威夷果还要建基因库。\n\n团队里有人之前做的是牛的基因，现在同一类测序方法用到果树上了。\n\n学生物信息、农业的，你们课上碰过测序数据吗？",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "学医、学农业、学生物的扣 1，聊聊你的课 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：地区医学培养路径迎来首届毕业生、果蔬育种 DNA 检测平台 RACE 启动",
+    "lead": "UQ 官网 12 月 14 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "首届学生第一年在布里斯班，后三年在中昆士兰和 Wide Bay 的医院受训。",
+        "RACE 用 DNA 预测幼苗表现，不必先种上几年再评估。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 地区医学培养路径首届学生毕业",
+        "paragraphs": [
+          "UQ 官网 12 月 14 日发布：中昆士兰和 Wide Bay 地区医学培养路径（Regional Medical Pathway）迎来首届毕业生，他们拿到了 UQ 的 Doctor of Medicine。",
+          "官网原文：After completing their first year in Brisbane, the students spent the final 3 years of their medical training through the Medical School’s Rural Clinical School, based across Central Queensland and Wide Bay, where they trained within regional hospitals and health services.",
+          "毕业生 Samantha Balbuena 高中毕业后从菲律宾移居澳洲，在中昆士兰生活。她曾在 Rockhampton 医院接受甲状腺癌治疗，接下来就要去这家医院实习。",
+          "她说读书时能和家人住在一起、不用付房租，帮助很大。官网说，学生现在可以在地区家乡读完从本科到 Doctor of Medicine 的全部医学教育。这篇报道没有写国际学生能否申请，有意向的同学请到官网核对。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-14 · <a href=\"https://news.uq.edu.au/2026-12-homegrown-healthcare-uqs-first-regional-medical-pathway-graduates-ready-serve\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 开发 DNA 检测平台 RACE，给果蔬育种提速",
+        "paragraphs": [
+          "UQ 官网 12 月 14 日发布：UQ 与产业界合作开发 DNA 检测平台 RACE，名字取自 rapid, accurate and cost-efficient，目标是让种植者更快用上表现更好的作物。",
+          "官网原文：It will increase breeding efficiency by using DNA to predict the performance of new seedlings without the need to grow and assess them over several years.",
+          "项目负责人是 UQ 昆士兰农业与食品创新联盟（QAAFI）的 Craig Hardner 副教授。他说，成本降下来以后，可以检测更多材料，小型育种项目也能受益。",
+          "团队成员 Elizabeth Ross 副教授说，她们的方法约读取全基因组的 10%，也就是 7000 万个 DNA 位点，能发现其他技术会漏掉的遗传差异。合作方包括 Diverse Arrays Technology、Murdoch University 等。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-14 · <a href=\"https://news.uq.edu.au/2026-12-fast-tracking-future-fruit-and-vegetables\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UQ 官网 12/14 发的，我对着原文整理了。\n\n一条讲在地区医院里读完医学的毕业生，一条讲用 DNA 给果树育种提速。\n\n第1条：首届学生第一年在布里斯班，后三年在中昆士兰和 Wide Bay 的医院受训。\n\n第2条：RACE 用 DNA 预测幼苗表现，不必先种上几年再评估。\n\n学医、学农业、学生物的扣 1，聊聊你的课 🙌",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

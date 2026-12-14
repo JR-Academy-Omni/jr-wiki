@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-15",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "学生可以用 Skills Passport 梳理九项技能，面试时更容易说清自己的强项。",
+      "九个项目获 ARC 支持，涵盖量子、脑科学、太阳能和蛋白质分析等方向。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "Skills Passport",
+        "data": "九项技能"
+      },
+      {
+        "num": "02",
+        "title": "ARC 设施经费",
+        "data": "860 万+ 澳元"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "学生服务",
+      "h2Main": "UNSW Skills Passport：帮学生说清自己会什么",
+      "h2Sub": "围绕九项技能做自我梳理",
+      "h2Highlight": "Skills Passport",
+      "lead": "UNSW 学生生活栏目 12 月 9 日介绍了 Skills Passport：它帮学生认识自己在上课、工作和课外经历里积累的技能，再找到继续提升的办法。",
+      "bullets": [
+        {
+          "k": "九项技能",
+          "v": "批判思维、沟通、创造、协作、数字素养、解决问题、组织、自我调节、技术"
+        },
+        {
+          "k": "从哪开始",
+          "v": "先用 Skills Profile Builder 看看自己的现状"
+        },
+        {
+          "k": "怎么提升",
+          "v": "社团、实习类课程（WIL）、就业力资源等"
+        },
+        {
+          "k": "对应方向",
+          "v": "澳洲拟议中的 National Skills Passport"
+        }
+      ],
+      "sourceQuote": "During your time at UNSW, there are nine skills you develop that will carry on through life, work and lifelong learning",
+      "sourceUrl": "https://www.unsw.edu.au/student/student-life/news/2026/12/unsw-skills-passport",
+      "source": "UNSW Student Life · 2026-12-09"
+    },
+    {
+      "idx": "02",
+      "category": "科研经费",
+      "h2Main": "UNSW 九个科研设施项目获 ARC 逾 860 万澳元",
+      "h2Sub": "获批项目数多于其他大学",
+      "h2Highlight": "逾 860 万澳元",
+      "lead": "UNSW 官网 12 月 14 日发布：该校研究者从澳洲研究理事会（ARC）获得超过 860 万澳元，用来新建和扩充科研基础设施，共九个项目。",
+      "bullets": [
+        {
+          "k": "全国总额",
+          "v": "LIEF 计划本轮共 6080 万澳元"
+        },
+        {
+          "k": "太阳能镀膜",
+          "v": "Xiaojing Hao 教授，1,395,798 澳元"
+        },
+        {
+          "k": "双人脑活动",
+          "v": "Erin Goddard 博士，1,240,000 澳元"
+        },
+        {
+          "k": "飞秒激光",
+          "v": "Christopher Hansen 博士，1,170,983 澳元"
+        },
+        {
+          "k": "颗粒质谱仪",
+          "v": "Morphy Dumlao 博士，1,048,700 澳元"
+        }
+      ],
+      "sourceQuote": "UNSW Sydney researchers have received more than $8.6 million from the Australian Research Council (ARC) to establish and expand research infrastructure across a range of fields",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/unsw-tops-nation-with-nine-arc-infrastructure-grants",
+      "source": "UNSW News · 2026-12-14"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "Skills Passport",
+        "body": "学生可以用 Skills Passport 梳理九项技能，面试时更容易说清自己的强项。"
+      },
+      {
+        "n": "02",
+        "title": "ARC 设施经费",
+        "body": "九个项目获 ARC 支持，涵盖量子、脑科学、太阳能和蛋白质分析等方向。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/15"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 这两条学生可以看",
+      "body": "UNSW 官网 12/09 和 12/14 发的，我对着原文整理了。\n\n一条是给学生用的 Skills Passport，一条是九个科研设施拿到经费。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "面试答不出强项的来看",
+      "body": "UNSW 12/09 介绍了 Skills Passport，帮你理清大学里攒了哪些技能。\n\n一共九项：批判思维、沟通、创造、协作、数字素养、解决问题、组织、自我调节、技术。\n\n不知道从哪下手，就先做 Skills Profile Builder，看看自己现在在哪。\n\n面试被问「你的强项是什么」，我每次都卡壳 😂 假期有空可以先理一遍。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "UNSW 九个科研设施拿到钱",
+      "body": "UNSW 官网 12/14：九个项目从 ARC 拿到 860 多万澳元，用来建设备和实验设施。\n\n有量子测试、飞秒激光、脑活动记录、太阳能镀膜，还有一个昆士兰原住民法律政策的公开数据库。\n\n官网说获批项目数比其他大学都多。\n\n打算读研究型学位的，可以照着名单看看导师在做什么。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "想做科研的看看这几个方向",
+      "body": "UNSW 这次拿到经费的设施，我挑三个说。\n\n脑科学：能同时记录两个人脑活动的设备，1,240,000 澳元。\n\n太阳能：给敏感材料镀透明导电膜，1,395,798 澳元。\n\n量子：低温测试，当天就能出测量结果，952,376 澳元。\n\n想读研的话，你会选哪个方向？",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "九项技能里你觉得自己哪项比较强？评论区说说 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "新南威尔士大学：Skills Passport 帮学生梳理九项技能、九个科研设施项目获 ARC 逾 860 万澳元",
+    "lead": "UNSW 官网 12 月 9 日和 14 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "学生可以用 Skills Passport 梳理九项技能，面试时更容易说清自己的强项。",
+        "九个项目获 ARC 支持，涵盖量子、脑科学、太阳能和蛋白质分析等方向。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UNSW Skills Passport：帮学生说清自己会什么",
+        "paragraphs": [
+          "UNSW 学生生活栏目 12 月 9 日介绍了 Skills Passport：它帮学生认识自己在上课、工作和课外经历里积累的技能，再找到继续提升的办法。",
+          "官网原文：During your time at UNSW, there are nine skills you develop that will carry on through life, work and lifelong learning",
+          "文章举了面试的例子：被问到「你的强项和弱项是什么」时，Skills Passport 可以帮你有依据地回答。",
+          "不知道从哪开始的同学，可以先用 Skills Profile Builder 了解自己九项技能的现状，再按指引去找资源，包括学生社团、Work Integrated Learning、Academic Confidence Essentials 和 AHEGS Advantage。官网说用法没有对错，各个阶段都可以用。"
+        ],
+        "sourceHtml": "UNSW Student Life · 2026-12-09 · <a href=\"https://www.unsw.edu.au/student/student-life/news/2026/12/unsw-skills-passport\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 UNSW 九个科研设施项目获 ARC 逾 860 万澳元",
+        "paragraphs": [
+          "UNSW 官网 12 月 14 日发布：该校研究者从澳洲研究理事会（ARC）获得超过 860 万澳元，用来新建和扩充科研基础设施，共九个项目。",
+          "官网原文：UNSW Sydney researchers have received more than $8.6 million from the Australian Research Council (ARC) to establish and expand research infrastructure across a range of fields",
+          "九个项目涉及量子技术、环境监测、脑研究、先进材料、蛋白质分析、细胞生物学和原住民法律史。官网说，UNSW 的获批项目数多于其他任何一所大学。",
+          "其中 Megan Davis 教授获 660,444 澳元，建立一个公开数据库，收录昆士兰影响原住民和托雷斯海峡岛民的法律与政策。多个设施会向其他机构的研究者开放，有的也向企业开放。"
+        ],
+        "sourceHtml": "UNSW News · 2026-12-14 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/unsw-tops-nation-with-nine-arc-infrastructure-grants\">unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12/09 和 12/14 发的，我对着原文整理了。\n\n一条是给学生用的 Skills Passport，一条是九个科研设施拿到经费。\n\n第1条：学生可以用 Skills Passport 梳理九项技能，面试时更容易说清自己的强项。\n\n第2条：九个项目获 ARC 支持，涵盖量子、脑科学、太阳能和蛋白质分析等方向。\n\n九项技能里你觉得自己哪项比较强？评论区说说 🙌",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

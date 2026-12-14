@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-15",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "化工学院与砖厂合作，试着用农业废料降低烧砖的温度和能耗。",
+      "27 名南澳孕妇的静息代谢升高 16%，进食量没有明显变化。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "低碳砖项目",
+        "data": "705,864 澳元"
+      },
+      {
+        "num": "02",
+        "title": "孕期代谢研究",
+        "data": "升高 16%"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "材料研究",
+      "h2Main": "Adelaide 研究低碳砖：把稻壳、麦秆和葡萄渣加进砖里",
+      "h2Sub": "项目经费 705,864 澳元，与 Brickworks 合作",
+      "h2Highlight": "低碳砖",
+      "lead": "Adelaide University 官网 12 月 14 日发布：由该校牵头的一个新项目要开发低碳砖，合作方是 Brickworks Building Products，Linkage 项目经费为 705,864 澳元。",
+      "bullets": [
+        {
+          "k": "合作企业",
+          "v": "Brickworks Building Products"
+        },
+        {
+          "k": "尝试的材料",
+          "v": "稻壳、麦秆、葡萄渣等农业副产品"
+        },
+        {
+          "k": "现在的窑温",
+          "v": "最高 1150°C"
+        },
+        {
+          "k": "澳洲砖产量",
+          "v": "每年约 16 亿块"
+        },
+        {
+          "k": "验证地点",
+          "v": "南澳的工厂"
+        }
+      ],
+      "sourceQuote": "Brick manufacturing relies on energy-intensive kilns that operate at temperatures of up to 1150°C, with much of the industry's emissions linked to the fuel needed for firing.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/building-a-low-carbon-future--one-brick-at-a-time/",
+      "source": "Adelaide University News · 2026-12-14"
+    },
+    {
+      "idx": "02",
+      "category": "健康研究",
+      "h2Main": "27 名孕妇参与的小型研究：孕期静息代谢升高 16%",
+      "h2Sub": "进食量和活动量整个孕期基本没变",
+      "h2Highlight": "16%",
+      "lead": "Adelaide University 官网 12 月 10 日发布：一项试点研究跟踪了 27 名南澳孕妇，看孕期三个阶段里能量摄入、能量消耗和身体成分怎样变化。",
+      "bullets": [
+        {
+          "k": "参与人数",
+          "v": "27 名南澳孕妇"
+        },
+        {
+          "k": "孕早期",
+          "v": "静息时每天约消耗 6080 千焦"
+        },
+        {
+          "k": "孕晚期",
+          "v": "每天略高于 7000 千焦"
+        },
+        {
+          "k": "记录方法",
+          "v": "每个孕期称重记录三天饮食，并佩戴加速度计"
+        },
+        {
+          "k": "研究性质",
+          "v": "试点研究，样本较小"
+        }
+      ],
+      "sourceQuote": "Researchers found participants experienced a 16% boost to their resting metabolism during pregnancy",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/pregnancy-boosts-resting-metabolism-by-16-/",
+      "source": "Adelaide University News · 2026-12-10"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "低碳砖项目",
+        "body": "化工学院与砖厂合作，试着用农业废料降低烧砖的温度和能耗。"
+      },
+      {
+        "n": "02",
+        "title": "孕期代谢研究",
+        "body": "27 名南澳孕妇的静息代谢升高 16%，进食量没有明显变化。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/15"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 官网这两条",
+      "body": "Adelaide University 官网 12/10 和 12/14 发的，我对着原文整理了。\n\n一条讲怎么烧砖更省能源，一条讲怀孕时身体多烧多少能量。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "砖里加葡萄渣是认真的",
+      "body": "Adelaide 官网 12/14：化工学院和砖厂合作，研究低碳砖。\n\n烧砖的窑最高要到 1150°C，排放很大一块来自烧窑的燃料。\n\n团队想试试把稻壳、麦秆、葡萄渣加进去，看能不能把温度降下来，砖还得够结实、不能太贵。\n\n项目经费 705,864 澳元。学材料的可以关注一下。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "怀孕时躺着也更耗能",
+      "body": "Adelaide 官网 12/10 发的小研究，27 名南澳孕妇参加。\n\n静息时每天消耗的能量，从约 6080 千焦涨到 7000 出头，升了 16%。\n\n吃的量和活动量倒是没怎么变。\n\n原文特意说了，这不是叫孕妇少吃。而且样本小，后面还要做更大的研究。\n\n参与者每个孕期都要称重记三天饭，光想想就很有耐心。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "葡萄渣也能进实验室",
+      "body": "低碳砖这条，我觉得材料选得很南澳。\n\n原文点名的三种农业废料：稻壳、麦秆、葡萄渣。\n\n团队来自化工学院，合作方是做砖的企业，后面要去南澳的工厂里验证。\n\n学化工、材料的，你们更想待实验室还是跑工厂？",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "学化工、材料、营养的扣 1，聊聊你的课 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "阿德莱德大学：低碳砖项目用稻壳和葡萄渣、孕期静息代谢升高 16% 的小型研究",
+    "lead": "Adelaide 官网 12 月 10 日和 14 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "化工学院与砖厂合作，试着用农业废料降低烧砖的温度和能耗。",
+        "27 名南澳孕妇的静息代谢升高 16%，进食量没有明显变化。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 Adelaide 研究低碳砖：把稻壳、麦秆和葡萄渣加进砖里",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 14 日发布：由该校牵头的一个新项目要开发低碳砖，合作方是 Brickworks Building Products，Linkage 项目经费为 705,864 澳元。",
+          "官网原文：Brick manufacturing relies on energy-intensive kilns that operate at temperatures of up to 1150°C, with much of the industry's emissions linked to the fuel needed for firing.",
+          "团队由 Dusan Losic 教授和 Pei Lay Yap 博士带领。他们要研究农业副产品加进砖里之后，能否降低烧制温度、减少能耗，并改善成品砖的隔热表现。",
+          "项目会结合材料分析、预测建模和工业规模测试，还会评估经济和环境效益。目前是研究起步阶段，官网没有给出产品上市时间。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-14 · <a href=\"https://adelaide.edu.au/about/news/2026/building-a-low-carbon-future--one-brick-at-a-time/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 27 名孕妇参与的小型研究：孕期静息代谢升高 16%",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 10 日发布：一项试点研究跟踪了 27 名南澳孕妇，看孕期三个阶段里能量摄入、能量消耗和身体成分怎样变化。",
+          "官网原文：Researchers found participants experienced a 16% boost to their resting metabolism during pregnancy",
+          "参与者的总能量摄入和身体活动水平在整个孕期保持不变。负责人 Jessica Grieger 博士说，这些变化反映了身体随胎儿生长的自然适应，不需要「一个人吃两个人的份」。",
+          "官网同时说明，这个结果不表示孕妇应该限制饮食。论文发表在 Australian and New Zealand Journal of Obstetrics and Gynaecology，团队希望之后做更大规模的研究。个人饮食问题请咨询医生。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-10 · <a href=\"https://adelaide.edu.au/about/news/2026/pregnancy-boosts-resting-metabolism-by-16-/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Adelaide University 官网 12/10 和 12/14 发的，我对着原文整理了。\n\n一条讲怎么烧砖更省能源，一条讲怀孕时身体多烧多少能量。\n\n第1条：化工学院与砖厂合作，试着用农业废料降低烧砖的温度和能耗。\n\n第2条：27 名南澳孕妇的静息代谢升高 16%，进食量没有明显变化。\n\n学化工、材料、营养的扣 1，聊聊你的课 🙌",
+        "tags": [
+          "#阿德莱德大学",
+          "#AdelaideUniversity",
+          "#阿德莱德留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
