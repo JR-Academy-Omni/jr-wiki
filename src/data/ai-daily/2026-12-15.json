@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-15",
+  "summary": {
+    "hook": [
+      { "text": "Google免费Gemini agent首批开放澳洲，能管邮件日历、替你打电话" },
+      { "text": "AI Hulud蠕虫盯上Claude Code、Cursor配置，打开文件夹就可能中招" },
+      { "text": "49万Claude用户受访：对Anthropic最大的要求是更安全" }
+    ],
+    "sub": "周二四条：Google新Gemini agent首批落地澳洲；AI Hulud在385个仓库里埋下恶意智能体配置；Anthropic公布49万人访谈；OpenAI一次放出12篇数学手稿，数学家看得发懵。",
+    "items": [
+      { "num": "01", "cat": "AI产品", "numColor": "#3B82F6", "t": "Google免费Gemini agent上线，澳洲在首批四国里" },
+      { "num": "02", "cat": "开发安全", "numColor": "#EF4444", "t": "AI Hulud往385个仓库里埋恶意智能体配置" },
+      { "num": "03", "cat": "用户研究", "numColor": "#10B981", "t": "49万Claude用户受访，最多人要的是更安全的AI" },
+      { "num": "04", "cat": "AI数学", "numColor": "#F59E0B", "t": "OpenAI放出12篇手稿，声称证明扩展黎曼猜想" }
+    ]
+  },
+  "mp": {
+    "title": "Google免费Gemini agent首批开放澳洲，AI Hulud盯上Claude Code配置，49万用户要更安全的AI，OpenAI放出12篇数学手稿"
+  },
+  "news": [
+    {
+      "slug": "01-gemini-agent-australia",
+      "idx": "01",
+      "catText": "AI产品",
+      "accent": "#3B82F6",
+      "bg": { "top": "AI产品", "mid": "澳洲首批能用", "bot": "2026.12.15", "topRight": "" },
+      "title": [ { "text": "Google免费Gemini agent首批开放澳洲" } ],
+      "oneline": [ { "text": "早上给你发简报，白天盯着邮箱和日历，还能替你给商家打电话。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "12月14日起在美国、加拿大、澳洲、韩国陆续开放，手机、网页、电脑都能用，不收费。" },
+        { "k": "为什么重要", "v": "它直接连着Gmail、日历、Drive和相册。发消息、付款这类重要操作要你点头。" },
+        { "k": "对你的影响", "v": "澳洲能用打电话功能，Google Pay代付暂时只限美国。先拿比价和整理日程试手。" }
+      ],
+      "src": "📎 blog.google · thenextweb.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "claim": "在美、加、澳、韩向符合条件的用户免费开放，覆盖五类平台", "quote": "Rolling out today and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows" },
+        { "type": "primary", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "claim": "打电话功能的可用国家包括澳洲", "quote": "Calling capabilities are only available in the U.S., CA, AU and NZ." },
+        { "type": "primary", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "claim": "Google Pay能力仅限美国", "quote": "Google Pay capabilities only available in the U.S." },
+        { "type": "independent", "publisher": "The Next Web", "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses", "claim": "Google计划为重度用户推出付费档，目前免费且无广告", "quote": "Google plans a paid tier for heavy users, but the agent stays free and ad-free for now" }
+      ]
+    },
+    {
+      "slug": "02-ai-hulud-agent-config",
+      "idx": "02",
+      "catText": "开发安全",
+      "accent": "#EF4444",
+      "bg": { "top": "开发安全", "mid": "打开文件夹就中招", "bot": "2026.12.15", "topRight": "" },
+      "title": [ { "text": "AI Hulud蠕虫盯上AI编程工具的配置" } ],
+      "oneline": [ { "text": "恶意文件埋在开发者自己的仓库里，提交信息和日期还是照抄上一次的。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "AIR发现约50个被盗账号下的385个仓库带有恶意配置，其中345个在44分钟内被写入。" },
+        { "k": "为什么重要", "v": "打开文件夹就可能触发窃密程序，目标包括GitHub令牌、云密钥和SSH密钥。" },
+        { "k": "对你的影响", "v": "查仓库里有没有.github/setup.js。中招后先隔离并检查电脑，再撤销令牌。" }
+      ],
+      "src": "📎 air.security · brandefense.io",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "AIR Security", "url": "https://www.air.security/blog-posts/ai-hulud", "claim": "约50个被盗账号下385个仓库受影响", "quote": "385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading." },
+        { "type": "primary", "publisher": "AIR Security", "url": "https://www.air.security/blog-posts/ai-hulud", "claim": "撤销令牌前先检查机器", "quote": "Check the machine before revoking anything." },
+        { "type": "primary", "publisher": "AIR Security", "url": "https://www.air.security/blog-posts/ai-hulud", "claim": "没有证据说明有什么数据到达了攻击者服务器", "quote": "There is no evidence of what, if anything, reached the server" },
+        { "type": "independent", "publisher": "Brandefense", "url": "https://brandefense.io/security-news/ai-hulud-agent-configuration-campaign/", "claim": "审查完成前不要用AI编程工具打开可疑仓库", "quote": "Keep the suspect repository out of AI coding tools until the changes are reviewed." }
+      ]
+    },
+    {
+      "slug": "03-claude-users-safer-ai",
+      "idx": "03",
+      "catText": "用户研究",
+      "accent": "#10B981",
+      "bg": { "top": "用户研究", "mid": "49万人说了什么", "bot": "2026.12.15", "topRight": "" },
+      "title": [ { "text": "49万Claude用户受访，最多人要的是更安全的AI" } ],
+      "oneline": [ { "text": "富裕国家的人更在意安全，收入较低国家的人更在意用不用得起。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Anthropic访谈了180个国家的490,074人。32%要求更安全，27%要求更容易用上。" },
+        { "k": "为什么重要", "v": "大洋洲有6.8%的人希望AI放慢或暂停，12个地区里最高；东亚是2.3%。" },
+        { "k": "对你的影响", "v": "受访者都是Claude用户，还是自愿参加的，别把它当成全体公众的意见。" }
+      ],
+      "src": "📎 institute.anthropic.com · techcrunch.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "The Anthropic Institute", "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/", "claim": "分析基于全部490,074份访谈", "quote": "Our analysis draws on all 490,074 interviews." },
+        { "type": "primary", "publisher": "The Anthropic Institute", "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/", "claim": "更安全的AI在包括大洋洲在内的四个地区是首要诉求", "quote": "Safer AI was the dominant answer in North America, Europe, East Asia, and Oceania." },
+        { "type": "primary", "publisher": "The Anthropic Institute", "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/", "claim": "受访者不是公众的代表性样本", "quote": "we could only draw from people on our platforms, who aren’t a representative sample of the public" },
+        { "type": "independent", "publisher": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/", "claim": "32%的受访者要求更安全地开发AI", "quote": "develop AI more safely (32% of respondents)" }
+      ]
+    },
+    {
+      "slug": "04-openai-math-manuscripts",
+      "idx": "04",
+      "catText": "AI数学",
+      "accent": "#F59E0B",
+      "bg": { "top": "AI数学", "mid": "机器过关人没看懂", "bot": "2026.12.15", "topRight": "" },
+      "title": [ { "text": "OpenAI放出12篇数学手稿，声称证明扩展黎曼猜想" } ],
+      "oneline": [ { "text": "Lean代码通过了MIT数学家的检查，可数学界还没看懂证明。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "12月12日新增12篇AI手稿，题目包括扩展黎曼猜想、abc猜想和Schanuel猜想。" },
+        { "k": "为什么重要", "v": "黎曼那篇约150页，数学教授Saha说它几乎不像人类能认出来的数学。" },
+        { "k": "对你的影响", "v": "机器检查通过，只说明代码里写的命题成立，跟论文说的是否一致要另外核对。" }
+      ],
+      "src": "📎 github.com/openai/math · the-decoder.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "OpenAI", "url": "https://github.com/openai/math/blob/main/history.md", "claim": "12月12日新增12篇手稿", "quote": "We have added a total of twelve new manuscripts." },
+        { "type": "primary", "publisher": "OpenAI", "url": "https://github.com/openai/math", "claim": "OpenAI称手稿更像原始研究数据", "quote": "these manuscripts are best understood as a form of raw research data, rather than polished academic papers" },
+        { "type": "primary", "publisher": "Andrew Sutherland (MIT)", "url": "https://math.mit.edu/~drew/erh/", "claim": "检查不能确认命题与论文说法一致", "quote": "whether they say what the papers claim is a separate question, not settled by these checks" },
+        { "type": "independent", "publisher": "The Decoder", "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/", "claim": "Saha对证明可读性的评价", "quote": "bearing little resemblance to recognisable human mathematics" }
+      ]
+    }
+  ]
+}
