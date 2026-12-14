@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-14T19:08:00.568Z",
+  "lockedAt": "2026-12-14T23:36:49.550Z",
   "version": 1,
   "slugs": [
     {
@@ -561,6 +561,10 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-12-14"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-15"
     },
     {
       "type": "article",
@@ -1309,6 +1313,10 @@
     {
       "type": "article",
       "slug": "it-daily-2026-12-14"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-15"
     },
     {
       "type": "article",
