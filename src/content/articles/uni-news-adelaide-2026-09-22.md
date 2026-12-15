@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-09-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-09-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-09-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 17 日到 21 日，Adelaide University News 一连发了三条健康研究新闻：Rosemary Bryant AO Research Centre 量化 Long COVID 与 POTS 的关联、精神病学副教授 Mark Horowitz 团队厘清抗抑郁药减停后的戒断反应机制、以及阿德莱德 100 个家庭雨水箱的抽检结果。下面逐条拆，数据全部对着官网原文核过。
 

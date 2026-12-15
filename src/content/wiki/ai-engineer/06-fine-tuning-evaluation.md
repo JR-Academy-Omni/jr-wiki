@@ -100,7 +100,7 @@ client.chat.completions.create(
 - **训练时间**：5K 样本约 4-8 小时
 - **推理部署**：vLLM 起服务，单机 4×H100 跑 Llama 70B QLoRA fine-tuned
 
-匠人 [LLM Lab](https://jiangren.com.au/learn/llm-engineer-handbook) 有完整本地 fine-tune 教程。
+匠人 [LLM Lab](https://jracademy.ai/learn/llm-engineer-handbook) 有完整本地 fine-tune 教程。
 
 ## Eval 体系：AI 产品的"测试"
 

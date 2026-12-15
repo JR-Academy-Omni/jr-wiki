@@ -9,7 +9,7 @@ description: "注册登录方式、网站主导航、移动端入口、各类工
 
 **全球华人 AI 学习第一站**。
 
-中文站 [jiangren.com.au](https://jiangren.com.au) 面向全球华人提供 AI 学习内容；英文站 [jiangren.com.au/en](https://jiangren.com.au/en) 面向澳洲本地求职者提供 IT 职业培训。
+中文站 [jracademy.ai](https://jracademy.ai) 面向全球华人提供 AI 学习内容；英文站 [jracademy.ai/en](https://jracademy.ai/en) 面向澳洲本地求职者提供 IT 职业培训。
 
 具体覆盖：
 
@@ -21,7 +21,7 @@ description: "注册登录方式、网站主导航、移动端入口、各类工
 
 ## 注册方式
 
-打开 [jiangren.com.au](https://jiangren.com.au)，右上角「登录」：
+打开 [jracademy.ai](https://jracademy.ai)，右上角「登录」：
 
 ```
 ┌────────────────────────────┐
@@ -79,7 +79,7 @@ App Store / Google Play 搜「考证匠」（英文：Cert Master, 包名 `com.j
 - **求职匠 Job Hunter**（投简历自动填表 + JD 匹配，公开）
 - **牛小匠 UniMate Tutor**（大学课程 AI 答疑，T2 学期 alpha 测试中）
 
-Chrome Web Store 搜对应英文名 / 直接从 [/tools](https://jiangren.com.au/tools) 页面找到下载链接。
+Chrome Web Store 搜对应英文名 / 直接从 [/tools](https://jracademy.ai/tools) 页面找到下载链接。
 
 ## 内容免费 / 收费的边界
 

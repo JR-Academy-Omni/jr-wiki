@@ -215,7 +215,7 @@
     ctx.fillText('学 AI 来匠人', PAD, y + 130);
     ctx.font = `600 26px ${FF_CN}`;
     ctx.fillStyle = C.sub;
-    ctx.fillText('扫码看完整周报和报名链接 → jiangren.com.au', PAD, y + 178);
+    ctx.fillText('扫码看完整周报和报名链接 → jracademy.ai', PAD, y + 178);
   }
 
   /* ====================== 合集海报 ====================== */

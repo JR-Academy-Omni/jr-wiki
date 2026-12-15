@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周悉尼大学官网有两条值得看：Dr Manisha Caleb 和 Dr Themiya Nanayakkara 团队定位快速射电暴 FRB 20240304B；Civil Engineering 楼旁一棵种下 30 多年的树，纪念博士生 Frank Ientile。下面逐条拆，原文都对着官网核过。
 

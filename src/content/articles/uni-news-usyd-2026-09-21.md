@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-09-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-09-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-09-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 15 日，悉尼大学官网一天发布多条消息，其中三条对留学生最有参考价值：软科 GRAS 2026 学科排名、从学校分拆的量子公司与 AirTrunk 的低温数据中心合作、以及一份跨 23 年的澳洲社交孤立研究。下面逐条拆，数据全部对着官网原文核过。
 

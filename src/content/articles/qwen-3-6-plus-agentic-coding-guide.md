@@ -132,8 +132,8 @@ OpenRouter 是中转商，对企业敏感数据不建议走它。可以直接用
 
 如果你想系统掌握 LLM、agent 工程和模型选型方法论，可以看看：
 
-- [JR Academy AI 工程师课程](https://jiangren.com.au/course)：从模型选型、prompt 工程到 agent 落地的完整路径
-- [JR Wiki AI 学习路线图](https://jiangren.com.au/wiki)：免费的 LLM 应用开发指南和工具对比
-- [JR Academy 一对一辅导](https://jiangren.com.au/mentor)：需要 AI 转型的工程师可以预约咨询
+- [JR Academy AI 工程师课程](https://jracademy.ai/course)：从模型选型、prompt 工程到 agent 落地的完整路径
+- [JR Wiki AI 学习路线图](https://jracademy.ai/wiki)：免费的 LLM 应用开发指南和工具对比
+- [JR Academy 一对一辅导](https://jracademy.ai/mentor)：需要 AI 转型的工程师可以预约咨询
 
-我们也会持续在 [JR Academy 博客](https://jiangren.com.au/blog) 更新主流模型的实战评测，欢迎订阅。
+我们也会持续在 [JR Academy 博客](https://jracademy.ai/blog) 更新主流模型的实战评测，欢迎订阅。

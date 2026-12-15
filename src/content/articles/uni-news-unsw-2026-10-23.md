@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UNSW 官网有两条值得看：九位学者当选 Australian Academy of Health and Medical Sciences 院士；Green Ceramics、BioShelters 等项目获国家级设计奖项。下面逐条拆，数字都对着官网核过。
 

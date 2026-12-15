@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周墨大官网有两条值得看：墨大团队在 Nature 发表研究，重建 Croajingolong 国家公园过去 1000 年的记录，发现殖民后桉树覆盖增加四倍；Centre for Advancing Journalism 更名为 Centre for Advancing Journalism and Information Integrity。下面逐条拆，原文都对着官网核过。
 

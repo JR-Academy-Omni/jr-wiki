@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 12 日 Adelaide University 官网发了三条：一个 4 年期的地区移民安置研究项目、营养学课上的超加工食品实验，以及 3 个获奖设计项目。下面逐条拆，数字和原文都对着官网核过。
 

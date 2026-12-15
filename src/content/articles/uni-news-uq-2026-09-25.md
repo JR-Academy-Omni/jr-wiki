@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-09-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-09-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-09-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 23 日到 24 日，UQ 官网两条消息值得留学生看看：一份新出的学科排名，和一项进入医院 ICU 试验的材料研究。下面逐条拆，内容都对着官网原文核过。
 

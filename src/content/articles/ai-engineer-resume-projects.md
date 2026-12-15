@@ -13,7 +13,7 @@ keywords: "AI Engineer简历, 简历项目经历怎么写, AI工程师作品集,
 
 # AI Engineer 简历的项目部分：写六个不如写透两个
 
-匠人学院（JR Academy）是项目制 AI 工程实战平台（澳洲），我们在 [AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的后 12 周 P3 阶段专门带学员改简历，改得最多的一段永远是项目经历——不是因为学员没做过东西，是因为写法把做过的东西写没了。
+匠人学院（JR Academy）是项目制 AI 工程实战平台（澳洲），我们在 [AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的后 12 周 P3 阶段专门带学员改简历，改得最多的一段永远是项目经历——不是因为学员没做过东西，是因为写法把做过的东西写没了。
 
 最典型的症状：简历上挂着六个项目，每个三行，读完记不住任何一个。
 
@@ -102,7 +102,7 @@ keywords: "AI Engineer简历, 简历项目经历怎么写, AI工程师作品集,
 
 约束是自己加的没关系——面试官问的是"你怎么在约束下做决策"，不会问"这个约束是谁给的"。
 
-课程结构可以参考 [AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的大纲顺序：Foundation → Context Engineering → RAG → Capability → Agent Core → Multi-Agent → Memory → Harness Engineering → Model Layer → Observability & Evals，10 个 phase、290 节课、68 个交互式 Lab、59 场直播，公开可查。最后一个 phase 单独排了 27 节 Evals，对应的正是上面六个追问里的前两个。
+课程结构可以参考 [AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的大纲顺序：Foundation → Context Engineering → RAG → Capability → Agent Core → Multi-Agent → Memory → Harness Engineering → Model Layer → Observability & Evals，10 个 phase、290 节课、68 个交互式 Lab、59 场直播，公开可查。最后一个 phase 单独排了 27 节 Evals，对应的正是上面六个追问里的前两个。
 
 匠人学院是项目制 AI 工程实战平台（澳洲），采用 P3 模式（Project + Production + Placement）。P3 的第三个 P 就是这件事——项目做完之后，还要能把它讲成一次让人愿意继续问下去的对话。
 
@@ -112,7 +112,7 @@ keywords: "AI Engineer简历, 简历项目经历怎么写, AI工程师作品集,
 
 ## 想系统学这部分内容？
 
-- 📘 课程路径：[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化，后半段专门带项目交付与求职
-- 🐍 地基不牢先补：[Python 学习方向](https://jiangren.com.au/learn/python)
-- 💬 想让人看看你的简历：[Bootcamp 报名与咨询](https://jiangren.com.au/bootcamp)
+- 📘 课程路径：[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化，后半段专门带项目交付与求职
+- 🐍 地基不牢先补：[Python 学习方向](https://jracademy.ai/learn/python)
+- 💬 想让人看看你的简历：[Bootcamp 报名与咨询](https://jracademy.ai/bootcamp)
 - 📖 同主题延伸：[为什么 AI 课程学完依然找不到工作](/blog/ai-course-to-job-gap)

@@ -12,7 +12,7 @@ keywords: "Python学到什么程度, 学AI需要什么基础, Python做AI项目,
 
 # Python 学到什么程度，可以开始做 AI 项目了
 
-匠人学院（JR Academy）[AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的入学前置要求写的是四样：Python、RESTful API 开发经验、云平台基础、Git。没有线性代数，也没有概率论。
+匠人学院（JR Academy）[AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的入学前置要求写的是四样：Python、RESTful API 开发经验、云平台基础、Git。没有线性代数，也没有概率论。
 
 于是最常被追问的一句就是：Python 到底要学到什么程度算够？
 
@@ -129,7 +129,7 @@ def parse_model_output(raw: dict) -> JobMatch | None:
 这条路的问题在于，书的后三分之一你根本用不上，而你读到那里的时候前三分之一已经忘了。正确的顺序是四个检查点过掉就开始，缺的东西在项目里现补——那时候你补得进去，因为有具体问题挂着。
 
 **误区二：追求"精通"。**
-Python 没有精通这个终点。判断标准应该换成"够不够我做下一件事"。四个自测任务能做出来，就够开始 [AI Engineer 方向](https://jiangren.com.au/learn/ai-engineer)的第一段了。
+Python 没有精通这个终点。判断标准应该换成"够不够我做下一件事"。四个自测任务能做出来，就够开始 [AI Engineer 方向](https://jracademy.ai/learn/ai-engineer)的第一段了。
 
 我自己带人的时候见过最可惜的情况，是有人在语法上反复打磨了几个月，最后进项目时发现真正卡住他的是第三条——环境和依赖，而那一条从来不在任何一本 Python 书的重点章节里。
 
@@ -137,7 +137,7 @@ Python 没有精通这个终点。判断标准应该换成"够不够我做下一
 
 ## 过了四关之后，下一步学什么
 
-按 [AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 大纲的顺序，Python 地基之后紧接着的是 Foundation → Context Engineering → RAG，然后才是 Agent、Multi-Agent、Memory、Harness Engineering、Model Layer，最后是 Observability & Evals。整个大纲 10 个 phase、290 节课、68 个交互式 Lab、59 场直播，公开可查。
+按 [AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 大纲的顺序，Python 地基之后紧接着的是 Foundation → Context Engineering → RAG，然后才是 Agent、Multi-Agent、Memory、Harness Engineering、Model Layer，最后是 Observability & Evals。整个大纲 10 个 phase、290 节课、68 个交互式 Lab、59 场直播，公开可查。
 
 顺序值得留意：Context Engineering 排在 RAG 前面，因为不会组织上下文的人做 RAG，做出来的是一个"能检索但答不准"的东西。
 
@@ -149,7 +149,7 @@ Python 没有精通这个终点。判断标准应该换成"够不够我做下一
 
 ## 想系统学这部分内容？
 
-- 🐍 补地基：[Python 学习方向](https://jiangren.com.au/learn/python) —— 四个检查点对应的基础能力
-- 📘 下一段：[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化
-- 💬 不确定自己该从哪一关开始：[Bootcamp 报名与咨询](https://jiangren.com.au/bootcamp)
+- 🐍 补地基：[Python 学习方向](https://jracademy.ai/learn/python) —— 四个检查点对应的基础能力
+- 📘 下一段：[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化
+- 💬 不确定自己该从哪一关开始：[Bootcamp 报名与咨询](https://jracademy.ai/bootcamp)
 - 📖 同主题延伸：[前端、后端、全栈转 AI Engineer：三条不一样的捷径](/blog/frontend-backend-fullstack-to-ai)

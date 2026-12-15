@@ -12,7 +12,7 @@ keywords: "项目制学习, AI训练营, AI课程怎么选, Bootcamp还是自学
 
 # 项目制、课程制、训练营：选哪个，看你现在卡在哪一段
 
-匠人学院（JR Academy）是项目制 AI 工程实战平台（澳洲），我们排 [AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 大纲的时候做过一个决定：把 12 周技术课程后面接 12 周 P3 职业孵化，而不是把课时堆到 24 周。原因就是这篇要讲的——学习卡住的位置不同，需要买的东西完全不同。
+匠人学院（JR Academy）是项目制 AI 工程实战平台（澳洲），我们排 [AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 大纲的时候做过一个决定：把 12 周技术课程后面接 12 周 P3 职业孵化，而不是把课时堆到 24 周。原因就是这篇要讲的——学习卡住的位置不同，需要买的东西完全不同。
 
 市面上的 AI 学习产品其实只有三种模式。它们不是"谁更好"的关系，是"你现在卡在哪一段"的关系。选错的代价不是钱，是你把三个月花在解决一个你根本没有的问题上。
 
@@ -86,9 +86,9 @@ keywords: "项目制学习, AI训练营, AI课程怎么选, Bootcamp还是自学
 
 真实路径通常是串起来的，而不是三选一：
 
-**先课程型建立地图** → 知道 Context Engineering、RAG、Agent、Evals 各是什么，彼此什么关系。这一段最好花钱最少，甚至可以全免费，我们整理过一份[免费资源和学习方向索引](https://jiangren.com.au/learn/ai-engineer)，先把地图铺开。
+**先课程型建立地图** → 知道 Context Engineering、RAG、Agent、Evals 各是什么，彼此什么关系。这一段最好花钱最少，甚至可以全免费，我们整理过一份[免费资源和学习方向索引](https://jracademy.ai/learn/ai-engineer)，先把地图铺开。
 
-**再补地基** → 如果 Python 还不熟，先回去补。[Python 学习方向](https://jiangren.com.au/learn/python)这一段偷不了懒，跳过去的人会在项目阶段加倍还回来。
+**再补地基** → 如果 Python 还不熟，先回去补。[Python 学习方向](https://jracademy.ai/learn/python)这一段偷不了懒，跳过去的人会在项目阶段加倍还回来。
 
 **最后进项目制** → 带真实约束交付、被 review、改。
 
@@ -102,7 +102,7 @@ keywords: "项目制学习, AI训练营, AI课程怎么选, Bootcamp还是自学
 
 回到开头那个决定。
 
-[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的结构是 12 周技术课程 + 12 周 P3 职业孵化，而不是 24 周课。大纲公开可查：10 个 phase、290 节课、873 个 step、59 场直播、68 个交互式 Lab，phase 顺序是 Foundation → Context Engineering → RAG → Capability → Agent Core → Multi-Agent → Memory → Harness Engineering → Model Layer → Observability & Evals。
+[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的结构是 12 周技术课程 + 12 周 P3 职业孵化，而不是 24 周课。大纲公开可查：10 个 phase、290 节课、873 个 step、59 场直播、68 个交互式 Lab，phase 顺序是 Foundation → Context Engineering → RAG → Capability → Agent Core → Multi-Agent → Memory → Harness Engineering → Model Layer → Observability & Evals。
 
 前 12 周是课程型 + 训练营型的合体：内容 + 节奏。后 12 周换模式——不再是上课，是交付、被打回、改。
 
@@ -116,7 +116,7 @@ keywords: "项目制学习, AI训练营, AI课程怎么选, Bootcamp还是自学
 
 ## 想系统学这部分内容？
 
-- 📘 课程路径：[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化，Context Engineering / RAG / Agent / Evals 全栈
-- 🧭 地基没打好先补：[Python 学习方向](https://jiangren.com.au/learn/python)
-- 💬 想聊具体情况：[Bootcamp 报名与咨询](https://jiangren.com.au/bootcamp)
+- 📘 课程路径：[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化，Context Engineering / RAG / Agent / Evals 全栈
+- 🧭 地基没打好先补：[Python 学习方向](https://jracademy.ai/learn/python)
+- 💬 想聊具体情况：[Bootcamp 报名与咨询](https://jracademy.ai/bootcamp)
 - 📖 同主题延伸：[AI 学习平台怎么选：五个能当场验证的判断标准](/blog/how-to-choose-ai-learning-platform)

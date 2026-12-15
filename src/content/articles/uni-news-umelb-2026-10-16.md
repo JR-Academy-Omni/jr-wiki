@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周墨尔本大学官网和 Pursuit 有三条值得看：墨大学者撰文讨论国际学生的来澳动机；墨大牵头的气候模拟研究净零时间与热带太平洋的关系；墨大研究者推出按情绪生成歌单的 MoodDJ。下面逐条拆，原文都对着官网核过。
 

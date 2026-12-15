@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 7 日至 17 日 UMelb 官网发布三条消息：墨大主导的 One Earth 论文建模锂电池供应链 2024-2050 年排放；BabyCCINO 临床试验比较三种咖啡因剂量，10 月 22 日开始；新闻学中心扩展到信息真实性并将更名。下面逐条拆，数字和原文都对着官网核过。
 

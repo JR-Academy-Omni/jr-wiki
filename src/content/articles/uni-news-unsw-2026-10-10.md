@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 UNSW Newsroom 这周两条：10 月 6 日公布 2026 Australian Mental Health Prize 四位获奖者；UNSW 在 Manly Vale 开展一个 1800 万澳元、五年期项目，户外测试下一代光伏组件。下面逐条拆，数字都对着官网核过。
 

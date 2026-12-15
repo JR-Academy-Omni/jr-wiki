@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Monash Lens 有两条值得记：三位文学院学者讨论澳洲的亚洲能力，一位生物伦理学者分析田纳西州一起失败的死刑执行。下面逐条拆，数字和原文都对着官网核过。
 

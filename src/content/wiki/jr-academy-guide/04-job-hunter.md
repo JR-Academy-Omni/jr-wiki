@@ -11,9 +11,9 @@ description: "Web 工具 + Chrome 插件全套求职装备：简历优化、JD �
 
 | 部分 | 入口 | 解决什么 |
 |------|------|---------|
-| **Web 工具** | [`/tools/job-hunter`](https://jiangren.com.au/tools/job-hunter) | 简历优化、AI 面试模拟、JD 匹配评分 |
+| **Web 工具** | [`/tools/job-hunter`](https://jracademy.ai/tools/job-hunter) | 简历优化、AI 面试模拟、JD 匹配评分 |
 | **Chrome 插件** | Chrome Web Store / 工具页下载 | 自动填表 + Seek/LinkedIn JD 匹配 |
-| **真实面试题库** | [`/job-interview`](https://jiangren.com.au/job-interview) | 各公司真实面经 + 系统设计 + 题目 |
+| **真实面试题库** | [`/job-interview`](https://jracademy.ai/job-interview) | 各公司真实面经 + 系统设计 + 题目 |
 
 ## ① Web 工具
 
@@ -44,7 +44,7 @@ LLM 扮演面试官 30 分钟对话
 完整 transcript + 评分（多维度）+ 改进建议
 ```
 
-模拟面试用 Claude Sonnet 跑，背后接 [真实面试题库](https://jiangren.com.au/job-interview/process) 的题，所以问题都是真实公司问过的，不是 LLM 编的。
+模拟面试用 Claude Sonnet 跑，背后接 [真实面试题库](https://jracademy.ai/job-interview/process) 的题，所以问题都是真实公司问过的，不是 LLM 编的。
 
 ### JD 匹配评分
 
@@ -81,7 +81,7 @@ Chrome Web Store 搜 "Job Hunter JR Academy"。**核心三个功能**：
 
 ## ③ 真实面试题库
 
-[`/job-interview`](https://jiangren.com.au/job-interview) 是匠人最大的免费内容板块之一：
+[`/job-interview`](https://jracademy.ai/job-interview) 是匠人最大的免费内容板块之一：
 
 | 子频道 | 内容 | URL |
 |--------|------|-----|
@@ -127,7 +127,7 @@ offer 是你自己拿的。我们让"拿"这件事更高效。
 
 ## 客服
 
-- **求职策略咨询**（PREMIUM）：mentor 1:1 时长按月分配，[`/account/mentor`](https://jiangren.com.au/account/mentor) 预约
+- **求职策略咨询**（PREMIUM）：mentor 1:1 时长按月分配，[`/account/mentor`](https://jracademy.ai/account/mentor) 预约
 - **简历审稿** issue：邮箱 hello@jiangren.com.au + 附简历 PDF
 - **插件 bug**：插件设置面板有反馈按钮
 

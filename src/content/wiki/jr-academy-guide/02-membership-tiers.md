@@ -69,8 +69,8 @@ BASIC 包含牛小匠每月 5 次 AI 答疑，对一周 5 节课的留学生通�
 ## 续费 / 取消 / 退订
 
 - **续费**：默认自动续费（卡 / Apple Pay / WeChat Pay 选一）。月度续费在 next billing date 扣，年度续费一次性扣
-- **取消**：[`/account/billing`](https://jiangren.com.au/account/billing) 一键取消，立刻生效但**当前周期内服务继续到期止**（不退已扣金额）
-- **退订**：14 天内未使用关键功能可申请退订（详见 [退款政策](https://jiangren.com.au/refund-policy)）。已使用 cohort live 课的不退
+- **取消**：[`/account/billing`](https://jracademy.ai/account/billing) 一键取消，立刻生效但**当前周期内服务继续到期止**（不退已扣金额）
+- **退订**：14 天内未使用关键功能可申请退订（详见 [退款政策](https://jracademy.ai/refund-policy)）。已使用 cohort live 课的不退
 
 详细账户管理操作见第 7 章。
 
@@ -79,7 +79,7 @@ BASIC 包含牛小匠每月 5 次 AI 答疑，对一周 5 节课的留学生通�
 匠人有团购 + 企业方案，按 seat 计价或定制 license：
 
 - **学校学生组团 (10+)**：联系 hello@jiangren.com.au 拿 group rate
-- **企业培训**：[`/contact-sales`](https://jiangren.com.au/contact-sales) 提交需求
+- **企业培训**：[`/contact-sales`](https://jracademy.ai/contact-sales) 提交需求
 
 ## 不在 BASIC 的常见误解
 

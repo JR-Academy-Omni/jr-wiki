@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UQ 官网有三条贴近生活的研究：半包烟一天一年要花 7000-12000 澳元；全球时区没有国际管理机构，昆州和西澳至今不实行夏令时；布里斯班上游河岸修复投资回报最高 400%。下面逐条拆，数字和原文都对着官网核过。
 

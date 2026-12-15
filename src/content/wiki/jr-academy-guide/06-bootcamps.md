@@ -19,7 +19,7 @@ description: "匠人 Bootcamp 不是单一价格，是按结果承诺分三档�
 
 ## 主流 Bootcamp 方向
 
-[`/bootcamp`](https://jiangren.com.au/bootcamp) 完整列表。2026 年主推的几个：
+[`/bootcamp`](https://jracademy.ai/bootcamp) 完整列表。2026 年主推的几个：
 
 | Bootcamp | 主打 | 时长 |
 |----------|------|------|
@@ -92,7 +92,7 @@ $29 引流课（完整 quick win，1-2 节）
 - **Data Engineer**：每季度 1 期（Mar / Jun / Sep / Dec）
 - **AI Marketing**：每月 1 期
 
-具体日期 [`/bootcamp/{slug}`](https://jiangren.com.au/bootcamp) 详情页查 `commenceCourseDate`。
+具体日期 [`/bootcamp/{slug}`](https://jracademy.ai/bootcamp) 详情页查 `commenceCourseDate`。
 
 ⚠️ **自学版**没有"开课"概念，随时报随时学。
 
@@ -109,7 +109,7 @@ $29 引流课（完整 quick win，1-2 节）
 
 ## 学习中心 / Study Center
 
-[`/study-center`](https://jiangren.com.au/study-center) 是开通会员后的"学员中心"，有几个 tab：
+[`/study-center`](https://jracademy.ai/study-center) 是开通会员后的"学员中心"，有几个 tab：
 
 | Tab | 内容 |
 |-----|------|
@@ -123,8 +123,8 @@ $29 引流课（完整 quick win，1-2 节）
 
 ## 客服 / 退订
 
-- **Bootcamp 退订**：14 天 cooling-off 期内可退（如果还没参加超过 1 节 live session），过 14 天看具体 [refund-policy](https://jiangren.com.au/refund-policy)
-- **延期 / 转期**：[`/account/billing`](https://jiangren.com.au/account/billing) 支持转下一期 cohort（每个 bootcamp 限 1 次免费转期）
+- **Bootcamp 退订**：14 天 cooling-off 期内可退（如果还没参加超过 1 节 live session），过 14 天看具体 [refund-policy](https://jracademy.ai/refund-policy)
+- **延期 / 转期**：[`/account/billing`](https://jracademy.ai/account/billing) 支持转下一期 cohort（每个 bootcamp 限 1 次免费转期）
 - **课程内容投诉**：邮箱 hello@jiangren.com.au
 
 下一章讲账户 + 支付 + 多 currency。

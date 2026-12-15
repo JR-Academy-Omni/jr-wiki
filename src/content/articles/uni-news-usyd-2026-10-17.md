@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-17**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周悉尼大学官网有两条值得看：博士生 Daniel Irving 把火星土壤分成 2,000 类并画出全球地图；Sydney Policy Lab 公布全国课后托管名额数据，平均每 5 个小学生约 1 个。下面逐条拆，原文都对着官网核过。
 

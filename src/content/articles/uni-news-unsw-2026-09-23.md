@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-09-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-09-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-09-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 16 日到 21 日，UNSW 两条消息值得留学生看看：一场关于 AI 该不该被监管的公开辩论，和一篇借 Interspeech 2026 大会拆解语音识别技术的深度报道。下面逐条拆，内容都对着官网原文核过。
 

@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 29 日 UNSW 官网发布两条消息：UNSW 与电池企业 CATL 签署谅解备忘录，计划在西悉尼建 CIRETI 培训与创新中心；ARC Research Hub for Next Generation Mining Methods（NextGenMIN）在 IMARC 2026 亮相。下面逐条拆，原文都对着官网核过。
 

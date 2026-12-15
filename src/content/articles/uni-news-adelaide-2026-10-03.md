@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周阿德莱德官网有三条值得记的新闻：研究团队用重组蜜蜂丝做可降解的智能伤口敷料；一项追踪 30 多年的研究发现童年心肺体能与成年抑郁风险相关；Ania Kotarba-Morley 获南澳 Tall Poppy of the Year。下面逐条拆，内容都对着官网核过。
 

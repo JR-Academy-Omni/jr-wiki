@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-05**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-05` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Adelaide University 官网有两条研究值得看：牵头国际团队在 Science Advances 梳理胎儿 DNA，有望改进产前筛查；商学院调查 789 家企业，发现 CBD 写字楼需求没有被疫情掏空。下面逐条拆，数字都对着官网核过。
 

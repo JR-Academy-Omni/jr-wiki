@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周悉尼大学官网有两条值得看：悉大联合反奴役专员办公室和 21 所大学发布保护国际学生的工具包；社会研究者 Hugh Mackay AO 获授荣誉文学博士。下面逐条拆，原文都对着官网核过。
 

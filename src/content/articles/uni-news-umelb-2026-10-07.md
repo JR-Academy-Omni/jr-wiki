@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 5 日，墨大官网发了两条：Professor Carolyn Evans 出任第 22 任 Vice-Chancellor，气候科普系列 Climate Kids 第二季上线。第三条是 9 月 24 日发布的气候变化与无国籍问题联合报告，时间稍早，但此前没写过。下面逐条拆，内容都对着官网核过。
 

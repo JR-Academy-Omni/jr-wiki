@@ -111,5 +111,5 @@ securityContext:
 
 网络安全是每个开发者的必修课。这些资源可以帮你建立系统的安全意识：
 
-- [Web 全栈开发课程](https://jiangren.com.au/course/web-full-stack) — 课程涵盖身份认证、API 安全、OWASP Top 10 防护等核心安全实践
-- [DevOps & Cloud 课程](https://jiangren.com.au/course/devops) — 学习容器安全、基础设施即代码的安全配置、CI/CD 安全流水线搭建
+- [Web 全栈开发课程](https://jracademy.ai/course/web-full-stack) — 课程涵盖身份认证、API 安全、OWASP Top 10 防护等核心安全实践
+- [DevOps & Cloud 课程](https://jracademy.ai/course/devops) — 学习容器安全、基础设施即代码的安全配置、CI/CD 安全流水线搭建

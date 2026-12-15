@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 30 日至 10 月 2 日，USYD 官网发了几条消息：毕业生人数里程碑、西悉尼高中生的 STEM 成果展，以及一位教授当选 ATSE Fellow。下面逐条拆，内容都对着官网原文核过。
 

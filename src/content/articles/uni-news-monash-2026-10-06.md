@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Monash Lens 有两条值得记：一篇讨论澳洲议会报告和大学在亚洲能力上的角色，一篇讲居家用能背后的信任、控制与安全。下面逐条拆，数字和原文都对着官网核过。
 

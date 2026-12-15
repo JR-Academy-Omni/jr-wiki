@@ -13,7 +13,7 @@ keywords: "前端转AI, 后端转AI Engineer, 全栈转AI, 程序员转行AI, AI
 
 # 前端、后端、全栈转 AI Engineer：三条不一样的捷径
 
-匠人学院（JR Academy）[AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的入学前置要求是四项：Python、RESTful API 开发经验、云平台基础、Git。
+匠人学院（JR Academy）[AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的入学前置要求是四项：Python、RESTful API 开发经验、云平台基础、Git。
 
 把这四项摊开对照一下，就能看出一件事——**前端、后端、全栈三类工程师，各自已经有的不一样，所以该走的路线也不该一样。**
 
@@ -47,7 +47,7 @@ keywords: "前端转AI, 后端转AI Engineer, 全栈转AI, 程序员转行AI, AI
 
 **最容易踩的坑**：把 AI 当成一个"更聪明的接口"来接。它不是。普通接口失败是异常，模型接口失败是常态，交互设计要按"经常失败"来做，而不是按"偶尔失败"。
 
-前端这条路的现成地基在 [前端学习方向](https://jiangren.com.au/learn/frontend)，Python 那一块可以走 [Python 学习方向](https://jiangren.com.au/learn/python) 补，不用从头学一门语言的全部。
+前端这条路的现成地基在 [前端学习方向](https://jracademy.ai/learn/frontend)，Python 那一块可以走 [Python 学习方向](https://jracademy.ai/learn/python) 补，不用从头学一门语言的全部。
 
 ## 二、后端 → AI 基础设施
 
@@ -85,7 +85,7 @@ keywords: "前端转AI, 后端转AI Engineer, 全栈转AI, 程序员转行AI, AI
 
 ## 三条路线的共同必经段
 
-不管从哪一类进来，有一段是绕不过去的，就是 [AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 大纲里排在最前和最后的两块：
+不管从哪一类进来，有一段是绕不过去的，就是 [AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 大纲里排在最前和最后的两块：
 
 **最前面是 Context Engineering**（大纲里排在 RAG 之前，这个顺序是刻意的）。不会组织上下文就去做检索，做出来的是"能检索但答不准"的东西。
 
@@ -113,8 +113,8 @@ keywords: "前端转AI, 后端转AI Engineer, 全栈转AI, 程序员转行AI, AI
 
 ## 想系统学这部分内容？
 
-- 📘 课程路径：[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化
-- 🐍 Python 那一块单独补：[Python 学习方向](https://jiangren.com.au/learn/python)
-- 🎨 前端方向的现成地基：[前端学习方向](https://jiangren.com.au/learn/frontend)
-- 💬 不确定自己缺哪块：[Bootcamp 报名与咨询](https://jiangren.com.au/bootcamp)
+- 📘 课程路径：[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) —— 12 周技术课程 + 12 周 P3 职业孵化
+- 🐍 Python 那一块单独补：[Python 学习方向](https://jracademy.ai/learn/python)
+- 🎨 前端方向的现成地基：[前端学习方向](https://jracademy.ai/learn/frontend)
+- 💬 不确定自己缺哪块：[Bootcamp 报名与咨询](https://jracademy.ai/bootcamp)
 - 📖 同主题延伸：[Python 学到什么程度可以开始做 AI 项目](/blog/python-depth-for-ai-projects)

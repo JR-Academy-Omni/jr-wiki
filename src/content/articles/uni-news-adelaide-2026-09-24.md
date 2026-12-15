@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-09-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-09-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-09-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 23 日到 24 日，Adelaide University News 发了两条新闻：2026 软科世界一流学科排名结果，以及一项马匹胃溃疡疼痛血液检测方法的最新研究。下面逐条拆，数据全部对着官网原文核过。
 

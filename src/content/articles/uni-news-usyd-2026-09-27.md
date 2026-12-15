@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-09-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-09-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-09-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 23 日到 25 日，USYD 官网两条消息值得留学生看看：一份关于加息与买房的研究，和一份讲 AI 时代职场技能的报告。下面逐条拆，内容都对着官网原文核过。
 

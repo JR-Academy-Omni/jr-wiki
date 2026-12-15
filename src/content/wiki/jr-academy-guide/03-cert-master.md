@@ -13,7 +13,7 @@ description: "AWS / Azure / GCP / CKA 等 IT 认证一站式刷题，Web + iOS A
 
 ## Web 入口（首选）
 
-[`/tools/cert-master`](https://jiangren.com.au/tools/cert-master) 列出所有支持的认证。点进去任意一个进认证详情页：
+[`/tools/cert-master`](https://jracademy.ai/tools/cert-master) 列出所有支持的认证。点进去任意一个进认证详情页：
 
 ```
 ┌──────────────────────────────────────┐
@@ -75,7 +75,7 @@ App 版定位：**通勤 + 离线 + 移动场景**。学完一章在地铁里刷
 
 ## Chrome 插件：考证匠 AI Tutor
 
-Chrome Web Store 搜「JR Academy AI Tutor」或从 [`/tools/cert-master`](https://jiangren.com.au/tools/cert-master) 跳下载。
+Chrome Web Store 搜「JR Academy AI Tutor」或从 [`/tools/cert-master`](https://jracademy.ai/tools/cert-master) 跳下载。
 
 **核心场景**：
 
@@ -105,7 +105,7 @@ Week 6: Mock Exam 跑 3-5 套，错题继续二刷
 正式考试
 ```
 
-整体节奏 6-8 周拿下一个 Associate-level cert，Pro / Specialty 级别更长。匠人 [Practice Lab](https://jiangren.com.au/learn/aws-lab) 配套实操（AWS / Azure 真实云环境跑 lab），强烈建议刷题 + lab 同步推进。
+整体节奏 6-8 周拿下一个 Associate-level cert，Pro / Specialty 级别更长。匠人 [Practice Lab](https://jracademy.ai/learn/aws-lab) 配套实操（AWS / Azure 真实云环境跑 lab），强烈建议刷题 + lab 同步推进。
 
 ## 支持的认证（2026-05 数据）
 
@@ -118,7 +118,7 @@ Week 6: Mock Exam 跑 3-5 套，错题继续二刷
 | **CompTIA** | A+ / Security+ / Network+ | 各 800-1500 题 |
 | **Oracle / Salesforce** | 多个 | 各档 |
 
-新认证持续添加。具体看 [`/certifications`](https://jiangren.com.au/certifications) 完整列表。
+新认证持续添加。具体看 [`/certifications`](https://jracademy.ai/certifications) 完整列表。
 
 ## 题目从哪来
 
@@ -142,6 +142,6 @@ Week 6: Mock Exam 跑 3-5 套，错题继续二刷
 - **题目错误**：题目页底部 "🚩 报错"
 - **账号 / 支付问题**：邮箱 hello@jiangren.com.au
 - **App 闪退 / Bug**：App 内 "设置 → 反馈"，会进 Sentry 日志
-- **想要新认证**：给 [`/contact-sales`](https://jiangren.com.au/contact-sales) 提需求，按用户呼声排期
+- **想要新认证**：给 [`/contact-sales`](https://jracademy.ai/contact-sales) 提需求，按用户呼声排期
 
 下一章讲求职匠 Job Hunter——简历 + JD 匹配 + AI 面试。

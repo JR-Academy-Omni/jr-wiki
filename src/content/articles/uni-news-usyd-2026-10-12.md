@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周悉尼大学官网有两条值得看：Business School 牵头的 Good Flex, Bad Flex 报告基于 6000 多名员工的调查；Pain Smart 全国试验启动，用三节课的校园模块帮助青少年理解持续性疼痛。下面逐条拆，原文都对着官网核过。
 

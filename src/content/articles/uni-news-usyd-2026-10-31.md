@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-31**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-31` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-31` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 27 日至 28 日 USYD 官网发布三条消息：前新西兰总理 Jacinda Ardern 以 Professor of Practice 加入公共卫生学院；Hesham El Gamal 出任 Vice-Provost (AI Implementation)；第 26 届 Dr Charles Perkins Oration 在 Great Hall 举行。下面逐条拆，原文都对着官网核过。
 

@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 6 日 Adelaide University 官网发了三条新闻：研究团队核查乳腺癌患者相关的网络营养说法；Activated OSHC 项目让课后托管服务更容易达到运动建议；Pain Revolution 骑行巡讲将在 10 月中下旬进入北新州。下面逐条拆，数字都对着官网核过。
 

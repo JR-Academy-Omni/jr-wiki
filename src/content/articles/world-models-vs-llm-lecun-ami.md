@@ -122,7 +122,7 @@ AMI Labs 预计 12-18 个月后发布第一个可用模型。但 Meta 的 V-JEPA
 
 AI 正在从"纯语言模型"向"多模态世界理解"演进。无论你是想深入理论还是实操开发：
 
-- **[AI 全栈开发课程](https://jiangren.com.au/courses)** — 覆盖 LLM、多模态模型、Agent 开发，帮你建立完整的 AI 技术视野
-- **[AI 学习路线图](https://jiangren.com.au/ai-roadmap)** — 从 Python 基础到前沿 AI 架构，系统化学习路径
+- **[AI 全栈开发课程](https://jracademy.ai/courses)** — 覆盖 LLM、多模态模型、Agent 开发，帮你建立完整的 AI 技术视野
+- **[AI 学习路线图](https://jracademy.ai/ai-roadmap)** — 从 Python 基础到前沿 AI 架构，系统化学习路径
 
 LeCun 的赌注不管成败，都在推动 AI 行业思考一个根本问题：**我们是在造一个更好的搜索引擎，还是在造一个真正理解世界的智能体？** 答案将决定未来十年的技术方向。

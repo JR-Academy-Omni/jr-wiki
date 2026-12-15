@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-09-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-09-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-09-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UQ 官网有三条值得记的新闻：UQ 与 Australian Red Cross Lifeblood 合作 250 万澳元 SMART CRC 项目，推进实验室培育红细胞规模化生产；两位 UQ 研究者获 2026 Women in Technology Awards 分类奖；PhD 学生 Tianqi Wei 发布 PlantMicro 数据集，测出主流视觉语言模型在植物病害识别上约 30% 准确率。下面逐条拆，数字和原文都对着官网核过。
 

@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 28 日到 30 日，UNSW 官网三条消息值得留学生看看：一个有截止日的法律实习，一项让大模型暴露安全漏洞的实验，和一个获 eSafety 资助的研究项目。下面逐条拆，内容都对着官网原文核过。
 

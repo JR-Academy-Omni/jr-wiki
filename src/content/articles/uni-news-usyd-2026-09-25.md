@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-09-25**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-09-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-09-25` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 22 日到 24 日，悉尼大学两条生物方向的研究有点反常识：一条关于棘冠海星，一条关于竹节虫。下面逐条拆，内容都对着官网原文核过。
 

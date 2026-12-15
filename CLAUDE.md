@@ -191,7 +191,7 @@ bun run lock-slugs    # 注册新增 slug 到 slug-registry.json
 | 改 frontmatter `description`/`tags` | ✅ 随便改 |
 | 新增文件 | 写完 → `bun run lock-slugs` 注册新 slug |
 | 改文件名（已发布 slug）| ❌ 默认禁止，违反 `feedback_url_stability` |
-| 真要改文件名 | 先在 jiangren.com.au 主站加 301 redirect → 部署上线验证 → 才能 rename + `bun run lock-slugs` |
+| 真要改文件名 | 先在 jracademy.ai 主站加 301 redirect → 部署上线验证 → 才能 rename + `bun run lock-slugs` |
 | 删除已发布文件 | ❌ 同上，要 redirect 兜底再删 |
 
 ### check-slugs 报错怎么办

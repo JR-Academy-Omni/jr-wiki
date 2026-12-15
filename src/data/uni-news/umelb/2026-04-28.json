@@ -152,7 +152,7 @@
     },
     "cta": {
       "big": "🎓 想每天收到 3 所澳洲大学的硬料？",
-      "sub": "关注 JR Academy 公众号 · 回复「澳洲大学日报」订阅 · 官网 jiangren.com.au/blog · 历史日报全开放"
+      "sub": "关注 JR Academy 公众号 · 回复「澳洲大学日报」订阅 · 官网 jracademy.ai/blog · 历史日报全开放"
     }
   },
   "drafts": {
@@ -173,7 +173,7 @@
       { "category": "教育承诺",   "rule": "包过 / 保录取 / 稳上",                "result": "未检出" },
       { "category": "引流",       "rule": "加V / VX / 公众号 / 二维码",          "result": "未检出（仅 p1/p5 出现「评论区扣 1」合规互动话术）" },
       { "category": "AI 味",      "rule": "首先其次最后 / 值得注意 / 综上所述",   "result": "未检出（开头直接进入事实，无空洞铺垫）" },
-      { "category": "封号红线",   "rule": "JR Academy / 匠人学院 / jiangren.com / 站外域名 / 二维码", "result": "未检出于 xhsCopy 与 drafts；mp.cta 内的「JR Academy 公众号 / jiangren.com.au/blog」为公众号合规自家引流" },
+      { "category": "封号红线",   "rule": "JR Academy / 匠人学院 / jiangren.com / 站外域名 / 二维码", "result": "未检出于 xhsCopy 与 drafts；mp.cta 内的「JR Academy 公众号 / jracademy.ai/blog」为公众号合规自家引流" },
       { "category": "医疗化妆品", "rule": "治疗 / 速效 / 纯天然",                "result": "未检出（无医疗条目）" },
       { "category": "政治金融",   "rule": "保本 / 稳赚 / 荐股",                  "result": "未检出" }
     ]

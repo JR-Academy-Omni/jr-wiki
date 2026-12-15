@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 29 日至 10 月 2 日，USYD 官网发了几条消息：校方就 SRC 相关事项委托独立审查、Senate 新任命，以及一篇讲鸟鸣的文章。下面逐条拆，内容都对着官网原文核过。
 

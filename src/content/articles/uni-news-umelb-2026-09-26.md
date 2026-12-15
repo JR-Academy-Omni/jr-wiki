@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-09-26**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-09-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-09-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周墨大官网有三条值得记的新闻：Eugene Marthe and Pierre Gorman Foundation 捐赠 300 万澳元，扩大 Narrm 奖学金并新设教育学院研究生奖学金；2026 年 HILDA 年度统计报告发布；12 位墨大相关人士入选 2026 维多利亚女性荣誉榜。下面逐条拆，数字和原文都对着官网核过。
 

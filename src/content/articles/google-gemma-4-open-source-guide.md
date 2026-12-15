@@ -130,5 +130,5 @@ Gemma 4 和 Gemini 3 共享底层技术和训练方法，但 Gemini 的参数规
 
 如果你想系统学习 AI 开发和大模型部署，这些资源可以帮到你：
 
-- [AI 全栈开发课程](https://jiangren.com.au/course/ai-full-stack) — 从 API 调用到本地模型部署，完整覆盖 AI 应用开发全流程
-- [DevOps & Cloud 学习路线](https://jiangren.com.au/roadmap) — 掌握 GPU 服务器部署、容器化推理服务等基础设施技能，为本地大模型部署做好准备
+- [AI 全栈开发课程](https://jracademy.ai/course/ai-full-stack) — 从 API 调用到本地模型部署，完整覆盖 AI 应用开发全流程
+- [DevOps & Cloud 学习路线](https://jracademy.ai/roadmap) — 掌握 GPU 服务器部署、容器化推理服务等基础设施技能，为本地大模型部署做好准备

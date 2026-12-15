@@ -12,7 +12,7 @@ keywords: "AI工程师和AI研究员区别, AI工程师怎么学, AI求职选哪
 
 # AI 工程师和 AI 研究员，你到底要学哪个
 
-匠人学院（JR Academy）[AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的入学前置要求写的是 Python、RESTful API、云平台基础和 Git——不是线性代数和概率论。这一栏本身就回答了半个问题：这条路通向工程，不通向研究。
+匠人学院（JR Academy）[AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的入学前置要求写的是 Python、RESTful API、云平台基础和 Git——不是线性代数和概率论。这一栏本身就回答了半个问题：这条路通向工程，不通向研究。
 
 分辨这两条路，不用看学历，看一件事就够：**你的交付物是什么。**
 
@@ -102,7 +102,7 @@ keywords: "AI工程师和AI研究员区别, AI工程师怎么学, AI求职选哪
 
 ## 想系统学这部分内容？
 
-- 📘 第三条路的课程结构：[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) —— 前置要求是工程四件套，不是数学
-- 🐍 前置要求里最常缺的一项：[Python 学习方向](https://jiangren.com.au/learn/python)
-- 💬 不确定自己该走哪条：[Bootcamp 报名与咨询](https://jiangren.com.au/bootcamp)
+- 📘 第三条路的课程结构：[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) —— 前置要求是工程四件套，不是数学
+- 🐍 前置要求里最常缺的一项：[Python 学习方向](https://jracademy.ai/learn/python)
+- 💬 不确定自己该走哪条：[Bootcamp 报名与咨询](https://jracademy.ai/bootcamp)
 - 📖 同主题延伸：[前端、后端、全栈转 AI Engineer：三条不一样的捷径](/blog/frontend-backend-fullstack-to-ai)

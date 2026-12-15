@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-09-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-09-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-09-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Monash Lens 上有两条值得记的内容：一条是工程团队关于 AI 数据中心用电量的研究，测算灵活调度能帮全澳省下几十亿澳元；另一条是 Kate Fitz-Gibbon 和 Matt Tyler 两位学者对参议院少年司法调查报告的点评。下面逐条拆，数字和原文都对着官网核过。
 

@@ -69,4 +69,4 @@ Danny Postma 的产品只做一件事：AI 生成专业头像（替代昂贵摄�
 
 ---
 
-*本周报由 JR Academy 整理，数据每周一自动更新。想系统学习用 AI 做一人公司？看看 [AI Solo Founder 创业营](https://jiangren.com.au/program-course/ai-solo-founder-bootcamp/)。*
+*本周报由 JR Academy 整理，数据每周一自动更新。想系统学习用 AI 做一人公司？看看 [AI Solo Founder 创业营](https://jracademy.ai/program-course/ai-solo-founder-bootcamp/)。*

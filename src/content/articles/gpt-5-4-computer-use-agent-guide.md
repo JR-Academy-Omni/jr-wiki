@@ -121,7 +121,7 @@ openhands start --task "在 VS Code 中打开项目，运行测试，修复失�
 
 AI Agent 开发是 2026 年最热门的技术方向之一。如果你想系统学习：
 
-- **[AI 全栈开发课程](https://jiangren.com.au/courses)** — 从 LLM 基础到 Agent 开发，含 Computer Use 实战项目
-- **[AI 学习路线图](https://jiangren.com.au/ai-roadmap)** — 从零到 AI 工程师的完整路径，包含 Agent 开发专题
+- **[AI 全栈开发课程](https://jracademy.ai/courses)** — 从 LLM 基础到 Agent 开发，含 Computer Use 实战项目
+- **[AI 学习路线图](https://jracademy.ai/ai-roadmap)** — 从零到 AI 工程师的完整路径，包含 Agent 开发专题
 
 Computer Use 只是 AI Agent 能力的一个切面。真正的价值在于把它和 RAG、Tool Use、Multi-Agent 编排结合起来，构建能独立完成复杂工作流的智能体。这需要扎实的工程能力——不只是调 API，而是理解架构、安全、可靠性。

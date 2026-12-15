@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 28 日到 30 日，UNSW 官网有两条消息值得留学生看看：一场讨论 super 与女性财务安全的论坛，和一项关于核糖如何在早期地球存活的研究。内容都对着官网原文核过。
 

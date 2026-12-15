@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-14**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-14` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周新南威尔士大学官网有三条值得看：CHeBA 在 JAMA Neurology 发表全球失智症发病研究；量子计算科学家 Andrew Dzurak 当选美国物理学会 Fellow；ACOSS 与 UNSW 发布 Poverty in Australia 2026 报告。下面逐条拆，原文都对着官网核过。
 

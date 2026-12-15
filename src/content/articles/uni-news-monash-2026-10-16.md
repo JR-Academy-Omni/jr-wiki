@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 9 日至 15 日 Monash 官网发布三条消息：校委会续聘校长 Sharon Pickering 至 2034 年 1 月；Addiction 期刊研究显示维州大麻相关住院十年增加 49%；Value in Health 研究发现孤独感对 15-24 岁人群生活质量的影响最大。下面逐条拆，数字和原文都对着官网核过。
 

@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-07**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-07` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UQ 官网有三条值得看：UQ 商学院教授分析中国经济转型，提到 2025-26 年大陆新入读澳洲高等教育学生下降 18%；墨尔本花粉 App 近 11.5 万条记录显示低花粉日也有人发作；1,108 次儿童龋齿急诊就诊被认为可能避免。下面逐条拆，数字和原文都对着官网核过。
 

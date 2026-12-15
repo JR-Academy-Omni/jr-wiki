@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 14 日至 16 日 UNSW 官网发布三条消息：e61-UNSW 政策研究合作项目发现 GST 按支出算更接近成比例；心理学教授 Steve Most 的 ARC 项目研究费力感如何影响坚持；Academic Success Monitor 拿下 Australian Good Design Awards 金奖。下面逐条拆，数字和原文都对着官网核过。
 

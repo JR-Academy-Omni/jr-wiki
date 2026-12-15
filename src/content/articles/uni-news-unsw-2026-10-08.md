@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 7 日 UNSW Newsroom 有两条值得记：一条是大面积钙钛矿光伏子组件拿到 23.5% 的认证稳定转换效率，一条是 CEEM 关于消费者电气化决策的报告。下面逐条拆，数字和原文都对着官网核过。
 

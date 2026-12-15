@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-09-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-09-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-09-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 15 日到 17 日，UNSW Newsroom 连发三条值得留学生知道的消息：一个把乡村酒店改造成社区电厂的 400 万澳元项目、两位女学者在 Women in AI 亚太奖各拿一个类别、以及 Christopher Goodnow 教授获颁 2027 年 Paul Ehrlich 奖。下面逐条拆，数据全部对着官网原文核过。
 

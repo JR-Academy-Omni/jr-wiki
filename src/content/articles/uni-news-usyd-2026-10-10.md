@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 悉尼大学官网这周两条生态新闻：10 月 7 日 Thriving Oceans Research Hub 综述 70 多项保护成功案例；10 月 8 日 Associate Professor Michelle Campbell-Ward 撰文谈印尼两种犀牛的处境。下面逐条拆，数字都对着官网核过。
 

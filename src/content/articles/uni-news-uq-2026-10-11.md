@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-11**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-11` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UQ News 有两条值得记：一条是 UQ 珊瑚礁研究在斐济落地，一条是 UQ 经济学教授对绿党公营超市方案的分析。下面逐条拆，数字和原文都对着官网核过。
 

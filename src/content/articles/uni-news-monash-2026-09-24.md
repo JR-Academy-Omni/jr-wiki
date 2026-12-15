@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-09-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-09-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-09-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 22 日到 23 日，Monash Lens 发了两篇分析文章：一篇谈联邦政府数字注意义务法案草案的 5 个漏洞，一篇谈北领地公房租客用合同法告政府的气候诉讼新案例。下面逐条拆，引文全部对着官网原文核过。
 

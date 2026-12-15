@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-09-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-09-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-09-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 22 日到 24 日，UNSW 官网两条消息值得留学生看看：一个和中国共建的绿色炼铁研究平台，和一份新发布的原住民战略。下面逐条拆，内容都对着官网原文核过。
 

@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-09-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-09-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-09-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周墨大官网连发三条值得记的新闻：Melbourne Law School 两位学者拿下 ARC Future Fellowships，一个研究 AI 数据集怎么治理，一个研究跨境诉讼的衡平法框架；Prof Martha Hickey 领衔的更年期研究拿到 300 万 NHMRC 经费；墨大牵头的三个新 NHMRC 卓越研究中心一次性获批 900 万。下面逐条拆，数据全部对着官网原文核过。
 

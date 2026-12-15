@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 13 日至 20 日 UMelb 官网发布三条消息：Ashley Blom 教授被任命为新 Provost，2027 年 3 月到任；墨大与印度 IISER Tirupati 推出 2+2 理学双学位；前总理 Julia Gillard 在 Climate CATCH Lab 年度 Oration 上发言。下面逐条拆，原文都对着官网核过。
 

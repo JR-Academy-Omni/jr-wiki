@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-11-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-11-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-11-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 11 月 4-6 日Adelaide 官网发布三条消息：乳腺癌研究；Ingenuity 展；陪审员改革。下面逐条拆，原文都对着官网核过。
 

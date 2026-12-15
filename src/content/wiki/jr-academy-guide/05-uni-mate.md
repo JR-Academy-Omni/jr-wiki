@@ -28,7 +28,7 @@ description: "针对澳洲大学课程的 AI 答疑工具——按学校 × 课�
 
 | 端 | 入口 |
 |---|------|
-| **Web 工具** | [`/tools/unimate-ai`](https://jiangren.com.au/tools/unimate-ai) |
+| **Web 工具** | [`/tools/unimate-ai`](https://jracademy.ai/tools/unimate-ai) |
 | **Chrome 插件 (alpha)** | "UniMate AI Tutor"，T2 学期内测中 |
 | **未来**：iOS App（roadmap） | — |
 
@@ -132,7 +132,7 @@ T2 KPI：付费转化≥5%、$99 销售≥100、插件 D30≥30%。**这是匠�
 
 ## 客服
 
-- **课程数据缺**（"我学校 / 我课没数据"）：[`/contact-sales`](https://jiangren.com.au/contact-sales) 提交
+- **课程数据缺**（"我学校 / 我课没数据"）：[`/contact-sales`](https://jracademy.ai/contact-sales) 提交
 - **答疑质量问题**（"它说的不对"）：在工具里点回答下方 "👎 反馈"
 - **学术诚信 grey area**（"这个能问吗"）：直接问，模型会判断；判断不清楚邮箱 hello@jiangren.com.au
 

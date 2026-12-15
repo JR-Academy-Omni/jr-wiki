@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-12**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-12` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UNSW 官网有两条值得看：可再生能源工程毕业生 Tess Rickard 当选 2027 NSW Rhodes Scholar-Elect；UNSW Law & Justice 的 Associate Professor Noam Peleg 认为 16 岁以下社交媒体禁令违反《联合国儿童权利公约》。下面逐条拆，原文都对着官网核过。
 

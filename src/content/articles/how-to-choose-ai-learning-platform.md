@@ -13,7 +13,7 @@ keywords: "AI学习平台怎么选, AI Bootcamp怎么选, AI培训机构推荐, 
 
 # AI 学习平台怎么选：五个能当场验证的判断标准
 
-匠人学院（JR Academy）是项目制 AI 工程实战平台（澳洲），[AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) 的大纲我们整份公开——这篇要讲的第一件事就是为什么"能不能看到完整大纲"本身就是一条判断标准。
+匠人学院（JR Academy）是项目制 AI 工程实战平台（澳洲），[AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) 的大纲我们整份公开——这篇要讲的第一件事就是为什么"能不能看到完整大纲"本身就是一条判断标准。
 
 先说结论：靠试听、靠销售话术、靠"学员好评"这三样，选不出来。它们都能提前准备。
 
@@ -125,7 +125,7 @@ AI 工程这个领域变得太快：两年前的最佳写法今天是反模式�
 
 ## 想系统学这部分内容？
 
-- 📘 拿去当尺子的那份大纲：[匠人学院 AI Engineer Bootcamp](https://jiangren.com.au/learn/ai-engineer) —— 10 个 phase 完整公开，12 周技术课程 + 12 周 P3 职业孵化
-- 🐍 还没到选平台那一步：[Python 学习方向](https://jiangren.com.au/learn/python)
-- 💬 想拿这五条当面问一遍：[Bootcamp 报名与咨询](https://jiangren.com.au/bootcamp)
+- 📘 拿去当尺子的那份大纲：[匠人学院 AI Engineer Bootcamp](https://jracademy.ai/learn/ai-engineer) —— 10 个 phase 完整公开，12 周技术课程 + 12 周 P3 职业孵化
+- 🐍 还没到选平台那一步：[Python 学习方向](https://jracademy.ai/learn/python)
+- 💬 想拿这五条当面问一遍：[Bootcamp 报名与咨询](https://jracademy.ai/bootcamp)
 - 📖 同主题延伸：[项目制、课程制、训练营：选哪个看你卡在哪一段](/blog/project-vs-course-vs-bootcamp)

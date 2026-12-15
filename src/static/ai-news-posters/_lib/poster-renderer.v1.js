@@ -500,7 +500,7 @@
     }
 
     // Footer
-    drawFooter(ctx, CX, H - OUTER - BORDER - PAD_Y - 80, CW, '📎 jiangren.com.au/blog/ai-daily', articleUrl);
+    drawFooter(ctx, CX, H - OUTER - BORDER - PAD_Y - 80, CW, '📎 jracademy.ai/blog/ai-daily', articleUrl);
   }
 
   /* =========================== Footer（含 QR） =========================== */
@@ -857,7 +857,7 @@ body {
     if (!DATE || !SUMMARY || !NEWS) {
       throw new Error('PosterRenderer.renderAll: DATE / SUMMARY / NEWS 必填');
     }
-    const articleUrl = config.articleUrl || `https://jiangren.com.au/blog/ai-daily-${DATE}`;
+    const articleUrl = config.articleUrl || `https://jracademy.ai/blog/ai-daily-${DATE}`;
     const title = config.title || 'AI 每日头条海报';
 
     injectFonts();

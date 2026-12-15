@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-11-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-11-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-11-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 11 月 2-5 日UQ 官网发布三条消息：教学奖；高速飞行；数字戒断。下面逐条拆，原文都对着官网核过。
 

@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 12 日 UQ News 发了两条：一条是 UQ 牵头的中心静脉导管临床试验，一条是 4 位 UQ 学者当选 ATSE Fellow。下面逐条拆，数字和原文都对着官网核过。
 

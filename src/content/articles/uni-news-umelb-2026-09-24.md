@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-09-24**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-09-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-09-24` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周墨大官网连发三条值得记的新闻：墨大加入 Structural Genomics Consortium，设立大洋洲唯一站点 SGC-Melbourne；2026 年度 Woodward、Marles、Littlejohn 三大研究奖章公布，6 位学者上榜；墨大同时发布第二份《种族主义年度报告》，公开 2025 年的投诉数字。下面逐条拆，数据全部对着官网原文核过。
 

@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 14-15 日 UQ News 发了三条科研稿：路易体病的视觉测试、47 个国家的子宫内膜异位症指南综述、耐热鹰嘴豆的组学育种路径。下面逐条拆，数字和原文都对着官网核过。
 

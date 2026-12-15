@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import manifest from './src/integrations/manifest.js';
 
 export default defineConfig({
-	site: 'https://jiangren.com.au',
+	site: 'https://jracademy.ai',
 	base: '/learn-wiki',
 	output: 'static',
 	trailingSlash: 'always',

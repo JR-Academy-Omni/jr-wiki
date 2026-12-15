@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-01**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-01` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 30 日墨大官网发了两条值得记的消息：2027 年 THE 世界大学排名中，墨大升到全球第 34 位；墨大 PhD 候选人 Josh Nguyen 拿下 Victorian International Education Awards 的 Premier’s Award。下面逐条拆，数字和原文都对着官网核过。
 

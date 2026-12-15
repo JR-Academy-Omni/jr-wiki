@@ -12,7 +12,7 @@ description: "前 7 章没覆盖的零碎问题汇总：登录登不上、视频
 A: 微信内嵌浏览器有时缓存问题。三步排查：
 
 1. 关掉所有微信小程序窗口，重新扫码
-2. 用外部 Safari / Chrome 直接访问 `jiangren.com.au` 用邮箱登录
+2. 用外部 Safari / Chrome 直接访问 `jracademy.ai` 用邮箱登录
 3. 还是不行 → 邮箱 hello@jiangren.com.au + 截图
 
 ### Q: 我换手机了，怎么把账号迁过去
@@ -21,7 +21,7 @@ A: 账号在邮箱不在设备。新设备直接用邮箱 + 密码登录就行�
 
 ### Q: 邮箱忘了 / 密码忘了
 
-A: [`/login`](https://jiangren.com.au/login) → "忘记密码" 输入邮箱发重置链接。如果邮箱也忘了：邮箱 hello@jiangren.com.au + 你最后一次登录的近似时间 + 大概在哪个城市，客服会按 KYC 流程帮找。
+A: [`/login`](https://jracademy.ai/login) → "忘记密码" 输入邮箱发重置链接。如果邮箱也忘了：邮箱 hello@jiangren.com.au + 你最后一次登录的近似时间 + 大概在哪个城市，客服会按 KYC 流程帮找。
 
 ### Q: 同时登录上限是多少
 
@@ -60,7 +60,7 @@ A: 顶部搜索框搜关键词。如果搜不到 → 那篇内容可能：
 - 你记错 URL
 - 或者是英文版，你在中文站
 
-也可以直接 [`/sitemap.xml`](https://jiangren.com.au/sitemap.xml) 看全站 URL 列表。
+也可以直接 [`/sitemap.xml`](https://jracademy.ai/sitemap.xml) 看全站 URL 列表。
 
 ## 工具产品
 
@@ -74,7 +74,7 @@ A:
 
 1. 必须用 Chrome / Edge（不支持 Safari / Firefox）
 2. 装完后右上角拼图图标 → "钉住" 求职匠
-3. 装完不会弹首页，要到 [`/tools/job-hunter`](https://jiangren.com.au/tools/job-hunter) 第一次配置 profile
+3. 装完不会弹首页，要到 [`/tools/job-hunter`](https://jracademy.ai/tools/job-hunter) 第一次配置 profile
 
 ### Q: 牛小匠回答说"不能直接给答案"，但我赶 deadline 急用
 
@@ -87,7 +87,7 @@ A: 这是 by design，不是 bug。学术诚信红线我们守得很硬。两个
 
 ### Q: 牛小匠没我学校 / 我课的数据
 
-A: [`/contact-sales`](https://jiangren.com.au/contact-sales) 提交学校 + 课程代码，**通常 2-4 周加进去**。匠人 IT 辅导员团队按用户呼声排期。
+A: [`/contact-sales`](https://jracademy.ai/contact-sales) 提交学校 + 课程代码，**通常 2-4 周加进去**。匠人 IT 辅导员团队按用户呼声排期。
 
 ## Bootcamp / 课程
 
@@ -100,7 +100,7 @@ A: 14 天内 + 没用过下一档独有功能可换。比如自学买完想升�
 A: 后补两个选项：
 
 1. **回看录播**：cohort live session 都录，错过当周可看回放，但失去群里实时互动
-2. **转下一期**：每个 bootcamp 限 1 次免费转期，[`/account/purchases`](https://jiangren.com.au/account/purchases) 申请
+2. **转下一期**：每个 bootcamp 限 1 次免费转期，[`/account/purchases`](https://jracademy.ai/account/purchases) 申请
 
 ### Q: Bootcamp 完了能拿什么证书
 
@@ -146,7 +146,7 @@ A: 一般 3-5 工作日。**周末 / 澳洲公假**会延长。超过 7 工作�
 匠人产品迭代很快，欢迎提反馈：
 
 - **新功能建议**：邮件 product@jiangren.com.au
-- **内容建议**（想要某门课 / 某个 cert / 某个工具教程）：[`/contact-sales`](https://jiangren.com.au/contact-sales)
+- **内容建议**（想要某门课 / 某个 cert / 某个工具教程）：[`/contact-sales`](https://jracademy.ai/contact-sales)
 - **bug 报告**：邮箱 + 截图 + 复现步骤
 
 公开 issue tracker 还没开放（roadmap 里），暂时走邮箱。

@@ -71,7 +71,7 @@
     "articleUrl": {
       "type": "string",
       "format": "uri",
-      "description": "URL the poster QR code points to. Defaults to https://jiangren.com.au/blog/ai-daily-{date}"
+      "description": "URL the poster QR code points to. Defaults to https://jracademy.ai/blog/ai-daily-{date}"
     },
     "summary": {
       "type": "object",

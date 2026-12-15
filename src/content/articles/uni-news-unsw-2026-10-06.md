@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-06**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-06` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 UNSW 官网 10 月有三条消息值得留学生看看：一项发表在 Nature 的红树林研究、一场关于家用光伏与电池受益分配的讨论，和一位专家谈灾后恢复规划。内容都对着官网原文核过。
 

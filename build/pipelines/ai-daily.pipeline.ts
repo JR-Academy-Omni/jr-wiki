@@ -189,7 +189,7 @@ function renderArticleContent(data: AiDailyData): { html: string; charCount: num
 	const qvItems = quickview.items || deriveQuickviewItems(data);
 	const cta = mp.cta || {};
 	const ctaBig = cta.big || '🎯 想每天 9 点收到 AI 日报？';
-	const ctaSub = cta.sub || '关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jiangren.com.au/blog · 历史日报全开放';
+	const ctaSub = cta.sub || '关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jracademy.ai/blog · 历史日报全开放';
 
 	const parts: string[] = [];
 
@@ -268,7 +268,7 @@ function buildOne(dataFile: string, force: boolean): BuildResult {
 	validate(data, dataFile);
 
 	if (!data.articleUrl) {
-		data.articleUrl = `https://jiangren.com.au/blog/ai-daily-${data.date}`;
+		data.articleUrl = `https://jracademy.ai/blog/ai-daily-${data.date}`;
 	}
 
 	const outDir = join(OUTPUT_BASE, data.date);

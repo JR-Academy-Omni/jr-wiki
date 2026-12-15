@@ -36,7 +36,7 @@ Anthropic 自己在公告里承认了一个尴尬的事实：Claude 最近老宕
 
 现在用 Claude API 做产品的团队，有几件事可以马上做：
 
-1. **加 fallback 逻辑**。Claude 宕机时自动切到 Gemini 或 GPT-5.4，用 [LiteLLM](https://jiangren.com.au/wiki/ai-tools-for-developers) 这类代理层做统一接口。
+1. **加 fallback 逻辑**。Claude 宕机时自动切到 Gemini 或 GPT-5.4，用 [LiteLLM](https://jracademy.ai/wiki/ai-tools-for-developers) 这类代理层做统一接口。
 2. **关注 Bedrock 的 Trainium 推理选项**。如果你的场景对延迟不那么敏感，Trainium 实例的推理成本会比 GPU 实例低。AWS 大概率会推价格激励。
 3. **关注 Claude 配额变化**。更多算力意味着 rate limit 可能会放宽，但短期内企业客户优先级更高。个人开发者和小团队可能要等一等。
 
@@ -44,7 +44,7 @@ Anthropic 自己在公告里承认了一个尴尬的事实：Claude 最近老宕
 
 ### Amazon 投了 250 亿美元会让 Claude 涨价吗
 
-短期不会。Anthropic 目前的定价策略是用价格换市场份额，Opus 4.7 发布时还保持了和 4.6 一样的价格。但长期看，如果 Anthropic 的 [年化营收接近 190 亿美元](https://jiangren.com.au/blog/ai-daily-2026-04-22) 的增长减速，提价就是迟早的事。
+短期不会。Anthropic 目前的定价策略是用价格换市场份额，Opus 4.7 发布时还保持了和 4.6 一样的价格。但长期看，如果 Anthropic 的 [年化营收接近 190 亿美元](https://jracademy.ai/blog/ai-daily-2026-04-22) 的增长减速，提价就是迟早的事。
 
 ### Trainium 芯片和 NVIDIA GPU 比怎么样
 

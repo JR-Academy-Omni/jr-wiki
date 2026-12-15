@@ -101,7 +101,7 @@ description: "AI Engineer 这个岗位是怎么来的、和 ML / Data Scientist 
 7. **生产部署** - latency、cost、observability、限流
 8. **求职** - 简历怎么写、项目怎么做、面试怎么过
 
-每一章都会有具体代码 + 真实工具版本号 + 链接到匠人平台对应的 [Bootcamp](https://jiangren.com.au/bootcamp) 或 [Lab](https://jiangren.com.au/study-center?tab=learn)。
+每一章都会有具体代码 + 真实工具版本号 + 链接到匠人平台对应的 [Bootcamp](https://jracademy.ai/bootcamp) 或 [Lab](https://jracademy.ai/study-center?tab=learn)。
 
 ## 适合谁读
 

@@ -208,6 +208,6 @@ Claude Code 切模型用 `/model` 命令：
 - [Claude Code 实战指南](/wiki/claude-code) — 从安装到 MCP 配置
 - [Claude Opus 4.7 升级指南](/blog/claude-opus-4-7-upgrade-guide) — 上一代旗舰的迁移要点，和这篇对照看
 - [AI 编程工具引爆 App Store](/blog/ai-coding-tools-app-store-boom-2026) — AI 工具怎么实际加速开发
-- [Web 全栈课程](https://jiangren.com.au/campus) — 打好基础再用 AI 工具加速
+- [Web 全栈课程](https://jracademy.ai/campus) — 打好基础再用 AI 工具加速
 
 Fable 5 真正的意义不是"又快又强了"，而是 Anthropic 第一次把"最强能力"和"旗舰主力"分成两层卖——你现在要多做一个判断：这个任务到底值不值最顶那一档的价。本文所有数字来自 Anthropic 官方 [Introducing Claude Fable 5 and Claude Mythos 5](https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5)，发布日 2026 年 6 月 9 日。

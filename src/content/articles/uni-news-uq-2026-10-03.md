@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 UQ 官网有三条值得记的新闻：THE 世界大学排名 2027 中 UQ 上升 7 位至 =73；城市规划学位 2027 年起由 4 年缩短为 3 年；UQ 研究者通过 ARC Future Fellowships 获近 3500 万澳元。下面逐条拆，数字和原文都对着官网核过。
 

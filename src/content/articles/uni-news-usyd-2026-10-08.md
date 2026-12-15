@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-10-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-10-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-10-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 7 日悉尼大学官网有两条新闻：一项由该校牵头的抗癌药研究，和一场荣誉学位典礼。下面逐条拆，原文和细节都对着官网核过。
 

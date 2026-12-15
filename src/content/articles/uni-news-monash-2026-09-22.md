@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-09-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-09-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-09-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 15 日到 18 日，Monash Lens 发了两篇分析文章：一篇谈大学生经济困难现状和公交优惠证扩容提案，明确把国际学生写进覆盖范围；一篇谈交换、实习这类国际化流动经历到底怎么才能变成真实的就业竞争力。下面逐条拆，引文全部对着官网原文核过。
 

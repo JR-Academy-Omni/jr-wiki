@@ -77,6 +77,6 @@ OAuth 是授权协议——你允许第三方应用代表你操作你的账户�
 
 ## JR Academy 相关资源
 
-- [Web 全栈开发课程](https://jiangren.com.au/course/web-full-stack) — 涵盖部署安全和环境变���管理
-- [DevOps 实战 Wiki](https://jiangren.com.au/wiki/devops-handbook) — CI/CD 安全最佳实践
-- [求职面试准备](https://jiangren.com.au/career) — 安全意识是 senior 岗位面试的加分项
+- [Web 全栈开发课程](https://jracademy.ai/course/web-full-stack) — 涵盖部署安全和环境变���管理
+- [DevOps 实战 Wiki](https://jracademy.ai/wiki/devops-handbook) — CI/CD 安全最佳实践
+- [求职面试准备](https://jracademy.ai/career) — 安全意识是 senior 岗位面试的加分项

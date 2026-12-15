@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-16**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-16` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周新南威尔士大学官网有三条值得看：国际生 Term 1 2027 奖学金申请 10 月 30 日截止；9 位 UNSW 学者当选澳大利亚健康与医学科学院 Fellow；UNSW 与 UtmoLight 合作刷新大面积钙钛矿光伏组件效率。下面逐条拆，原文都对着官网核过。
 

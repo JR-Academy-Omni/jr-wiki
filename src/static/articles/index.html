@@ -282,7 +282,7 @@
     <h1>AI <em>文章</em> · 日报 + 原创</h1>
     <div class="sub">
       每天 AEST 09:00 自动产 AI 日报（5 条热点）+ 1-2 篇原创深度文章。
-      点击进入 <code>jiangren.com.au/blog/{slug}</code> 看全文。
+      点击进入 <code>jracademy.ai/blog/{slug}</code> 看全文。
     </div>
     <div class="stats">
       <div class="stat"><div class="n" id="stat-total">–</div><div class="l">TOTAL</div></div>
@@ -305,7 +305,7 @@
 
   <div class="footer">
     数据源：<code>jr-wiki manifest.json</code> · 文章正文：
-    <a href="https://jiangren.com.au/blog">jiangren.com.au/blog</a> ·
+    <a href="https://jracademy.ai/blog">jracademy.ai/blog</a> ·
     产出 skill：<code>.claude/skills/ai-daily-news.md</code>
   </div>
 
@@ -400,7 +400,7 @@ function render(articles) {
         type === 'it-daily' ? 'IT 认证' :
         type === 'uni' ? '大学新闻' : '原创深度';
       const tags = (a.tags || []).slice(0, 4);
-      const url = `https://jiangren.com.au/blog/${a.slug}`;
+      const url = `https://jracademy.ai/blog/${a.slug}`;
 
       // 发稿页 / 海报入口
       // - AI 日报 slug = ai-daily-YYYY-MM-DD → /ai-news-posters/{date}/{mp-article.html | index.html}
@@ -453,7 +453,7 @@ function render(articles) {
     });
   });
 
-  // Card 整体可点（去 jiangren.com.au）；点 .actions 里的 mp-link 走自己的 URL
+  // Card 整体可点（去 jracademy.ai）；点 .actions 里的 mp-link 走自己的 URL
   list.addEventListener('click', (e) => {
     if (e.target.closest('[data-stop]')) return;
     const card = e.target.closest('[data-href]');

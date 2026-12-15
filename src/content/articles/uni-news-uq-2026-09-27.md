@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-09-27**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-09-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-09-27` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 21 日到 24 日，UQ 官网有三条消息值得留学生看看：一个蚊媒疾病疫苗平台拿到首轮资助，一个给试管婴儿治疗人群做的情绪支持网站，和一份保护区旅游态度调查。下面逐条拆，内容都对着官网原文核过。
 

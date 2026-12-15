@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周昆士兰大学官网有两条值得看：UQ 获 ARC 拨款牵头建五个研究和培训中心；游泳与田径两场全国会议在 St Lucia 校区举办。下面逐条拆，原文都对着官网核过。
 

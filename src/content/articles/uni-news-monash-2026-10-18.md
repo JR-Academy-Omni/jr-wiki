@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-18**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-18` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 7 日 Monash 官网发布三条消息：Graduate Certificate of Pharmacist Prescribing 首届 126 人毕业，下一轮申请 10 月 18 日截止；Monash AI Institute 加入 Project Tapestry；ARC 工业转型培训中心 SMaRT-Pack 成立。这三条在上一期日报的统计窗口之外，这里补上。数字和原文都对着官网核过。
 

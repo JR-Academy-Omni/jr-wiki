@@ -14,7 +14,7 @@ keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学
 
 > 学校：**墨尔本大学 / University of Melbourne**
 > 日期：**2026-10-04**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-umelb-2026-10-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-umelb-2026-10-04` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 29 日到 10 月 2 日，墨大官网发了三条科研动态：设计团队与皇家儿童医院合作的 Heartrium 3D 儿童心脏模型；FeBI Technologies 的量子传感铁检测项目获 $2.2 million 联邦资助；墨尔本北部街边原生花园研究。下面逐条拆，数字和原文都对着官网核过。
 

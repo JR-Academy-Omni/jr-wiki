@@ -231,7 +231,7 @@ Familiar：
 - 不放照片、不放年龄、性别、Visa status（可以 visa status 单独问询时再说）
 - 用 Aussie spelling（"colour" 不是 "color"，但代码不用改）
 
-详细见匠人 [简历优化工具](https://jiangren.com.au/tools/job-hunter)。
+详细见匠人 [简历优化工具](https://jracademy.ai/tools/job-hunter)。
 
 ## 链匠人学院的产品矩阵
 
@@ -241,24 +241,24 @@ Familiar：
 
 ### 学习材料（自学免费 / 部分会员）
 
-- [Learn / AI Engineer 方向](https://jiangren.com.au/learn/ai-engineer) - 章节式 + 代码 + 习题
-- [LLM Engineer Lab](https://jiangren.com.au/learn/llm-engineer-handbook) - 8 章交互式 lab，含本地 fine-tune
-- [Prompt Master Lab](https://jiangren.com.au/learn/prompt-master) - Prompt Engineering 实战
-- [Vibe Coding Lab](https://jiangren.com.au/learn/vibe-coding-lab) - Cursor / Claude Code / 各 AI IDE 实战
+- [Learn / AI Engineer 方向](https://jracademy.ai/learn/ai-engineer) - 章节式 + 代码 + 习题
+- [LLM Engineer Lab](https://jracademy.ai/learn/llm-engineer-handbook) - 8 章交互式 lab，含本地 fine-tune
+- [Prompt Master Lab](https://jracademy.ai/learn/prompt-master) - Prompt Engineering 实战
+- [Vibe Coding Lab](https://jracademy.ai/learn/vibe-coding-lab) - Cursor / Claude Code / 各 AI IDE 实战
 
 ### Bootcamp（live cohort）
 
-- [AI Engineer Bootcamp](https://jiangren.com.au/program-course/ai-engineer-bootcamp) - 4 周 cohort，含 RAG / Agent / 部署项目
-- [AI Engineer (RAG)](https://jiangren.com.au/program-course/ai-engineer-rag) - 自学版，专注 RAG
+- [AI Engineer Bootcamp](https://jracademy.ai/program-course/ai-engineer-bootcamp) - 4 周 cohort，含 RAG / Agent / 部署项目
+- [AI Engineer (RAG)](https://jracademy.ai/program-course/ai-engineer-rag) - 自学版，专注 RAG
 
 ### 求职工具
 
-- [求职匠 Job Hunter](https://jiangren.com.au/tools/job-hunter) - 简历优化 + JD 匹配 + AI 面试模拟
-- [面试问题库](https://jiangren.com.au/job-interview/process) - 各公司真实面经
+- [求职匠 Job Hunter](https://jracademy.ai/tools/job-hunter) - 简历优化 + JD 匹配 + AI 面试模拟
+- [面试问题库](https://jracademy.ai/job-interview/process) - 各公司真实面经
 
 ### 认证
 
-- [AWS AI Practitioner / ML Engineer](https://jiangren.com.au/certifications) - 给你简历加客观信号
+- [AWS AI Practitioner / ML Engineer](https://jracademy.ai/certifications) - 给你简历加客观信号
 
 ## 写在最后
 

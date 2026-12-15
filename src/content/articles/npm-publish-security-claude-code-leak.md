@@ -230,8 +230,8 @@ Claude Code 的情况更极端——source map 指向了一个外部 zip 包，�
 
 ## JR Academy 相关资源
 
-- [Claude Code 工作流指南](https://jiangren.com.au/blog/claude-code-workflow) — 了解 Claude Code 的正确打开方式
-- [JR Academy DevOps 课程](https://jiangren.com.au/course/devops) — 系统学习 CI/CD、安全发布流程和云原生部署
+- [Claude Code 工作流指南](https://jracademy.ai/blog/claude-code-workflow) — 了解 Claude Code 的正确打开方式
+- [JR Academy DevOps 课程](https://jracademy.ai/course/devops) — 系统学习 CI/CD、安全发布流程和云原生部署
 - [Gemma 4 开发者指南](/content/articles/gemma-4-developer-guide) — 用开源模型构建你的 AI 应用
 
 ---

@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-09-26**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-09-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-09-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周阿德莱德大学官网有三条值得记的新闻：针对 Whyalla 钢厂高炉关闭，学校推出免费预科、文凭路径和扩大的助学金与奖学金；与 Adelaide Crows 合办的 Diploma in Sport Management 首批毕业生拿到 AFC 职位；一项汇总 157 篇系统综述的新研究发现运动的止痛效果不输常见药物。下面逐条拆，数字和原文都对着官网核过。
 

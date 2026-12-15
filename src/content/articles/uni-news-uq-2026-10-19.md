@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周昆士兰大学官网有两条值得看：三位 UQ 研究者讲怎么避免把爬行动物的真菌病带到不同地点；2026 UQ Alumni Award 公布获奖名单。下面逐条拆，原文都对着官网核过。
 

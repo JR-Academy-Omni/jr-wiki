@@ -201,7 +201,7 @@ Thought: 现在 cross-check
 | **AutoGen (Microsoft)** | conversation-based | 多 agent 互相讨论 |
 | **OpenAI Swarm** | 极简、官方出 | OpenAI 生态 |
 
-**新手起步推荐 CrewAI**：上手最快，代码最清。匠人 [Vibe Coding Lab](https://jiangren.com.au/learn/vibe-coding-lab) 有 CrewAI 实战教程。
+**新手起步推荐 CrewAI**：上手最快，代码最清。匠人 [Vibe Coding Lab](https://jracademy.ai/learn/vibe-coding-lab) 有 CrewAI 实战教程。
 
 ```python
 from crewai import Agent, Task, Crew

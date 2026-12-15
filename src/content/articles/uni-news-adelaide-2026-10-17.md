@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-17**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周阿德莱德大学官网有两条值得看：Roseworthy 校区埋了 50 年的时间胶囊 10 月 17 日开封；Dr Sarah Halliday 团队分析 2.1 万多份南澳学生问卷，发现朋辈归属感比单个挚友更能预测韧性。下面逐条拆，原文都对着官网核过。
 

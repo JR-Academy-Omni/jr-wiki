@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-09-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-09-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-09-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 22-23 日，UQ News 连发三条：全球矿产安全中心联合 Inter IKEA 发起 Coalition for Responsible Sand and Silicates、商学院教授 Stan Karanasios 撰文谈 AI 全球监管该长什么样、Queensland Brain Institute 两个衍生公司合计拿到 400 万澳元推进痴呆症疗法。下面逐条拆，数据全部对着官网原文核过。
 

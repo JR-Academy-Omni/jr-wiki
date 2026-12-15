@@ -7,7 +7,7 @@ order: 1
 
 ## 报名步骤
 
-1. 访问 [jiangren.com.au/courses](https://jiangren.com.au/courses) 浏览课程
+1. 访问 [jracademy.ai/courses](https://jracademy.ai/courses) 浏览课程
 2. 点击感兴趣的课程进入详情页
 3. 点击「立即报名」按钮
 4. 注册账号（支持微信/邮箱）

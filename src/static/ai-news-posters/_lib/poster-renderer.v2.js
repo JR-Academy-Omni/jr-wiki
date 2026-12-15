@@ -1111,7 +1111,7 @@ body {
     if (!DATE || !SUMMARY || !NEWS) {
       throw new Error('PosterRenderer.renderAll: DATE / SUMMARY / NEWS 必填');
     }
-    const articleUrl = config.articleUrl || `https://jiangren.com.au/blog/ai-daily-${DATE}`;
+    const articleUrl = config.articleUrl || `https://jracademy.ai/blog/ai-daily-${DATE}`;
     const title = config.title || 'AI 每日头条海报';
     const flexHeight = !!config.FLEX_HEIGHT;
     const tiers = config.HEIGHT_TIERS || DEFAULT_HEIGHT_TIERS;

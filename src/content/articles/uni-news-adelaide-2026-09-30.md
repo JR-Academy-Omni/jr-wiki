@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-09-30**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-09-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-09-30` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周阿德莱德官网有两条值得记的新闻：Adelaide University 9 月 29 日至 10 月 7 日举办首届毕业典礼，约 4720 名学生毕业，并颁出第一个荣誉博士；研究团队启动一个到 2031 年的项目，为社区开发应对气候悲伤的心理健康工具包。下面逐条拆，数字和原文都对着官网核过。
 

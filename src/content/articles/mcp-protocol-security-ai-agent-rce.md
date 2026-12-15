@@ -83,6 +83,6 @@ OX Security 开源了检测工具，能扫描你的 MCP server 配置有没有�
 
 这个漏洞的核心是**安全意识和 DevOps 实践**。如果你想系统学习：
 
-- [DevOps 课程](https://jiangren.com.au/devops) — 覆盖容器化、CI/CD 安全、基础设施即代码
-- [Cybersecurity 学习路线](https://jiangren.com.au/wiki/cybersecurity-roadmap) — 从 OWASP Top 10 到供应链攻击防护
-- [AI 工具实战 Wiki](https://jiangren.com.au/wiki) — AI agent 开发最佳实践持续更新中
+- [DevOps 课程](https://jracademy.ai/devops) — 覆盖容器化、CI/CD 安全、基础设施即代码
+- [Cybersecurity 学习路线](https://jracademy.ai/wiki/cybersecurity-roadmap) — 从 OWASP Top 10 到供应链攻击防护
+- [AI 工具实战 Wiki](https://jracademy.ai/wiki) — AI agent 开发最佳实践持续更新中

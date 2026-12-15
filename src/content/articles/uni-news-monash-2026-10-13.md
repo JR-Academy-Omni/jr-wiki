@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-13**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-13` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 12 日 Monash Lens 刊发两篇学者文章：一篇分析 11 月 28 日的维州大选，一篇回顾 1926 年《禁奴公约》并梳理各国立法缺口。两篇都是作者观点，不是学校立场。下面逐篇拆，数字和原文都对着官网核过。
 

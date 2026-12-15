@@ -70,10 +70,10 @@ Cursor 对 iOS 原生开发的支持非常好。打开 Xcode 项目，在 Cursor
 
 ### 没有编程基础能用 AI 做 app 吗？
 
-能做出能跑的 demo，但要做出能上架、稳定运行的产品，还是需要基本的编程概念——至少要懂状态管理、异步操作、网络请求这些。JR Academy 的 [Web 全栈课程](https://jiangren.com.au/campus) 能帮你快速补上这些基础。
+能做出能跑的 demo，但要做出能上架、稳定运行的产品，还是需要基本的编程概念——至少要懂状态管理、异步操作、网络请求这些。JR Academy 的 [Web 全栈课程](https://jracademy.ai/campus) 能帮你快速补上这些基础。
 
 ## JR Academy 相关资源
 
 - [AI 编程工具入门指南](/wiki/ai-coding-tools) — Claude Code、Cursor 实操教程
-- [React 课程](https://jiangren.com.au/campus) — 学完直接用 AI 工具加速开发
+- [React 课程](https://jracademy.ai/campus) — 学完直接用 AI 工具加速开发
 - [求职指南](/blog) — 如何在简历里展示 AI 辅助开发经验

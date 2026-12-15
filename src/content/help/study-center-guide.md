@@ -7,7 +7,7 @@ order: 2
 
 ## 学习中心在哪
 
-登录后访问 [jiangren.com.au/study-center](https://jiangren.com.au/study-center)
+登录后访问 [jracademy.ai/study-center](https://jracademy.ai/study-center)
 
 ## 功能模块
 

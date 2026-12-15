@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-12-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-12-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-12-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 12 月 2 日 Monash 官网同天发布三条科研相关消息：5 位研究者入选 Superstars of STEM 2027-2028；学校获 1900 万澳元 MRFF 经费；Susan Davis 教授团队发现 40 岁以上绝经前女性心理健康得分比十年前低近 12%。
 

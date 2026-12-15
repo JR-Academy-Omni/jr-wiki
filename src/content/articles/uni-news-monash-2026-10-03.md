@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Monash 官网有三条值得记：THE 世界大学排名 2027 的结果；2026 维州国际教育奖上两位国际学生拿下年度奖；还有一份关于澳洲家庭用能背后信任、安全与控制的新报告。下面逐条拆，数字和原文都对着官网核过。
 

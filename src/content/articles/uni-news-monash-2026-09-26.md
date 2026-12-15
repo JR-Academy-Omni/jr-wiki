@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-09-26**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-09-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-09-26` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Monash 官网有三条值得记的新闻：医学生 Eliza O'Sullivan 入选维多利亚州 2027 年罗德学者；新课程 Bachelor of Allied Health 将在三个乡村校区开课；Hudson Institute of Medical Research 拟整体并入 Monash，目前处于方案阶段。下面逐条拆，数字和原文都对着官网核过。
 

@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-19**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-19` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周阿德莱德大学官网有两条值得看：物理治疗专业最后一年的学生在网球赛提供免费场边理疗；Dr Sabrina Sghirripa 的研究讨论创伤经历与认知衰老。下面逐条拆，原文都对着官网核过。
 

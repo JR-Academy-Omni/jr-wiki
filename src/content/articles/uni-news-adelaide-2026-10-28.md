@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-28**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-28` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 26 日至 27 日阿德莱德大学官网发布三条消息：学校与越南 HUST 在河内启用合作中心，联合项目学生毕业拿两校学位；QuaNTeG 团队提出 SQUID 传感器新设计；与 SAHMRI 的研究显示 asciminib 一周内对 CML 致癌蛋白的压制强于现有药物。下面逐条拆，原文都对着官网核过。
 

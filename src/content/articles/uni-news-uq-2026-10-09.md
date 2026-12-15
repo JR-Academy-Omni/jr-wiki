@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-09**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-09` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 UQ News 10 月 8 日发了三条值得看的：残障包容小组成立十年，自报残障的学生从约 4% 升到 12% 以上；心理学院调查发现地方议员把支持更强气候行动的公众比例估成 61%，实际是 83%；一篇分析文章梳理了昆州打击非法烟草的数据。下面逐条拆，数字和原文都对着官网核过。
 

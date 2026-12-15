@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-15**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-15` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 13-14 日 Adelaide University 官网发了两条科研稿：一条是 Roseworthy 1976 年封存的小麦真菌样本即将开封，一条是 745 位中老年人的认知储备研究。下面逐条拆，数字和原文都对着官网核过。
 

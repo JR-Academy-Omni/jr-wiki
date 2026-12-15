@@ -14,7 +14,7 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 > 学校：**悉尼大学 / University of Sydney**
 > 日期：**2026-09-23**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-usyd-2026-09-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-usyd-2026-09-23` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 9 月 21-22 日，悉尼大学官网连发多条消息，其中三条对留学生最有参考价值：与中国国家留学基金委续签博士联合培养合作、新州部长揭幕的新 Careers Centre、以及刚启用的癌症单细胞蛋白质组学实验室。下面逐条拆，数据全部对着官网原文核过。
 

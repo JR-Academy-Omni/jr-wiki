@@ -14,7 +14,7 @@ keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新�
 
 > 学校：**莫纳什大学 / Monash University**
 > 日期：**2026-10-08**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-monash-2026-10-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-monash-2026-10-08` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周 Monash Lens 有两条值得记：一篇解读澳洲高等法院对 Mount Pleasant 煤矿扩建案的裁决，一篇把 1994 年和 2026 年悉尼的酒吧突击检查放在一起看。下面逐条拆，数字和原文都对着官网核过。
 

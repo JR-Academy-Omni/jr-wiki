@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-22**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-22` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周阿德莱德大学官网有三条值得看：团队综述了废料衍生燃料在水泥业的研究；PBS 数据估算约 240 万老年人被配发风险重叠的药物；一个面向非主流教育高中生的项目规模翻了三倍。下面逐条拆，原文都对着官网核过。
 

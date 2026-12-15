@@ -14,7 +14,7 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 
 > 学校：**昆士兰大学 / University of Queensland**
 > 日期：**2026-10-17**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-uq-2026-10-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-uq-2026-10-17` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 这周昆士兰大学官网有两条值得看：St Lucia 校区的 Social Sciences Building 改名纪念前校监 Peter Varghese AO；UQ 在 SCOPR 商业化调查中位居澳新前列。下面逐条拆，原文都对着官网核过。
 

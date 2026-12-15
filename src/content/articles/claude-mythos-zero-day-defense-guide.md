@@ -128,8 +128,8 @@ Anthropic 的承诺是"协调披露"——发现的零日会先通报给厂商�
 
 想系统学习现代 DevSecOps 和 AI 时代的安全工程，可以看看：
 
-- [JR Academy 全栈开发训练营](https://jiangren.com.au/course)：包含安全编码、CI/CD、依赖管理的完整模块
-- [JR Wiki 工程实践指南](https://jiangren.com.au/wiki)：免费的工程师成长路线图，含安全章节
-- [JR Academy 一对一职业辅导](https://jiangren.com.au/mentor)：需要安全方向转型可以预约咨询
+- [JR Academy 全栈开发训练营](https://jracademy.ai/course)：包含安全编码、CI/CD、依赖管理的完整模块
+- [JR Wiki 工程实践指南](https://jracademy.ai/wiki)：免费的工程师成长路线图，含安全章节
+- [JR Academy 一对一职业辅导](https://jracademy.ai/mentor)：需要安全方向转型可以预约咨询
 
-也欢迎在 [JR Academy 博客](https://jiangren.com.au/blog) 持续关注我们的 AI 与安全工程内容。
+也欢迎在 [JR Academy 博客](https://jracademy.ai/blog) 持续关注我们的 AI 与安全工程内容。

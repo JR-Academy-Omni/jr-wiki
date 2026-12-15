@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-12-03**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-12-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-12-03` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 本周 Adelaide University 官网三条消息：一项解剖学研究、一项通信芯片成果和一个癌症成像中心。下面逐条拆，原文都对着官网核过。
 

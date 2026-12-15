@@ -8,7 +8,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 ## 账户管理一张图
 
 ```
-[`/account`](https://jiangren.com.au/account) — 学员中心总入口
+[`/account`](https://jracademy.ai/account) — 学员中心总入口
    ├── /profile        基本信息
    ├── /billing        会员订阅 + 历史账单
    ├── /purchases      Bootcamp / cert 一次性购买
@@ -52,7 +52,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 如果检测到货币不对（VPN 用户常见），可以：
 
 1. URL 加 query 参数：`?currency=USD` （会写 cookie 30 天）
-2. 或者 [`/account/preferences`](https://jiangren.com.au/account/preferences) 手动选
+2. 或者 [`/account/preferences`](https://jracademy.ai/account/preferences) 手动选
 
 ⚠️ **微信内嵌浏览器** 跳过自动检测（路由 IP 不准），默认 AUD，可以手动切。
 
@@ -64,7 +64,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 | 年度订阅 | 自动续 | 每年在购买日自动扣，**到期前 7 天邮件提醒** |
 | Bootcamp 一次性 | — | 不自动续 |
 
-[`/account/billing`](https://jiangren.com.au/account/billing) 可以一键关闭自动续订。关闭后服务继续到当前周期结束。
+[`/account/billing`](https://jracademy.ai/account/billing) 可以一键关闭自动续订。关闭后服务继续到当前周期结束。
 
 ## 取消 / 退订流程
 
@@ -76,7 +76,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ### 退订（要钱回来）
 
-按 [Refund Policy](https://jiangren.com.au/refund-policy) 处理。简单版：
+按 [Refund Policy](https://jracademy.ai/refund-policy) 处理。简单版：
 
 | 服务类型 | 退订规则 |
 |---------|---------|
@@ -113,7 +113,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ## 邀请好友 / Referral
 
-[`/account/referral`](https://jiangren.com.au/account/referral) 拿到你的邀请码：
+[`/account/referral`](https://jracademy.ai/account/referral) 拿到你的邀请码：
 
 - 你邀请的人首次付费 → 你的会员延 30 天
 - TA 用你的邀请码注册 → TA 自己也送 14 天免费 Trial
@@ -123,10 +123,10 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 ## 安全 / Privacy
 
 - **密码**：bcrypt 哈希，不可逆
-- **2FA**：[`/account/security`](https://jiangren.com.au/account/security) 可开
+- **2FA**：[`/account/security`](https://jracademy.ai/account/security) 可开
 - **登录历史**：能看每次登录时间 / IP / 设备，异常可一键登出全部
-- **数据导出**：按 GDPR / 澳洲 Privacy Act，[`/account/data-export`](https://jiangren.com.au/account/data-export) 可申请导出你的全部数据（24-48h 邮件给 ZIP）
-- **删除账号**：[`/account/delete`](https://jiangren.com.au/account/delete)，删后 30 天内可恢复，过 30 天物理删
+- **数据导出**：按 GDPR / 澳洲 Privacy Act，[`/account/data-export`](https://jracademy.ai/account/data-export) 可申请导出你的全部数据（24-48h 邮件给 ZIP）
+- **删除账号**：[`/account/delete`](https://jracademy.ai/account/delete)，删后 30 天内可恢复，过 30 天物理删
 
 ## 账单遇到问题
 
@@ -142,6 +142,6 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 - **支付 / 账单 / 退订**：邮箱 hello@jiangren.com.au + 订单号（必填）
 - **账号被盗 / 异常登录**：紧急联系，标题写 "URGENT"
-- **企业 / 团购方案**：[`/contact-sales`](https://jiangren.com.au/contact-sales)
+- **企业 / 团购方案**：[`/contact-sales`](https://jracademy.ai/contact-sales)
 
 下一章是 FAQ 兜底，不在前面章节的零碎问题都汇总在那。

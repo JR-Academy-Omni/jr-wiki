@@ -46,7 +46,7 @@ UMelb 地球科学团队 4 月在《Australian Journal of Earth Sciences》发�
 | 教育承诺 | 包过 / 保录取 / 稳上 | 未检出 |
 | 引流 | 加V / VX / 公众号 / 二维码 | 未检出（仅 p1/p5 出现「评论区扣 1」合规互动话术） |
 | AI 味 | 首先其次最后 / 值得注意 / 综上所述 | 未检出（开头直接进入事实，无空洞铺垫） |
-| 封号红线 | JR Academy / 匠人学院 / jiangren.com / 站外域名 / 二维码 | 未检出于 xhsCopy 与 drafts；mp.cta 内的「JR Academy 公众号 / jiangren.com.au/blog」为公众号合规自家引流 |
+| 封号红线 | JR Academy / 匠人学院 / jiangren.com / 站外域名 / 二维码 | 未检出于 xhsCopy 与 drafts；mp.cta 内的「JR Academy 公众号 / jracademy.ai/blog」为公众号合规自家引流 |
 | 医疗化妆品 | 治疗 / 速效 / 纯天然 | 未检出（无医疗条目） |
 | 政治金融 | 保本 / 稳赚 / 荐股 | 未检出 |
 

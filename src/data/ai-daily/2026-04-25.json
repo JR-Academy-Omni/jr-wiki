@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "date": "2026-04-25",
   "theme": "neobrut",
-  "articleUrl": "https://jiangren.com.au/blog/ai-daily-2026-04-25",
+  "articleUrl": "https://jracademy.ai/blog/ai-daily-2026-04-25",
   "summary": {
     "slug": "digest",
     "frameLabel": "P0 · 合集 <em>· Top 5 一图看完</em>",
@@ -436,7 +436,7 @@
         "paragraphs": [
           "印第安纳大学 Kelley 商学院 04-16 宣布，把原本只面向校内学生和员工的 GenAI 101 课程，对全球公众完全免费开放。这门课从 2025 年 8 月在校内开课至今，已经累计招收超过 11.4 万学生，是目前最大规模的研究型大学官方 GenAI 课程之一。课程内容是 8 个模块 / 16 节课，覆盖 prompt engineering、数据叙事 (data storytelling)、AI 生成内容的事实核查 (fact-checking)、伦理使用、跨工作场景的 GenAI 应用。课程内置一个名叫 Crimson 的实时 AI 学习助教，学员可以随时问问题；通过课程后还颁发可写简历的证书。",
           "为什么这门课比一般免费 AI 课值得读？三个原因。第一，它由顶级研究型大学的商学院官方推出，不是 YouTube 网红、不是 Coursera 上来路不明的「AI 大师课」 —— 写在 LinkedIn 和简历上立得住，HR 一查就能查到。第二，课程内容刻意做成「不绑定单一厂商」 —— 同时教 Google Gemini 和 OpenAI ChatGPT，避免学完只会用一家工具。第三，配套了一个对话式 AI 助教 Crimson，相当于把课程嵌进了一个支持问答的学习环境，比单纯看视频效果好得多。这种「大学 + 实时 AI 助教 + 免费 + 颁证」的组合，在目前的免费 AI 课程市场里属于稀缺供给。",
-          "实操建议：如果你是非技术背景但想系统学一下 GenAI，这门课是 2026 年低成本上车的最优解 —— 完全免费、结构完整、有证书、可写简历。学完之后建议立刻配合 JR Academy 的 <a href=\"https://jiangren.com.au/learn/prompt-master\">Prompt Master 学习路径</a>，把 prompt 能力从「单次提问」升级到「prompt 工程 + agent 工作流」组合能力栈 —— 后者才是 2026 求职市场真正稀缺的技能。如果你已经有技术背景，建议跳过 GenAI 101 直接学 <a href=\"https://jiangren.com.au/learn/ai-engineer\">AI Engineer 路径</a> + Anthropic / OpenAI 官方 cookbook。"
+          "实操建议：如果你是非技术背景但想系统学一下 GenAI，这门课是 2026 年低成本上车的最优解 —— 完全免费、结构完整、有证书、可写简历。学完之后建议立刻配合 JR Academy 的 <a href=\"https://jracademy.ai/learn/prompt-master\">Prompt Master 学习路径</a>，把 prompt 能力从「单次提问」升级到「prompt 工程 + agent 工作流」组合能力栈 —— 后者才是 2026 求职市场真正稀缺的技能。如果你已经有技术背景，建议跳过 GenAI 101 直接学 <a href=\"https://jracademy.ai/learn/ai-engineer\">AI Engineer 路径</a> + Anthropic / OpenAI 官方 cookbook。"
         ],
         "sourceHtml": "来源：<a href=\"https://news.iu.edu/live/news/49928-iu-opens-its-free-generative-ai-course-to-anyone\">IU News</a> · <a href=\"https://www.ipm.org/2026-04-17/ius-free-online-generative-ai-course-now-open-to-anyone\">IPM Indiana</a>"
       }
@@ -461,7 +461,7 @@
     },
     "cta": {
       "big": "🎯 想每天 9 点收到 AI 日报？",
-      "sub": "关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jiangren.com.au/blog · 历史日报全开放"
+      "sub": "关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jracademy.ai/blog · 历史日报全开放"
     }
   }
 }

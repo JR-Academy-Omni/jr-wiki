@@ -14,7 +14,7 @@ keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, �
 
 > 学校：**阿德莱德大学 / University of Adelaide**
 > 日期：**2026-10-10**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-adelaide-2026-10-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-adelaide-2026-10-10` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 Adelaide University 官网这周有两条值得留意：SAiGENCI 团队的胰腺癌研究发表于 Nature Communications；研究奖学金页面显示 CSC 联合项目和 GRTS 第一轮已开放。下面逐条拆，日期和数字都对着官网核过。
 

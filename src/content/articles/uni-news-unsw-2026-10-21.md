@@ -14,7 +14,7 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 > 学校：**新南威尔士大学 / UNSW Sydney**
 > 日期：**2026-10-21**
-> 同步素材：公众号发稿页见 `https://jiangren.com.au/blog/uni-news-unsw-2026-10-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
+> 同步素材：公众号发稿页见 `https://jracademy.ai/blog/uni-news-unsw-2026-10-21` 对应运营链路，官网 blog 为这篇 markdown 正文。
 
 10 月 14 日至 16 日 UNSW 官网发布三条消息：学业预警工具 Academic Success Monitor 在 2026 Australian Good Design Awards 拿金奖；e61-UNSW 的研究显示 GST 的累退性取决于收入怎么衡量；心理学教授 Steve Most 的 ARC 项目研究 effort aversion。下面逐条拆，原文都对着官网核过。
 
