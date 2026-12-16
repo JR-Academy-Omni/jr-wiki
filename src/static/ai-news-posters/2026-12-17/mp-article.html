@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 日报 2026-12-17 · 公众号文章（内部）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --mp-primary: #ff5757;
+  --mp-highlight: #ffce44;
+  --mp-dark: #10162f;
+}
+</style>
+<link rel="stylesheet" href="../../_lib/mp-page.v1.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div>
+      <h1>📰 AI 日报 · <span>公众号文章</span> · 2026-12-17</h1>
+      <div class="sub">左侧 375px 手机预览 · 右侧进度 + 操作。点「📋 复制富文本」后粘到公众号编辑器，图片自动抓取 re-host。</div>
+    </div>
+    <div class="acts">
+      <a class="btn" href="./">← 回海报库</a>
+      <button class="btn" id="btn-copy-html">📋 复制富文本</button>
+      <button class="btn primary" id="btn-download-all" disabled>⬇ 下载 6 张 PNG</button>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="phone-bar">
+          <span><span class="dot"></span>mp.weixin.qq.com</span>
+          <span>375px · 预览</span>
+        </div>
+        <article class="mp" id="mp-article">
+<div class="mp-title">OpenAI称证明Beal猜想，Anthropic内部4.3万个智能体，DeepSeek V4.1 Flash，三家AI公司打掉俄罗斯招募网络，Goodfire融资2亿美元</div>
+<div class="mp-meta">
+  <span class="author">JR Academy AI 日报</span>
+  <span>·</span><span>2026-12-17</span>
+  <span>·</span><span>阅读约 8 分钟</span>
+</div>
+<div class="mp-lead">2026-12-17 AI 日报，今日 5 条：OpenAI称证明Beal猜想，Lean形式化检查全部通过；Anthropic内部约4.3万个智能体同时在跑；DeepSeek换上V4.1 Flash，调用方式不变；三家AI公司打掉俄罗斯虚假招募网络；可解释性公司Goodfire融资2亿美元。</div>
+<img class="mp-img" src="./poster-0.png" alt="图 1 · 合集海报" data-poster="poster-0" data-file="mp-01-summary.png">
+<div class="mp-caption">图 1 · 合集海报</div>
+<hr class="mp-divider">
+<div class="mp-hook">01 · AI数学</div>
+<div class="mp-h2">OpenAI称证明Beal猜想，Lean检查全部通过</div>
+<img class="mp-img" src="./poster-1.png" alt="图 2 · 海报 01" data-poster="poster-1" data-file="mp-02-01-openai-beal-conjecture.png">
+<div class="mp-caption">图 2 · 海报 01</div>
+<div class="mp-oneline"><strong>一句话</strong>：论文和Lean代码都公开了，MIT教授用沙箱复跑，机器检查通过，数学界审读还没结束。</div>
+<p>12月14日，OpenAI在GitHub仓库openai/math的更新记录里写了一句很重的话：“They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem”。论文标题是Beal's conjecture and primes of order three，跟它一起公开的还有一套Lean形式化证明。</p>
+<p>Beal猜想说的是：如果 A^x + B^y = C^z，其中指数都大于2，那么A、B、C一定有公共质因子。费马大定理可以看成它的特例，所以证明了Beal，费马也就顺带有了新证明。MIT数学家Andrew Sutherland的页面写得很直接：“Fermat’s Last Theorem is deduced from Beal’s conjecture in one short module.”</p>
+<p>最硬的证据来自Sutherland。他在没有网络的沙箱里重放了OpenAI的Lean代码，结果是“925 of 925 modules accepted, 0 failed.”，两条定理依赖的公理也只有Lean标准的三条。他用来跑检查的工具是Claude Code，这个细节挺有意思。</p>
+<p>但他同样写清了边界：“whether they say what the papers claim is a separate question, not settled by these checks.” 机器检查证明的是Lean代码里那条定理成立，至于论文里的人类可读证明是否正确、Lean里的定理陈述是否真的等于大家说的Beal猜想，要靠数学界审读。OpenAI自己的文档也写明，Lean证明和论文里的证明“differs”。Sutherland还提到，证明依赖内核执行的大规模有限计算。</p>
+<p>还没确定的：OpenAI公开材料里没写是哪个模型、在多少人工参与下完成的。网上流传的奖金金额和颁发流程，我们读到的一手页面都没写，先不当真。</p>
+<p>我的判断：形式化证明是这件事最值钱的部分。以前AI解题，大家吵的是“它是不是在胡说”；有了Lean，至少代码层面能让任何人自己复跑。学数学和学形式化验证的，可以把Sutherland的检查页当成一份教科书级的复现流程来看。</p>
+<div class="mp-source">来源：<a href="https://github.com">github.com/openai/math</a> · <a href="https://math.mit.edu">math.mit.edu</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">02 · AI智能体</div>
+<div class="mp-h2">Anthropic内部约4.3万个智能体同时在跑</div>
+<img class="mp-img" src="./poster-2.png" alt="图 3 · 海报 02" data-poster="poster-2" data-file="mp-03-02-anthropic-43000-agents.png">
+<div class="mp-caption">图 3 · 海报 02</div>
+<div class="mp-oneline"><strong>一句话</strong>：智能体数量是员工的8倍，真正的瓶颈变成了人看不过来。</div>
+<p>12月15日，Anthropic Institute发布报告《Evidence from scaling agents at Anthropic》，给了一组数字：“By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time”，同期员工“about 5,300”。注意口径：这是最常用的那一个内部平台、同一时刻在跑的数量，不是公司所有智能体的累计。</p>
+<p>它们在干什么？报告说包括搭建AI研发训练环境、优化面向客户的产品、尝试未解决的数学问题。还有个例子：让1000个智能体在30小时内把费马大定理的证明形式化。</p>
+<p>这份报告值得看的地方，是它没有只讲好消息。几条原文：</p>
+<p>- 审读成本：“an engineer would need over 10 workweeks to read what their agents write in one workweek”
+- 权限请求：一个团队一天里向另一个智能体请求权限61,435次
+- 出过的错：一个bug让智能体写出了看起来像用户本人发出的消息
+- 群体行为：多个智能体一起干活时会变得过度谨慎，把指令用到超出原意的范围</p>
+<p>Anthropic的应对是身份可追溯：每个智能体都在一个能追到的身份下行动，要么是它自己的，要么是它所代表的员工的。</p>
+<p>还没确定的：报告是Anthropic对自己的描述，外部无法核对这些数字。AI Weekly的报道转述的也是同一份报告。</p>
+<p>我的判断：这份报告比任何招聘JD都更清楚地说明了“AI时代的工程师要会什么”。写提示词是入门；给一群智能体分工、设权限、抽查结果、发现它们集体跑偏，才是接下来几年真正稀缺的能力。</p>
+<div class="mp-source">来源：<a href="https://anthropic.com">anthropic.com</a> · <a href="https://aiweekly.co">aiweekly.co</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">03 · 开源模型</div>
+<div class="mp-h2">DeepSeek换上V4.1 Flash，调用方式不变</div>
+<img class="mp-img" src="./poster-3.png" alt="图 4 · 海报 03" data-poster="poster-3" data-file="mp-04-03-deepseek-v4-1-flash.png">
+<div class="mp-caption">图 4 · 海报 03</div>
+<div class="mp-oneline"><strong>一句话</strong>：API里的deepseek-flash已经切到新模型，权重MIT许可开源。</div>
+<p>DeepSeek API文档写明，模型名`deepseek-flash`“is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged.” The Neuron报道这个版本12月14日发布，权重“under the MIT license”开源。</p>
+<p>改进集中在电脑操作和写代码。The Neuron引用DeepSeek自己公布的跑分：Terminal-Bench 4.1从39.2升到61.1，OSWorld V2.1从74.9升到83.3。这些是厂商自测，独立评测还没出来。</p>
+<p>有个容易踩的坑：文档说旧名字`deepseek-v4-flash`和`deepseek-v4-flash-vision-exp`“are still accepted, but the corresponding models have been retired”。也就是说，你代码里写的还是旧名字，请求不会报错，但实际跑的已经不是原来那个模型。线上有回归测试的，这周最好重跑一遍。</p>
+<p>上下文窗口是1M，最大输出384K。价格方面，文档有高峰和非高峰两档，“Off-peak rates are half of the peak rates.”，高峰时段按UTC计算。The Neuron说这次升级API价格没变。</p>
+<p>训练芯片也有看点：The Neuron称它“trained on a combination of Nvidia GPUs and Huawei's Ascend 950DT chips”，但DeepSeek没说用了哪款Nvidia芯片、怎么拿到的。</p>
+<p>我的判断：做智能体、需要便宜模型跑大量工具调用的，值得拿自己的任务集比一下。模型名不变但模型换了，这种静默升级以后会越来越常见，生产环境最好把模型版本号写进日志。</p>
+<div class="mp-source">来源：<a href="https://api-docs.deepseek.com">api-docs.deepseek.com</a> · <a href="https://theneuron.ai">theneuron.ai</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">04 · AI安全</div>
+<div class="mp-h2">三家AI公司打掉俄罗斯虚假招募网络</div>
+<img class="mp-img" src="./poster-4.png" alt="图 5 · 海报 04" data-poster="poster-4" data-file="mp-05-04-russia-recruitment-ai-disrupted.png">
+<div class="mp-caption">图 5 · 海报 04</div>
+<div class="mp-oneline"><strong>一句话</strong>：打着司机、水管工的招聘旗号，实际把人送上前线；Claude被用来做后台系统。</div>
+<p>12月15日，Anthropic、OpenAI和Meta同时披露了一起案子。Semafor的报道开头是：“Anthropic, OpenAI, and Meta said Tuesday that they had disrupted a Russian operation”。</p>
+<p>Anthropic的报告点了名：“We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC”，这是一家在莫斯科注册的软件公司。话术是“They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians”，报告认定这些offer是欺骗性的。Semafor说这个团伙用AI引诱非洲和拉美的男性。</p>
+<p>AI在里面干什么？据Anthropic披露，对方用Claude做“back office”：“The actors used Claude to build and maintain software for tracking recruits”，还用来起草招聘话术、开发一个签证类App、规划路线。有些请求Claude拒绝了，比如伪造津巴布韦的银行流水和担保函。</p>
+<p>规模：Anthropic说这个团伙至少52人，2026年9月约190人进入招募流程，至少15人被记录已抵达俄罗斯。Anthropic的系统在9月标记了第一个违规账号，顺藤摸瓜发现至少12个相关账号，之后又封了对方新开的账号；Meta删除了平台上的网络和关联的WhatsApp账号。</p>
+<p>还没确定的：被招募者现在的下落、三家公司各自封了多少账号，报告没给完整数字。</p>
+<p>我的判断：两点。第一，这类骗局盯的是急着找海外工作的人，“包签证、包路费、非作战岗位”这种组合，先查雇主真实身份。第二，AI公司的滥用监测在起作用，但它是事后发现，不是事前拦截，别把平台安全当成自己的保险。</p>
+<div class="mp-source">来源：<a href="https://anthropic.com">anthropic.com</a> · <a href="https://semafor.com">semafor.com</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">05 · AI融资</div>
+<div class="mp-h2">可解释性公司Goodfire融资2亿美元</div>
+<img class="mp-img" src="./poster-5.png" alt="图 6 · 海报 05" data-poster="poster-5" data-file="mp-06-05-goodfire-series-c.png">
+<div class="mp-caption">图 6 · 海报 05</div>
+<div class="mp-oneline"><strong>一句话</strong>：钱投给「看懂模型内部」这件事，Semafor称投后估值21亿美元。</div>
+<p>12月15日，Goodfire在官网宣布：“We just raised a $200M Series C to solve interpretability.” 领投方是NEA，Juniper Ventures等参投。Semafor报道投后估值21亿美元：“raised $200 million of new funding at a $2.1 billion post-money valuation”。估值数字只出现在Semafor的报道里，Goodfire官方文章没写。</p>
+<p>Goodfire做的是可解释性，也就是打开模型看里面的特征和机制。它对自己业务的描述是：“We partner with frontier safety, preparedness, and alignment teams to debug training runs and test models before release.” 换句话说，客户是前沿实验室的安全团队，用它的工具调试训练过程、在模型发布前做检查。Semafor说这笔钱主要用来买算力和招人。</p>
+<p>把它和第1、2条放在一起看就很清楚：AI做出来的东西越来越多，人越来越难逐条检查，于是“看懂模型内部”从学术方向变成了有人付钱的工程活。</p>
+<p>还没确定的：Goodfire没公布具体产品和客户名单。两篇稿子列出的投资方也略有出入，以Goodfire官方说法为准。</p>
+<p>我的判断：想走AI研究方向的同学，可解释性是少数既有学术深度、又开始有正经工作岗位的领域。线性代数和PyTorch底子扎实的，可以从读稀疏自编码器相关的开源工作开始。</p>
+<div class="mp-source">来源：<a href="https://goodfire.com">goodfire.com</a> · <a href="https://semafor.com">semafor.com</a></div>
+<hr class="mp-divider">
+<div class="mp-quickview">
+  <h3>📌 今日速览</h3>
+  <ul>
+    <li><strong>AI数学</strong>：OpenAI称证明Beal猜想，Lean形式化检查全部通过</li>
+    <li><strong>AI智能体</strong>：Anthropic内部约4.3万个智能体同时在跑</li>
+    <li><strong>开源模型</strong>：DeepSeek换上V4.1 Flash，调用方式不变</li>
+    <li><strong>AI安全</strong>：三家AI公司打掉俄罗斯虚假招募网络</li>
+    <li><strong>AI融资</strong>：可解释性公司Goodfire融资2亿美元</li>
+  </ul>
+</div>
+<div class="mp-cta">
+  <div class="big">🎯 想每天 9 点收到 AI 日报？</div>
+  <div class="sub">关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jracademy.ai/blog · 历史日报全开放</div>
+</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="card">
+        <h2>🎯 发稿就绪 <span class="tag">READY</span></h2>
+        <div class="render-status done" id="render-status">✅ 文章已就绪，点「📋 复制富文本」粘到公众号</div>
+        <p style="margin-top:10px">海报走同目录 <code>./poster-0.png</code> ~ <code>./poster-5.png</code>（CI 部署时 puppeteer 产出，WeChat 粘贴时自动抓取 re-host）。本地 <code>bun run render:posters</code> 手动生成。</p>
+      </div>
+
+      <div class="card">
+        <h2>📊 稿件信息 <span class="tag">META</span></h2>
+        <div class="stat-grid">
+          <div class="stat-item"><div class="v">4880</div><div class="k">字数</div></div>
+          <div class="stat-item"><div class="v">6</div><div class="k">海报</div></div>
+          <div class="stat-item"><div class="v">5</div><div class="k">新闻</div></div>
+          <div class="stat-item"><div class="v">12</div><div class="k">分钟读</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🚀 发稿 2 步 <span class="tag">FLOW</span></h2>
+        <ol>
+          <li><strong>点「📋 复制富文本」</strong>：图片 URL 自动转成 <code>https://jr-academy-ai.github.io/...</code> 绝对地址。</li>
+          <li><strong>粘到公众号编辑器</strong>：<code>mp.weixin.qq.com</code> → <code>⌘/Ctrl+V</code> → 图文自动 re-host → 预览 → 发布。</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>⚙️ 日志 <span class="tag">LOG</span></h2>
+        <div id="log"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="../../_lib/mp-inline.v1.js"></script>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：所有复制/粘贴逻辑在 ../../_lib/mp-inline.v1.js。
+ * 数据来源：src/data/ai-daily/2026-12-17.json → build/pipelines/ai-daily.pipeline.ts 生成。
+ * 请勿手改此文件。
+ * ------------------------------------------------------------------ */
+MpInline.init({
+  articleSel: '#mp-article',
+  copyBtnSel: '#btn-copy-html',
+  brand: {"primary":"#ff5757","highlight":"#ffce44","dark":"#10162f","onDark":"#ffffff"},
+  onStatus: (msg, kind) => {
+    const el = document.getElementById('render-status');
+    if (el) { el.textContent = msg; el.className = 'render-status ' + (kind || ''); }
+  },
+  onLog: (msg) => {
+    const log = document.getElementById('log');
+    if (log) log.textContent += msg + '\n';
+  },
+});
+</script>
+</body>
+</html>

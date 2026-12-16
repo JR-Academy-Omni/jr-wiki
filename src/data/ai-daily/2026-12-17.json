@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-17",
+  "summary": {
+    "hook": [
+      { "text": "OpenAI称证明了Beal猜想，MIT教授跑完了Lean形式化检查" },
+      { "text": "Anthropic内部同时跑着约4.3万个智能体，员工约5300人" },
+      { "text": "DeepSeek更新V4.1 Flash，MIT许可开源权重" }
+    ],
+    "sub": "周四五条：OpenAI公开Beal猜想证明和Lean代码；Anthropic披露内部智能体规模和监管难题；DeepSeek换上V4.1 Flash；Anthropic、OpenAI、Meta联手打掉一个用AI招人上前线的俄罗斯网络；可解释性公司Goodfire融资2亿美元。",
+    "items": [
+      { "num": "01", "cat": "AI数学", "numColor": "#3B82F6", "t": "OpenAI称证明Beal猜想，Lean形式化检查全部通过" },
+      { "num": "02", "cat": "AI智能体", "numColor": "#8B5CF6", "t": "Anthropic内部约4.3万个智能体同时在跑" },
+      { "num": "03", "cat": "开源模型", "numColor": "#10B981", "t": "DeepSeek换上V4.1 Flash，调用方式不变" },
+      { "num": "04", "cat": "AI安全", "numColor": "#EF4444", "t": "三家AI公司打掉俄罗斯虚假招募网络" },
+      { "num": "05", "cat": "AI融资", "numColor": "#F59E0B", "t": "可解释性公司Goodfire融资2亿美元" }
+    ]
+  },
+  "mp": {
+    "title": "OpenAI称证明Beal猜想，Anthropic内部4.3万个智能体，DeepSeek V4.1 Flash，三家AI公司打掉俄罗斯招募网络，Goodfire融资2亿美元"
+  },
+  "news": [
+    {
+      "slug": "01-openai-beal-conjecture",
+      "idx": "01",
+      "catText": "AI数学",
+      "accent": "#3B82F6",
+      "bg": { "top": "AI数学", "mid": "Beal猜想被证明？", "bot": "2026.12.17", "topRight": "" },
+      "title": [ { "text": "OpenAI称证明Beal猜想，Lean检查全部通过" } ],
+      "oneline": [ { "text": "论文和Lean代码都公开了，MIT教授用沙箱复跑，机器检查通过，数学界审读还没结束。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "12月14日OpenAI在openai/math仓库公开Beal猜想证明，顺带给出费马大定理的新证明。" },
+        { "k": "为什么重要", "v": "MIT的Andrew Sutherland复跑Lean检查，925个模块全部通过，0个失败。" },
+        { "k": "对你的影响", "v": "机器检查只说明Lean代码自洽，论文本身是否成立还要数学家审读。" }
+      ],
+      "src": "📎 github.com/openai/math · math.mit.edu",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "OpenAI (openai/math history.md)", "url": "https://github.com/openai/math/blob/main/history.md", "claim": "OpenAI声称证明Beal猜想并给出费马大定理新证明", "quote": "They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem" },
+        { "type": "independent", "publisher": "Andrew Sutherland, MIT", "url": "https://math.mit.edu/~drew/beal/", "claim": "Lean内核复跑全部通过", "quote": "925 of 925 modules accepted, 0 failed." },
+        { "type": "independent", "publisher": "Andrew Sutherland, MIT", "url": "https://math.mit.edu/~drew/beal/", "claim": "检查不等于论文结论成立", "quote": "whether they say what the papers claim is a separate question, not settled by these checks." }
+      ]
+    },
+    {
+      "slug": "02-anthropic-43000-agents",
+      "idx": "02",
+      "catText": "AI智能体",
+      "accent": "#8B5CF6",
+      "bg": { "top": "AI智能体", "mid": "4.3万 vs 5300", "bot": "2026.12.17", "topRight": "" },
+      "title": [ { "text": "Anthropic内部约4.3万个智能体同时在跑" } ],
+      "oneline": [ { "text": "智能体数量是员工的8倍，真正的瓶颈变成了人看不过来。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "截至2026年10月，Anthropic最常用的内部平台同时运行约4.3万个智能体，员工约5300人。" },
+        { "k": "为什么重要", "v": "报告称工程师读完智能体一周写的东西，要花10个多工作周。" },
+        { "k": "对你的影响", "v": "会写提示词不够，以后要会给智能体分工、审结果、设权限。" }
+      ],
+      "src": "📎 anthropic.com · aiweekly.co",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Anthropic Institute", "url": "https://www.anthropic.com/institute/scaling-agents", "claim": "内部平台同时运行约4.3万个智能体", "quote": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time" },
+        { "type": "primary", "publisher": "Anthropic Institute", "url": "https://www.anthropic.com/institute/scaling-agents", "claim": "审读智能体产出的工作量", "quote": "an engineer would need over 10 workweeks to read what their agents write in one workweek" },
+        { "type": "independent", "publisher": "AI Weekly", "url": "https://aiweekly.co/alerts/anthropic-43000-internal-agents-outnumber-5300-employees", "claim": "4.3万智能体对约5300名员工", "quote": "ran about 43,000 concurrent agents in October 2026 against roughly 5,300 employees" }
+      ]
+    },
+    {
+      "slug": "03-deepseek-v4-1-flash",
+      "idx": "03",
+      "catText": "开源模型",
+      "accent": "#10B981",
+      "bg": { "top": "开源模型", "mid": "V4.1 Flash上线", "bot": "2026.12.17", "topRight": "" },
+      "title": [ { "text": "DeepSeek换上V4.1 Flash，调用方式不变" } ],
+      "oneline": [ { "text": "API里的deepseek-flash已经切到新模型，权重MIT许可开源。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "12月14日DeepSeek发布V4.1-Flash-1214，API模型名deepseek-flash背后已换成它。" },
+        { "k": "为什么重要", "v": "DeepSeek自己公布的Terminal-Bench从39.2升到61.1，主攻电脑操作和写代码。" },
+        { "k": "对你的影响", "v": "用旧名deepseek-v4-flash的调用还能用，但对应的旧模型已退役，结果可能变。" }
+      ],
+      "src": "📎 api-docs.deepseek.com · theneuron.ai",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "DeepSeek API Docs", "url": "https://api-docs.deepseek.com/quick_start/pricing/", "claim": "deepseek-flash已由新模型提供，调用方式不变", "quote": "It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged." },
+        { "type": "primary", "publisher": "DeepSeek API Docs", "url": "https://api-docs.deepseek.com/quick_start/pricing/", "claim": "旧模型名仍可调用但已退役", "quote": "deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired" },
+        { "type": "independent", "publisher": "The Neuron", "url": "https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/", "claim": "MIT许可开源权重", "quote": "DeepSeek has released the model weights under the MIT license" },
+        { "type": "independent", "publisher": "The Neuron", "url": "https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/", "claim": "训练芯片", "quote": "trained on a combination of Nvidia GPUs and Huawei's Ascend 950DT chips" }
+      ]
+    },
+    {
+      "slug": "04-russia-recruitment-ai-disrupted",
+      "idx": "04",
+      "catText": "AI安全",
+      "accent": "#EF4444",
+      "bg": { "top": "AI安全", "mid": "假招聘真征兵", "bot": "2026.12.17", "topRight": "" },
+      "title": [ { "text": "三家AI公司打掉俄罗斯虚假招募网络" } ],
+      "oneline": [ { "text": "打着司机、水管工的招聘旗号，实际把人送上前线；Claude被用来做后台系统。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "Anthropic、OpenAI和Meta12月15日披露，已封禁或暂停一个莫斯科注册公司所运营的招募网络的相关账号。" },
+        { "k": "为什么重要", "v": "Anthropic称对方用Claude开发招募跟踪软件、写话术脚本，部分请求被Claude拒绝。" },
+        { "k": "对你的影响", "v": "找海外工作，看到包签证、包路费的非作战岗位，先核实雇主身份。" }
+      ],
+      "src": "📎 anthropic.com · semafor.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia", "claim": "幕后公司", "quote": "We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC" },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia", "claim": "招募话术", "quote": "They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians" },
+        { "type": "primary", "publisher": "Anthropic", "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia", "claim": "Claude被用来开发跟踪软件", "quote": "The actors used Claude to build and maintain software for tracking recruits" },
+        { "type": "independent", "publisher": "Semafor", "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation", "claim": "三家公司联合披露", "quote": "Anthropic, OpenAI, and Meta said Tuesday that they had disrupted a Russian operation" }
+      ]
+    },
+    {
+      "slug": "05-goodfire-series-c",
+      "idx": "05",
+      "catText": "AI融资",
+      "accent": "#F59E0B",
+      "bg": { "top": "AI融资", "mid": "2亿美元 · C轮", "bot": "2026.12.17", "topRight": "" },
+      "title": [ { "text": "可解释性公司Goodfire融资2亿美元" } ],
+      "oneline": [ { "text": "钱投给「看懂模型内部」这件事，Semafor称投后估值21亿美元。" } ],
+      "bullets": [
+        { "k": "发生了什么", "v": "12月15日Goodfire宣布完成2亿美元C轮，NEA领投。" },
+        { "k": "为什么重要", "v": "它和前沿实验室的安全团队合作，帮忙调试训练、在发布前测试模型。" },
+        { "k": "对你的影响", "v": "可解释性从论文方向变成了有人付钱的工程活，值得做研究的同学关注。" }
+      ],
+      "src": "📎 goodfire.com · semafor.com",
+      "sourceEvidence": [
+        { "type": "primary", "publisher": "Goodfire", "url": "https://www.goodfire.com/blog/our-series-c", "claim": "完成2亿美元C轮", "quote": "We just raised a $200M Series C to solve interpretability." },
+        { "type": "primary", "publisher": "Goodfire", "url": "https://www.goodfire.com/blog/our-series-c", "claim": "NEA领投", "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors." },
+        { "type": "independent", "publisher": "Semafor", "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai", "claim": "投后估值21亿美元", "quote": "raised $200 million of new funding at a $2.1 billion post-money valuation" }
+      ]
+    }
+  ]
+}
