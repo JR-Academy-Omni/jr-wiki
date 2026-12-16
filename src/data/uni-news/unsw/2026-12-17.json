@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-17",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "Pindari Dam 气泡系统试验六周，库底水温升高 7 度以上。",
+      "5000 人调查：40% 澳洲人不关注政治新闻，Z 世代过半。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "大坝冷水加温",
+        "data": "升温 7 度以上"
+      },
+      {
+        "num": "02",
+        "title": "政治新闻冷感",
+        "data": "40% 不关注"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "工程研究",
+      "h2Main": "UNSW 气泡技术给大坝下游河水升温",
+      "h2Sub": "Pindari Dam 六周试验，库底水温升高 7 度以上",
+      "h2Highlight": "气泡技术",
+      "lead": "UNSW 官网 12 月 16 日发布：UNSW 工程师在新州北部的 Pindari Dam 试验气泡羽流（bubble plume）系统，处理大坝冷水污染问题。",
+      "bullets": [
+        {
+          "k": "试验地点",
+          "v": "新州北部 Pindari Dam"
+        },
+        {
+          "k": "六周试验",
+          "v": "库底水温升高 7 度以上"
+        },
+        {
+          "k": "长期目标",
+          "v": "下游河水升温约 10 度"
+        },
+        {
+          "k": "政府投资",
+          "v": "2620 万澳元"
+        },
+        {
+          "k": "受影响河道",
+          "v": "最多 3000 公里"
+        }
+      ],
+      "sourceQuote": "Cold water pollution occurs when large dams release cooler bottom water into downstream rivers.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/solution-cold-water-pollution-help-protect-fish-populations",
+      "source": "UNSW Newsroom · 2026-12-16"
+    },
+    {
+      "idx": "02",
+      "category": "社会研究",
+      "h2Main": "调查：四成澳洲人不关注政治新闻",
+      "h2Sub": "Z 世代过半不看，5000 人样本",
+      "h2Highlight": "四成",
+      "lead": "UNSW 官网 12 月发布：UNSW Resilient Democracy Lab 和 e61 Institute 发布报告 Australia’s Political Media Diet，调查了 5000 名澳洲成年人的政治信息来源。",
+      "bullets": [
+        {
+          "k": "样本",
+          "v": "5000 名澳洲成年人"
+        },
+        {
+          "k": "不关注政治新闻",
+          "v": "40% 澳洲人，Z 世代过半"
+        },
+        {
+          "k": "只看流行文化",
+          "v": "14%"
+        },
+        {
+          "k": "传统媒体型",
+          "v": "43%"
+        },
+        {
+          "k": "覆盖时长",
+          "v": "婴儿潮 13 个博主占六成，Z 世代要 327 个"
+        }
+      ],
+      "sourceQuote": "Political disengagement is more common among younger generations.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/tuned-out-and-turned-off-how-australians-disengage-from-political-news",
+      "source": "UNSW Newsroom · 2026-12"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "大坝冷水加温",
+        "body": "Pindari Dam 气泡系统试验六周，库底水温升高 7 度以上。"
+      },
+      {
+        "n": "02",
+        "title": "政治新闻冷感",
+        "body": "5000 人调查：40% 澳洲人不关注政治新闻，Z 世代过半。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/17"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 官网这周两条新消息",
+      "body": "UNSW 官网 12 月发的两条，我对着原文整理了。\n\n一条讲给大坝放出来的冷水加温，一条讲澳洲人怎么不看政治新闻。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "给大坝放的水加加温",
+      "body": "UNSW 官网 12/16：工程师在新州 Pindari Dam 试了一个气泡系统。\n\n大坝放出来的是库底冷水，下游的鱼受不了。\n\n试验六周，库底水温升了 7 度以上。工程师预计长期跑下来，下游河水能暖 10 度左右。\n\n我头一回知道冷水也算一种污染。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "2620 万澳元治冷水",
+      "body": "这个项目拿到澳洲政府 2620 万澳元投资。\n\nPindari Dam 库容 312,000 兆升，约等于悉尼港的四分之三。\n\n官网说新州最多 3000 公里河道受冷水污染影响。\n\n学水利、环境工程的，你们课上讲过这个问题吗？",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "四成澳洲人不看政治新闻",
+      "body": "UNSW 和 e61 发了一份报告，调查了 5000 个澳洲成年人。\n\n40% 的人不关注政治新闻，Z 世代超过一半。\n\n还有 14% 主要从流行文化里了解政治。\n\n说实话我自己也是刷短视频才知道新闻的那种 😂",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 评论区聊聊",
+      "body": "学土木、环境、传媒的扣 1，聊聊你们课上在研究什么 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "新南威尔士大学：气泡技术为大坝下游河水升温、研究揭示四成澳洲人不看政治新闻",
+    "lead": "UNSW 官网最近的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UNSW 气泡技术给大坝下游河水升温：Pindari Dam 六周试验，库底水温升高 7 度以上。",
+        "调查：四成澳洲人不关注政治新闻：Z 世代过半不看，5000 人样本。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UNSW 气泡技术给大坝下游河水升温",
+        "paragraphs": [
+          "UNSW 官网 12 月 16 日发布：UNSW 工程师在新州北部的 Pindari Dam 试验气泡羽流（bubble plume）系统，在放水前给水库里的水加温。",
+          "官网原文：Cold water pollution occurs when large dams release cooler bottom water into downstream rivers.",
+          "首席工程师 Brett Miller 说，最初六周的试验让库底水温升高了 7 度以上；系统长期运行后，他预计下游河水温度可改善约 10 度。",
+          "这个项目获得澳洲政府 2620 万澳元投资。Pindari Dam 库容 312,000 兆升，约为悉尼港水量的四分之三。官网写到，新州最多有 3000 公里河道受冷水污染影响。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-16 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/solution-cold-water-pollution-help-protect-fish-populations\">www.unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 调查：四成澳洲人不关注政治新闻",
+        "paragraphs": [
+          "UNSW 官网 12 月发布：UNSW Resilient Democracy Lab 和 e61 Institute 发布报告 Australia’s Political Media Diet，调查了 5000 名澳洲成年人的政治信息来源。",
+          "官网原文：Political disengagement is more common among younger generations.",
+          "报告显示，40% 的澳洲人不关注政治新闻，Z 世代超过一半。26% 的人属于在线但不关注，14% 主要从流行文化获取政治信息，43% 以传统媒体为主。",
+          "婴儿潮一代 60% 的媒体时间集中在 13 个影响者身上，Z 世代要 327 个。63% 的澳洲人认为民主总是优于其他政体，Z 世代只有一半这样认为。"
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/tuned-out-and-turned-off-how-australians-disengage-from-political-news\">www.unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UNSW 官网 12 月发的两条，我对着原文整理了。\n\n一条讲给大坝放出来的冷水加温，一条讲澳洲人怎么不看政治新闻。\n\n后面一张图说一条。\n\n第1条：UNSW 气泡技术给大坝下游河水升温，Pindari Dam 六周试验，库底水温升高 7 度以上。\n\n第2条：调查：四成澳洲人不关注政治新闻，Z 世代过半不看，5000 人样本。\n\n学土木、环境、传媒的扣 1，聊聊你们课上在研究什么 🙌",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

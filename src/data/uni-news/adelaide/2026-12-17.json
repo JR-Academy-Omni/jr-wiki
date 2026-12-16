@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-17",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "Lambda Square 激光设施给本科、研究生和博士生提供实操训练。",
+      "ADTA 与 DEWC 合作设 AI 讲席，支持最多 4 名 HDR 学生。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "激光研究中心",
+        "data": "2000 万澳元"
+      },
+      {
+        "num": "02",
+        "title": "国防 AI 合作",
+        "data": "三年 150 万澳元"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研设施",
+      "h2Main": "Adelaide 2000 万澳元激光研究中心 Lambda Square",
+      "h2Sub": "本科、研究生和博士生都能上手训练",
+      "h2Highlight": "2000 万澳元",
+      "lead": "Adelaide University 官网 12 月 15 日发布：2000 万澳元、300 平方米的 Lambda Square 激光设施，由 Miftar Ganija 教授带领，是学校 DualTech-USPL 项目的核心。",
+      "bullets": [
+        {
+          "k": "投入",
+          "v": "2000 万澳元，学校出资"
+        },
+        {
+          "k": "面积",
+          "v": "300 平方米"
+        },
+        {
+          "k": "激光脉冲",
+          "v": "短至千万亿分之一秒"
+        },
+        {
+          "k": "团队规模",
+          "v": "约 20 名研究人员"
+        },
+        {
+          "k": "学生训练",
+          "v": "本科、研究生和博士生"
+        }
+      ],
+      "sourceQuote": "Beyond research, Lambda Square will provide hands-on training for undergraduate, postgraduate and PhD students, who will gain practical experience designing, building and operating complex laser systems.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/new--20-million-hub-will-pioneer-next-generation-of-laser-scienc/",
+      "source": "Adelaide University News · 2026-12-15"
+    },
+    {
+      "idx": "02",
+      "category": "产业合作",
+      "h2Main": "国防技术学院 ADTA 与 DEWC 签 150 万澳元合作",
+      "h2Sub": "设 AI 与非对称自主讲席，支持最多 4 名研究型学位学生",
+      "h2Highlight": "150 万澳元",
+      "lead": "Adelaide University 官网 12 月 16 日发布：由 Adelaide University 管理的澳大利亚国防技术学院（ADTA）与 DEWC Services 签订三年 150 万澳元合作协议。",
+      "bullets": [
+        {
+          "k": "合作金额",
+          "v": "三年 150 万澳元"
+        },
+        {
+          "k": "新设讲席",
+          "v": "Chair of AI and Asymmetric Autonomy"
+        },
+        {
+          "k": "研究型学位",
+          "v": "最多支持 4 名 HDR 学生"
+        },
+        {
+          "k": "培训重点",
+          "v": "潜艇系统、AI、先进网络技术"
+        },
+        {
+          "k": "新址",
+          "v": "2029 年起位于 Lot Fourteen Defence HQ"
+        }
+      ],
+      "sourceQuote": "The agreement includes a dedicated research collaboration focused on AI and asymmetric autonomy, an emerging field with significant implications for future defence technologies and capabilities.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/australian-defence-technologies-academy-signs-landmark-agreement/",
+      "source": "Adelaide University News · 2026-12-16"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "激光研究中心",
+        "body": "Lambda Square 激光设施给本科、研究生和博士生提供实操训练。"
+      },
+      {
+        "n": "02",
+        "title": "国防 AI 合作",
+        "body": "ADTA 与 DEWC 合作设 AI 讲席，支持最多 4 名 HDR 学生。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/17"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 官网这周两条新消息",
+      "body": "Adelaide University 官网 12/15 和 12/16 发的，我对着原文整理了。\n\n一条讲新的激光研究中心，一条讲国防技术学院的企业合作。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "2000 万澳元的激光实验室",
+      "body": "Adelaide University 官网 12/15：新建了一个叫 Lambda Square 的激光设施。\n\n2000 万澳元，300 平方米，学校自己出钱。\n\n激光脉冲短到千万亿分之一秒。\n\n这种数字我是真的想象不出来 😂",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "本科生也能上手",
+      "body": "这条我在意的是：官网写了本科、研究生和博士生都能来做实操训练。\n\n设计、搭建、操作复杂的激光系统。\n\n团队大约 20 名研究人员。\n\n学物理和电子的，你们觉得本科就进这种实验室，对申研有帮助吗？",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "国防学院签了 150 万合作",
+      "body": "Adelaide University 官网 12/16：国防技术学院 ADTA 和 DEWC Services 签了三年 150 万澳元的合作。\n\n会设一个 AI 与非对称自主方向的讲席。\n\n还会支持最多 4 名研究型学位学生。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "学物理、电子、计算机的扣 1，聊聊你对这两个方向的看法 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "阿德莱德大学：2000 万澳元激光研究中心、国防技术学院签 150 万澳元合作",
+    "lead": "Adelaide 官网最近的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "Adelaide 2000 万澳元激光研究中心 Lambda Square：本科、研究生和博士生都能上手训练。",
+        "国防技术学院 ADTA 与 DEWC 签 150 万澳元合作：设 AI 与非对称自主讲席，支持最多 4 名研究型学位学生。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 Adelaide 2000 万澳元激光研究中心 Lambda Square",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 15 日发布：2000 万澳元、300 平方米的 Lambda Square 激光设施，由 Miftar Ganija 教授带领，是学校 DualTech-USPL 项目的核心，资金由学校出。",
+          "官网原文：Beyond research, Lambda Square will provide hands-on training for undergraduate, postgraduate and PhD students, who will gain practical experience designing, building and operating complex laser systems.",
+          "这里的激光能产生短至千万亿分之一秒的光脉冲。设施预计支持约 20 名研究人员，与技术人员和产业合作方一起工作。",
+          "项目计划在未来两到五年内，把研究转化为新技术、澳洲专利和潜在的商业项目。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-15 · <a href=\"https://adelaide.edu.au/about/news/2026/new--20-million-hub-will-pioneer-next-generation-of-laser-scienc/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 国防技术学院 ADTA 与 DEWC 签 150 万澳元合作",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 16 日发布：由 Adelaide University 管理的澳大利亚国防技术学院（ADTA）与 DEWC Services 签订三年 150 万澳元合作协议。",
+          "官网原文：The agreement includes a dedicated research collaboration focused on AI and asymmetric autonomy, an emerging field with significant implications for future defence technologies and capabilities.",
+          "合作会设立 AI 与非对称自主讲席（Chair of AI and Asymmetric Autonomy），ADTA 将支持最多 4 名研究型学位（HDR）学生。培训覆盖短期课程、学位、学徒和研究生研究路径，重点是潜艇系统、AI 和先进网络技术。",
+          "学院 2029 年起将搬进 Lot Fourteen 的 Defence HQ 新楼，DEWC 员工会与 ADTA 员工在 Lot Fourteen 和 Mawson Lakes 校区一起办公。国防类项目通常对身份有要求，国际学生能否参与请以官网为准。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-16 · <a href=\"https://adelaide.edu.au/about/news/2026/australian-defence-technologies-academy-signs-landmark-agreement/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Adelaide University 官网 12/15 和 12/16 发的，我对着原文整理了。\n\n一条讲新的激光研究中心，一条讲国防技术学院的企业合作。\n\n后面一张图说一条。\n\n第1条：Adelaide 2000 万澳元激光研究中心 Lambda Square，本科、研究生和博士生都能上手训练。\n\n第2条：国防技术学院 ADTA 与 DEWC 签 150 万澳元合作，设 AI 与非对称自主讲席，支持最多 4 名研究型学位学生。\n\n学物理、电子、计算机的扣 1，聊聊你对这两个方向的看法 🙌",
+        "tags": [
+          "#阿德莱德大学",
+          "#AdelaideUniversity",
+          "#阿德莱德留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
