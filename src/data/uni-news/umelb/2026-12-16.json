@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-16",
+  "school": "umelb",
+  "summary": {
+    "hookMain": "墨尔本大学 UMelb",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三",
+    "subLines": [
+      "墨大与京都大学签联合声明，两校交换项目已有近 150 名学生参加。",
+      "Narrm 奖学金首届 239 名学生毕业，项目累计有 2,505 名学生。",
+      "心理学家建议圣诞买二手礼物、分担筹备、减掉一个让人累的传统。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "墨大×京都大学",
+        "data": "近 150 名交换生"
+      },
+      {
+        "num": "02",
+        "title": "Narrm 首届毕业",
+        "data": "239 人"
+      },
+      {
+        "num": "03",
+        "title": "圣诞减压",
+        "data": "47%"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "国际合作",
+      "h2Main": "墨大与京都大学签联合声明，诺奖得主北川进到访",
+      "h2Sub": "两校合作始于 1997 年",
+      "h2Highlight": "联合声明",
+      "lead": "墨尔本大学官网 12 月 11 日发布：墨大与京都大学签署联合声明，支持在科研、教育、学生流动和学术交流上进一步合作。",
+      "bullets": [
+        {
+          "k": "合作起点",
+          "v": "1997 年"
+        },
+        {
+          "k": "交换学生",
+          "v": "两校之间近 150 名学生参加过交换项目"
+        },
+        {
+          "k": "合著论文",
+          "v": "2021 年以来墨大与日本机构合著 800 多篇"
+        },
+        {
+          "k": "讲座听众",
+          "v": "北川进教授讲座有 400 多名师生和访客到场"
+        },
+        {
+          "k": "诺奖背景",
+          "v": "北川进与墨大 Richard Robson、Omar M. Yaghi 共获 2025 年诺贝尔化学奖（MOF 研究）"
+        }
+      ],
+      "sourceQuote": "Almost 150 students have participated in exchange programs between the two institutions, while the L-Insight Program has helped emerging researchers build international networks and research collaborations since 2020.",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/melbourne-and-kyoto-universities-celebrate-nearly-30-years-of-collaboration-during-nobel-laureate-visit",
+      "source": "University of Melbourne Newsroom · 2026-12-11"
+    },
+    {
+      "idx": "02",
+      "category": "奖学金",
+      "h2Main": "首届 239 名 Narrm Scholars 本月起陆续毕业",
+      "h2Sub": "项目 2023 年启动，累计 2,505 名学生",
+      "h2Highlight": "239 名",
+      "lead": "墨尔本大学官网 12 月 9 日发布：Narrm 奖学金项目首届 239 名学生已完成学位，会在接下来几周陆续参加毕业典礼。",
+      "bullets": [
+        {
+          "k": "首届毕业",
+          "v": "239 名学生"
+        },
+        {
+          "k": "项目启动",
+          "v": "2023 年"
+        },
+        {
+          "k": "累计在读",
+          "v": "至今 2,505 名学生进入项目"
+        },
+        {
+          "k": "支持对象",
+          "v": "经历教育或经济困难的学生，以及原住民和托雷斯海峡岛民学生"
+        },
+        {
+          "k": "支持内容",
+          "v": "经济资助和 enrichment 项目（学业、身心健康、职业支持）"
+        }
+      ],
+      "sourceQuote": "239 students from the inaugural Narrm Scholars cohort have earned their degrees and will graduate over the coming weeks, marking a significant milestone for the program, which supports applicants who have traditionally faced barriers to higher education.",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/skys-the-limit-for-inaugural-narrm-scholars-set-to-graduate-this-month",
+      "source": "University of Melbourne Newsroom · 2026-12-09"
+    },
+    {
+      "idx": "03",
+      "category": "校园生活",
+      "h2Main": "墨大心理学家：今年圣诞压力大，给出五条减压做法",
+      "h2Sub": "近 47% 澳洲人有生活成本压力",
+      "h2Highlight": "五条",
+      "lead": "墨尔本大学官网 12 月 11 日发布：临床心理学家 Lydia Brown 博士谈生活成本和追求「完美圣诞」带来的压力，并给出几条具体做法。",
+      "bullets": [
+        {
+          "k": "受访专家",
+          "v": "墨大临床心理学家 Lydia Brown 博士"
+        },
+        {
+          "k": "生活成本压力",
+          "v": "Beyond Blue 2026 调查：近 47% 澳洲人，2022 年为 37%"
+        },
+        {
+          "k": "12 月家务",
+          "v": "研究发现母亲 12 月做家务和购物的时间平均多 10 小时"
+        },
+        {
+          "k": "建议",
+          "v": "买二手礼物、分担筹备、对自己宽容、减少一个传统"
+        },
+        {
+          "k": "求助渠道",
+          "v": "Lifeline 24/7 电话；财务压力可找 National Debt Helpline"
+        }
+      ],
+      "sourceQuote": "In the recent Beyond Blue 2026 Mental Health and Wellbeing Survey, nearly 47 per cent of Australians were experiencing cost-of-living distress, up from 37 per cent in 2022.",
+      "sourceUrl": "https://www.unimelb.edu.au/newsroom/news/2026/december/christmas-without-the-stress-it-must-be-a-miracle",
+      "source": "University of Melbourne Newsroom · 2026-12-11"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UMelb 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "墨大×京都大学",
+        "body": "墨大与京都大学签联合声明，两校交换项目已有近 150 名学生参加。"
+      },
+      {
+        "n": "02",
+        "title": "Narrm 首届毕业",
+        "body": "Narrm 奖学金首届 239 名学生毕业，项目累计有 2,505 名学生。"
+      },
+      {
+        "n": "03",
+        "title": "圣诞减压",
+        "body": "心理学家建议圣诞买二手礼物、分担筹备、减掉一个让人累的传统。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/16"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "墨大这周三条新消息",
+      "body": "墨大官网这周三条：和京都大学签了联合声明，Narrm 奖学金首届学生毕业，还有心理学家聊圣诞压力。\n\n后面一张图说一条。",
+      "tags": "#墨尔本大学 #UMelb #墨尔本留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "墨大和京都大学续上了",
+      "body": "12/11 墨大官网发的：和京都大学签了联合声明，科研、教学、学生交换都会继续合作。\n\n两校 1997 年就开始合作了，近 150 名学生参加过两校交换。\n\n诺奖得主北川进这次也来了，讲座有 400 多人。\n\n我在想要不要申一学期去日本交换 🤔 有去过京大的姐妹说说体验吗",
+      "tags": "#墨尔本大学 #UMelb #墨尔本留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "Narrm 首届 239 人毕业",
+      "body": "12/09 官网发的：Narrm 奖学金首届 239 名学生要毕业了。\n\n这个奖学金面向经历教育或经济困难的学生，以及原住民和托雷斯海峡岛民学生，2023 年开始，到现在一共 2,505 人。\n\n文章里有人明年去 NTT DATA 做安全工程 graduate，也有人接着读 JD 和医学博士。\n\n看完挺受鼓舞的。",
+      "tags": "#墨尔本大学 #UMelb #墨尔本留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "墨大心理学家教你过圣诞",
+      "body": "12/11 的文章，墨大临床心理学家 Lydia Brown 聊圣诞压力。\n\nBeyond Blue 今年的调查里，近 47% 澳洲人有生活成本压力，2022 年是 37%。\n\n她的建议我挑了三条：礼物买二手的；筹备分给大家一起做；放掉一个让你累的传统。\n\n留在墨尔本过节的，我打算今年就简单吃顿饭 😂",
+      "tags": "#墨尔本大学 #UMelb #墨尔本留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "墨大日报 评论区聊聊",
+      "body": "假期留在墨尔本的扣 1 🙌\n\n还想看墨大哪类新闻，评论区告诉我。",
+      "tags": "#墨尔本大学 #UMelb #墨尔本留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "墨尔本大学：与京都大学签联合声明、首届 Narrm 奖学金生毕业、圣诞季减压建议",
+    "lead": "UMelb 官网 12 月 9 日和 11 日的三条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "墨大与京都大学签联合声明，两校交换项目已有近 150 名学生参加。",
+        "Narrm 奖学金首届 239 名学生毕业，项目累计有 2,505 名学生。",
+        "心理学家建议圣诞买二手礼物、分担筹备、减掉一个让人累的传统。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 墨大与京都大学签联合声明，诺奖得主北川进到访",
+        "paragraphs": [
+          "墨尔本大学官网 12 月 11 日发布：墨大与京都大学签署联合声明（Joint Statement），支持两校在科研、教育、学生流动和学术交流上进一步合作。今年也是《日澳友好合作基本条约》签署 50 周年。",
+          "京都大学代表团中包括 2025 年诺贝尔化学奖得主北川进（Susumu Kitagawa）教授。他在墨大 Parkville 校区做了获奖后在澳洲的首场公开讲座，官网写有 400 多名学生、教职工和访客到场。北川进与墨大的 Richard Robson 教授、Omar M. Yaghi 教授因金属有机框架（MOF）研究共获 2025 年诺奖。",
+          "两校自 1997 年起合作。官网原文：Almost 150 students have participated in exchange programs between the two institutions, while the L-Insight Program has helped emerging researchers build international networks and research collaborations since 2020.",
+          "官网还提到，2021 年以来墨大与日本机构的研究者合著了 800 多篇论文。对日本感兴趣的同学，可以去墨大 exchange 页面查京都大学是否在可选名单里，具体名额和条件以学校页面为准。"
+        ],
+        "sourceHtml": "University of Melbourne Newsroom · 2026-12-11 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/melbourne-and-kyoto-universities-celebrate-nearly-30-years-of-collaboration-during-nobel-laureate-visit\">unimelb.edu.au</a>"
+      },
+      {
+        "h2": "02 首届 239 名 Narrm Scholars 本月起陆续毕业",
+        "paragraphs": [
+          "墨尔本大学官网 12 月 9 日发布：Narrm 奖学金项目的首届学生中，有 239 人已经完成学位，会在接下来几周陆续毕业。",
+          "官网原文：239 students from the inaugural Narrm Scholars cohort have earned their degrees and will graduate over the coming weeks, marking a significant milestone for the program, which supports applicants who have traditionally faced barriers to higher education.",
+          "按官网介绍，Narrm 奖学金面向经历教育或经济困难的学生，以及原住民和托雷斯海峡岛民学生，提供经济资助和 enrichment 项目，包括学业、身心健康和职业方面的支持。项目 2023 年启动，至今共有 2,505 名学生加入。",
+          "文章里的毕业生去向包括 IT、咨询、政府和供应链等行业，也有人继续读墨大的 Doctor of Medicine 和 Juris Doctor。读计算机的 Spencer Curwood 明年会以 Managed Services Security Engineer Graduate 身份入职 NTT DATA。"
+        ],
+        "sourceHtml": "University of Melbourne Newsroom · 2026-12-09 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/skys-the-limit-for-inaugural-narrm-scholars-set-to-graduate-this-month\">unimelb.edu.au</a>"
+      },
+      {
+        "h2": "03 墨大心理学家：今年圣诞压力大，给出五条减压做法",
+        "paragraphs": [
+          "墨尔本大学官网 12 月 11 日发布：临床心理学家 Lydia Brown 博士认为，生活成本压力加上追求「完美圣诞」，可能让今年的节日季格外累人。",
+          "官网原文：In the recent Beyond Blue 2026 Mental Health and Wellbeing Survey, nearly 47 per cent of Australians were experiencing cost-of-living distress, up from 37 per cent in 2022.",
+          "她给的做法包括：礼物买二手的，比如在 op-shop 玩 Kris Kringle；把筹备和责任分给家里其他人；对自己多一点宽容；回想过去哪次圣诞让你开心；放掉一个带来的压力多于快乐的传统。",
+          "假期一个人留在墨尔本的同学，也可以参考这几条。官网附了求助渠道：Lifeline 提供 24/7 电话支持，财务压力可以找 National Debt Helpline 的免费财务咨询。"
+        ],
+        "sourceHtml": "University of Melbourne Newsroom · 2026-12-11 · <a href=\"https://www.unimelb.edu.au/newsroom/news/2026/december/christmas-without-the-stress-it-must-be-a-miracle\">unimelb.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "墨大官网这周三条：和京都大学签了联合声明，Narrm 奖学金首届学生毕业，还有心理学家聊圣诞压力。\n\n第1条：墨大与京都大学签联合声明，两校交换项目已有近 150 名学生参加。\n\n第2条：Narrm 奖学金首届 239 名学生毕业，项目累计有 2,505 名学生。\n\n第3条：心理学家建议圣诞买二手礼物、分担筹备、减掉一个让人累的传统。\n\n假期留在墨尔本的扣 1 🙌",
+        "tags": [
+          "#墨尔本大学",
+          "#UMelb",
+          "#墨尔本留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

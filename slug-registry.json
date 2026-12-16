@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-15T23:39:47.294Z",
+  "lockedAt": "2026-12-16T01:19:32.862Z",
   "version": 1,
   "slugs": [
     {
@@ -332,7 +332,31 @@
     },
     {
       "type": "article",
+      "slug": "ai-daily-2026-09-21"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-09-22"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-09-23"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-09-24"
+    },
+    {
+      "type": "article",
       "slug": "ai-daily-2026-09-25"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-09-26"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-09-27"
     },
     {
       "type": "article",
@@ -349,6 +373,14 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-10-02"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-10-03"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-10-04"
     },
     {
       "type": "article",
@@ -372,6 +404,14 @@
     },
     {
       "type": "article",
+      "slug": "ai-daily-2026-10-10"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-10-11"
+    },
+    {
+      "type": "article",
       "slug": "ai-daily-2026-10-12"
     },
     {
@@ -389,6 +429,10 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-10-16"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-10-17"
     },
     {
       "type": "article",
@@ -412,11 +456,35 @@
     },
     {
       "type": "article",
+      "slug": "ai-daily-2026-10-26"
+    },
+    {
+      "type": "article",
       "slug": "ai-daily-2026-10-27"
     },
     {
       "type": "article",
       "slug": "ai-daily-2026-10-28"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-10-30"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-10-31"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-11-01"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-11-02"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-11-03"
     },
     {
       "type": "article",
@@ -560,11 +628,19 @@
     },
     {
       "type": "article",
+      "slug": "ai-daily-2026-12-13"
+    },
+    {
+      "type": "article",
       "slug": "ai-daily-2026-12-14"
     },
     {
       "type": "article",
       "slug": "ai-daily-2026-12-15"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-16"
     },
     {
       "type": "article",
@@ -1812,6 +1888,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-monash-2026-12-16"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-umelb-2026-04-24"
     },
     {
@@ -1993,6 +2073,10 @@
     {
       "type": "article",
       "slug": "uni-news-umelb-2026-12-11"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-umelb-2026-12-16"
     },
     {
       "type": "article",
@@ -2725,6 +2809,10 @@
     {
       "type": "article",
       "slug": "uni-news-usyd-2026-12-14"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-usyd-2026-12-16"
     },
     {
       "type": "article",
