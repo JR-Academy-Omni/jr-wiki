@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-16T19:09:37.000Z",
+  "lockedAt": "2026-12-16T23:36:42.988Z",
   "version": 1,
   "slugs": [
     {
@@ -1332,6 +1332,10 @@
     },
     {
       "type": "article",
+      "slug": "it-daily-2026-12-17"
+    },
+    {
+      "type": "article",
       "slug": "kmart-nail-glue-button-battery-accc-case-2026"
     },
     {
@@ -1620,6 +1624,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-adelaide-2026-12-17"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-monash-2026-04-21"
     },
     {
@@ -1820,6 +1828,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-monash-2026-12-16"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-umelb-2026-04-24"
     },
     {
@@ -2001,6 +2013,10 @@
     {
       "type": "article",
       "slug": "uni-news-umelb-2026-12-11"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-umelb-2026-12-16"
     },
     {
       "type": "article",
@@ -2249,6 +2265,10 @@
     {
       "type": "article",
       "slug": "uni-news-unsw-2026-12-15"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-unsw-2026-12-17"
     },
     {
       "type": "article",
@@ -2512,6 +2532,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-uq-2026-12-17"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-usyd-2026-04-22"
     },
     {
@@ -2733,6 +2757,10 @@
     {
       "type": "article",
       "slug": "uni-news-usyd-2026-12-14"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-usyd-2026-12-16"
     },
     {
       "type": "article",
@@ -3838,30 +3866,6 @@
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-umelb-2026-12-16"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-monash-2026-12-16"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-usyd-2026-12-16"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-adelaide-2026-12-17"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-unsw-2026-12-17"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-uq-2026-12-17"
     }
   ]
 }
