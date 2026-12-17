@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-18",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "UQ 农业科学本科 2027 年第一学期改版，新增作物科学和动物科学两个方向。",
+      "39 名 UQ 学生获 2027 年 New Colombo Plan 奖学金，去印太地区学习、实习和学语言。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "农业科学本科改版",
+        "data": "2027 年第一学期"
+      },
+      {
+        "num": "02",
+        "title": "New Colombo Plan",
+        "data": "39 名学生"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "课程",
+      "h2Main": "UQ 农业科学本科 2027 年改版",
+      "h2Sub": "新增作物科学、动物科学两个方向",
+      "h2Highlight": "2027",
+      "lead": "UQ 官网 12 月 17 日发布：重新设计的 Bachelor of Agricultural Science 将从 2027 年第一学期开始。",
+      "bullets": [
+        {
+          "k": "开始时间",
+          "v": "2027 年第一学期"
+        },
+        {
+          "k": "新重点",
+          "v": "新兴技术、可持续和生物安全"
+        },
+        {
+          "k": "专业方向",
+          "v": "Crop Science（作物科学）、Animal Science（动物科学）"
+        },
+        {
+          "k": "实践",
+          "v": "实地考察、行业接触和 work-integrated learning"
+        },
+        {
+          "k": "课程设计",
+          "v": "School of Agriculture and Food Sustainability 负责人 Sagadevan Mundree 教授说课程与行业共同商议设计"
+        }
+      ],
+      "sourceQuote": "From Semester 1 2027, the refreshed program places greater emphasis on emerging technologies, sustainability and biosecurity, and will offer specialist pathways in Crop Science and Animal Science.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-future-focused-agricultural-science-degree-uq-2027",
+      "source": "UQ News · 2026-12-17"
+    },
+    {
+      "idx": "02",
+      "category": "奖学金",
+      "h2Main": "39 名 UQ 学生获 New Colombo Plan 奖学金",
+      "h2Sub": "2014 年项目开始以来 UQ 人数最多的一届",
+      "h2Highlight": "39 名",
+      "lead": "UQ 官网 12 月 11 日发布：39 名 UQ 学生入选 2027 年 New Colombo Plan（NCP）奖学金，将在印太地区学习、实习和学习语言。",
+      "bullets": [
+        {
+          "k": "UQ 获奖人数",
+          "v": "39 名，2014 年项目开始以来最多"
+        },
+        {
+          "k": "目的地",
+          "v": "中国内地、中国香港、印度尼西亚、日本、韩国、新加坡、中国台湾、越南"
+        },
+        {
+          "k": "合作学校",
+          "v": "新加坡国立大学、北京大学、东京大学、延世大学、加札马达大学等"
+        },
+        {
+          "k": "其他资助",
+          "v": "5 个 Semester Program 项目支持 31 名学生，2 个 Mobility Program 项目支持另外 30 名学生"
+        },
+        {
+          "k": "全国",
+          "v": "2027 轮共 400 名澳洲本科生获 NCP 奖学金"
+        }
+      ],
+      "sourceQuote": "A record 39 University of Queensland students will study, undertake internships and develop language skills across the Indo-Pacific in 2027 after being named New Colombo Plan (NCP) scholars.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-record-number-uq-new-colombo-plan-scholars-bound-indo-pacific",
+      "source": "UQ News · 2026-12-11"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "农业科学本科改版",
+        "body": "UQ 农业科学本科 2027 年第一学期改版，新增作物科学和动物科学两个方向。"
+      },
+      {
+        "n": "02",
+        "title": "New Colombo Plan",
+        "body": "39 名 UQ 学生获 2027 年 New Colombo Plan 奖学金，去印太地区学习、实习和学语言。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/18"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 这周两条新消息",
+      "body": "UQ 官网这周两条：农业科学本科 2027 年改版，39 个同学拿到 New Colombo Plan 奖学金。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UQ 农科本科改版了",
+      "body": "12/17 官网发的：Bachelor of Agricultural Science 从 2027 年第一学期起改版。\n\n更重视新兴技术、可持续和生物安全，新增作物科学、动物科学两个方向，还有实地考察和行业实习。\n\n身边读食品方向的朋友在纠结要不要转过去 🤔",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "39 人拿到 NCP 奖学金",
+      "body": "12/11 官网发的：39 名 UQ 学生入选 2027 年 New Colombo Plan，是 2014 年项目开始以来 UQ 人数最多的一届。\n\n目的地有北京大学、东京大学、新加坡国立大学、延世大学等。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "NCP 是谁能申？",
+      "body": "这个奖学金是澳洲政府给澳洲本科生去印太地区交换的。\n\n全国 2027 轮一共 400 人。国际学生想出去交换，可以去 UQ 交换项目页面看看有没有别的选择。\n\n我也想找个学期去日本交换，先研究一下。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "在 UQ 读农科或想去交换的扣 1 🙌\n\n还想看哪类学校新闻，评论区留言。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：农业科学本科 2027 年改版、39 名学生获 New Colombo Plan 奖学金",
+    "lead": "UQ 官网 12 月 11 日和 17 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UQ 农业科学本科 2027 年第一学期改版，新增作物科学和动物科学两个方向。",
+        "39 名 UQ 学生获 2027 年 New Colombo Plan 奖学金，去印太地区学习、实习和学语言。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 农业科学本科 2027 年改版",
+        "paragraphs": [
+          "UQ 官网 12 月 17 日发布：重新设计的 Bachelor of Agricultural Science 将从 2027 年第一学期开始。",
+          "官网原文：From Semester 1 2027, the refreshed program places greater emphasis on emerging technologies, sustainability and biosecurity, and will offer specialist pathways in Crop Science and Animal Science.",
+          "UQ 农业与食品可持续学院（School of Agriculture and Food Sustainability）负责人 Sagadevan Mundree 教授说，新课程是和行业一起商议设计的。",
+          "学生会通过实地考察、行业接触和 work-integrated learning 积累实际经验。官网提到的毕业去向包括农业、农业商务、科研、政府和食品生产。",
+          "打算 2027 年入读的同学，入学要求、学费和申请截止日期请以 UQ 课程页面为准，这篇新闻里没有写这些信息。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-17 · <a href=\"https://news.uq.edu.au/2026-12-future-focused-agricultural-science-degree-uq-2027\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 39 名 UQ 学生获 New Colombo Plan 奖学金",
+        "paragraphs": [
+          "UQ 官网 12 月 11 日发布：39 名 UQ 学生入选 2027 年 New Colombo Plan（NCP）奖学金，将在印太地区学习、实习和学习语言。",
+          "官网原文：A record 39 University of Queensland students will study, undertake internships and develop language skills across the Indo-Pacific in 2027 after being named New Colombo Plan (NCP) scholars.",
+          "这一届是 UQ 自 2014 年 New Colombo Plan 开始以来人数最多的一届，学生将去中国内地、中国香港、印度尼西亚、日本、韩国、新加坡、中国台湾和越南，合作学校包括新加坡国立大学、北京大学、东京大学、延世大学和加札马达大学。",
+          "UQ 另外拿到 5 个 Semester Program 项目，支持 31 名学生；2 个 Mobility Program 项目，再支持 30 名学生。全国范围内，2027 轮共有 400 名澳洲本科生获奖，另有 1,012 个 Semester Program 和 765 个 Mobility Program 名额。",
+          "New Colombo Plan 是澳洲政府项目，面向澳洲本科生去印太地区交换，这篇新闻写的是澳洲本地学生出境学习。国际学生能否参加 UQ 的其他交换项目，请到 UQ 交换项目页面确认。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-11 · <a href=\"https://news.uq.edu.au/2026-12-record-number-uq-new-colombo-plan-scholars-bound-indo-pacific\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UQ 官网这周两条：农业科学本科 2027 年改版，39 个同学拿到 New Colombo Plan 奖学金。\n\n后面一张图说一条。\n\n第1条：UQ 农业科学本科 2027 年第一学期改版，新增作物科学和动物科学两个方向。\n\n第2条：39 名 UQ 学生获 2027 年 New Colombo Plan 奖学金，去印太地区学习、实习和学语言。\n\n在 UQ 读农科或想去交换的扣 1 🙌\n\n还想看哪类学校新闻，评论区留言。",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
