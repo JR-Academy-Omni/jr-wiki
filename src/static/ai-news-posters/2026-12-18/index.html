@@ -1,0 +1,278 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-18（Canvas 版）</title>
+<meta name="description" content="2026-12-18 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-18.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-18",
+  "summary": {
+    "hook": [
+      {
+        "text": "Anthropic公开几百条生物学猜想，拿出最多1亿美元请科学家去验证"
+      },
+      {
+        "text": "Google发布网络安全专用模型Gemini Titanium，只给审核过的伙伴用"
+      },
+      {
+        "text": "Replit收购开源编程智能体Cline，代码继续Apache 2.0开源"
+      }
+    ],
+    "sub": "周五三条：Anthropic把Claude找到的生物学线索整理成猜想目录并设资助；Google推出第一个专门做网络防御的前沿模型；Replit买下开源编程智能体Cline，托管服务开始收尾。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "AI科研",
+        "numColor": "#8B5CF6",
+        "t": "Anthropic公开Claude Conjectures，资助最多1亿美元"
+      },
+      {
+        "num": "02",
+        "cat": "AI安全",
+        "numColor": "#EF4444",
+        "t": "Google发布网络安全模型Gemini Titanium"
+      },
+      {
+        "num": "03",
+        "cat": "AI编程",
+        "numColor": "#10B981",
+        "t": "Replit收购开源编程智能体Cline"
+      }
+    ]
+  },
+  "mp": {
+    "title": "Anthropic拿1亿美元资助Claude找到的生物学猜想，Google推网络安全模型Gemini Titanium，Replit收购Cline"
+  },
+  "news": [
+    {
+      "slug": "01-claude-conjectures",
+      "idx": "01",
+      "catText": "AI科研",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "AI科研",
+        "mid": "猜想交给科学家验证",
+        "bot": "2026.12.18",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Anthropic公开Claude Conjectures，资助最多1亿美元"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Claude从公开数据里筛出几百条生物学猜想，Anthropic出钱请实验室去验证。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月17日Anthropic公开几百条生物学猜想目录，同时开放资助申请。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "AI提出假设、人做实验验证，这次有了明确的分工和经费。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "每个项目首期12万美元现金，需学术或非营利机构身份，没有截止日期。"
+        }
+      ],
+      "src": "📎 anthropic.com · aiweekly.co",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "claim": "公开几百条候选猜想",
+          "quote": "We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures"
+        },
+        {
+          "type": "primary",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "claim": "资助总额最多1亿美元",
+          "quote": "We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures."
+        },
+        {
+          "type": "primary",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "claim": "单个项目首期资助",
+          "quote": "Each accepted project will get an initial award of $120,000 in cash"
+        },
+        {
+          "type": "independent",
+          "publisher": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-pairs-claude-conjectures-catalog-with-100m-in-grants",
+          "claim": "猜想目录与资助",
+          "quote": "Anthropic released Claude Conjectures, an open catalog of several hundred biological patterns"
+        }
+      ]
+    },
+    {
+      "slug": "02-gemini-titanium",
+      "idx": "02",
+      "catText": "AI安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "AI安全",
+        "mid": "Gemini Titanium",
+        "bot": "2026.12.18",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Google发布网络安全模型Gemini Titanium"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "专门做漏洞挖掘和网络防御的前沿模型，先只开放给审核过的伙伴。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月16日Google发布Gemini Titanium，通过新的Fairwind Beacon档位开放给审核过的伙伴。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "这是Google第一个专门做网络安全的前沿模型，能力越强，越要先控制谁能用。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "定价每百万输入6美元、输出30美元，普通开发者暂时用不到。"
+        }
+      ],
+      "src": "📎 blog.google · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "claim": "发布网络安全前沿模型",
+          "quote": "Today, we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
+          "type": "primary",
+          "publisher": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "claim": "访问方式",
+          "quote": "Titanium is available to approved partners through the new Fairwind Beacon tier."
+        },
+        {
+          "type": "primary",
+          "publisher": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "claim": "定价",
+          "quote": "Titanium is priced at $6 per million input tokens and $30 per million output tokens."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "claim": "Google声称超过对手模型",
+          "quote": "Google also says Titanium outperforms its rivals — including OpenAI's GPT Astra and Anthropic's Claude Fable — on several prominent benchmarks"
+        }
+      ]
+    },
+    {
+      "slug": "03-replit-acquires-cline",
+      "idx": "03",
+      "catText": "AI编程",
+      "accent": "#10B981",
+      "bg": {
+        "top": "AI编程",
+        "mid": "Replit收购Cline",
+        "bot": "2026.12.18",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Replit收购开源编程智能体Cline"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "代码继续Apache 2.0开源，托管账号和订阅开始收尾。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月16日Replit宣布收购Cline，是Replit迄今最大的一笔收购，价格没公开。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "开源编程智能体被平台公司收编，开源代码留下，商业服务并进Replit。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用Cline插件的照常用；买了ClinePass的订阅不会自动续费，去官网看迁移安排。"
+        }
+      ],
+      "src": "📎 replit.com · cline.bot · unite.ai",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Replit",
+          "url": "https://replit.com/news/replit-acquires-cline",
+          "claim": "Cline继续开源",
+          "quote": "Cline will remain open source under the Apache 2.0 license."
+        },
+        {
+          "type": "primary",
+          "publisher": "Replit",
+          "url": "https://replit.com/news/replit-acquires-cline",
+          "claim": "团队加入Replit",
+          "quote": "The entire Cline team, consisting of senior leaders from Amazon, HashiCorp, Salesforce and Snowflake, among others, will join Replit immediately."
+        },
+        {
+          "type": "primary",
+          "publisher": "Cline",
+          "url": "https://cline.bot/",
+          "claim": "订阅不再续费",
+          "quote": "For users of Cline provider and ClinePass, your subscription will not auto-renew next month."
+        },
+        {
+          "type": "independent",
+          "publisher": "Unite.AI",
+          "url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+          "claim": "开源项目保留，托管服务收尾",
+          "quote": "Cline's open-source project survives while its hosted accounts and subscriptions are being wound down."
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jracademy.ai/blog/ai-daily-2026-12-18"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
