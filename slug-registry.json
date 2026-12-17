@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-16T23:36:42.988Z",
+  "lockedAt": "2026-12-17T01:04:20.400Z",
   "version": 1,
   "slugs": [
     {
@@ -2958,6 +2958,16 @@
       "type": "chapter",
       "book": "aider-guide",
       "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "06-watch-mode"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "07-auto-lint-test"
     },
     {
       "type": "chapter",
