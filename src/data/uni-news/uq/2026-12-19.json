@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-19",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "UQ 研究者做出面向听力诊所的在线培训包，帮助诊所更好服务不同文化背景的客户。",
+      "UQ 新模型分辨率更高，能看到昆士兰东南部和新州北部海域 1 至 10 公里的涡旋与水团边界。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "听力诊所培训",
+        "data": "45 位国际专家参与"
+      },
+      {
+        "num": "02",
+        "title": "海洋新模型",
+        "data": "1 至 10 公里尺度"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "健康研究",
+      "h2Main": "UQ 为听力诊所做了一套文化适应培训",
+      "h2Sub": "在线课程，面向多元文化背景客户",
+      "h2Highlight": "听力诊所",
+      "lead": "UQ 官网 12 月 17 日发布：UQ 听力研究中心（CHEAR）的研究者开发了一套培训项目，帮助听力诊所为不同文化背景的客户提供更易获得、更贴合文化的服务。",
+      "bullets": [
+        {
+          "k": "项目研究者",
+          "v": "Mansoureh Nickbakht 博士，UQ CHEAR"
+        },
+        {
+          "k": "培训形式",
+          "v": "在线培训包"
+        },
+        {
+          "k": "包含内容",
+          "v": "培训模块、提醒卡、翻译版患者资料"
+        },
+        {
+          "k": "专家参与",
+          "v": "45 位国际专家"
+        },
+        {
+          "k": "资助",
+          "v": "澳洲 NHMRC"
+        }
+      ],
+      "sourceQuote": "The training package was developed drawing on evidence from multiple studies, including experiences and perspectives of patients and their families, input from 45 international experts in hearing and in culturally responsive healthcare, and was co-designed with Australian hearing clinics.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-breaking-down-barriers-new-training-program-helps-hearing-clinics-deliver-culturally-safe-care",
+      "source": "UQ News · 2026-12-17"
+    },
+    {
+      "idx": "02",
+      "category": "海洋研究",
+      "h2Main": "UQ 新模型看清东澳洋流外海的「海洋天气」",
+      "h2Sub": "覆盖昆士兰东南部和新州北部海域",
+      "h2Highlight": "海洋天气",
+      "lead": "UQ 官网 12 月 15 日发布：UQ 研究者做了一个分辨率更高的海洋模型，覆盖昆士兰东南部和新州北部海域，能看到以前模型漏掉的小尺度海洋活动。",
+      "bullets": [
+        {
+          "k": "牵头研究者",
+          "v": "David Gwyther 博士，UQ School of the Environment"
+        },
+        {
+          "k": "覆盖海域",
+          "v": "昆士兰东南部、新州北部"
+        },
+        {
+          "k": "新捕捉到的",
+          "v": "1 至 10 公里的涡旋和水团边界"
+        },
+        {
+          "k": "以往模型",
+          "v": "主要看 30 至 40 公里的过程"
+        },
+        {
+          "k": "可能用途",
+          "v": "藻华、渔业、泥沙移动"
+        }
+      ],
+      "sourceQuote": "The model captures submesoscale processes, small ocean features between 1 and 10 kilometres across, including rotating whirlpools of water (eddies) and sharp boundaries between water masses (fronts), much like weather patterns in the ocean.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-model-reveals-surprising-ocean-weather-activity-busy-australian-coast",
+      "source": "UQ News · 2026-12-15"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "听力诊所培训",
+        "body": "UQ 研究者做出面向听力诊所的在线培训包，帮助诊所更好服务不同文化背景的客户。"
+      },
+      {
+        "n": "02",
+        "title": "海洋新模型",
+        "body": "UQ 新模型分辨率更高，能看到昆士兰东南部和新州北部海域 1 至 10 公里的涡旋与水团边界。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/19"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 官网这周两条新消息",
+      "body": "UQ 官网 12 月发的两条，我对着原文整理了。\n\n一条是给听力诊所做的文化适应培训，一条是新的海洋模型。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "给听力诊所做的培训",
+      "body": "UQ 官网 12/17：听力研究中心 CHEAR 做了一套在线培训，帮听力诊所服务不同文化背景的客户。\n\n中心的 Nickbakht 博士说，部分族裔多元社区听力损失的比例更高，使用听力服务的可能性却只有一半，医疗场所里的障碍是一个主要原因，比如缺少口译员和其他语言的资料。\n\n培训包里有培训模块、提醒卡和翻译版的患者资料。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "培训是怎么做出来的",
+      "body": "这套培训参考了多项研究，包括患者和家属的经历、45 位国际专家的意见，也和澳洲的听力诊所一起设计。\n\n官网还说，思路也许能改编给理疗、作业疗法和言语病理这些专业。\n\n学这几个专业的同学，不知道你们课上有没有讲过文化适应这块。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "海洋里也有「天气」",
+      "body": "UQ 官网 12/15：新的海洋模型分辨率更高，覆盖昆士兰东南部和新州北部海域。\n\n它能看到 1 至 10 公里的涡旋和水团边界，以前的模型主要看 30 至 40 公里的过程。\n\n官网说这些小尺度活动，会影响热量、盐分、营养和碳的输送，可能帮助理解藻华、渔业和泥沙移动。\n\n我以前真没想过海里还有这么细的「天气」 😂",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 日报 评论区聊聊",
+      "body": "学海洋、环境、听力或医学相关的扣 1 🙌\n\n还想看哪类学校新闻，评论区留言。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：面向听力诊所的文化适应培训、能看到海洋「天气」的新模型",
+    "lead": "UQ 官网 12 月 15 日和 17 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "UQ 为听力诊所做了一套文化适应培训：UQ 研究者做出面向听力诊所的在线培训包，帮助诊所更好服务不同文化背景的客户。",
+        "UQ 新模型看清东澳洋流外海的「海洋天气」：UQ 新模型分辨率更高，能看到昆士兰东南部和新州北部海域 1 至 10 公里的涡旋与水团边界。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 为听力诊所做了一套文化适应培训",
+        "paragraphs": [
+          "UQ 官网 12 月 17 日发布：UQ 听力研究中心（CHEAR）的研究者开发了一套培训项目，帮助听力专业人员和诊所员工更好地服务文化背景多元的客户，提高他们使用听力服务的程度。",
+          "官网原文：The training package was developed drawing on evidence from multiple studies, including experiences and perspectives of patients and their families, input from 45 international experts in hearing and in culturally responsive healthcare, and was co-designed with Australian hearing clinics.",
+          "Nickbakht 博士说，部分族裔多元社区听力损失的比例更高，使用听力服务的可能性却只有一半，一个主要原因是医疗场所里的障碍，比如缺少口译员和其他语言的资料。",
+          "培训包是在线的，包含培训模块、给临床人员的提醒卡和翻译版的患者资料，可以直接用在听力护理场景里。同样来自 CHEAR 的 Piers Dawes 教授说，这个项目的目标是改进临床做法，而不只是提高大家的认识；官网还提到，它也许能改编给理疗、作业疗法和言语病理等其他专业。",
+          "研究由澳洲 NHMRC 资助，Hearing Australia、AMES Australia 等多家机构提供了支持。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-17 · <a href=\"https://news.uq.edu.au/2026-12-breaking-down-barriers-new-training-program-helps-hearing-clinics-deliver-culturally-safe-care\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 新模型看清东澳洋流外海的「海洋天气」",
+        "paragraphs": [
+          "UQ 官网 12 月 15 日发布：UQ 研究者建了一个分辨率更高的海洋模型，覆盖昆士兰东南部和新州北部海域，看到了此前没被观察到的小尺度海洋活动。",
+          "官网原文：The model captures submesoscale processes, small ocean features between 1 and 10 kilometres across, including rotating whirlpools of water (eddies) and sharp boundaries between water masses (fronts), much like weather patterns in the ocean.",
+          "这些活动对输送热量、盐分、营养物质和碳很重要，会影响海洋生态、生物多样性、天气和气候。官网说，这个模型可能帮助人们更好地理解藻华、渔业和泥沙移动。",
+          "牵头的 David Gwyther 博士来自 UQ School of the Environment。以前的模型关注的是 30 至 40 公里宽的过程，漏掉了这类小尺度特征。他说，东澳洋流（East Australian Current）撞上大陆架的地方，会产生旋转、拉伸，带来垂直运动，把深层营养带到表层。",
+          "官网写到，这个模型得益于计算机技术的进步。Gwyther 说，对生活、工作都离不开海洋的昆士兰东南部居民，这些研究会有帮助。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-15 · <a href=\"https://news.uq.edu.au/2026-12-model-reveals-surprising-ocean-weather-activity-busy-australian-coast\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "UQ 官网 12 月发的两条，我对着原文整理了。\n\n一条是给听力诊所做的文化适应培训，一条是新的海洋模型。\n\n第1条：UQ 为听力诊所做了一套文化适应培训，在线课程，面向多元文化背景客户\n\n第2条：UQ 新模型看清东澳洋流外海的「海洋天气」，覆盖昆士兰东南部和新州北部海域\n\n学海洋、环境、听力或医学相关的扣 1 🙌",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
