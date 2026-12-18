@@ -173,7 +173,8 @@ Relevance AI（Senior AI Platform Engineer，悉尼）则把评测放进每个�
 
 ## 下一步
 
-- **主线**：做一次 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08)，先看自己差在哪。
+- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment&utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
+- 做一次 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08)，先看自己差在哪。
 - **想往客户现场落地的方向走**：读 FDE 指南第 2 章 [FDE 和 AI Engineer 有什么区别？](https://jracademy.ai/wiki/fde-guide/section/basics/fde-vs-ai-engineer?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08)
 - **想系统做完一个能上线的 Agent**：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 

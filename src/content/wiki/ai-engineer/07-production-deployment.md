@@ -354,7 +354,8 @@ OpenAI 悉尼 Applied AI Engineer 的招聘原文写得很具体：
 
 ## 下一步
 
-- **主线**：[生产部署章节](https://jracademy.ai/learn/ai-engineer/production-deployment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07)，把限流、缓存、追踪这几项动手做一遍。
+- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment&utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
+- [生产部署章节](https://jracademy.ai/learn/ai-engineer/production-deployment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07)，把限流、缓存、追踪这几项动手做一遍。
 - **补评测**：[AI Agent 教程里的 Evals 一节](https://jracademy.ai/wiki/ai-agent-guide/section/production/evals?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07)，把上线前后的评测接起来。
 - **想系统做完一个能上线的 Agent**：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 

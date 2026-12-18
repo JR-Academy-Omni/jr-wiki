@@ -214,6 +214,7 @@ await client.messages.create({
 
 ## 下一步
 
+- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment&utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-02)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
 - 下一章：[第 3 章 Prompt Engineering](/wiki/ai-engineer/03-prompt-engineering?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-02)，写得好的 prompt 往往比换更贵的模型更划算。
 - 主下一步：去 [学习中心的 LLM API 基础](https://jracademy.ai/learn/ai-engineer/llm-api-basics?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-02)，把上面的 API 调用自己跑一遍。想先弄懂原理，也可以看 [Transformer 与注意力基础](https://jracademy.ai/learn/ai-engineer/transformer-attention-basics?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-02)。
 - 次下一步：[AI Agent 开发教程](https://jracademy.ai/wiki/ai-agent-guide?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-02)，看模型怎么接工具、做成 Agent。

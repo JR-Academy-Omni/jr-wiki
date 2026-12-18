@@ -116,6 +116,7 @@ AI Engineer（AI 工程师）是用 Claude、GPT、Gemini 这类已经训练好�
 
 ## 下一步
 
+- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment&utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-01)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
 - 下一章：[第 2 章 LLM 基础](/wiki/ai-engineer/02-llm-fundamentals?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-01)，先把模型怎么选、API 怎么调、账单怎么估弄清楚。
 - 主下一步：去 [AI Engineer 学习中心](https://jracademy.ai/learn/ai-engineer?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-01)，按章节边读边练。
 - 次下一步：做一次 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-01)，看自己卡在哪一块。
