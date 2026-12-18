@@ -141,6 +141,9 @@ for (const file of readMdFiles(articlesDir)) {
 		publishDate: fm.publishDate || null,
 		tags: fm.tags || [],
 		author: fm.author || 'JR Academy',
+		// 新闻类文章的封面：原文配图（scripts/attach-news-images.mjs 写入）
+		cover: fm.cover || null,
+		coverAlt: fm.coverAlt || null,
 		contentUrl: `src/content/articles/${file}`,
 	});
 }

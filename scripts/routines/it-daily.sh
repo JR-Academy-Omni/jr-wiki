@@ -29,6 +29,9 @@ LINKS=$(grep -cE "\[.+\]\(http" "$FILE" || true)
 [ "$LINKS" -ge "$COUNT" ] || { echo "❌ 链接数 $LINKS < 新闻数 $COUNT"; exit 1; }
 echo "✅ 自检通过：$COUNT 条新闻 / $LINKS 个来源"
 
+# 配图：每条新闻用原文分享配图 + 来源链接，第一张做封面（取不到图不阻塞发布）
+node scripts/attach-news-images.mjs "$FILE" || echo "⚠️ 原文配图没有补上，照常发布"
+
 git add "$FILE"
 if git diff --cached --quiet; then
   echo "✅ 无变更"

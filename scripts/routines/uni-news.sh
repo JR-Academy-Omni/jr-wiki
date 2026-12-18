@@ -46,6 +46,9 @@ done
 # rebuild hub（幂等）
 node scripts/rebuild-uni-hub.mjs || { echo "❌ rebuild-uni-hub 失败"; exit 1; }
 
+# 配图：每条新闻用原文分享配图 + 来源链接，第一张做封面（取不到图不阻塞发布）
+node scripts/attach-news-images.mjs src/content/articles/uni-news-*-${DATE}.md || echo "⚠️ 原文配图没有补上，照常发布"
+
 # Stage + commit
 git add src/content/universities/*/news-${DATE}.md \
         src/data/uni-news/ \
