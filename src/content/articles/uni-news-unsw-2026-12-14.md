@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/canberra/adfa/news/2026-12-07-gradtwins/dsc03893-2.cropimg.width=700.crop=landscape.jpg"
+coverAlt: "UNSW News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UNSW 官网 12 月 7 日和 9 日的两条消息，对照原文整理如下。
 
 ## 01. 双胞胎姐妹一起读完四年电气工程，毕业去向不同
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/canberra/adfa/news/2026-12-07-gradtwins/dsc03893-2.cropimg.width=700.crop=landscape.jpg" alt="UNSW News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/news/2026/12/graduation-2026-twin-sisters-chart-their-own-paths-in-engineering" rel="nofollow noopener" target="_blank">UNSW News</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 9 日发布：双胞胎姐妹 Mariya 和 Anna Anil Thadamuriyil 在 UNSW Canberra 一起读了四年电气工程，即将毕业。
 
@@ -27,6 +35,12 @@ UNSW 官网 12 月 7 日和 9 日的两条消息，对照原文整理如下。
 > 来源：[UNSW News · 2026-12-09](https://www.unsw.edu.au/news/2026/12/graduation-2026-twin-sisters-chart-their-own-paths-in-engineering)
 
 ## 02. 22 国研究：澳洲长者和年轻人的幸福感差距居首
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/medicine-health/cheba/2026-11-people-laughing-in-a-group/2027-11-people-laughing-in-a-group.cropimg.width=700.crop=landscape.jpeg" alt="UNSW News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/news/2026/12/Australia-records-worlds-largest-generational-happiness-gap-global-study-finds" rel="nofollow noopener" target="_blank">UNSW News</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 7 日发布：UNSW 健康脑老化中心（CHeBA）牵头的研究发现，在 22 个国家里，澳洲长者与年轻人在幸福感和生活满意度上的差距居首。
 

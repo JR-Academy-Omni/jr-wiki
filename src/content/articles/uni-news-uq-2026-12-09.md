@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/261113_uq_adp-1761.jpg?h=d6f0fdd1&itok=zm9Oyw5U"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 近几天昆士兰大学官网的两条消息，逐条整理如下。
 
 ## 01. UQ 实验室造出可移动小木屋，本周校内展示
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/261113_uq_adp-1761.jpg?h=d6f0fdd1&amp;itok=zm9Oyw5U" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-boosting-housing-options-lab-built-tiny-home" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 8 日发布：UQ 研究者与 Ruru Tiny Homes Australia 合作，在 UQ Structures Lab 用 8 周建成一栋 8 x 3 米、带轮子的小木屋。
 
@@ -27,6 +35,12 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 > 来源：[UQ News · 2026-12-08](https://news.uq.edu.au/2026-12-boosting-housing-options-lab-built-tiny-home)
 
 ## 02. 基因检测帮助更早找出黑色素瘤高风险人群
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/hmbs-melanoma-genetic-testing-1080.jpg?h=3dbd9eac&amp;itok=HXWJocrG" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-genetic-testing-melanoma-could-save-lives" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 7 日发布：一项针对布里斯班 Princess Alexandra 医院家族性黑色素瘤门诊的研究显示，基因检测能更好地找出高风险患者及其家人。
 

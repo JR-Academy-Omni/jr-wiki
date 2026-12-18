@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-01-mel-newsroom/adobestock_1852222450.cropimg.width=700.crop=landscape.jpeg"
+coverAlt: "UNSW Newsroom 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 新南威尔士大学官网 12 月的两条消息，逐条整理如下。
 
 ## 01. 数据中心扩张暴露澳洲规划规则缺口
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-01-mel-newsroom/adobestock_1852222450.cropimg.width=700.crop=landscape.jpeg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/australia-data-centre-boom-exposes-gaps-in-planning-rules-new-report" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月发布：一份新报告指出，澳洲约有 165 个数据中心在运行，另有 225 个在规划，主要集中在西悉尼和墨尔本，而相关规则各地不一。
 
@@ -29,6 +37,12 @@ UNSW 官网 12 月发布：一份新报告指出，澳洲约有 165 个数据中
 > 来源：[UNSW Newsroom · 2026-12](https://www.unsw.edu.au/newsroom/news/2026/12/australia-data-centre-boom-exposes-gaps-in-planning-rules-new-report)
 
 ## 02. 澳洲抗量子安全计划，效果怎么衡量
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/canberra/unsw-canberra/ifcyber/2026-09-stock/adobestock_1990644503.cropimg.width=700.crop=landscape.jpeg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/australia-has-a-plan-for-quantum-safe-security-but-how-do-we-know-if-its-working" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月发布：澳洲已有抗量子安全的迁移计划，UNSW 研究者认为还需要独立证据来看实际进展，并推出观测站持续监测。
 

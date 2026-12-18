@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/eait-mda-2026-new-alloys-yahia-3.jpg?h=3dbd9eac&itok=XsHO0I94"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UQ 官网最近的两条消息，对照原文整理如下。
 
 ## 01. UQ 新合金延长矿业和制糖设备寿命
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/eait-mda-2026-new-alloys-yahia-3.jpg?h=3dbd9eac&amp;itok=XsHO0I94" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-new-alloys-could-cut-costs-emissions-mining-and-sugar-industries" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 16 日发布：UQ 机械与采矿工程学院的材料与机械工程师 Yahia Ali 博士开发了五种实验合金配方，目标是让矿业和制糖设备的零件更耐磨。
 
@@ -29,6 +37,12 @@ UQ 官网 12 月 16 日发布：UQ 机械与采矿工程学院的材料与机械
 > 来源：[UQ News · 2026-12-16](https://news.uq.edu.au/2026-12-new-alloys-could-cut-costs-emissions-mining-and-sugar-industries)
 
 ## 02. 纳米颗粒助力更安全的儿童脑瘤治疗
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/aibn-mda-2026-paediatric-brain-tumours-main-image_1080.JPG?h=2be5ef22&amp;itok=TxESWCX5" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-nanoparticles-could-advance-safer-childhood-brain-cancer-treatment" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 15 日发布：UQ 澳大利亚生物工程与纳米技术研究所（AIBN）的 Ruirui Qiao 副教授牵头，综述了用纳米颗粒递送基因疗法治疗儿童脑瘤的研究。
 

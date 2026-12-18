@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-12-liverpool-study-hub-anniversary/2026-12-08-liverpool-study-hub-anniversary-sh02-0072.cropimg.width=700.crop=landscape.jpg"
+coverAlt: "UNSW Newsroom 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 近几天新南威尔士大学官网的两条消息，逐条整理如下。
 
 ## 01. Liverpool 学习中心开放一年，迎来 600 多名学生
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-12-liverpool-study-hub-anniversary/2026-12-08-liverpool-study-hub-anniversary-sh02-0072.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/liverpool-study-hub-quadruples-first-year-expectations" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 9 日发布：UNSW 管理的 Liverpool Study Hub 2025 年 12 月开放，至今已迎来 600 多名学生。
 
@@ -29,6 +37,12 @@ Liverpool Study Hub 属于澳洲政府 Suburban University Study Hubs 计划。�
 > 来源：[UNSW Newsroom · 2026-12-09](https://www.unsw.edu.au/newsroom/news/2026/12/liverpool-study-hub-quadruples-first-year-expectations)
 
 ## 02. The Annual 2026 艺术设计毕业展，展到 12 月 13 日
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/ada/2026-12-annual/ilana-lapid.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/emerging-artists-and-designers-celebrated-at-australias-largest-art-and-design-showcase" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月发布：The Annual 2026 展出 160 多位新锐艺术家、设计师和创作者的新作品。
 

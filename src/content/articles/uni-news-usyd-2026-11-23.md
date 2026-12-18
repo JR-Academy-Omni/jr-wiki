@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/nsw-premiers-awards-for-outstanding-cancer-research---award-winners-pictures-with-prof-tracey-obrien-am-and-susan-pearce-am.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 11 月 19 日和 20 日，悉尼大学官网发布两条医学科研新闻：一项州级癌症研究大奖，以及 Charles Perkins Centre 的一项阿尔茨海默临床前研究。下面逐条拆，原文都对着官网核过。
 
 ## 01. Karen Canfell 获州长癌症研究奖年度最高荣誉
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/nsw-premiers-awards-for-outstanding-cancer-research---award-winners-pictures-with-prof-tracey-obrien-am-and-susan-pearce-am.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/20/karen-canfell-named-premiers-outstanding-cancer-researcher-of-the-year.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：11 月 20 日悉大官网发布：流行病学家 Karen Canfell AC 教授获 2026 NSW Premier's Awards for Outstanding Cancer Research 的年度最高荣誉。
 
@@ -27,6 +35,12 @@ Canfell 教授在 Sydney School of Public Health 负责 Cancer Elimination Colla
 > 来源：[University of Sydney News · 2026-11-20](https://www.sydney.edu.au/news-opinion/news/2026/11/20/karen-canfell-named-premiers-outstanding-cancer-researcher-of-the-year.html)
 
 ## 02. 实验性滴鼻剂在小鼠身上改善学习和记忆
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/dr-maria-bergamasco-in-the-dr-john-and-anne-chong-lab-for-functional-genomics,-charles-perkins-centre.-photo-stefanie-zingsheim-university-of-sydney.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/19/experimental-nose-drops-tested-in-mice-could-prevent-alzheimer-s.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：11 月 19 日悉大官网发布：Charles Perkins Centre 的 Greg Neely 教授团队用滴鼻方式把 BDNF 的 mRNA 送进大脑，在老年小鼠身上改善了学习和记忆。
 

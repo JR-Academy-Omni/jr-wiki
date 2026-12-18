@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/26-11-12---the-university-of-sydney-genesis-cohort-38-finale-133_websize-hero-crop.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 近几天悉尼大学官网的三条消息，逐条整理如下。
 
 ## 01. 社交机器人拿下悉大 Genesis 创业项目双奖
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/26-11-12---the-university-of-sydney-genesis-cohort-38-finale-133_websize-hero-crop.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/09/social-robot-wins-double-in-genesis-startup-program.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 9 日发布：23 岁的 Ethan Samuels 在 Sydney Genesis Cohort 38 决赛中拿下两个奖项。
 
@@ -30,6 +38,12 @@ Genesis 2008 年成立，是悉大运行时间最长的创业加速器，已支�
 
 ## 02. 10 支悉大科研团队入选 2027 PERIscope 商业化奖
 
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2024/october/periscope-47.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/08/university-backs-10-teams-to-take-research-beyond-the-lab.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
+
 **一句话**：悉尼大学官网 12 月 8 日发布：10 支悉大科研团队入选 2027 PERIscope Commercialisation Award。
 
 悉尼大学官网 12 月 8 日发布：10 支悉大科研团队入选 2027 PERIscope Commercialisation Award，项目由 Sydney Knowledge Hub 负责。
@@ -43,6 +57,12 @@ Genesis 2008 年成立，是悉大运行时间最长的创业加速器，已支�
 > 来源：[University of Sydney News · 2026-12-08](https://www.sydney.edu.au/news-opinion/news/2026/12/08/university-backs-10-teams-to-take-research-beyond-the-lab.html)
 
 ## 03. 婴儿学语言比 AI 高效得多
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/child-reading-stephen-andrews-unsplash.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/07/human-babies-are-better-than-ai-at-learning-language.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 7 日发布：一篇文章对比了婴儿和 AI 模型学语言的效率，并介绍 BabyLM Challenge。
 

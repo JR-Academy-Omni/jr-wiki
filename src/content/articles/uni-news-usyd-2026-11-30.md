@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/jacaranda-2015-test.jpg"
+coverAlt: "The University of Sydney 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周悉尼大学官网发布两条消息。下面逐条拆，原文都对着官网核过。
 
 ## 01. 五个校企项目获近 1,500 万澳元
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/jacaranda-2015-test.jpg" alt="The University of Sydney 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/25/14m-boost-for-sydney-industry-research-partnership.html" rel="nofollow noopener" target="_blank">The University of Sydney</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 11 月 25 日发布：五个与悉尼大学研究者合作的行业项目，在澳洲政府 CRC-P 计划第 19 轮获得近 $15 million 资助。
 
@@ -27,6 +35,12 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 > 来源：[The University of Sydney · 2026-11-25](https://www.sydney.edu.au/news-opinion/news/2026/11/25/14m-boost-for-sydney-industry-research-partnership.html)
 
 ## 02. 四位学者获 NSW 州长科学奖
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/national-centre-for-cultural-competence/hero-banners/purple-plants-on-campus_camperdown-campus_university-of-sydney_2020_4.jpg" alt="The University of Sydney 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/25/sydney-researchers-awarded-nsw-premiers-prizes.html" rel="nofollow noopener" target="_blank">The University of Sydney</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 11 月 25 日发布：四位悉尼大学研究者在 2026 NSW Premier's Prizes for Science and Engineering 获奖。
 

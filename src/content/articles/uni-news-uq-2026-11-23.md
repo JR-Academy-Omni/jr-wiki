@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-11/p1066255.JPG?h=f03d1f75&itok=UoGmCoz-"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 11 月 19 日和 20 日，昆士兰大学官网发布两条科研新闻：一条是利用引力场传递信息的实验，一条是本科毕业班学生参与的农业工程项目。下面逐条拆，原文都对着官网核过。
 
 ## 01. 用引力场隔墙传出单词 Gravity
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-11/p1066255.JPG?h=f03d1f75&amp;itok=UoGmCoz-" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：11 月 19 日 UQ 官网发布：物理团队在 Parnell Building 隔着砖墙，用引力场变化传出了单词 Gravity。
 
@@ -27,6 +35,12 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 > 来源：[UQ News · 2026-11-19](https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity)
 
 ## 02. 机械工程毕业班为草莓育种做测量设备
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-11/strawberry_abrasion_1080.jpg?h=a81fead4&amp;itok=pPr3dllu" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-11-strawberry-skins-strength-measured-student-device" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：11 月 20 日 UQ 官网发布：机械工程大四学生为昆州 Department of Primary Industries 的草莓育种项目做了测表皮强度的原型工具。
 

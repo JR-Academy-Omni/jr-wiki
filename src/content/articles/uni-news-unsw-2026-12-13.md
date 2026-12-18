@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/engineering/unsw-nuclear-innovation-centre/2026-12-iaea-symposium-on-international-safeguards/2026-12-safeguards-team-photo-02-resized.cropimg.width=700.crop=landscape.png"
+coverAlt: "UNSW News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UNSW 官网 12 月 8 日和 10 日的两条消息，对照原文整理如下。
 
 ## 01. 三名 UNSW 本科生在维也纳 IAEA 研讨会获奖
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/engineering/unsw-nuclear-innovation-centre/2026-12-iaea-symposium-on-international-safeguards/2026-12-safeguards-team-photo-02-resized.cropimg.width=700.crop=landscape.png" alt="UNSW News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/news/2026/12/unsw-students-win-international-award-for-research-on-the-peaceful-use-of-nuclear-technology" rel="nofollow noopener" target="_blank">UNSW News</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 10 日发布：本科生 Samuel Lee、Casey Thomas 和 Dharma Yuartha 在维也纳举行的第 15 届国际保障监督研讨会上，获得学生论文竞赛的 Best Oral Presentation Award。这个研讨会由国际原子能机构（IAEA）每四年办一次。
 
@@ -27,6 +35,12 @@ UNSW 官网 12 月 8 日和 10 日的两条消息，对照原文整理如下。
 > 来源：[UNSW News · 2026-12-10](https://www.unsw.edu.au/news/2026/12/unsw-students-win-international-award-for-research-on-the-peaceful-use-of-nuclear-technology)
 
 ## 02. 四位 UNSW 学者获 2026 年 Royal Society of NSW 奖项
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2024/2024-11-agm-medal/Trevor%20McDougall%20AC%20uncropped%20Nov2022.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/four-unsw-academics-recognised-in-the-2026-royal-society-of-nsw-awards" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 8 日发布：四位 UNSW 学者获得 2026 年 Royal Society of New South Wales 奖项。
 

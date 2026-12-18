@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/cpu-waste.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 USYD 官网 12 月 14 日和 15 日的两条消息，对照原文整理如下。
 
 ## 01. 悉大工程师用液态镓从电子垃圾里提取金银铂钯
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/cpu-waste.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/15/engineers-unlock-precious-metals-from-e-waste-using-liquid-metal.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 15 日发布：工程学院团队开发出一种方法，从电子垃圾中提取金、银、铂、钯，纯度接近 100%。
 
@@ -29,6 +37,12 @@ USYD 官网 12 月 14 日和 15 日的两条消息，对照原文整理如下。
 > 来源：[University of Sydney News · 2026-12-15](https://www.sydney.edu.au/news-opinion/news/2026/12/15/engineers-unlock-precious-metals-from-e-waste-using-liquid-metal.html)
 
 ## 02. 悉大 26 个科研项目获 ARC 经费
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/intranet/images/news/2019/apr/Sydney%20Mass%20Spec.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/14/new-research-partnerships-to-tackle-challenges-in-energy--health.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 14 日发布：悉大 26 个科研项目获得澳洲研究理事会（ARC）资助，与业界、政府和社区伙伴合作。
 

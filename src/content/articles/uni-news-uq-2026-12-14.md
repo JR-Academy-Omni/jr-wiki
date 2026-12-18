@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/trust-1.JPG?h=a81fead4&itok=izTzYd0P"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UQ 官网 12 月 7 日和 10 日的两条消息，对照原文整理如下。
 
 ## 01. UQ 参与的研究访谈 70 人：能源项目建设离不开信任
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/trust-1.JPG?h=a81fead4&amp;itok=izTzYd0P" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-supporting-trust-key-australias-energy-transition" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 10 日发布：Net Zero Australia 研究了澳洲能源转型基础设施建设中的信任问题。该项目由 UQ、墨尔本大学和普林斯顿大学合作。
 
@@ -27,6 +35,12 @@ UQ 的 Matthew Hornsey 教授说，当相关方觉得被排除在外、顾虑没
 > 来源：[UQ News · 2026-12-10](https://news.uq.edu.au/2026-12-supporting-trust-key-australias-energy-transition)
 
 ## 02. UQ 抗体做成香蕉病毒检测条，用法类似新冠快测
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-10/banana.jpg?h=a81fead4&amp;itok=NtMBes1-" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-queensland-research-behind-tool-protect-banana-crops-worldwide" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 7 日发布：瑞士农业诊断公司 BIOREBA 推出香蕉束顶病毒（BBTV）检测条 AgriStrip，用的是 UQ 昆士兰农业与食品创新联盟研制的单克隆抗体。
 

@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/international-house/alumni-and-community/suihaa-photograph.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 悉尼大学官网 12 月 16 日和 17 日的两条消息，对照原文整理如下。
 
 ## 01. 悉大提议重建国际学生宿舍 International House
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/international-house/alumni-and-community/suihaa-photograph.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/16/international-house-university-of-sydney-proposal-to-reestablish.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 16 日发布：学校与 International House Council 提议，在 Camperdown-Darlington 校区现有的 Abercrombie Student Accommodation（ASA）重新建立 International House，这是一处面向世界各地学生的住宿社区。
 
@@ -29,6 +37,12 @@ International House Council 12 月 7 日全票通过这个方案，大学 Senate
 > 来源：[University of Sydney News · 2026-12-16](https://www.sydney.edu.au/news-opinion/news/2026/12/16/international-house-university-of-sydney-proposal-to-reestablish.html)
 
 ## 02. 悉大反种族主义新政策 2027 年 1 月 1 日生效
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/events/diversity-equity-and-inclusion-events/2017/Aboriginal-Torres-Strait-Islander-Australian-flags.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/17/university-of-sydney-new-anti-racism-policy.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 17 日发布：学校新的反种族主义政策（Anti-Racism Policy 2026）将于 2027 年 1 月 1 日生效。
 

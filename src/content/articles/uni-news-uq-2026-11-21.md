@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2025-08/uni-news-forgan-smith-steps.jpg?h=a81fead4&itok=WnN6nxK9"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 11 月 18 日和 19 日，昆士兰大学官网发布两条消息：2027 QS Sustainability Rankings 的结果，以及残奥游泳运动员 Rachael Watson 的 Churchill Fellowship 故事。下面逐条看，引用的英文都来自官网原文。
 
 ## 01. QS 可持续排名升 22 位
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2025-08/uni-news-forgan-smith-steps.jpg?h=a81fead4&amp;itok=WnN6nxK9" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-11-uq-rises-22-places-2027-qs-sustainability-rankings" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：11 月 19 日 UQ 官网发布：在 2027 QS Sustainability Rankings 中，UQ 上升 22 位，排到全球第 28。
 
@@ -27,6 +35,12 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 > 来源：[UQ News · 2026-11-19](https://news.uq.edu.au/2026-11-uq-rises-22-places-2027-qs-sustainability-rankings)
 
 ## 02. 残奥泳将的 Churchill 访学
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-11/hmbs-rachael-watson-churchill-fellowship-headline.jpg?h=a81fead4&amp;itok=X3laZqtQ" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-11-paralympian-paving-way-more-champions-pool" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：11 月 18 日 UQ 官网专题：残奥游泳运动员 Rachael Watson 以 Churchill Fellow 身份在欧洲待了 3 个月后回到布里斯班，她的目标是 2028 年洛杉矶的第三枚金牌。
 

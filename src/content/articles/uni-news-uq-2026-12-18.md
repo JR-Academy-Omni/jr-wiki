@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/sci-ag-program-hort-1080.jpg?h=a81fead4&itok=OTPipgcm"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UQ 官网 12 月 11 日和 17 日的两条消息，对照原文整理如下。
 
 ## 01. UQ 农业科学本科 2027 年改版
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/sci-ag-program-hort-1080.jpg?h=a81fead4&amp;itok=OTPipgcm" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-future-focused-agricultural-science-degree-uq-2027" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 17 日发布：重新设计的 Bachelor of Agricultural Science 将从 2027 年第一学期开始。
 
@@ -29,6 +37,12 @@ UQ 农业与食品可持续学院（School of Agriculture and Food Sustainabilit
 > 来源：[UQ News · 2026-12-17](https://news.uq.edu.au/2026-12-future-focused-agricultural-science-degree-uq-2027)
 
 ## 02. 39 名 UQ 学生获 New Colombo Plan 奖学金
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/new-colombo-plan-uq-news.jpg?h=a81fead4&amp;itok=H5x4xaf5" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-record-number-uq-new-colombo-plan-scholars-bound-indo-pacific" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 11 日发布：39 名 UQ 学生入选 2027 年 New Colombo Plan（NCP）奖学金，将在印太地区学习、实习和学习语言。
 

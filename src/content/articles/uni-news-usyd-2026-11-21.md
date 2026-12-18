@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/intranet/images/news/2023/quad-tower-through-cloisters.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 11 月 18 日，悉尼大学官网发布两条消息：28 位研究者入选 2026 Highly Cited Researchers 名单，以及医学毕业生 Dr Joe Duncan 在乡村行医并带教的故事。下面逐条看，引用的英文都来自官网原文。
 
 ## 01. 28 位学者入选高被引名单
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/intranet/images/news/2023/quad-tower-through-cloisters.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/18/sydney-research-excellence-recognised-in-highly-cited-list.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：11 月 18 日悉尼大学官网发布：28 位研究者入选 2026 Highly Cited Researchers 名单。
 
@@ -27,6 +35,12 @@ Deputy Vice-Chancellor (Research) Professor Mike Ryan 在文中说：Research im
 > 来源：[University of Sydney News · 2026-11-18](https://www.sydney.edu.au/news-opinion/news/2026/11/18/sydney-research-excellence-recognised-in-highly-cited-list.html)
 
 ## 02. 医学毕业生回乡村带教
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/joe-duncan.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/18/from-winemaking-to-rural-practice--medical-grad-training-next-ge.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：11 月 18 日悉尼大学官网发布校友故事：医学毕业生 Dr Joe Duncan 从酿酒行业转到乡村行医，现在在带下一代乡村医生。
 

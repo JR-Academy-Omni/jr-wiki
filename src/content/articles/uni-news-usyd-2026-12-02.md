@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2025/december/20251118_genesis-259s.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周悉尼大学官网的三条消息，逐条整理如下。
 
 ## 01. 悉大盘点五家医疗初创
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2025/december/20251118_genesis-259s.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/01/five-sydney-start-ups-transforming-how-you-access-healthcare.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉大官网 12 月 1 日发布：盘点五家由本校研究者和校友推动的医疗初创公司。
 
@@ -28,6 +36,12 @@ Endo Axiom 的口服胰岛素目前只在健康志愿者中做 1a 期试验，�
 
 ## 02. 网络注意义务法案新增起诉权
 
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/adobestock_2032126199.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/25/digital-duty-of-care-australians-will-be-able-to-sue-big-tech-platforms-online-harm.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
+
 **一句话**：悉大官网 11 月 25 日解读：澳洲政府与绿党达成协议以确保 digital duty of care 法案通过，修订包括允许个人起诉违反义务的平台。
 
 官网原文：a private right of action, allowing individuals and groups to sue platforms that breach the duty
@@ -39,6 +53,12 @@ Endo Axiom 的口服胰岛素目前只在健康志愿者中做 1a 期试验，�
 > 来源：[University of Sydney News · 2026-11-25](https://www.sydney.edu.au/news-opinion/news/2026/11/25/digital-duty-of-care-australians-will-be-able-to-sue-big-tech-platforms-online-harm.html)
 
 ## 03. 研究：全身 MRI 广告少提风险
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/mri-scan.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/01/websites-selling-medically-unnecessary-whole-body-mri-scans-are-.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉大官网 12 月 1 日发布：发表于 Medical Journal of Australia 的研究发现，向健康人推销全身 MRI 的网站大多缺少科学证据说明，也很少提示风险。
 

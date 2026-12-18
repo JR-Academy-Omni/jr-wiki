@@ -9,6 +9,7 @@ tags:
   - University of Adelaide
 author: "JR Academy 大学日报"
 keywords: "阿德莱德大学, University of Adelaide, ADELAIDE, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://jracademy.ai/blog/uni-news-adelaide-2026-11-21/share-image"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 

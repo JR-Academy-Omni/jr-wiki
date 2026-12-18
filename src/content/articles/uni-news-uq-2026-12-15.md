@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/rmp-grad-sam-2-1080.jpg?h=943238f6&itok=bLAx1cAy"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UQ 官网 12 月 14 日的两条消息，对照原文整理如下。
 
 ## 01. UQ 地区医学培养路径首届学生毕业
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/rmp-grad-sam-2-1080.jpg?h=943238f6&amp;itok=bLAx1cAy" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-homegrown-healthcare-uqs-first-regional-medical-pathway-graduates-ready-serve" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 14 日发布：中昆士兰和 Wide Bay 地区医学培养路径（Regional Medical Pathway）迎来首届毕业生，他们拿到了 UQ 的 Doctor of Medicine。
 
@@ -27,6 +35,12 @@ UQ 官网 12 月 14 日的两条消息，对照原文整理如下。
 > 来源：[UQ News · 2026-12-14](https://news.uq.edu.au/2026-12-homegrown-healthcare-uqs-first-regional-medical-pathway-graduates-ready-serve)
 
 ## 02. UQ 开发 DNA 检测平台 RACE，给果蔬育种提速
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-12/dna-testing-fruit.jpg?h=a81fead4&amp;itok=-7YQ0lOU" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-12-fast-tracking-future-fruit-and-vegetables" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 12 月 14 日发布：UQ 与产业界合作开发 DNA 检测平台 RACE，名字取自 rapid, accurate and cost-efficient，目标是让种植者更快用上表现更好的作物。
 

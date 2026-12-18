@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/assets/default-hero.jpg"
+coverAlt: "University of Sydney Notices 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 USYD 官网 12 月 7 日和 10 日的三条消息，对照原文整理如下。
 
 ## 01. 悉尼大学第二学期成绩 12 月 16 日发到学生邮箱
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/assets/default-hero.jpg" alt="University of Sydney Notices 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/students/news/notices.html" rel="nofollow noopener" target="_blank">University of Sydney Notices</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学学生通知页写明：第二学期成绩会在 12 月 16 日（周三）发到学生的学校邮箱。
 
@@ -28,6 +36,12 @@ USYD 官网 12 月 7 日和 10 日的三条消息，对照原文整理如下。
 
 ## 02. 近 400 名澳洲幼教受访，九成认为评分系统要大改
 
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/adobestock_162679124.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/10/australias-childcare-rating-system-is-broken-educators-say.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
+
 **一句话**：悉尼大学官网 12 月 10 日发布：一项全国研究调查了近 400 名幼儿教育工作者，了解他们对澳洲托幼机构评估评级系统（Assessment and Rating，简称 A&R）的看法。
 
 官网原文：In our research, fewer than one in five educators agreed the current A&R system is a realistic reflection of service quality, and fewer than a third said it improves teaching and learning.
@@ -39,6 +53,12 @@ USYD 官网 12 月 7 日和 10 日的三条消息，对照原文整理如下。
 > 来源：[University of Sydney News · 2026-12-10](https://www.sydney.edu.au/news-opinion/news/2026/12/10/australias-childcare-rating-system-is-broken-educators-say.html)
 
 ## 03. 研究者走访柬埔寨制衣工：车间高温，审核没看到
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/garment_factory-adobestock_386290997.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/07/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-ch.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：悉尼大学官网 12 月 7 日刊出 Alice Payne、Justine Honeybeer 和 Martijn Boersma 的文章，讲柬埔寨制衣工人的高温处境，以及品牌审核为什么没有发现问题。
 

@@ -9,6 +9,7 @@ tags:
   - Monash University
 author: "JR Academy 大学日报"
 keywords: "莫纳什大学, Monash University, MONASH, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://jracademy.ai/blog/uni-news-monash-2026-12-11/share-image"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 

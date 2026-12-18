@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/cs-comms/news-event-notices/2026-news-event-notices/2026-10-unsw-skills-passport/2026-10-unsw-skills-passport-0005.cropimg.width=700.crop=landscape.jpg"
+coverAlt: "UNSW Student Life 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UNSW 官网 12 月 9 日和 14 日的两条消息，对照原文整理如下。
 
 ## 01. UNSW Skills Passport：帮学生说清自己会什么
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/cs-comms/news-event-notices/2026-news-event-notices/2026-10-unsw-skills-passport/2026-10-unsw-skills-passport-0005.cropimg.width=700.crop=landscape.jpg" alt="UNSW Student Life 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/student/student-life/news/2026/12/unsw-skills-passport" rel="nofollow noopener" target="_blank">UNSW Student Life</a></figcaption>
+</figure>
 
 **一句话**：UNSW 学生生活栏目 12 月 9 日介绍了 Skills Passport：它帮学生认识自己在上课、工作和课外经历里积累的技能，再找到继续提升的办法。
 
@@ -27,6 +35,12 @@ UNSW 官网 12 月 9 日和 14 日的两条消息，对照原文整理如下。
 > 来源：[UNSW Student Life · 2026-12-09](https://www.unsw.edu.au/student/student-life/news/2026/12/unsw-skills-passport)
 
 ## 02. UNSW 九个科研设施项目获 ARC 逾 860 万澳元
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/engineering/agse/stock/2025-11-adobe-stock/2026-01-AdobeStock_1595574556.cropimg.width=700.crop=landscape.jpeg" alt="UNSW News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/unsw-tops-nation-with-nine-arc-infrastructure-grants" rel="nofollow noopener" target="_blank">UNSW News</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 14 日发布：该校研究者从澳洲研究理事会（ARC）获得超过 860 万澳元，用来新建和扩充科研基础设施，共九个项目。
 

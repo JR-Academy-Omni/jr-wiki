@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/campus-facilities-and-amenities/research-facilities/woman-in-white-laboratory-gown-3735782.jpg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周悉尼大学官网的三条消息，逐条整理如下。
 
 ## 01. 六位悉大学者入选 STEM 计划
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/campus-facilities-and-amenities/research-facilities/woman-in-white-laboratory-gown-3735782.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/02/six-sydney-researchers-named-among-australias-newest-superstars-of-stem.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：USYD 官网 12 月 2 日发布：六位悉大研究者入选 Science & Technology Australia 的 2027-28 届 Superstars of STEM。
 
@@ -28,6 +36,12 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 
 ## 02. Gaia 发布二十亿颗恒星数据
 
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/gaia-dr4-milky-way-map-2026.-credit-esa-gaia.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/03/astronomers-unveil-galaxy-map-esa-gaia-dr4.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
+
 **一句话**：USYD 官网 12 月 3 日发布：欧洲航天局发布 Gaia DR4 数据集，包含二十亿颗恒星的详细观测，悉大 Joss Bland-Hawthorn 教授是 Gaia 合作组成员。
 
 官网原文：The dataset captures detailed observations of two billion stars
@@ -39,6 +53,12 @@ Bland-Hawthorn 教授说，这些数据提供了银河系 130 亿年间如何形
 > 来源：[University of Sydney News · 2026-12-03](https://www.sydney.edu.au/news-opinion/news/2026/12/03/astronomers-unveil-galaxy-map-esa-gaia-dr4.html)
 
 ## 03. SCA 毕业展 12 月 3 日开展
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/218-ncsca-26-documentphotography-17.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/04/sydneys-graduating-artists-present-new-contemporaries-2026.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：USYD 官网 12 月 4 日发布：Sydney College of the Arts 的 New Contemporaries 2026 毕业展 12 月 3 日至 12 日在校内 Old Teachers’ College 举行，展出 100 多件作品。
 

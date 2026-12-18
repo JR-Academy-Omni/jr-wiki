@@ -9,12 +9,20 @@ tags:
   - University of Queensland
 author: "JR Academy 大学日报"
 keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-10/graduation-headline-placeholder.jpg?h=a81fead4&itok=H6lwI7DU"
+coverAlt: "UQ News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周昆士兰大学官网发布两条消息。下面逐条拆，原文都对着官网核过。
 
 ## 01. 约 9,500 名学生下月毕业
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-10/graduation-headline-placeholder.jpg?h=a81fead4&amp;itok=H6lwI7DU" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-11-graduations-uq-caps-gowns-and-more-century-tradition" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 11 月 27 日发布：下个月约 9,500 名学生有资格毕业，St Lucia 和 Gatton 两个校区共举办 33 场毕业典礼。
 
@@ -25,6 +33,12 @@ keywords: "昆士兰大学, University of Queensland, UQ, 澳洲留学, 大学�
 > 来源：[UQ News · 2026-11-27](https://news.uq.edu.au/2026-11-graduations-uq-caps-gowns-and-more-century-tradition)
 
 ## 02. Mark Smythe 教授获总理创新奖
+
+<!-- source-image -->
+<figure>
+<img src="https://news.uq.edu.au/sites/default/files/styles/card_image/public/2026-11/mark-smythe-pm-prize-uq-news.jpg?h=a81fead4&amp;itok=OY3fazfZ" alt="UQ News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://news.uq.edu.au/2026-11-uq-professor-awarded-prime-ministers-prize-innovation" rel="nofollow noopener" target="_blank">UQ News</a></figcaption>
+</figure>
 
 **一句话**：UQ 官网 11 月 25 日发布：Institute for Molecular Bioscience 的 Mark Smythe 教授在堪培拉国会大厦获颁 2026 Prize for Innovation。
 

@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/campus-facilities-and-amenities/campus-landscapes/20091028_USYD1023.jpg/Quadrangle_South_Wall%20V2.jpg"
+coverAlt: "University of Sydney Student News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 近几天悉尼大学官网的三条消息，逐条整理如下。
 
 ## 01. 悉大两位博士生拿下 NSW 国际教育奖
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/campus-facilities-and-amenities/campus-landscapes/20091028_USYD1023.jpg/Quadrangle_South_Wall%20V2.jpg" alt="University of Sydney Student News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/study/student-life/student-news/2026/12/01/celebrating-our-2026-nsw-international-education-awards-winners.html" rel="nofollow noopener" target="_blank">University of Sydney Student News</a></figcaption>
+</figure>
 
 **一句话**：USYD 官网 12 月 1 日发布：两位悉大博士生和 OurFutures Institute 在 2026 年 NSW International Education Awards 中获奖。
 
@@ -28,6 +36,12 @@ OurFutures Institute 由 Matilda Centre 的 Maree Teesson 教授和 Nicola Newto
 
 ## 02. 悉大两位学者获总理科学奖
 
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/georginafengwang.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
+
 **一句话**：USYD 官网 11 月 24 日发布：Georgina Long 教授获 2026 年 Prime Minister’s Prize for Science，Fengwang Li 副教授获 Malcolm McIntosh Prize。
 
 官网原文：Professor Long’s clinical and scientific breakthroughs have improved survival tenfold for people with stage IV melanoma and 24-fold for those with brain metastases.
@@ -39,6 +53,12 @@ Li 副教授的研究把工业 CO2 排放转化为乙烯，官网称其碳效率
 > 来源：[University of Sydney News · 2026-11-24](https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html)
 
 ## 03. WHO 首席护理官获悉大荣誉博士
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/20261203-c3-ameliatuipulotu-0009.jpg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/04/dr-amelia-latu-afuhaamango-tuipulotu-receives-honorary-doctorate.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：USYD 官网 12 月 4 日发布：WHO 首席护理官 Amelia Latu Afuhaamango Tuipulotu 博士获悉大护理学荣誉博士学位。
 

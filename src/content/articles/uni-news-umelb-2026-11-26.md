@@ -9,6 +9,7 @@ tags:
   - University of Melbourne
 author: "JR Academy 大学日报"
 keywords: "墨尔本大学, University of Melbourne, UMELB, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://jracademy.ai/blog/uni-news-umelb-2026-11-26/share-image"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 

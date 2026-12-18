@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/jasmine-and-mother-2.jpg"
+coverAlt: "USYD News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周 USYD 官网发布两条消息：Student Bursaries Fund 学生紧急补助的故事，以及 2026 总理科学奖获奖情况。下面逐条拆，原文都对着官网核过。
 
 ## 01. Student Bursaries Fund：最高 $2,000 紧急补助
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/jasmine-and-mother-2.jpg" alt="USYD News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/24/a-helping-hand-when-jasmine-needed-it-most.html" rel="nofollow noopener" target="_blank">USYD News</a></figcaption>
+</figure>
 
 **一句话**：11 月 24 日 USYD 官网发布学生 Jasmine 的故事，介绍由捐赠支持的 Student Bursaries Fund。
 
@@ -27,6 +35,12 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 > 来源：[USYD News · 2026-11-24](https://www.sydney.edu.au/news-opinion/news/2026/11/24/a-helping-hand-when-jasmine-needed-it-most.html)
 
 ## 02. USYD 学者获 2026 总理科学奖
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/georginafengwang.jpeg" alt="USYD News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/24/sydney-researchers-take-top-honours-in-the-2026-prime-minister-s.html" rel="nofollow noopener" target="_blank">USYD News</a></figcaption>
+</figure>
 
 **一句话**：11 月 24 日 USYD 官网发布：多位 USYD 研究者在 2026 Prime Minister’s Prizes for Science 中获奖。
 

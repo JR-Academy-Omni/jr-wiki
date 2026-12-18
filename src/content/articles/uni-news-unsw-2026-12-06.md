@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/science/cmsi/research/2022-10-jellyfish-project-images/20221007_Bluebottles-Maroubra7.cropimg.width=700.crop=landscape.jpg"
+coverAlt: "UNSW Newsroom 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周新南威尔士大学官网的三条消息，逐条整理如下。
 
 ## 01. AI 预测哪片海滩有蓝瓶水母
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/science/cmsi/research/2022-10-jellyfish-project-images/20221007_Bluebottles-Maroubra7.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 学者 12 月 3 日撰文介绍：与 Surf Life Saving Australia 合作的 AI 工具，可预测东海岸 254 个海滩未来三天出现蓝瓶水母的几率。
 
@@ -28,6 +36,12 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 
 ## 02. Kingsford 法律中心 45 周年
 
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/law/general/news/2026-12-klc-45-years/klc-45-years.cropimg.width=700.crop=landscape.JPEG" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/kingsford-legal-centre-marks-45-years-of-changing-lives-laws-and-legal-education" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
+
 **一句话**：UNSW 官网 12 月 4 日发布：Kingsford Legal Centre 迎来 45 周年，每年为数以千计的人提供免费法律咨询和代理。
 
 官网原文：Every year it provides thousands of people with free legal advice and representation, advocates for law reform and helps people understand their legal rights.
@@ -39,6 +53,12 @@ keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻,
 > 来源：[UNSW Newsroom · 2026-12-04](https://www.unsw.edu.au/newsroom/news/2026/12/kingsford-legal-centre-marks-45-years-of-changing-lives-laws-and-legal-education)
 
 ## 03. 年轻人对知情同意认识提升
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/medicine-health/cheba/stock/2025-08-stock-images/AdobeStock_1222465850.cropimg.width=700.crop=landscape.jpeg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/young-australians-are-getting-the-message-on-consent-why-has-everyone-else-stalled" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 2 日刊文解读 2025 年全国调查：整体认识与 2021 年持平，16 至 24 岁人群在知情同意相关问题上有进步。
 

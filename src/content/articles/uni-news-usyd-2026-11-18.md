@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/campus-facilities-and-amenities/campus-landscapes/drone-quadrangle.jpeg"
+coverAlt: "University of Sydney News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 11 月 12 日到 17 日，悉尼大学官网发布三条消息：QS Sustainability 2027 排名、Hatch Students 学生工作试点，以及生物医学转化 Academy。下面逐条拆，原文都对着官网核过。
 
 ## 01. QS Sustainability 2027：全球第 17
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/campus-facilities-and-amenities/campus-landscapes/drone-quadrangle.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/17/sydney-17th-globally-in-qs-rankings-for-sustainability-.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：11 月 17 日悉尼大学官网发布：在 QS World University Rankings: Sustainability 2027 中，悉尼大学全球排名第 17。
 
@@ -39,6 +47,12 @@ keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻,
 > 来源：[University of Sydney News · 2026-11-17](https://www.sydney.edu.au/news-opinion/news/2026/11/17/university-of-sydney-deloitte-and-hatch-create-new-category-of-student-work.html)
 
 ## 03. 生物医学转化 Academy：每个项目 $100,000
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/november/nick-hunt-endo-axiom-whiteboard.jpeg" alt="University of Sydney News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/11/12/australian-first-academy-to-fast-track-biomedical-discoveries.html" rel="nofollow noopener" target="_blank">University of Sydney News</a></figcaption>
+</figure>
 
 **一句话**：11 月 12 日悉尼大学官网宣布：Sydney Biomedical Accelerator 与 Proto Axiom 合作推出 Academy，帮助生物医学研究成果走向实际应用。
 

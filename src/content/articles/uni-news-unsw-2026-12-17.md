@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/engineering/general/news/2026-12-coldwaterpollution/bubble-plumes.cropimg.width=700.crop=landscape.jpg"
+coverAlt: "UNSW Newsroom 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 UNSW 官网最近的两条消息，对照原文整理如下。
 
 ## 01. UNSW 气泡技术给大坝下游河水升温
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/engineering/general/news/2026-12-coldwaterpollution/bubble-plumes.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/solution-cold-water-pollution-help-protect-fish-populations" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 16 日发布：UNSW 工程师在新州北部的 Pindari Dam 试验气泡羽流（bubble plume）系统，处理大坝冷水污染问题。
 
@@ -29,6 +37,12 @@ UNSW 官网 12 月 16 日发布：UNSW 工程师在新州北部的 Pindari Dam �
 > 来源：[UNSW Newsroom · 2026-12-16](https://www.unsw.edu.au/newsroom/news/2026/12/solution-cold-water-pollution-help-protect-fish-populations)
 
 ## 02. 调查：四成澳洲人不关注政治新闻
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/business/2026-11-newsroom/2026-11-newsroom-political-news.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/tuned-out-and-turned-off-how-australians-disengage-from-political-news" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月发布：UNSW Resilient Democracy Lab 和 e61 Institute 发布报告 Australia’s Political Media Diet，调查了 5000 名澳洲成年人的政治信息来源。
 

@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-11-premiers-prizes/2026-11-rkingsford-jgooding-buy-nswpremiersprizehires1.cropimg.width=700.crop=landscape.jpg"
+coverAlt: "UNSW Newsroom 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周新南威尔士大学官网发布两条消息。下面逐条拆，原文都对着官网核过。
 
 ## 01. 三位教授获 NSW Premier's Prizes
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-11-premiers-prizes/2026-11-rkingsford-jgooding-buy-nswpremiersprizehires1.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/11/three-unsw-researchers-honoured-with-2026-nsw-premiers-prizes-for-science-engineering" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网本周发布：Scientia Professors Justin Gooding、Richard Kingsford、Brian Uy 获 2026 NSW Premier's Prizes for Science & Engineering。
 
@@ -27,6 +35,12 @@ Uy 教授来自 School of Civil and Environmental Engineering，获 Excellence i
 > 来源：[UNSW Newsroom · 2026-11-28](https://www.unsw.edu.au/newsroom/news/2026/11/three-unsw-researchers-honoured-with-2026-nsw-premiers-prizes-for-science-engineering)
 
 ## 02. 学生拿手机在校园找物种
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/science/general/news/2025-08-rockhopper-picture/2026-11-bioblitz-2.cropimg.width=700.crop=landscape.png" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/11/why-are-these-UNSW-students-waving-their-phones-at-plants" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网本周发布：学生与 TRE Lab 合作举办第二次校园 BioBlitz，45 名参与者记录了 653 条观察、366 个物种。
 

@@ -9,12 +9,20 @@ tags:
   - University of Sydney
 author: "JR Academy 大学日报"
 keywords: "悉尼大学, University of Sydney, USYD, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/con_parramatta_hero_credit_stefanie_zingshem_universityofsydney.jpg"
+coverAlt: "USYD News 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 近几天悉尼大学官网的两条消息，逐条整理如下。
 
 ## 01. 悉尼音乐学院扩展到 Parramatta，新教学楼本周开幕
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/con_parramatta_hero_credit_stefanie_zingshem_universityofsydney.jpg" alt="USYD News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/09/sydney-conservatorium-expands-into-parramatta-as-music-applications-jump-40-percent.html" rel="nofollow noopener" target="_blank">USYD News</a></figcaption>
+</figure>
 
 **一句话**：USYD 官网 12 月 9 日发布：Sydney Conservatorium of Music 投资 3000 万澳元的 Parramatta 教学楼本周开幕。
 
@@ -29,6 +37,12 @@ NSW 艺术部长 John Graham 12 月 10 日为教学楼揭幕，2027 年第一学
 > 来源：[USYD News · 2026-12-09](https://www.sydney.edu.au/news-opinion/news/2026/12/09/sydney-conservatorium-expands-into-parramatta-as-music-applications-jump-40-percent.html)
 
 ## 02. 博士生与导师：Ashley Zhou 和 Marianne Fenech 教授
+
+<!-- source-image -->
+<figure>
+<img src="https://www.sydney.edu.au/content/dam/corporate/images/news-and-opinion/news/2026/december/ashley-zhou-and-marianne-fenech.jpg.jpeg" alt="USYD News 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.sydney.edu.au/news-opinion/news/2026/12/08/mentor-and-me-ashley-zhou-marianne-fenech.html" rel="nofollow noopener" target="_blank">USYD News</a></figcaption>
+</figure>
 
 **一句话**：USYD 官网 12 月 8 日发布：教育与社会工作学院博士生 Ashley Zhou 与导师 Marianne Fenech 教授的对谈。
 

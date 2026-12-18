@@ -9,12 +9,20 @@ tags:
   - UNSW Sydney
 author: "JR Academy 大学日报"
 keywords: "新南威尔士大学, UNSW Sydney, UNSW, 澳洲留学, 大学新闻, 奖学金, 校园动态"
+cover: "https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-12-unsw-and-plug-and-play/2026-12-unsw-and-plug-and-play.cropimg.width=700.crop=landscape.jpeg"
+coverAlt: "UNSW Newsroom 原文配图"
 ---
 <!-- 由 build/pipelines/uni-news.pipeline.ts 自动生成 -->
 
 本周新南威尔士大学官网的两条消息，逐条整理如下。
 
 ## 01. 联手 Plug and Play 筹建 AI 中心
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2026/2026-12-unsw-and-plug-and-play/2026-12-unsw-and-plug-and-play.cropimg.width=700.crop=landscape.jpeg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/unsw-plugs-into-silicon-valley-kingmaker-to-supercharge-australian-ai-startups" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 3 日发布：UNSW 与硅谷加速器 Plug and Play 签署意向书，计划在悉尼建立澳洲 AI 卓越中心（AI CoE）。
 
@@ -27,6 +35,12 @@ Plug and Play 2006 年在硅谷成立，每年加速 2800 多家初创公司，�
 > 来源：[UNSW Newsroom · 2026-12-03](https://www.unsw.edu.au/newsroom/news/2026/12/unsw-plugs-into-silicon-valley-kingmaker-to-supercharge-australian-ai-startups)
 
 ## 02. 860 万澳元研究大流行病与肝癌
+
+<!-- source-image -->
+<figure>
+<img src="https://www.unsw.edu.au/content/dam/images/medicine-health/general/headshots/2020-07-raina-macintyre/2020-07-RAINA-MACINTYRE-0018.cropimg.width=700.crop=landscape.jpg" alt="UNSW Newsroom 原文配图" referrerpolicy="no-referrer">
+<figcaption>图：<a href="https://www.unsw.edu.au/newsroom/news/2026/12/unsw-academics-secure-8m-to-research-pandemics-cancer-and-first-nations-health" rel="nofollow noopener" target="_blank">UNSW Newsroom</a></figcaption>
+</figure>
 
 **一句话**：UNSW 官网 12 月 3 日发布：MRFF 向两个 UNSW 相关的 AI 医学项目拨款共 860 万澳元，分别研究大流行病预警和晚期肝癌。
 
