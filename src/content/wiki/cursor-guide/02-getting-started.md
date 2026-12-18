@@ -91,6 +91,8 @@ __pycache__/
 
 索引完成前 AI 的回答可能缺少上下文。项目设置里可以看到索引状态：`Cursor Settings > Features > Codebase Indexing`。
 
+索引的范围设好以后，下一步是让 AI 懂你的项目规范，可以去看[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ## 导入 VS Code 插件的注意事项
 
 Cursor 兼容绝大部分 VS Code 插件，但有几个冲突需要注意：
@@ -110,3 +112,5 @@ Cursor 兼容绝大部分 VS Code 插件，但有几个冲突需要注意：
 ```
 
 装了 Copilot 不禁用的话，两个 AI 会同时给你补全建议，体验非常混乱。
+
+环境配好，才算真正入门。想接着学下去，<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-02-getting-started" rel="nofollow">免费注册</a>一个账号，进度和笔记都不会丢。

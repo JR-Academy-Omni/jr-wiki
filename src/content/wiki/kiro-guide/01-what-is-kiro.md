@@ -33,6 +33,8 @@ Kiro 的 spec 工作流分三步，每步产出一个 markdown 文件：
 
 每步你都能审阅和修改，不满意就让 Kiro 重新生成。代码只在你确认 tasks 之后才开始写。
 
+Spec 里的需求和设计写得好不好，直接决定后面生成的代码，规则文件怎么写可以看[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ## 和 Cursor、Windsurf、Claude Code 的区别
 
 2026 年 AI 编程四大工具，各走不同路线：
@@ -68,3 +70,5 @@ Kiro 的 spec 工作流分三步，每步产出一个 markdown 文件：
 Kiro 不是要取代 Cursor 的"快"，而是补上 AI 编程里缺失的一环——**从自然语言到代码之间的结构化思考**。如果你做过大项目就知道，最浪费时间的不是写代码，是反复返工。Kiro 的 spec 流程就是用 AI 帮你在动手前把坑踩完。
 
 这个思路特别适合两种场景：一是多人协作的团队项目（spec 就是活的需求文档），二是 AWS 技术栈的后端服务（原生支持 Lambda / CDK / CloudFormation，spec 里直接出基础设施代码）。
+
+规格驱动的思路值得慢慢琢磨。想边学边记，<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-01-what-is-kiro" rel="nofollow">免费注册</a>后笔记会存在云端，换一台电脑也还在。

@@ -266,6 +266,8 @@ const [refactorResult, testResult] = await Promise.all([
 - 潜在的性能问题
 - 不符合项目规范的写法
 
+让 Claude 先审一轮之后，团队里的 review 还要怎么配合、怎么看别人的 PR，可以看[PR Review 方法论](/learn/ai-engineer/pr-review-methodology)。
+
 ## 安全机制
 
 Claude Code 对 Git 操作的默认行为很保守：
@@ -276,3 +278,5 @@ Claude Code 对 Git 操作的默认行为很保守：
 - 敏感文件（`.env`、credentials）不会被 stage
 
 这些限制确保你不会因为 AI 的一次操作搞坏远程仓库。如果某个操作确实需要 force push，你需要明确告诉它。
+
+Git 流程交给 Claude，你省下的时间可以拿去学更有意思的东西。<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-03-git-workflow" rel="nofollow">免费注册</a>，进度和笔记都帮你存着。

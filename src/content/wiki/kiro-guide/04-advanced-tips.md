@@ -71,6 +71,8 @@ Knowledge Base 不会全量加载进上下文，只在 AI 需要时搜索相关�
 
 Kiro 支持在对话中附加文件：PDF、CSV、Excel、Word、HTML、Markdown。每条消息最多 5 个附件。把 API 文档或设计稿直接拖进 Chat 比粘贴文本效果好——Kiro 会把它当原生文档块处理。
 
+上下文管得再好，也得有清楚的规则配合，两者怎么搭在一起可以翻[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ## AWS 原生集成
 
 Kiro 对 AWS 服务的理解不是"通用 AI 碰巧知道 AWS"，而是底层就跑在 Amazon Bedrock 上，对 AWS 生态有原生支持：
@@ -125,3 +127,5 @@ Steering 文件指定了 shadcn/ui 组件库和 Tailwind 样式规范，Kiro 生
 3. **Steering 分层**：全局 `~/.kiro/steering/` 放团队通用规范，项目 `.kiro/steering/` 放项目特有规则
 4. **Powers 按需装**：别一次装太多 Power，会拖慢上下文加载。用到哪个装哪个
 5. **CLI 批量执行**：多个 spec 用 CLI headless 模式串行执行，适合周末批量重构
+
+Knowledge Base 和上下文这些细节，光看一遍记不住。<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-04-advanced-tips" rel="nofollow">免费注册</a>后把要点记在云端笔记里，需要时随手查。

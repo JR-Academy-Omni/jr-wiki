@@ -111,3 +111,7 @@ Windsurf Pro $20/月:
 4. **Tab 补全是主力**——90% 的代码靠 Tab 搞定，Agent 只在大任务时开
 5. **配 MCP**——连上数据库和 Playwright 后，Agent 的能力上一个台阶
 6. **定期清理 Composer 历史**——对话太长上下文会混乱，每个任务新开一轮
+
+这几条习惯里最值得先做的是规则文件，具体怎么写放在[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
+定价和选型看完，剩下的就是动手用。想把后面的章节一口气学完，<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-05-faq" rel="nofollow">免费注册</a>后登录才能看的内容也能打开。

@@ -163,3 +163,7 @@ Claude Code 处理剩下 20% 的硬骨头——需要读整个 git 历史的 bug
 Cursor 作为第三选择，在你已经熟悉 `.cursorrules` 生态且团队里有大量 Cursor 配置积累时，换过来的迁移成本太高，就留在 Cursor 里。新手从 Windsurf 进入比 Cursor 更平滑——免费版就给无限 Tab 补全，不用一开始就想清楚要不要付费。
 
 最后一个选型原则：**不要在同一台机器上同时运行 Windsurf + Cursor**，索引服务会互抢资源，两个都变慢。选一个主力 IDE，另一个按需打开。
+
+IDE 加终端工具的组合怎么分工，[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)从整个开发流程的角度讲了讲。
+
+组合用法看完，最好马上拿手头的项目试一试。<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-05-faq" rel="nofollow">免费注册</a>，需要登录才能看的章节也一并打开。

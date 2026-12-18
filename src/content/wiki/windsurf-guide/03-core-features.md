@@ -90,6 +90,8 @@ export function authMiddleware(
 
 你发现一个细节：之前有的路由用 `req.userId`，有的用 `req.user.id`，现在统一了。Cascade 在改完后会主动提示："发现 3 处旧的 `req.userId` 引用，已一并替换为 `req.user?.id`。"这就是 Flow State 的作用——它记住了你在这个对话里的意图，不只是机械执行字面指令。
 
+Cascade 的规划和回滚用熟了，再把它放进完整的开发流程里，可以看[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)。
+
 ## Supercomplete：不花钱的自动补全
 
 Supercomplete 是 Windsurf 的 Tab 补全功能，**免费版也不限量**。它比普通补全更聪明，能根据你最近的编辑模式预测下一步操作。
@@ -128,3 +130,5 @@ Cascade、Supercomplete、Web Preview 不是孤立的三个工具，日常开发
 - 前端调样式时：Web Preview 点哪改哪，Cascade 精准定位代码
 
 理解这三个功能的分工，是从"偶尔用 AI 辅助"升级到"以 AI 为主力"的关键一步。
+
+Code 和 Chat 两个模式怎么切，多试几回就顺了。<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-03-core-features" rel="nofollow">免费注册</a>后可以在云端笔记里记下自己常用的提问方式。

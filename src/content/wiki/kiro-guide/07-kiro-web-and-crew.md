@@ -92,6 +92,8 @@ inclusion: always
 
 这个文件进 git 后，所有团队成员用 Kiro IDE、Kiro CLI、Kiro Web 时，AI 都会遵守同样的规范。新人加入不用看长篇文档，直接用 Kiro 写代码，约束自动生效。
 
+规范文件进了 git 之后，怎么写得具体、怎么长期维护，[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)能给你更多做法。
+
 ---
 
 ## Kiro Crew 0.9.0：运行多个 Agent 的控制台
@@ -174,3 +176,5 @@ steps:
         agent: wf-coder
         prompt: "按照设计文档逐步实现功能"
 ```
+
+团队共用一份规范，新人上手能快不少。你也可以先自己练：<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-07-kiro-web-and-crew" rel="nofollow">免费注册</a>，把笔记存在云端，整理成自己的那份。

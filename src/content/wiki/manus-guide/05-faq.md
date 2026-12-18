@@ -163,3 +163,7 @@ should_not_use_manus = [
 | Skill 市场 | manus.im/features/agent-skills | 别人做好的工作流 |
 
 最后一条建议：先用 Free 方案跑 3-5 个你的真实工作场景，看看 Manus 的产出质量是否达到你的标准。满意了再考虑付费——别被营销视频里的完美 demo 忽悠了，实际体验因任务复杂度差异很大。
+
+试完 Free 方案，想自己判断一个 Agent 靠不靠谱，[AI Agent 工程手册](/wiki/ai-agent-guide)能给你打下判断的基础。
+
+别被漂亮的 demo 带着走，自己跑几个真实任务最准。<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-05-faq" rel="nofollow">免费注册</a>，进度和心得都有地方存。

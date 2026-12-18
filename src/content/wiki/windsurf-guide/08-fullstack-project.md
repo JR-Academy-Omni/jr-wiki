@@ -118,3 +118,7 @@ Cascade 会跨多个文件做这些优化，每步都有 diff 预览。
 - **一次只做一层**。数据模型 → API → 前端 → 优化，每步让 Cascade 完成后检查一下再继续，别一个 prompt 塞所有需求。
 - **善用 Web Preview**。前端改动实时看效果，比盲写然后刷浏览器高效得多。
 - **Revert 不可怕**。Cascade 生成的代码不满意直接 Revert 重来，比手动改它的代码更快。
+
+项目上线后出了问题怎么快速定位，[可观测性](/wiki/ai-agent-guide/section/production/observability)讲了链路追踪、主流工具和延迟、成本、错误率这些该盯的指标。
+
+一个全栈小项目走完，手感就有了。再去 [AI Engineer 学习中心](/learn/ai-engineer) 找下一个练手的方向，先<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-08-fullstack-project" rel="nofollow">免费注册</a>保存进度。

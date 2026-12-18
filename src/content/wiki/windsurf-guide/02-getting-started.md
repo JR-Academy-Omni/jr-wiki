@@ -112,3 +112,7 @@ coverage/
 Windsurf 的 Memories 功能会在使用过程中学习你的编码偏好——比如你总是用 `const` 不用 `let`、API 错误处理总是返回 `{ success: false, error }` 格式。大约用两天后 Memories 开始生效，之后 Cascade 生成的代码会自动符合你的风格，不用每次在 prompt 里重复说明。
 
 Memories 在设置里可以查看和清除：命令面板搜 `Windsurf: Manage Memories`。
+
+Memories 记的是个人习惯，团队共用的约束还得靠规则文件，写法见[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
+装好、跑通、配上 Memories，入门这一关就过了。<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-02-getting-started" rel="nofollow">免费注册</a>，把下一步要学的内容和进度都存起来。

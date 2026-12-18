@@ -71,6 +71,8 @@ plt.savefig('monthly_revenue.png', dpi=150, bbox_inches='tight')
 
 所有中间文件和最终产出都能下载。
 
+浏览器、代码沙箱这些能力在 Agent 里怎么组合起来，[AI Agent 工程手册](/wiki/ai-agent-guide)能帮你建立整体概念。
+
 ## Design View：可视化设计
 
 2025 年底 Manus 推出 Design View——一个类似 Figma 的可视化界面，Agent 可以在里面直接设计 UI：
@@ -150,3 +152,5 @@ Free 方案限 2 个定时任务，付费方案不限。
 ```
 
 Manus 写完代码后会给你一个公开 URL，直接可以分享。适合快速原型验证，但不建议用于生产环境（没有自定义域名、数据持久化等）。
+
+数据分析那个例子，值得拿自己的 CSV 再跑一遍。<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-03-core-features" rel="nofollow">免费注册</a>后，需要登录才能看的章节也能打开。

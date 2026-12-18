@@ -161,6 +161,8 @@ await server.connect(transport);
 > 帮我查一下员工 ID 为 E12345 的人的信息
 ```
 
+想把 MCP 这个协议本身弄明白，可以翻[MCP 协议终极指南](/wiki/ai-agent-guide/section/frameworks/mcp-guide)，系统看一遍它是怎么设计的。
+
 ## 常见坑
 
 **坑 1：MCP 服务器启动失败，但 Claude Code 没有明显报错**  
@@ -183,3 +185,5 @@ MCP 工具定义会占用 context window。Claude Code 采用"延迟加载"—�
 - 搜索 `npm search mcp-server-xxx`
 
 主流平台基本都有现成的 MCP server：AWS、Slack、Notion、Linear、Jira、Figma……装上就能用，不需要自己写。
+
+自己写一个 MCP server，是理解 Agent 能力边界最快的办法。<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-05-mcp-servers" rel="nofollow">免费注册</a>后，需要登录才能看的章节也能打开。

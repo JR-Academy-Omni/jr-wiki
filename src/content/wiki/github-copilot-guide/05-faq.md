@@ -97,6 +97,8 @@ Copilot Chat 默认只看当前打开的文件。如果它的回答和你的项�
 
 解决方案：等下个月刷新，或者升级到 Pro（$10/月）。
 
+补全不灵、Agent 跑偏，多半和使用流程有关，[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)能帮你把流程理顺。
+
 ## 哪些语言效果最好？
 
 Copilot 对不同语言的补全质量差距挺大的：
@@ -131,3 +133,5 @@ Copilot 对不同语言的补全质量差距挺大的：
 - 团队统一工具 → Copilot Business（管理后台 + 策略控制最成熟）
 
 最后一句话：**工具不重要，用起来才重要**。先从 Copilot Free 开始用，用顺了再考虑要不要升级或换工具。AI 编程最大的成本不是订阅费，是你没在用它。
+
+踩过坑才算真会用。想把排查笔记留在云端，也想打开要登录才能看的章节，<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-05-faq" rel="nofollow">免费注册</a>一个账号就行。

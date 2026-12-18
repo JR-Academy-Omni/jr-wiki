@@ -39,6 +39,8 @@ Agent 会自动执行 6-8 步：装依赖 → 建 `auth.middleware.ts` → 建 `
 2. **分步给任务**：别一次给太大的任务。"先建数据模型和 API 路由"→ 验证没问题 → "再加前端页面"
 3. **用 Notepads 存常用上下文**：把项目架构、技术栈规范存进 Notepads，Agent 每次都能读到
 
+Agent 分步给任务只是个习惯，想把整个 AI 编程流程搭顺，接着看[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)。
+
 ## Tab 补全：不止补全，还能预测
 
 Cursor 的 Tab 不只是补全当前行，它有一个独特能力叫 **Multi-line Edit Prediction**——改完一行按 Tab，光标会跳到下一个"应该改"的地方，继续帮你补全。
@@ -96,3 +98,5 @@ Composer 和 Chat 里都能用 `@` 引用各种上下文：
 ```
 
 实际使用中，`@file` 和 `@folder` 用得最多。给 Agent 精确的上下文，比写一大段 prompt 描述"那个文件"有效得多。
+
+Agent 成功率高低，差在你给的上下文。多练几个真实任务，<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-03-core-features" rel="nofollow">免费注册</a>后用云端笔记把每次的心得攒起来。

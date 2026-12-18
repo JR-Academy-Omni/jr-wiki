@@ -11,6 +11,8 @@ Code review 是开发流程里最容易拖进度的环节：等 reviewer 有空�
 
 它不替代人工 review，而是帮你在请人看之前先过一遍，把低级问题、安全漏洞、风格不一致提前消掉。
 
+AI 先过一遍之后，人工 review 该盯哪些地方、怎么给出让人愿意采纳的意见，[PR Review 方法论](/learn/ai-engineer/pr-review-methodology)讲得更系统。
+
 ## 请 Copilot 审你的 PR
 
 最简单的用法——在 GitHub.com PR 页面：
@@ -141,3 +143,5 @@ IDE 里的 review 特别适合在 commit 之前先过一遍自己的改动——
 ```
 
 这个流程下，人工 reviewer 拿到的 PR 已经没有低级问题，可以专注在架构决策和业务逻辑上——review 效率能提高 3-5 倍。
+
+AI 帮你审 PR 学会了，下一步是练怎么审得更到位。<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-07-ai-code-review" rel="nofollow">免费注册</a>后，需要登录才能看的章节也能一起打开。

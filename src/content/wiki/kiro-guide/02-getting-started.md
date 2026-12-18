@@ -116,3 +116,7 @@ npm install && npm run dev
 ```
 
 整个过程大约 10-15 分钟。和 Cursor 的 Agent Mode 比，多花了 3 分钟在 spec 上，但你对最终产物有完整的预期——不会出现"Agent 跑了 5 分钟给你做了个你不想要的东西"。
+
+待办应用做完后，想让 Kiro 每次都按你的规矩写代码，接着看[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
+第一个 Kiro 项目做完了，想了解更多 AI 编程的玩法，去 [AI Engineer 学习中心](/learn/ai-engineer) 看看。先<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-02-getting-started" rel="nofollow">免费注册</a>的话，学习进度也能保存。

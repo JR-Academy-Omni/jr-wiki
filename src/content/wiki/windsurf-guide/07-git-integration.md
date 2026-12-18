@@ -81,6 +81,8 @@ Cascade 会读取分支上的所有 commit，分析代码变更，生成结构�
 3. 验证图片显示正确且刷新后持久化
 ```
 
+PR 描述写好只是第一步，评审的人怎么看、怎么给意见，[PR Review 方法论](/learn/ai-engineer/pr-review-methodology)讲得更细。
+
 ## 团队协作配置
 
 多人协作时，`.windsurfrules` 应该提交到仓库里，让团队成员共享 AI 编码规范：
@@ -107,3 +109,5 @@ git commit -m "chore: add windsurf rules for team coding standards"
 ```
 
 每个人还可以在 `~/.windsurf/global_rules.md` 里配自己的个人偏好（比如用 Vim 快捷键、偏好 pnpm），这些不会影响团队成员。
+
+Git 和 PR 这一块，团队协作用得最多。<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-07-git-integration" rel="nofollow">免费注册</a>一个账号，学习进度跟着你走。

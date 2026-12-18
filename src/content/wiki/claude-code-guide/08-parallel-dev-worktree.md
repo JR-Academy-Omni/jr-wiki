@@ -105,6 +105,8 @@ tools:
 读取指定模块的源码，生成对应的单元测试文件。
 ```
 
+多个 Claude 同时干活，什么时候该拆、怎么编排，[多智能体编排](/wiki/ai-agent-guide/section/frameworks/multi-agent)把顺序流水线、分层和对话式几种模式放在一起做了对比。
+
 ## 处理 .env 文件
 
 Worktree 是全新的 checkout，不会复制 `.env` 等 gitignore 文件。在项目根目录创建 `.worktreeinclude`：
@@ -123,3 +125,5 @@ Claude Code 创建 worktree 时会自动把这些文件拷贝过去。
 - 完成任务后及时清理不需要的 worktree，避免磁盘空间浪费
 - 长期任务用 `claude --resume` 恢复 session，不用重新创建 worktree
 - 团队协作时，每人用自己的 worktree 前缀（`alice-feature-xxx`）
+
+并行开发上手以后，效率会明显不一样。想把这一块学系统，<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-08-parallel-dev-worktree" rel="nofollow">免费注册</a>，进度自动保存，不怕中途断掉。

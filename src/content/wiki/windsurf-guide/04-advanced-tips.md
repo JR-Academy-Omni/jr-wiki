@@ -129,6 +129,8 @@ Python FastAPI 项目的规则风格略有不同，更侧重类型标注和接�
 
 规则文件不是越长越好，超过 4000 字符后规则之间开始互相干扰。实测下来，**50 条清晰的具体规则**比 200 条模糊描述效果好得多。
 
+规则写得具体才管用，想看更多写法和取舍，可以翻[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ---
 
 ## Cascade Memory：跨会话持久记忆
@@ -255,3 +257,5 @@ Pro 用户可在 Cascade 面板底部切换模型：
 **团队共享记忆**：Memory 本身不能共享，但可以把重要的记忆内容手动转写成 `.windsurfrules` 条目，提交到仓库。或者维护一份 `AGENTS.md`，描述 AI 在这个项目里应该知道的背景信息。
 
 **MCP 连不上的排查**：先在终端手动跑 MCP server 命令确认没有依赖缺失，再检查 Windsurf 的 MCP 配置文件路径是否正确——Mac 上在 `~/.codeium/windsurf/mcp_config.json`，Windows 在 `%APPDATA%\Codeium\windsurf\mcp_config.json`。
+
+五十条清楚的规则，胜过两百条模糊的。动手攒你自己的那一份，<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-04-advanced-tips" rel="nofollow">免费注册</a>后笔记会存在云端。

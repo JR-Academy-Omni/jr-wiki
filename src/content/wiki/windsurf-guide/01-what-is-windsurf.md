@@ -70,3 +70,7 @@ Cognition AI 收购 Windsurf 后，Cascade 的 Agent 能力在持续增强——
 - **设计转开发的人**：Figma MCP 可以读取设计稿直接生成代码，降低实现门槛
 
 不太适合的场景：纯后端 / 系统编程（Rust、C++、Go），这类场景 Claude Code 的终端模式更顺手；团队已经重度依赖 Cursor 生态（大量 `.cursorrules` 积累）的情况下迁移成本较高。
+
+判断完 Windsurf 适不适合自己，接着看[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)，把 IDE 里的 AI 用成顺手的开发习惯。
+
+适合自己的工具定下来，剩下就是练。去 [AI Engineer 学习中心](/learn/ai-engineer) 挑一条线往下学，<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-01-what-is-windsurf" rel="nofollow">免费注册</a>后进度不会丢。

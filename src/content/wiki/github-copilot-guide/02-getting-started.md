@@ -135,3 +135,7 @@ node app.js
 ```
 
 从注册到跑起来第一个项目，整个过程不超过 10 分钟。
+
+第一个小项目跑通以后，想知道日常开发里怎么把 Chat 用得更顺，可以接着看[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)。
+
+十分钟跑通第一个项目，后面就是越用越熟。想接着往下练，先<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-02-getting-started" rel="nofollow">免费注册</a>一个账号，学到哪儿都会帮你存好进度。

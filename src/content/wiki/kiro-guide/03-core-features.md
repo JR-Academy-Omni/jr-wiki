@@ -111,6 +111,8 @@ inclusion: always        # 每次对话都加载
 - `fileMatch: "src/**/*.tsx"`：只在编辑匹配文件时加载（React 组件规范只在写组件时生效）
 - `manual`：手动用 `#steering-file-name` 引用（偶尔需要的特殊规范）
 
+Steering 只是 AI 规则的一种写法，换工具时怎么把这套思路带过去，[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)里有讲。
+
 ## Powers：可复用的能力包
 
 Powers 是 Kiro 独创的概念——把 MCP Server + Steering 规则 + Agent Hooks 打包成一个可复用的"能力"。
@@ -128,3 +130,5 @@ Powers 是 Kiro 独创的概念——把 MCP Server + Steering 规则 + Agent Ho
 官方 Launch Partners 包括：Datadog、Figma、Neon、Netlify、Postman、Stripe、Supabase 等。社区 Powers 在 `github.com/kirodotdev/powers` 持续更新。
 
 Powers 有个巧妙设计——**动态加载**。不像其他 IDE 把所有 MCP 工具一次性塞进上下文，Kiro 根据你对话里提到的关键词按需激活 Power，省上下文窗口。
+
+Steering 配好只是开头，规范怎么落地还有不少门道。<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-03-core-features" rel="nofollow">免费注册</a>一个账号，进度和笔记都能存下来慢慢补。

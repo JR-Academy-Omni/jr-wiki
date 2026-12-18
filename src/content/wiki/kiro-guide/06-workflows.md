@@ -23,6 +23,8 @@ Agent Hooks 解决"文件保存 → 单次 AI 操作"的问题，而 Workflows �
 | 结果传递 | 无 | artifacts / captured output |
 | 典型场景 | 保存时自动更新测试 | Code review + 自动修复 + 验证 |
 
+多个 Agent 怎么分工、怎么交接结果，[多智能体编排](/wiki/ai-agent-guide/section/frameworks/multi-agent)讲了什么时候该用多个 Agent、常见的编排模式，还对比了 CrewAI 和 AutoGen。
+
 ---
 
 ## Recipe 文件格式
@@ -183,3 +185,5 @@ Kiro 会检查：Schema 合法性、节点 ID 唯一性、节点数量（上限 
 - **repeat 设 maxIterations + pause**：生产代码不要设 `continue`，出乎意料的循环可能悄悄改坏代码
 - **parallel 审查要独立**：并行的步骤不能互相依赖，各自读原始文件输出各自的结论
 - **Memory 默认 Off**：不确定 AI 记住的是否正确时，用 "Use only" 模式（只读不写）
+
+一个人用 Agent 和一队 Agent 协作，是两种完全不同的功课。想从头学起，<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-06-workflows" rel="nofollow">免费注册</a>后进度会替你存着。

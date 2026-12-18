@@ -62,6 +62,8 @@ Cursor 已经支持更灵活的 `.cursor/rules/` 目录结构：
 
 建议每个项目 5-8 个规则文件，每个不超过 100 行。社区资源 [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) 有 React、Vue、Next.js、Python、Go 等上百个模板可以直接抄。
 
+规则写完想继续写得更细、更好维护，也想知道怎么分层分范围，可以接着读[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ## MCP：给 Agent 连接外部工具
 
 MCP（Model Context Protocol）让 Cursor 的 Agent 调用外部工具——数据库、设计稿、浏览器、API 平台。在 `Cursor Settings > Features > MCP` 里添加，或者手动编辑 `.cursor/mcp.json`：
@@ -145,3 +147,5 @@ npm install, npm run build, npm test, npx prisma generate
 ```
 
 危险命令（`rm -rf`、`DROP TABLE`）即使开了 YOLO 也会弹确认。但还是建议只在个人项目里开——团队项目用默认的逐步确认更安全。
+
+规则文件值得花时间磨。<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-04-advanced-tips" rel="nofollow">免费注册</a>匠人学院账号，把你磨出来的版本记在云端，比散落在各个项目里好找。

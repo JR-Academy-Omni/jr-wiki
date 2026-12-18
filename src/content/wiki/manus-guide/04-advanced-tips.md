@@ -108,6 +108,8 @@ master_instruction: |
 | `market-sizing` | TAM/SAM/SOM 市场规模估算 | `/market-sizing 在线编程教育 澳洲` |
 | `landing-page` | 生成 Landing Page + 部署 | `/landing-page 产品描述` |
 
+Skill 把流程固化下来，想知道这类 Agent 工作流背后是怎么设计的，可以看[AI Agent 工程手册](/wiki/ai-agent-guide)。
+
 ## Wide Research：100 个 Agent 并行干活
 
 普通 Agent 是单线程——搜索 A、再搜 B、再搜 C。Wide Research 模式同时派出一群 sub-agent：
@@ -174,3 +176,5 @@ tips_save_credits = [
     "评分完成的任务（4-5 星）——高评分有概率触发 credit 返还",
 ]
 ```
+
+好用的 Skill 都是从重复的活里长出来的。想记下自己的点子，<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-04-advanced-tips" rel="nofollow">免费注册</a>后用云端笔记存起来。

@@ -74,6 +74,8 @@ Manus 有两种模式，别选错：
 
 整个过程 3-5 分钟，消耗约 80-150 credits。
 
+竞品分析跑通后，想弄明白 Agent 为什么这样拆步骤，[AI Agent 工程手册](/wiki/ai-agent-guide)里有更系统的讲解。
+
 ## 理解 Credits 系统
 
 Manus 的计费单位是 credits，不同操作消耗不同：
@@ -113,3 +115,5 @@ credit_cost = {
 | Credits 一下子烧完 | 任务描述太模糊，Agent 在试错。写清楚每一步预期 |
 | 结果不够深入 | 要求"至少分析 5 个来源"或"每个要点附带数据佐证" |
 | 服务器繁忙 | 高峰时段常见，换个时间或升级付费方案 |
+
+第一个任务跑出结果，Agent 的门就算推开了。接下来的内容可以<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-02-getting-started" rel="nofollow">免费注册</a>后继续看，笔记还能记在云端。

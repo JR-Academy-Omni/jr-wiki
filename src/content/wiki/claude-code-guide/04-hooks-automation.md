@@ -186,3 +186,7 @@ matcher 是正则表达式，工具名包括：`Write`、`Edit`、`Bash`、`Read
 ```
 
 一旦配置好，Claude Code 做任何修改都会自动走你团队的质量门控，不需要每次提醒它。
+
+Hooks 管的是动作，规矩本身怎么写、怎么持续改，[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)可以接着读。
+
+质量门控配好以后，Claude 的每次改动都有人兜底。想继续学自动化这一块，<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-04-hooks-automation" rel="nofollow">免费注册</a>一个账号保存学习进度。

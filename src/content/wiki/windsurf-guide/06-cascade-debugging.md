@@ -225,3 +225,7 @@ ORM 代码在 {文件路径}。
 **搭配 `console.log` 定位**。有时候 Cascade 的推理不够准确，你可以让它先加几个 `console.log` 跑一遍看输出，然后基于实际输出再修复——这比猜测更可靠。
 
 **让 Cascade 写验证用例**。修完 bug 后，顺手让 Cascade 把刚才的 fix 逻辑写成单测或 E2E 测试步骤，防止回归。这一步很多人省掉，结果同样的 bug 两周后又出现。
+
+Cascade 帮你定位完问题后，想知道线上的 Agent 出了问题怎么追，[可观测性](/wiki/ai-agent-guide/section/production/observability)讲了链路追踪、常用工具和该盯的几项指标。
+
+调试是越练越快的本事。想把每次踩坑的记录攒起来，<a href="/user/sign-up?redirectTo=%2Fblog%2Fwindsurf-guide-06-cascade-debugging" rel="nofollow">免费注册</a>后用云端笔记存着，下次遇到同类问题直接翻。

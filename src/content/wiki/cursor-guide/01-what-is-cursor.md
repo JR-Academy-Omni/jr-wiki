@@ -33,6 +33,8 @@ Cursor 的 AI 能力分四层：
 - **Tab Engine**：不只是补全当前行，能预测你接下来要编辑的位置和内容——改完一行按 Tab，光标会跳到下一个需要改的地方
 - **Agent Mode / Composer**：给它一个任务描述，它能自己创建文件、改代码、跑终端命令、读报错、修 bug，循环执行直到搞定
 
+Cursor 的 Agent 和索引再强，也得有规矩管着，规则文件的写法在[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ## 和 Windsurf、Claude Code 的区别
 
 这三个是 2026 年 AI 编程的三大主力工具，各有侧重：
@@ -69,3 +71,5 @@ Cursor 的 AI 能力分四层：
 - **追求最新模型的人**：Cursor 第一时间接入 Claude、GPT、Gemini 最新模型
 
 不太适合：纯 Vim/Emacs 用户（虽然有 Vim 模式但体验一般）；预算极有限只想免费用的人（Windsurf 免费额度更多）。
+
+四层架构看明白，用起来心里就有底。接着去 [AI Engineer 学习中心](/learn/ai-engineer) 往下学，<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-01-what-is-cursor" rel="nofollow">免费注册</a>还能存进度。

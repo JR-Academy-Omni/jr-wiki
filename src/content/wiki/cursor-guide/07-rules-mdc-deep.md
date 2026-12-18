@@ -270,6 +270,8 @@ Cursor 会递归读取 `.cursor/rules/` 下所有 `.mdc` 文件，子目录纯�
 - 每条规则只做一件事。"前端规范.mdc" 是个反面例子，拆成 react.mdc + styling.mdc + testing.mdc 会准确很多
 - `description` 字段要具体——"当需要写 xxx 时加载" 比 "xxx 规范" 的触发成功率高
 
+规则文件拆好之后，想继续把每条写得更准，[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)可以接着读。
+
 ---
 
 ## 从 .cursorrules 迁移
@@ -312,3 +314,5 @@ alwaysApply: false
 ```
 
 四种模式对应四种场景，选对了比堆规则数量更有效。
+
+拆分和触发条件这些细节，边试边记最有效。<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-07-rules-mdc-deep" rel="nofollow">免费注册</a>后，笔记存在云端，哪台电脑上都能翻。

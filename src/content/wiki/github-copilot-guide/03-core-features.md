@@ -111,6 +111,8 @@ Agent 会做这些事：
 
 关键原则：**需求越明确，Agent 的输出越靠谱**。告诉它要改什么、改成什么样、怎么验证。
 
+Agent 的任务该怎么拆、怎么验证才不跑偏，[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)按开发流程讲过一遍，值得对照着练。
+
 ## Inline Chat 的高级用法
 
 除了基本的"选中代码 → 按 `Ctrl+I` → 输入指令"，Inline Chat 还有一些高阶玩法：
@@ -142,3 +144,5 @@ function processOrder(order: Order): Order & { total: number; status: string } {
 ```
 
 Inline Chat 的优势是**不中断你的编码流**——改动直接发生在代码所在位置，审完 diff 一键确认，接着写下一段。
+
+Agent Mode 想用顺，得多写几轮指令。<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-03-core-features" rel="nofollow">免费注册</a>之后，可以把自己总结的好指令记在云端笔记里，下次直接翻出来用。

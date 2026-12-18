@@ -174,6 +174,8 @@ npx tsc --noEmit && npx vitest run
 
 Claude Code 每次启动都会读这个文件，在做多文件编辑时自动遵守这些规范。团队成员把 `CLAUDE.md` 提交到 git 里，所有人共享同一套规则。
 
+CLAUDE.md 之外，Cursor rules 这类规则文件怎么分工、怎么写才管用，[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)会带你把规则、任务说明和 Skills 区分清楚。
+
 ## 控制修改范围
 
 有时候你只想改一部分文件，可以明确指定范围：
@@ -192,3 +194,5 @@ Claude Code 会严格遵守你给的范围限制。如果操作涉及范围外�
 ```
 
 这种精细化控制在大型 monorepo 里特别有用——你可以逐模块推进重构，而不是一次改动几百个文件让 PR review 成噩梦。
+
+多文件编辑的关键是规矩写清楚。想把自己的 CLAUDE.md 一版版记下来，<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-02-multi-file-editing" rel="nofollow">免费注册</a>后放进云端笔记最方便。

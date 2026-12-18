@@ -104,3 +104,7 @@ echo "修复 $MAX_ATTEMPTS 次仍然失败，需要人工介入"
 | 性能问题 | 用 thinking mode 分析代码路径 |
 | UI 问题 | 截图粘贴（`Ctrl+V`），让 Claude 看界面 |
 | 数据问题 | 接 PostgreSQL MCP，直接查数据库 |
+
+本地排查之外，上线后的问题怎么追，[可观测性](/wiki/ai-agent-guide/section/production/observability)讲了链路追踪和要盯的指标，核心就是出事时能快速定位。
+
+会让 Claude 帮你定位问题，和自己会定位问题，是两回事。后者可以在 [AI Engineer 学习中心](/learn/ai-engineer) 练，<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-06-debugging-techniques" rel="nofollow">免费注册</a>保存进度。

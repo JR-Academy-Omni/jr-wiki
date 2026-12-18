@@ -32,6 +32,8 @@ Manus 的工作模式是"Agent + 沙箱"。每次你发布任务，它会启动�
 
 你能实时看到它在干什么：浏览器打开了哪个网页、终端跑了什么命令、文件系统里多了什么文件。整个过程透明可追踪。
 
+沙箱里的 Agent 靠什么规划和执行，想看底层思路，可以翻[AI Agent 工程手册](/wiki/ai-agent-guide)。
+
 ## 和 ChatGPT、Cursor、Lovable 的区别
 
 2026 年 AI 工具各有侧重，别搞混：
@@ -80,3 +82,5 @@ Manus 的用户画像比较广：
 - **学生 / 研究者**：文献调研、数据可视化、论文辅助
 
 如果你的工作涉及"查信息 → 处理 → 产出"的循环，Manus 基本都能帮上忙。
+
+Manus 只是 Agent 的一个代表。想弄懂这类产品背后的门道，<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-01-what-is-manus" rel="nofollow">免费注册</a>一个账号，学习进度会替你存好。

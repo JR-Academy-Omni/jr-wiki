@@ -97,6 +97,8 @@ Claude Code 会自动读 `package.json`、`README`、源码目录，给出清晰
 
 整个流程——读代码、改代码、跑测试、提交——全在终端里完成，不需要切窗口复制粘贴。
 
+会话变长之后，上下文怎么不被越撑越满，[记忆系统设计](/wiki/ai-agent-guide/section/design-patterns/memory)讲了滑动窗口、会话摘要和把任务状态单独存放这些做法。
+
 ## 常用 Keybinding 速查
 
 | 快捷键 | 作用 |
@@ -140,3 +142,5 @@ code --install-extension anthropic.claude-code
 ```
 
 VS Code 里按 `Cmd+Shift+P` 搜索 "Claude Code" 就能打开侧边栏。JetBrains 系列也有插件，IntelliJ / PyCharm / WebStorm 均支持，安装方式和 VS Code 类似，在 Marketplace 里搜 "Claude Code" 即可。
+
+终端里读代码、改代码、提交一气呵成，这只是开头。<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-01-getting-started" rel="nofollow">免费注册</a>后，进度存好，接着学下一章。

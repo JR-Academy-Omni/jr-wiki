@@ -92,6 +92,8 @@ git stash
 | 终端卡住 | Shell 定制化配置导致 "Working..." 不动 | 在 settings 里把 shell 改为 `/bin/bash` 或 `/bin/zsh` 纯净版 |
 | Hook 冲突 | 多个 Hook 匹配同一个文件 | 当前每次保存只触发一个 Hook，用 `filePatterns` 精确控制范围 |
 
+卡顿、Hook 冲突这些坑躲开以后，再把规则文件调顺会省不少心，可以参考[AI Rules 配置实战](/learn/ai-engineer/ai-rules-config)。
+
 ## 到底适不适合你？
 
 ### 强烈推荐 Kiro 的场景
@@ -123,3 +125,5 @@ git stash
 ```
 
 Kiro 不是"最好的 AI IDE"，而是"最有结构的 AI IDE"。如果你觉得现在的 AI 编程工具太随意、产出不可控，Kiro 的 spec 工作流是目前最好的解药。
+
+选不选 Kiro 先放一边，把 AI IDE 的通用用法学扎实更划算。<a href="/user/sign-up?redirectTo=%2Fblog%2Fkiro-guide-05-faq" rel="nofollow">免费注册</a>就能保存学习进度，接着往下学。

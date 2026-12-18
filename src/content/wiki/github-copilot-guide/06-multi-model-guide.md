@@ -107,6 +107,8 @@ def find_all_paths(graph, start, end, path=[]):
 
 → 自动扫描调用点、批量替换、验证测试——这是 Haiku/Opus 单次问答做不到的。
 
+模型换来换去之后，怎么把它们编进一条顺手的开发流程，可以去看[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)。
+
 ## 什么时候用 Auto
 
 简单规则：
@@ -126,3 +128,5 @@ def find_all_paths(graph, start, end, path=[]):
 - Luna 系列（快速/轻量）< Terra / Sol 系列 < Opus / Fable 等重型推理模型
 - 免费用户的 50 条/月额度和 Pro 的 unlimited 策略只计 premium request 次数，不单独算 credits——具体看你当前的计划
 - 拿不准就选 **Auto**，让 Copilot 帮你平衡效果和成本
+
+模型怎么选，得自己多试几次才有手感。<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-06-multi-model-guide" rel="nofollow">免费注册</a>匠人学院账号，把对比心得记进云端笔记，下回不用从头再来。

@@ -62,3 +62,7 @@ Copilot 的 AI 能力分三层：
 **我的看法**：如果你已经深度使用 GitHub（Issues、PR、Actions），Copilot 是最自然的选择——它的 Coding Agent 能直接从 Issue 生成代码开 PR，这个工作流其他工具做不到。如果你追求编辑器内最极致的 AI 体验，Cursor 更丝滑。如果你是终端党、喜欢命令行操作，Claude Code 是王者。
 
 实际上，2026 年很多高效团队的做法是**混合使用**——IDE 里开 Copilot 做日常补全和 Chat，复杂重构任务切 Claude Code 或 Cursor Agent。工具不冲突，选适合你工作流的。
+
+几个工具怎么搭着用才顺手，[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)里有完整的思路，想把补全和 Agent 配成一套的可以去看看。
+
+工具挑好只是起点，接下来可以去 [AI Engineer 学习中心](/learn/ai-engineer) 逛逛。注册一个免费账号，学习进度会替你记着：<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-01-what-is-github-copilot" rel="nofollow">免费注册</a>

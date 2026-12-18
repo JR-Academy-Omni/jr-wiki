@@ -135,6 +135,8 @@ Claude: → 委托给 Explore subagent（快速，只读）
         主对话收到: "找到 12 处，分布在 src/api/ 下的..."
 ```
 
+什么时候该拆成多个 Agent、拆了以后怎么编排，[多智能体编排](/wiki/ai-agent-guide/section/frameworks/multi-agent)讲了单个和多个 Agent 的取舍，以及几种常见编排模式。
+
 ## Worktree 隔离
 
 `isolation: worktree` 给 subagent 一份独立的 git worktree——它读写的是一份代码副本，不会污染主工作目录。
@@ -270,3 +272,5 @@ claude --agents '{
 | 跨 session 积累经验 | `memory: project` 或 `memory: user` |
 
 Subagent 不是越多越好——每多一层委托就多一次上下文切换和摘要损耗。判断标准很简单：**这个任务的中间过程，主对话以后还需要看吗？** 不需要 → 扔给 subagent。需要 → 留在主对话。
+
+上下文隔离想明白了，Agent 设计就通了一半。另一半在 [AI Engineer 学习中心](/learn/ai-engineer)，<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-09-subagent-design" rel="nofollow">免费注册</a>后慢慢补。

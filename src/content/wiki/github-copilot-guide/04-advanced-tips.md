@@ -45,6 +45,8 @@ GitHub Issue → 分配给 @copilot → 自动创建 copilot/* 分支
 
 Coding Agent 2025 年 9 月 GA，每次会话只消耗 **1 个 premium request**。免费版用户也能用（在 50 条/月额度内）。
 
+Issue 交给 Agent 之后，它交上来的东西还得你把关，这一整套协作流程在[AI Coding 工作流](/learn/ai-engineer/ai-coding-workflow)里有系统的讲法。
+
 ## 自定义指令（Custom Instructions）
 
 每个团队的代码规范不同。与其每次在 Chat 里重复"用 TypeScript strict mode"、"用 pytest 写测试"，不如写一份项目级指令文件，让 Copilot 自动遵守。
@@ -171,3 +173,5 @@ gh copilot explain "awk '{print $2}' access.log | sort | uniq -c | sort -rn | he
 ```
 
 对于 DevOps 和运维场景特别好用——不用记那些复杂的 `awk`、`sed`、`find` 参数了。
+
+从 Issue 到 PR 的链路看明白了，再往后学的是怎么管好这条链路。想存下学习进度，点这里<a href="/user/sign-up?redirectTo=%2Fblog%2Fgithub-copilot-guide-04-advanced-tips" rel="nofollow">免费注册</a>就行。

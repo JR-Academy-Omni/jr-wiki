@@ -347,3 +347,7 @@ npx -y @modelcontextprotocol/server-github
 - **File System MCP**：Agent 在本机指定目录里读写文件，适合批量处理脚本
 
 MCP 目录站 [cursor.directory](https://cursor.directory/plugins) 能搜到大部分社区维护的服务端，按需安装。
+
+想把 MCP 从会用摸到原理，可以翻[MCP 协议终极指南](/wiki/ai-agent-guide/section/frameworks/mcp-guide)，系统过一遍这个协议是怎么回事。
+
+MCP 接上以后，Agent 能干的事多了一大截。想接着学，<a href="/user/sign-up?redirectTo=%2Fblog%2Fcursor-guide-06-mcp-servers" rel="nofollow">免费注册</a>一个账号，学习进度会自动保存。

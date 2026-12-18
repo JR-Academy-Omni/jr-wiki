@@ -36,6 +36,8 @@ Manus 2.0 的引擎叫 **Cascade**，是一个三层解耦架构：
 
 Cascade 还引入了**多 agent 协作层**：复杂任务可以拆给多个命名 agent，每个 agent 只负责自己的阶段，通过定义好的 handoff schema 传递上下文。你在界面里能看到当前是哪个 sub-agent 在跑、它产出了什么、下一步交给谁。
 
+三层架构、多 agent 交接这些词，在[AI Agent 工程手册](/wiki/ai-agent-guide)里有更系统的梳理，读完再回头看更新会顺很多。
+
 ## Cloud Computer：长期运行的云端机器
 
 Manus 1.x 的沙箱是"用完即销毁"的——关掉浏览器，任务状态就消失了。**Cloud Computer** 改变了这个限制：
@@ -174,3 +176,5 @@ Manus Flex 目前还是 Beta，部分高级功能（如 Wide Research 的部分�
 | 模型选择 | Manus 内置 | 可插自有 API Key |
 
 如果你已经用 Manus 一段时间，最值得马上试的升级是 **Automations 事件触发**——把你现在手动触发的重复工作流，改成"事件发生 → 自动跑"，这才是 Manus 2.0 对效率提升最大的一块。
+
+架构看得懂，选工具时就不容易被术语绕晕。想继续补这块基础，<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-06-manus-2-new-architecture" rel="nofollow">免费注册</a>后保存学习进度。

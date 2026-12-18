@@ -118,3 +118,7 @@ CLAUDE.md 不是文档站，写多了反而干扰 AI 判断。避免：
 - 显而易见的规则（比如"不要删除 node_modules"）
 
 保持简洁。200-500 行以内最合适。
+
+规则写完不是终点，用一阵发现不灵了该怎么调，[AI 规则持续改进](/learn/ai-engineer/ai-rules-improvement)讲的就是这件事。
+
+CLAUDE.md 是越改越好用的东西。<a href="/user/sign-up?redirectTo=%2Fblog%2Fclaude-code-guide-07-claude-md-best-practices" rel="nofollow">免费注册</a>后用云端笔记记下每次改了什么、为什么改。

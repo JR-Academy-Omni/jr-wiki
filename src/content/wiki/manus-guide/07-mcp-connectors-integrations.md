@@ -280,6 +280,8 @@ if __name__ == "__main__":
     stdio_server(app)
 ```
 
+想把 MCP 协议本身弄清楚，可以翻[MCP 协议终极指南](/wiki/ai-agent-guide/section/frameworks/mcp-guide)，从头系统地看一遍。
+
 ## 集成选型指南
 
 | 场景 | 推荐方式 |
@@ -313,3 +315,5 @@ if __name__ == "__main__":
 ```
 
 集成接好之后，Manus 才从"你的 AI 助手"变成"团队工作流的一部分"——这是从效率工具到自动化平台的关键跨越。
+
+Connector 会用以后，下一步是自己动手写一个。<a href="/user/sign-up?redirectTo=%2Fblog%2Fmanus-guide-07-mcp-connectors-integrations" rel="nofollow">免费注册</a>，笔记存云端，代码片段随时能翻。
