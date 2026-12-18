@@ -1,0 +1,354 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-19（Canvas 版）</title>
+<meta name="description" content="2026-12-19 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-19.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-19",
+  "summary": {
+    "hook": [
+      {
+        "text": "ChatGPT能边看边听边说，OpenAI发布GPT-Live-1.2"
+      },
+      {
+        "text": "Mistral 5 Nano和Flash开放权重，小的那个一张H100能跑"
+      },
+      {
+        "text": "Thinking Machines开放实时模型Inkling Interaction"
+      },
+      {
+        "text": "Google付10亿美元和解Gemini儿童隐私指控"
+      }
+    ],
+    "sub": "周六四条：OpenAI和Thinking Machines前后两天放出能看能听能插话的实时模型，Mistral开放两个省显卡的模型权重，Google因Gemini儿童隐私付10亿美元和解。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "AI语音",
+        "numColor": "#10B981",
+        "t": "ChatGPT能边看边听边说，OpenAI发布GPT-Live-1.2"
+      },
+      {
+        "num": "02",
+        "cat": "开放模型",
+        "numColor": "#F59E0B",
+        "t": "Mistral 5 Nano和Flash开放权重，小的那个一张H100能跑"
+      },
+      {
+        "num": "03",
+        "cat": "实时AI",
+        "numColor": "#8B5CF6",
+        "t": "Thinking Machines开放实时模型Inkling Interaction"
+      },
+      {
+        "num": "04",
+        "cat": "AI监管",
+        "numColor": "#EF4444",
+        "t": "Google付10亿美元和解Gemini儿童隐私指控"
+      }
+    ]
+  },
+  "mp": {
+    "title": "ChatGPT能边看边说了，Mistral 5一张H100能跑，Thinking Machines开放实时模型，Google付10亿美元和解Gemini儿童隐私案"
+  },
+  "news": [
+    {
+      "slug": "01-gpt-live-1-2",
+      "idx": "01",
+      "catText": "AI语音",
+      "accent": "#10B981",
+      "bg": {
+        "top": "AI语音",
+        "mid": "GPT-Live-1.2",
+        "bot": "2026.12.19",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "ChatGPT能边看边听边说，OpenAI发布GPT-Live-1.2"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "付费用户在手机上能开摄像头或共享屏幕，让ChatGPT看着画面实时说话。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月18日OpenAI发布GPT-Live-1.2，听、说、看同时进行，旧的Advanced Voice已下线。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "视频输入同步开放给API，开发者能做看得见屏幕和现场的语音智能体。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "视频和屏幕共享只给付费用户的手机端，免费和Go用户默认用Quip版语音。"
+        }
+      ],
+      "src": "📎 openai.com · the-decoder.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "claim": "视频和屏幕共享的开放范围",
+          "quote": "Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "claim": "免费和Go用户的默认语音模型",
+          "quote": "GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "claim": "API已开放",
+          "quote": "GPT‑Live‑1.2 with live video is available in the OpenAI API"
+        },
+        {
+          "type": "independent",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+          "claim": "原生处理实时视频并取代旧语音模式",
+          "quote": "OpenAI has introduced GPT-Live-1.2, a new voice model that natively processes live video and replaces the discontinued Advanced Voice Mode."
+        }
+      ]
+    },
+    {
+      "slug": "02-mistral-5",
+      "idx": "02",
+      "catText": "开放模型",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "开放模型",
+        "mid": "Mistral 5",
+        "bot": "2026.12.19",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Mistral 5 Nano和Flash开放权重，小的那个一张H100能跑"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Mistral和英伟达一起做的两个预览模型，主打体积小、价格低、能自己部署。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月17日Mistral放出Mistral 5 Nano和Flash预览版，权重可在Hugging Face下载。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "Nano总参数95B、每次激活7B，官方说单张Hopper GPU就能跑。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "Nano每百万输入0.105美元、输出0.30美元；许可证是改过的MIT，大公司商用先看条款。"
+        }
+      ],
+      "src": "📎 mistral.ai · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "claim": "Nano规模与部署",
+          "quote": "available for you to run on a single NVIDIA Hopper GPU, or consume via our API"
+        },
+        {
+          "type": "primary",
+          "publisher": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "claim": "定价",
+          "quote": "Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens."
+        },
+        {
+          "type": "primary",
+          "publisher": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "claim": "许可证",
+          "quote": "Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license)."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+          "claim": "Nano的显卡需求",
+          "quote": "He added that Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics to use."
+        }
+      ]
+    },
+    {
+      "slug": "03-inkling-interaction",
+      "idx": "03",
+      "catText": "实时AI",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "实时AI",
+        "mid": "Inkling Interaction",
+        "bot": "2026.12.19",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Thinking Machines开放实时模型Inkling Interaction"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "能听能看能插话的模型开放网页试玩，目前只限美国。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月17日Thinking Machines开放Inkling Interaction网页试玩，API要排队。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "模型自己判断什么时候插话、什么时候安静，还能一边聊一边在后台做事。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "只限美国18岁以上用户，每天最多15次、每次最多6分钟，澳洲暂时用不了。"
+        }
+      ],
+      "src": "📎 thinkingmachines.ai · techcrunch.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "claim": "试玩开放范围",
+          "quote": "The playground is now available for free in the United States to anyone 18 or older."
+        },
+        {
+          "type": "primary",
+          "publisher": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "claim": "试玩次数与时长",
+          "quote": "to get up to 15 sessions a day, each up to 6 minutes"
+        },
+        {
+          "type": "primary",
+          "publisher": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "claim": "模型规模",
+          "quote": "Inkling Interaction is a model from the Inkling 2 family, with ~410B total and ~11.6B active parameters."
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "claim": "开发者要排队",
+          "quote": "People in the U.S. can try it in the web demo, but developers who want to build using it have to join a waitlist."
+        }
+      ]
+    },
+    {
+      "slug": "04-google-ftc-gemini",
+      "idx": "04",
+      "catText": "AI监管",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "AI监管",
+        "mid": "Gemini与儿童隐私",
+        "bot": "2026.12.19",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Google付10亿美元和解Gemini儿童隐私指控"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "美国FTC指控Google对13岁以下儿童默认开启Gemini，和解令还要法官批准。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月16日FTC宣布Google付10亿美元和解，是儿童隐私规则下最高的一笔。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "和解令要求提供不带聊天机器人的搜索，家长能开关Gemini。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "Google说未来几个月全球中小学管理员都能选没有AI的搜索，具体日期没公布。"
+        }
+      ],
+      "src": "📎 ftc.gov · fortune.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "claim": "罚款金额创纪录",
+          "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule"
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "claim": "默认对13岁以下儿童开启",
+          "quote": "on by default for children under the age of 13 without adequately notifying parents and schools"
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "claim": "须法官批准",
+          "quote": "Stipulated orders have the force of law when approved and signed by the District Court judge."
+        },
+        {
+          "type": "independent",
+          "publisher": "Fortune",
+          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+          "claim": "全球学校可选无AI搜索",
+          "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens"
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jracademy.ai/blog/ai-daily-2026-12-19"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
