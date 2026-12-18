@@ -230,5 +230,3 @@ await client.messages.create({
 - OpenAI 迁移到 Responses API：https://developers.openai.com/api/docs/guides/migrate-to-responses
 - Gemini 模型：https://aistudio.google.com/docs/models
 - Gemini 价格：https://aistudio.google.com/docs/pricing
-
-最后核对：2026-12-18

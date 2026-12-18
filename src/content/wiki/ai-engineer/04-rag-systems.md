@@ -304,5 +304,3 @@ const reranked = await reranker.rerank({
 - OpenAI 微调指南（自助微调关闭说明）：https://developers.openai.com/api/docs/guides/fine-tuning
 - Gemini 模型微调说明：https://ai.google.dev/gemini-api/docs/model-tuning
 - Claude 上下文窗口：https://platform.claude.com/docs/en/build-with-claude/context-windows
-
-最后核对：2026-12-18

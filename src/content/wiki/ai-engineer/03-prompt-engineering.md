@@ -330,5 +330,3 @@ prompt = `请分析这条评论：${user_input}`
 - Claude 工具调用（含 strict 模式）：https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
 - OpenAI 函数调用：https://developers.openai.com/api/docs/guides/function-calling
 - Gemini 函数调用：https://aistudio.google.com/docs/function-calling
-
-最后核对：2026-12-18

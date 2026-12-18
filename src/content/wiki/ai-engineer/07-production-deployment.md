@@ -364,5 +364,3 @@ OpenAI 悉尼 Applied AI Engineer 的招聘原文写得很具体：
 - Claude 提示缓存：https://platform.claude.com/docs/en/build-with-claude/prompt-caching
 - Claude 模型总览（价格、Batch 5 折）：https://platform.claude.com/docs/en/about-claude/models/overview
 - OpenAI Applied AI Engineer（Sydney）招聘原文：https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
-
-最后核对：2026-12-18

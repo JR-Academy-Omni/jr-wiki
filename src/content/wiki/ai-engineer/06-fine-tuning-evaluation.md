@@ -245,5 +245,3 @@ print(aggregate_metrics(metrics))
 - OpenAI 微调指南：https://developers.openai.com/api/docs/guides/fine-tuning
 - Gemini API 模型调优：https://ai.google.dev/gemini-api/docs/model-tuning
 - OpenAI Applied AI Engineer（Sydney）招聘原文：https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
-
-最后核对：2026-12-18

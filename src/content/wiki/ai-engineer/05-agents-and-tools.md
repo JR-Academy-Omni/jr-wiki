@@ -356,5 +356,3 @@ if (toolName === 'send_email_to_customer') {
 - OpenAI 迁移到 Responses API：https://developers.openai.com/api/docs/guides/migrate-to-responses
 - Gemini 函数调用：https://aistudio.google.com/docs/function-calling
 - MCP 规范：https://modelcontextprotocol.io/specification/latest
-
-最后核对：2026-12-18

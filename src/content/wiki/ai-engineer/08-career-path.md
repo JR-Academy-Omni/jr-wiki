@@ -183,5 +183,3 @@ Relevance AI（Senior AI Platform Engineer，悉尼）则把评测放进每个�
 - OpenAI Applied AI Engineer（Sydney）：https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
 - Practiv AI Engineering Consultant（Sydney）：https://apply.workable.com/practiv/j/7B9320E6A6/
 - Relevance AI Senior AI Platform Engineer（Sydney）：https://jobs.ashbyhq.com/relevanceai/cfc7da1e-7e0a-488a-a39c-26536baeefba
-
-最后核对：2026-12-18

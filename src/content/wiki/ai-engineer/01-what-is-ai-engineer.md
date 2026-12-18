@@ -127,5 +127,3 @@ AI Engineer（AI 工程师）是用 Claude、GPT、Gemini 这类已经训练好�
 - Claude 模型概览：https://platform.claude.com/docs/en/about-claude/models/overview
 - OpenAI 模型：https://developers.openai.com/api/docs/models
 - Gemini 模型：https://aistudio.google.com/docs/models
-
-最后核对：2026-12-18
