@@ -318,11 +318,11 @@ prompt = `请分析这条评论：${user_input}`
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment&utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-03)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
-- 下一章：[第 4 章 RAG 系统](/wiki/ai-engineer/04-rag-systems?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-03)，讲怎么让模型回答你自己的数据。
-- 主下一步：去 [学习中心的 Prompt Engineering](https://jracademy.ai/learn/ai-engineer/prompt-engineering?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-03)，把上面的模式自己写一遍并跑评测。
-- 次下一步：做一次 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-03)，看 prompt 和评测相关的题能答对多少。
-- 想要带着做的话：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-03) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
+- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
+- 下一章：[第 4 章 RAG 系统](/wiki/ai-engineer/04-rag-systems)，讲怎么让模型回答你自己的数据。
+- 主下一步：去 [学习中心的 Prompt Engineering](https://jracademy.ai/learn/ai-engineer/prompt-engineering)，把上面的模式自己写一遍并跑评测。
+- 次下一步：做一次 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，看 prompt 和评测相关的题能答对多少。
+- 想要带着做的话：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 
 ## 资料来源
 

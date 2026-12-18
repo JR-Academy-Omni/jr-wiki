@@ -293,11 +293,11 @@ const reranked = await reranker.rerank({
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment&utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-04)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
+- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，每次的结果都留在账号里方便对比；30 天系列的 Day 1–3 也能直接在网页上跟着学。
 - 下一章：第 5 章 Agent 与工具调用，让模型不只是回答，而是去执行动作。
-- 主下一步：去 [学习中心的 RAG 基础](https://jracademy.ai/learn/ai-engineer/rag-basics?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-04)，把切片、检索、重排自己搭一遍。
-- 次下一步：[AI Agent 开发教程里的 RAG 实验](https://jracademy.ai/wiki/ai-agent-guide/section/labs/lab-rag?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-04)，把检索接进一个能调工具的 Agent。
-- 想要带着做的话：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-04) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
+- 主下一步：去 [学习中心的 RAG 基础](https://jracademy.ai/learn/ai-engineer/rag-basics)，把切片、检索、重排自己搭一遍。
+- 次下一步：[AI Agent 开发教程里的 RAG 实验](https://jracademy.ai/wiki/ai-agent-guide/section/labs/lab-rag)，把检索接进一个能调工具的 Agent。
+- 想要带着做的话：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 
 ## 资料来源
 
