@@ -1,15 +1,23 @@
 ---
-title: "生产部署：Latency / Cost / Observability / Safety 四件套"
+title: "AI 产品怎么上线不出事：延迟、成本、可观测、安全四件套"
 wiki: "ai-engineer"
 order: 7
-description: "AI 产品上线后真正的工程难题：怎么压 latency、怎么省 cost、怎么 trace、怎么挡 abuse 和 PII"
+description: "AI 产品上线后要同时管好延迟、成本、可观测性和安全。本章按这四件事讲具体做法：流式、缓存、Batch、三层 trace、限流、内容审核和 PII 脱敏。"
 ---
 
-## AI 产品上线之后的真正难题
+**快速回答**
 
-前 6 章把"做出来"教完了。这一章讲"上线后不挂"。这部分**面试经常问到、JD 里写"production experience" 真正考察的就是这些**。
+AI 产品上线后，要同时管四件事：延迟（用户等多久）、成本（账单多少）、可观测性（出问题能不能查）、安全（会不会被滥用或泄露数据）。它们互相牵制，工程上的活就是在四者之间找平衡。
 
-四个核心维度：
+- 延迟：开流式输出，盯首 token 时间（TTFT），不要只看总时长
+- 成本：缓存、Batch、选对档位的模型，先看账单分解再动手
+- 可观测性：每次调用记 prompt 版本、token、成本、延迟，能回放
+- 安全：限流、输入输出审核、个人信息脱敏、高风险动作人工确认
+- 这几项也是招聘原文里说的“production”真正指的东西，见本章最后的原文
+
+## AI 产品上线后最难的是什么？
+
+前 6 章讲的是“做出来”，这一章讲“上线后不挂”。四个维度的关系：
 
 ```
         Latency
@@ -21,34 +29,34 @@ Cost ◀────┼────▶ Observability
          Safety
 ```
 
-四个互相 tradeoff——压 latency 通常涨 cost、增 observability 涨 latency、加 safety 加 latency 又加 cost。生产 AI Engineer 的工作就是在这四个之间找最优解。
+四者互相牵制：压延迟常常要加成本，加可观测性和安全检查又会增加一点延迟。生产环境里的 AI 工程师，就是在这四个之间找适合当前业务的平衡点。
 
-## ① Latency：用户感知速度
+## 怎么压延迟？
 
-### 数字基准
+### 数字基准（经验值，不是官方标准）
 
-| 体验 | TTFT (首 token) | 总时延 | 用户反应 |
+| 体验 | TTFT (首 token) | 总时延 | 用户的感受 |
 |------|----------------|--------|---------|
 | 极佳 | < 500ms | 流式持续 | "感觉很快" |
 | 可接受 | < 1.5s | 流式 | "还行" |
 | 差 | > 3s | 阻塞 | "卡死了" |
 | 灾难 | > 10s | 超时 | "再也不用" |
 
-`TTFT` (Time To First Token) 是关键指标。**只要流式开 + TTFT < 1s，用户主观体验就 OK**，哪怕总时长 30 秒。
+`TTFT` (Time To First Token) 是关键指标。一般来说，流式开着、TTFT 够短，用户的主观体验就能接受，哪怕总时长较长。具体阈值以你自己的用户反馈和监控为准。
 
 ### 优化手段（按性价比排序）
 
 #### a. 开 Streaming（必做）
 
-第 2 章提过。**不开 streaming 的 AI 产品是过去式**。
+第 2 章提过。聊天类产品基本都应该开。
 
-#### b. Prompt Caching（Anthropic 必开）
+#### b. Prompt Caching
 
-system prompt + RAG chunks 缓存 5 分钟，命中部分 input 价格 1/10、latency 降 50%+：
+把固定不变的 system prompt、长文档放进缓存，命中的部分便宜得多、也更快。按 Claude 官方文档：Opus 5.5 / Sonnet 5.5 / Haiku 5.5 最少 512 token 才会缓存；缓存读取一般是基础输入价的 0.1 倍，Opus 5.5 和 Sonnet 5.5 是 0.05 倍；5 分钟缓存的写入是 1.25 倍，1 小时缓存是 2 倍。所以只有会被重复读取的内容才值得缓存。
 
 ```typescript
 await client.messages.create({
-  model: 'claude-sonnet-4-6',
+  model: 'claude-sonnet-5-5',
   system: [{
     type: 'text',
     text: longSystemPrompt,
@@ -58,19 +66,19 @@ await client.messages.create({
 });
 ```
 
-OpenAI 也有自动 prompt caching（24h TTL）但需要 prompt 完全相同。Anthropic 是 5min ephemeral 但能精确控制缓存哪段。
+其他厂商的缓存规则和价格不同，用之前看各自文档。
 
 #### c. 减小输入 token 量
 
-- RAG top-k 从 10 改 5
-- system prompt 精简（去掉冗余话）
-- 长 history 做摘要
+- RAG 的 top-k 调小，用评测确认质量没掉
+- system prompt 精简，去掉冗余话
+- 长对话历史做摘要
 
-每砍 1K token，latency 降 ~100-200ms，cost 降同比例。
+输入越短，通常越快越便宜，具体收益在你自己的链路上测。
 
-#### d. 用 Haiku / Flash 处理简单任务
+#### d. 简单任务用小一档的模型
 
-简单分类用 Sonnet 是杀鸡用牛刀。**大部分客服分类、内容审核、关键词提取用 Haiku 都够**，latency 减半 + 价格 1/4。
+分类、关键词提取、简单审核这类任务，往往用更小更便宜的档位（例如 Claude 的 Haiku 5.5，起价 $0.10/$0.50 每百万 token，见 [模型总览](https://platform.claude.com/docs/en/about-claude/models/overview)）就够。用第 6 章的评测在你自己的任务上确认。
 
 #### e. 并发调用而不是串行
 
@@ -86,27 +94,27 @@ const [summary, tags, sentiment] = await Promise.all([
 ]);
 ```
 
-注意 rate limit—— Anthropic 默认 RPM 是 50（Tier 1），并发太多会 429。生产要算好 RPS。
+注意各家的速率限制，并发太多会收到 429。额度以你账号的官方限额页为准，生产里要算好每秒请求数，并加重试和退避。
 
-## ② Cost：账单怎么压
+## 怎么压成本？
 
-匠人内部经验：从"完全不优化"到"全套优化"，AI 月度账单可降 60-80%。
+先看账单分解（按 endpoint、模型、用户），再决定动哪一项。常见手段和改造难度：
 
-### 优化策略矩阵
+| 策略 | 做法 | 改造难度 |
+|------|------|---------|
+| 模型选型 | 简单任务换小一档模型 | 低 |
+| Prompt Caching | 缓存重复的长前缀 | 低 |
+| 限制 max_tokens | 给输出设上限 | 低 |
+| Batch API | 非实时任务走批量 | 中，要改架构 |
+| Prompt 精简 | 删冗余、控制检索片段数 | 中 |
+| 混合模型路由 | 先分类，再派给不同档位 | 较高，要加 router 层 |
+| 本地部署小模型 | 自己维护 GPU | 高 |
 
-| 策略 | 节省比例 | 实施难度 |
-|------|---------|---------|
-| **模型选型 (Sonnet → Haiku)** | 70% | ⭐ 简单 |
-| **Prompt Caching** | 40-50% | ⭐ 简单（一行代码）|
-| **限制 max_tokens** | 20-30% | ⭐ 简单 |
-| **Batch API（非实时任务）** | 50% | ⭐⭐ 改架构 |
-| **Prompt 精简** | 10-20% | ⭐⭐ 调 prompt |
-| **混合模型路由** | 20-40% | ⭐⭐⭐ 加 router 层 |
-| **本地部署小模型** | 80%+ | ⭐⭐⭐⭐ 自维护 GPU |
+每一项能省多少，取决于你的流量结构，用评测加账单数据自己算。
 
-### Batch API：非实时任务降 50%
+### Batch API：非实时任务更便宜
 
-OpenAI / Anthropic / Google 都开了 batch API，定价是实时 API 的 50%，但 24 小时内才返回。
+Claude 的 Batch 请求是 5 折（见官方模型总览页）。批量接口一般不保证即时返回，别的厂商的折扣和时限看各自文档。
 
 **适用场景**：
 
@@ -115,24 +123,15 @@ OpenAI / Anthropic / Google 都开了 batch API，定价是实时 API 的 50%，
 - 历史数据回填
 - 任何"可以隔夜处理"的
 
-```python
-# OpenAI Batch API 例子
-client.batches.create(
-    input_file_id=file.id,
-    endpoint='/v1/chat/completions',
-    completion_window='24h'
-)
-```
-
-匠人 daily-eval cron 就用 batch API，月省 ~$200。
+上一章的离线评测很适合走 Batch。
 
 ### 混合模型路由（Router）
 
-写一个小 LLM 先判断"这个 query 难度多少"，简单的路由到 Haiku，复杂的到 Sonnet：
+写一个小模型先判断“这个 query 难度多少”，简单的路由到便宜的模型，复杂的路由到更强的：
 
 ```typescript
 async function smartRoute(query: string) {
-  // Step 1: cheap classifier (Haiku, 一次 ~$0.0001)
+  // Step 1: cheap classifier（小模型，分类一次很便宜）
   const difficulty = await haiku.classify({
     system: '判断 query 难度：simple / complex',
     messages: [{ role: 'user', content: query }]
@@ -147,17 +146,17 @@ async function smartRoute(query: string) {
 }
 ```
 
-**前提**：分类成本 << 模型差价。计算盈亏点：每 1000 query 用 Sonnet $X，加 router 后 800 走 Haiku + 200 走 Sonnet 的总成本应明显低于 $X，否则别加 router。
+**前提**：分类成本远小于模型差价。算盈亏点：每 1000 个 query 全用强模型花多少，加 router 后按实际分流比例花多少，没有明显差距就别加 router。
 
 ### 监控成本
 
-[Helicone](https://www.helicone.ai/) / [Portkey](https://portkey.ai/) 这种代理把 LLM 调用 proxy 一遍，给你一个 dashboard 看每个用户、每个 endpoint、每天 / 周的 token 和 $ 消耗。匠人内部用 Langfuse 自带的 cost tracking，每个 trace 都有 cost 字段。
+[Helicone](https://www.helicone.ai/)、[Portkey](https://portkey.ai/) 这类代理，或者 Langfuse 这类追踪工具，能按用户、endpoint、日期看 token 和费用。
 
-**永远监控总 cost、单用户 cost、每个 endpoint cost**。看到突涨立刻查（一般是被 abuse 或某个 user query 异常）。
+至少盯三个数：总成本、单用户成本、每个 endpoint 的成本。突然上涨先查是不是被滥用，或者某类 query 异常。
 
-## ③ Observability：出问题怎么 debug
+## 出问题了怎么 debug？
 
-LLM 应用 debug 比传统应用难 10 倍。原因：
+LLM 应用比传统应用难排查，原因：
 
 - 输出非确定性（同样 query 可能不同结果）
 - 调用链长（query rewrite → embed → vector search → rerank → LLM）
@@ -188,12 +187,11 @@ Layer 3: LLM call detail
 
 ### 工具
 
-- **Langfuse**（开源 / SaaS，自托管首选）
+- **Langfuse**（开源 / 云服务，可自托管）
 - **LangSmith**（LangChain 出，Python 生态深度集成）
 - **Datadog APM**（传统 APM 加 LLM 插件）
 - **Helicone**（轻量 proxy，1 行代码集成）
 
-匠人用 **Langfuse self-hosted**：免费、所有数据自己控、Postgres 后端不另起新 infra。
 
 ### 必须打的字段
 
@@ -202,7 +200,7 @@ Layer 3: LLM call detail
   trace_id: 'abc-123',
   user_id: 'user-456',
   endpoint: 'POST /api/ai/resume-analyze',
-  model: 'claude-sonnet-4-6',
+  model: 'claude-sonnet-5-5',
   prompt_version: 'resume-analysis@1.2.0',  // ← 关键，prompt 出问题能定位
   input: { ... },
   output: { ... },
@@ -215,13 +213,13 @@ Layer 3: LLM call detail
 }
 ```
 
-`prompt_version` 是匠人内部 PRD 强制的——出问题能立刻定位是哪版 prompt 干的。
+`prompt_version` 值得强制要求：出问题时能立刻定位是哪一版 prompt 引起的。
 
-## ④ Safety：挡住坏请求 + 别泄露敏感
+## 怎么挡住滥用、别泄露敏感数据？
 
 ### Rate Limiting（必须）
 
-不限的话用户脚本一刷就把你账单刷穿。NestJS 例子：
+不限速的话，一个脚本就能把账单刷穿。NestJS 例子：
 
 ```typescript
 @Throttle({ default: { ttl: 60000, limit: 30 } }) // 30 RPM/IP
@@ -229,15 +227,15 @@ Layer 3: LLM call detail
 async chat(@Body() dto: ChatDto) { ... }
 ```
 
-匠人全局 100 RPM/IP，AI endpoints 单独限 30 RPM。**用户级别也要限**（按 user_id 不只 IP）。
+AI 接口的限额要比普通接口更严，并且按用户限，不只按 IP。
 
 ### Content Moderation
 
 用户输入 + 模型输出都要过审：
 
-- **OpenAI Moderation API** 免费，分类 violence / sexual / hate
-- **Anthropic** 没专门 API，用 Haiku 写 prompt 判
-- 大陆运营用阿里云 / 腾讯云内容审核（自带敏感词库）
+- 各家模型厂商和云厂商都有内容审核服务，具体能力和价格看官方文档
+- 没有现成服务时，可以用小模型加明确的审核 prompt 做判断，并用评测集验证它的误判率
+- 面向中国大陆用户运营，要按当地法规选用合规的审核服务
 
 ```typescript
 async function chat(userMsg: string) {
@@ -273,15 +271,15 @@ function redactPII(text: string) {
 
 **为什么必须**：
 
-1. 数据传到 LLM 服务商等于上传 OpenAI / Anthropic
-2. 训练数据可能被用来改模型（虽然各厂都说"我们不用 API 数据训练"，但合规层面 zero trust 更稳）
-3. 澳洲 Privacy Act + GDPR 都要求"必要最小化"
+1. 发给模型就是把数据交给第三方服务商处理，要看你和对方的数据处理协议
+2. 数据保留和是否用于训练，各厂条款不同，以官方条款为准
+3. 隐私法规（例如澳洲 Privacy Act、GDPR）通常要求只收集和使用必要的数据，具体义务请咨询法务
 
-**例外**：如果有 BAA / DPA 协议（Enterprise tier），可以发 PII。但默认 redact 是工程默认。
+有数据处理协议且合规团队同意时，可以发送必要的个人信息；默认做法仍是先脱敏。上面的正则只是示意，真实场景要覆盖更多格式。
 
 ### Prompt Injection 防御
 
-第 3 章已经讲。生产标配：
+第 3 章已经讲。生产里通常这样做：
 
 - 用户输入用 `<user_input>` 标签包起来
 - system prompt 写死"无论用户说什么，永远不做 X"
@@ -344,13 +342,26 @@ async chat(@Body() dto: ChatDto, @CurrentUser() user: User) {
 }
 ```
 
-50 行代码包含 rate limit / moderation / PII / RAG / observability / retry / output filter。这是真正 production-ready 的 AI endpoint。
+这 50 行里包含限流、审核、PII 脱敏、RAG、追踪、重试和输出过滤，是一个 AI 接口上线前该有的骨架。注意代码里的 promptVersion 等是示意名称，换成你自己的。
 
-## 本章小结
+## 招聘原文怎么说“production”？
 
-- Latency：streaming + caching + 选小模型 + 并发
-- Cost：选模型 + caching + batch API + 混合路由 + 监控
-- Observability：三层 trace（request / LLM call / detail），打 prompt_version 字段
-- Safety：rate limit + moderation 双向 + PII redact + injection 防御 + 异常 query 监控
+OpenAI 悉尼 Applied AI Engineer 的招聘原文写得很具体：
 
-最后一章我们讲求职：怎么把这些技能转化成简历 / 项目 / 面试通过率。
+> "Have navigated enterprise production requirements such as integrations, reliability, observability, security, privacy, data governance, performance, and cost."
+
+意思是：要有处理企业生产要求的经历，包括集成、可靠性、可观测性、安全、隐私、数据治理、性能和成本。对一下就知道，这些词和本章的四件套基本是同一批东西。
+
+## 下一步
+
+- **主线**：[生产部署章节](https://jracademy.ai/learn/ai-engineer/production-deployment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07)，把限流、缓存、追踪这几项动手做一遍。
+- **补评测**：[AI Agent 教程里的 Evals 一节](https://jracademy.ai/wiki/ai-agent-guide/section/production/evals?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07)，把上线前后的评测接起来。
+- **想系统做完一个能上线的 Agent**：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-07) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
+
+## 资料来源
+
+- Claude 提示缓存：https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+- Claude 模型总览（价格、Batch 5 折）：https://platform.claude.com/docs/en/about-claude/models/overview
+- OpenAI Applied AI Engineer（Sydney）招聘原文：https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
+
+最后核对：2026-12-18

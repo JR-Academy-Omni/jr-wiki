@@ -1,289 +1,186 @@
 ---
-title: "求职：从转行到拿 offer 的实操路径"
+title: "AI Engineer 怎么找工作：简历、项目、面试和投递路径"
 wiki: "ai-engineer"
 order: 8
-description: "AI Engineer 简历怎么写、项目做什么、面试准备什么、澳洲找工作哪里投——一份不空谈的求职 playbook"
+description: "AI Engineer 求职先看招聘原文在要什么，再用能上线的项目证明自己。本章讲简历写法、三个项目、面试常考题和澳洲的投递路径。"
 ---
 
-## AI Engineer 求职市场的现实
+**快速回答**
 
-2026 年的现实：
+AI Engineer 求职，招聘方看的是“你有没有把 AI 系统做到能上线”，不是“你用过哪些工具”。所以简历和作品集要围绕评测、上线和业务结果来写，面试也会往这几处追问。
 
-- **岗位数暴增**：澳洲 Seek 上"AI Engineer" 关键词岗位 2026 Q1 比 2024 Q1 涨了 4 倍
-- **要求越来越高**：2024 年"会用 ChatGPT API"就能拿 offer，2026 年面试官问 RAG 架构、agent 设计、cost 优化、eval 体系
-- **本地候选人少**：CS 毕业生大多直接奔 AI Engineer 方向，但有真实 production 经验的少
-- **Visa sponsor 比传统 dev 友好**：因为本地供给少
+- 先读招聘原文：澳洲公开的几份岗位都在强调评测、生产环境和与业务的连接
+- 简历里每个项目写清做了什么、怎么验证、权衡了什么，有自己测出来的数字就写，没有就别编
+- 作品集至少三个，从 RAG 到 Agent 再到加上评测和监控的生产级版本
+- 面试会考系统设计、幻觉排查、成本优化、评测和故障排查
+- 先用自测看自己差在哪，再补，比盲目刷教程有效
 
-意味着：**有真正项目作品 + 能讲清楚 trade-off 的候选人非常有竞争力**，无论你之前是 backend / frontend / data engineer 转过来的。
+## 招聘原文到底在要什么？
 
-## 简历怎么写
+比起各种“岗位暴增”的说法，更靠谱的做法是直接读招聘原文。我们读了三份悉尼公开岗位，完整拆解在 [澳洲三份 AI Engineer 招聘拆解](/blog/australia-ai-engineer-job-ads)，这里只摘几句：
 
-### 致命误区
+OpenAI（Applied AI Engineer，悉尼）要求会系统地评测：
 
-❌ "熟练使用 ChatGPT，能用 prompt 解决问题"  
-❌ "了解 LangChain / LlamaIndex 等 AI 框架"  
-❌ "对大语言模型有浓厚兴趣"
+> "Understand how to evaluate AI systems systematically using representative data, graders, production signals, and human judgment."
 
-这些 HR 看了立刻丢——空话、套话、零信号。
+同一份原文还强调，成功看的是上线后的结果：
 
-### 高信号写法
+> "Success is measured by production systems, sustained adoption, and meaningful customer impact"
 
-把每个项目按 **STAR + 数字** 结构写：
+Practiv（AI Engineering Consultant，悉尼）直接把“能上线”和“只有演示”区分开：
+
+> "ship production-grade solutions and not just proof-of-concepts"
+
+Relevance AI（Senior AI Platform Engineer，悉尼）则把评测放进每个工程师的日常：
+
+> "AI engineering (coding agents, loops, eval) is a core part of every engineer's workflow."
+
+三份原文共同的东西：评测、可观测性、上线后的可靠性，以及把技术决定和业务结果连起来。这也是前面几章的主线。几份原文都没写薪资，本章也不写；需要薪资信息时，请看岗位页面本身或可靠的薪酬报告。
+
+一个注意点：这三份只是三个岗位的样本，不代表整个市场。找工作时多读几份目标岗位的原文，比相信任何总结都管用。
+
+## 简历怎么写？
+
+### 哪些写法信号太弱？
+
+- “熟练使用 ChatGPT，能用 prompt 解决问题”
+- “了解 LangChain / LlamaIndex 等 AI 框架”
+- “对大语言模型有浓厚兴趣”
+
+读完一份简历，招聘方还是不知道你做过什么，这样的句子就是空的。
+
+### 什么写法信号强？
+
+每个项目按“做了什么、怎么验证、权衡了什么”写，用你自己真实测出来的数字：
 
 ```
-✅ 设计并上线匠人内部知识库 RAG 系统（Claude Sonnet + pgvector + Cohere rerank）：
-   - 把 1200 份内部文档接入向量检索，每天处理 800+ 查询
-   - 用 hybrid search + reranker 把准确率从 71% (naive) 提到 92%
-   - Prompt caching + Haiku routing 把月度成本从 $580 降到 $145
-   - 完整 observability：用 Langfuse 追每个调用的 latency / cost / 准确率
+设计并上线 <某个知识库> RAG 系统（<模型> + <向量库> + <rerank>）：
+   - 接入 <N> 份文档，<描述使用场景>
+   - 用 <方法> 在自建的 <M> 条评测集上把 <指标> 从 <A> 提到 <B>
+   - 通过 <缓存 / 模型分流> 把单次调用成本从 <X> 降到 <Y>
+   - 用 <追踪工具> 记录每次调用的延迟、成本和用户反馈
 ```
 
-- 数字：1200 份、800 query/天、71→92%、$580→$145
-- 技术栈：Claude Sonnet / pgvector / Cohere rerank / Langfuse
-- Tradeoff：accuracy ↑ + cost ↓ 同时优化（不只是"做出来"）
+方括号里换成你自己的真实内容。没有真实数字的地方，写清你怎么验证的、没验证的诚实写出来，比编数字可靠，也经得起面试追问。
 
-**HR / 工程经理一看就知道你做过 production**。
+### 技能栏怎么分？
 
-### 简历技能栏
+按“我能立刻产出”和“我了解概念”分两栏，比全列在一起信号清楚。面试官会顺着你写的每一项往下问，写了就要答得出来。
 
-按"我能立刻产出 vs 我了解概念" 分两栏：
+## 作品集做什么项目？
 
-```
-Production-Ready：
-  • LLM API: Anthropic SDK, OpenAI SDK
-  • RAG: pgvector / MongoDB Atlas Vector Search
-  • Embedding: OpenAI text-embedding-3, Voyage 
-  • Tool Use / MCP: 写过 5+ MCP servers
-  • Prompt Engineering: 版本管理 + eval-driven 改进
-  • Observability: Langfuse, traces 配置
-  • Production: rate limiting, PII redaction, prompt caching
+至少三个，复杂度递增。更详细的选题在 [AI 工程师作品集做什么项目](/blog/ai-engineer-portfolio-projects)，这里是概要。
 
-Familiar：
-  • Multi-Agent: CrewAI / LangGraph 写过 demo
-  • Fine-tuning: 跑过 OpenAI fine-tune + 本地 Llama LoRA  
-  • Vision: GPT-4V / Claude Vision 简单使用
-```
+### 项目 1：RAG 应用
 
-诚实分两栏比所有都列在一起信号高。**面试官最讨厌候选人把"看过教程"和"做过项目"混为一谈**。
+选一个垂直领域的文档，做可问答的助手：切片、embedding、向量库、混合检索加重排、一个简单前端、部署上线。领域越垂直，越能体现你读得懂业务、能测准确率。亮点写法：自己建一个评测集，写清命中率是怎么测的。
 
-## 项目做什么
+### 项目 2：Agent 加工具调用
 
-### 至少 3 个项目，按"复杂度递增" 顺序
+让 LLM 帮你处理一类日常事务：多步工具调用循环、错误处理和重试、高风险动作人工确认，再自己写一个 MCP server。
 
-#### 项目 1：RAG 应用（必做，所有 AI Engineer 入门项目）
+### 项目 3：生产级特性
 
-**例子**：把某个垂直领域的 PDF / 网站爬下来，做一个可问答的助手。
+在前两个项目里挑一个，加上：
 
-**展示能力**：
+- 追踪（每次调用的延迟、成本）
+- 评测接进 CI（改 prompt 自动跑 golden set）
+- 成本优化（缓存、模型分流）
+- 安全（PII 脱敏、内容审核、限流和鉴权）
 
-- 切片 / embedding / vector DB 全链路
-- Hybrid search + reranker
-- 简单 frontend（Next.js / Streamlit）
-- 部署（Vercel / Railway）
+这一步最像招聘原文里说的“production”。
 
-**亮点写法**：
+### 哪些项目少做？
 
-> "为澳洲税法（2025 ATO 公开手册，~600 页）做的 RAG 助手。手动评估 50 个真实 query，命中率 88%。开源在 GitHub，500+ stars。"
+- 克隆 ChatGPT 这类没有差异化的项目
+- prompt 全写死、没有评测、没有监控的项目，做了也别放简历
+- 用框架拼起来、但没有自己写过 prompt、没有调过检索的项目，面试一聊就露馅
 
-为什么用税法不用"通用聊天机器人"？**领域越垂直越能体现你能读懂业务 + 能 eval 准确率**。
+## 面试会考什么？
 
-#### 项目 2：Agent + Tool Use（中级）
-
-**例子**：让 LLM 帮你管理日常事务（日历 / 邮件 / 任务）。
-
-**展示能力**：
-
-- Multi-step tool use loop
-- 错误处理 + retry
-- Human-in-the-loop（高风险动作要确认）
-- MCP server 写一个
-
-**亮点写法**：
-
-> "Personal AI assistant，接 Google Calendar / Gmail / Notion MCP，能跨系统协调（'下周二有时间和 X 见面吗，发邀请')。Multi-step loop 平均 5.3 步完成。开源 + demo 视频。"
-
-#### 项目 3：生产级特性（高级，offer 杀手锏）
-
-挑前两个项目其中一个，加上：
-
-- 完整 observability（Langfuse trace + cost dashboard）
-- Eval CI（每次改 prompt 自动跑 50 case golden set）
-- Cost optimization（混合模型 router + caching）
-- Safety (PII redaction + moderation)
-- Rate limiting + auth
-
-**亮点写法**：
-
-> "把项目 1 升级成 production 系统：加 Langfuse trace 监控每次调用 latency/cost；CI 集成 eval（PR 改 prompt 自动跑 baseline）；混合模型 router 把月度 LLM 账单降 64%。文档 + 部署脚本完整，可一键复现。"
-
-这种项目放简历上**直接面试通过率翻倍**。原因：HR 一看就知道你"在公司里做过 production"，不是只会跑 demo。
-
-### 不要做的项目
-
-- ❌ "克隆 ChatGPT" 类——零差异化，面试官见过 1000 个
-- ❌ 完全 hardcoded prompts、没 eval、没 observability 的——做了也别写简历
-- ❌ "用 Langchain 拼起来" 但没自己写过 prompt / 没调过 retrieval——面试一聊就穿帮
-
-## 面试准备
-
-### 技术面试常问题
+### 技术面试常见题
 
 **1. RAG 系统设计**
 
-> "你给一个法律 SaaS 设计 RAG 系统，每天处理 5000 query，文档 50G。怎么设计？"
+> “给一个法律 SaaS 设计 RAG 系统，说说你怎么做。”
 
-考察点：
-
-- 切片策略（结合法律文档结构）
-- vector DB 选型（5000 QPD 不算大，pgvector 够）
-- 准确率怎么保证（hybrid + reranker）
-- 权限隔离（不同律所看不同数据）
-- Cost 估算
+考察点：切片策略（结合文档结构）、向量库选型、准确率怎么保证（混合检索加重排）、权限隔离（不同客户看不同数据）、成本估算。
 
 **2. 幻觉怎么处理**
 
-> "用户报告 AI 回答错误事实，怎么排查？"
+> “用户报告 AI 回答了错误的事实，怎么排查？”
 
-考察点：
+考察点：先看检索到的内容里有没有正确信息；再看 prompt 有没有“不知道就说不知道”的约束；再看模型选型；最后加来源引用和后置检查。
 
-- 检查 retrieval：召回的 chunks 里有没有正确信息？
-- 检查 prompt：是否给了"不知道时回复 X"的兜底？
-- 检查 model 选型：太小的模型在长 context 容易幻觉
-- 加 source attribution + post-check
+**3. 成本优化**
 
-**3. Cost 优化案例**
+> “你的 AI 月度账单偏高，老板要降一半，怎么办？”
 
-> "你的 AI 月费 $5K，老板让降 50%，怎么搞？"
+考察点：先看账单分解；找最贵的 query 模式；选项有换小模型、缓存、Batch、限制输出长度、模型分流；说清楚对质量和延迟的影响。
 
-考察点：
+**4. 评测体系**
 
-- 先看账单分解（按 endpoint / model / user）
-- 找最贵的 query 模式
-- 选项：换 Haiku / 加 caching / batch API / 限制 max_tokens / mixed router
-- 预期 trade-off（latency / quality 可能微降）
+> “你怎么知道改完 prompt 是变好了？”
 
-**4. Eval 体系**
+考察点：golden set 加 LLM-as-judge、多维度指标、CI 里的回归评测、线上抽样。
 
-> "你怎么知道 prompt 改完是变好了？"
+**5. 线上故障**
 
-考察点：
+> “凌晨告警，AI 接口延迟突然飙升，怎么排查？”
 
-- Golden set + LLM-as-judge
-- 多维度（accuracy / completeness / cost / latency）
-- Regression test 在 CI 里
-- A/B test on production 流量
+考察点：先看 trace 找出慢在哪一步；再看上游模型服务和限流；再看下游向量库；临时限流保护、长期加备用模型。
 
-**5. Production 故障**
+### 行为面试
 
-> "凌晨 3 点告警，AI endpoint 时延突然飙到 30 秒，怎么排查？"
+澳洲面试常用 STAR 结构（情境、任务、行动、结果）。每个故事要讲清楚你自己的具体动作，以及你做过的取舍，而不是“我们团队做了什么”。
 
-考察点：
+### 还要刷算法题吗？
 
-- 看 trace 哪一步慢（embedding / vector search / LLM 自身？）
-- 看上游：API rate limit？模型 provider 出问题？
-- 看下游：vector DB 慢查询？
-- 临时：限流保护剩余流量
-- 长期：fallback 到备用模型
+要看目标公司。有些岗位有编程环节，准备到能写出干净、可测试的 Python 或 TypeScript 即可，别指望靠刷题代替项目。相似度计算、字符串切分这类和 AI 应用贴近的题更值得练。
 
-### Behavioral Interview
+## 往哪投？
 
-澳洲面试 50% 考 STAR (Situation Task Action Result)：
+### 澳洲有哪些类型的雇主？
 
-- "讲一次你做的最难的 AI 项目，遇到什么问题怎么解决"
-- "你的项目里 trade-off 怎么做的"
-- "你说服 PM 改方案的经历"
-
-**核心**：每个故事必须有数字 + tradeoff + 你的具体动作（不是团队的）。
-
-### LeetCode 还要不要刷
-
-要。AI Engineer 岗位的 coding round 多数还是 LeetCode-style。重点：
-
-- Top 100 medium 必须会
-- 两道高频：相似度计算（cosine / dot product）+ 字符串处理（chunking 相关）
-- 系统设计：RAG / chat 系统设计
-
-## 哪里投
-
-### 澳洲招 AI Engineer 的公司类型
+下表只列我们 2026-12-18 核对过仍在招的公开岗位。其他雇主（银行、保险、本土产品公司等）有没有在招，以各自官网招聘页为准。
 
 | 类型 | 例子 | 特点 |
 |------|------|------|
-| **Big 4 银行 / 保险** | CBA, ANZ, NAB, Westpac, Macquarie, Bupa, Medibank | sponsor 友好、流程慢但稳 |
-| **本土 SaaS** | Atlassian, Canva, SafetyCulture, Octopus Deploy | 技术 bar 高、面试严 |
-| **海外 AI 独角兽澳洲分** | OpenAI, Anthropic, Cohere | 极少岗位但顶薪 |
-| **咨询** | Deloitte, PwC, EY, KPMG (Digital practices) | 项目多样、acceleration 快 |
-| **AI startup** | Leonardo.ai, Relevance AI 等 | 学得快、风险也高 |
+| 海外 AI 公司的澳洲团队 | OpenAI（悉尼有 Applied AI Engineer 岗位） | 悉尼岗位见官网 |
+| 咨询、数据咨询公司 | Practiv（悉尼有 AI Engineering Consultant 岗位） | 要面对客户 |
+| AI 创业公司 | Relevance AI（悉尼有 Senior AI Platform Engineer 岗位） | 产品和平台方向 |
 
-### 找岗位渠道
+公司名只是方向，是否在招、要求什么，以它们的官网招聘页为准。关于签证担保，Relevance AI 的原文写了“We are willing to sponsor engineers relocating from overseas to Australia.”，其他公司是否提供请直接看岗位说明，不要凭印象判断。
 
-1. **LinkedIn** - 关注 "AI Engineer" 关键词，开 "actively looking"
-2. **Seek** - 澳洲本地一号求职平台
-3. **AngelList / Wellfound** - startup
-4. **公司直投**：去公司官网 careers，绕过中介
-5. **Referral**：最有效的渠道。匠人 Bootcamp 学员有内推网络
+### 怎么找岗位？
 
-### 简历要不要本地化
+1. LinkedIn、Seek：按岗位关键词搜，并开启求职意向
+2. 公司官网的招聘页：直接看原文
+3. 创业公司招聘平台
+4. 熟人内推：通常最有效，认识的人越多越好
 
-要。澳洲简历惯例：
+### 简历要本地化吗？
 
-- 1-2 页（不超过 2 页）
-- 不放照片、不放年龄、性别、Visa status（可以 visa status 单独问询时再说）
-- 用 Aussie spelling（"colour" 不是 "color"，但代码不用改）
+要。澳洲简历一般 1 到 2 页，不放照片、年龄等个人信息，拼写用澳式英语。可以用 [求职匠](https://jracademy.ai/tools/job-hunter) 优化简历。
 
-详细见匠人 [简历优化工具](https://jracademy.ai/tools/job-hunter)。
+## 常见误解
 
-## 链匠人学院的产品矩阵
+| 说法 | 实际情况 |
+|---|---|
+| 会调 API 就能拿到面试 | 招聘原文强调的是评测、上线、可靠性，演示项目不够 |
+| 技能栏多列框架更有竞争力 | 写了就要答得出，面试官会追问 |
+| 只要简历数字漂亮就行 | 数字要有来源，评测方法说不清会被追问到底 |
 
-> 匠人不卖"包就业"承诺。我们提供学习材料、Bootcamp、面试准备工具，帮你做事；offer 是你自己拿的。
+## 下一步
 
-针对 AI Engineer 求职的相关产品：
+- **主线**：做一次 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08)，先看自己差在哪。
+- **想往客户现场落地的方向走**：读 FDE 指南第 2 章 [FDE 和 AI Engineer 有什么区别？](https://jracademy.ai/wiki/fde-guide/section/basics/fde-vs-ai-engineer?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08)
+- **想系统做完一个能上线的 Agent**：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-08) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 
-### 学习材料（自学免费 / 部分会员）
+## 资料来源
 
-- [Learn / AI Engineer 方向](https://jracademy.ai/learn/ai-engineer) - 章节式 + 代码 + 习题
-- [LLM Engineer Lab](https://jracademy.ai/learn/llm-engineer-handbook) - 8 章交互式 lab，含本地 fine-tune
-- [Prompt Master Lab](https://jracademy.ai/learn/prompt-master) - Prompt Engineering 实战
-- [Vibe Coding Lab](https://jracademy.ai/learn/vibe-coding-lab) - Cursor / Claude Code / 各 AI IDE 实战
+- OpenAI Applied AI Engineer（Sydney）：https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
+- Practiv AI Engineering Consultant（Sydney）：https://apply.workable.com/practiv/j/7B9320E6A6/
+- Relevance AI Senior AI Platform Engineer（Sydney）：https://jobs.ashbyhq.com/relevanceai/cfc7da1e-7e0a-488a-a39c-26536baeefba
 
-### Bootcamp（live cohort）
-
-- [AI Engineer Bootcamp](https://jracademy.ai/program-course/ai-engineer-bootcamp) - 4 周 cohort，含 RAG / Agent / 部署项目
-- [AI Engineer (RAG)](https://jracademy.ai/program-course/ai-engineer-rag) - 自学版，专注 RAG
-
-### 求职工具
-
-- [求职匠 Job Hunter](https://jracademy.ai/tools/job-hunter) - 简历优化 + JD 匹配 + AI 面试模拟
-- [面试问题库](https://jracademy.ai/job-interview/process) - 各公司真实面经
-
-### 认证
-
-- [AWS AI Practitioner / ML Engineer](https://jracademy.ai/certifications) - 给你简历加客观信号
-
-## 写在最后
-
-AI Engineer 是 2026 年最热的岗位之一，但也是要求最快变化的。**今天精通的工具半年后可能被替代**。
-
-不变的是：
-
-- 写好 prompt 的能力
-- 设计 RAG / agent 架构的能力
-- 做 eval 的能力
-- 控制 cost 和 latency 的能力
-- 防住 abuse 和 PII 的能力
-
-这本指南覆盖了这些**会用 5-10 年的核心能力**。具体工具（哪个 vector DB、哪个 framework）会变，原理不变。
-
-**下一步建议**：
-
-1. 跑通本指南所有代码示例（约 1 周）
-2. 做项目 1（RAG 应用，约 2 周）
-3. 做项目 2（Agent，约 2 周）
-4. 升级成项目 3（生产级，约 2 周）
-5. 简历 + 投 50 家（持续）
-
-7-8 周后你应该有 3 个 GitHub 项目 + 一份能看的简历 + 对面试基本框架熟悉。
-
-剩下的就是**坚持投简历 + 不停 iterate**。澳洲 AI Engineer 求职现在是机会窗口期，进来了就稳。
-
-祝你拿到下一份 offer。
+最后核对：2026-12-18

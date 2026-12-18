@@ -1,126 +1,109 @@
 ---
-title: "微调 vs 评估：怎么知道你的 AI 产品到底好不好"
+title: "微调还是评估：怎么知道你的 AI 产品到底好不好"
 wiki: "ai-engineer"
 order: 6
-description: "Fine-tune 什么时候真的需要 + 怎么搭 LLM eval 体系（LLM-as-a-judge / golden set / regression test）"
+description: "多数 AI 产品先要的是评测，不是微调。本章讲什么时候才该微调、各家微调现状，以及 golden set、LLM-as-a-judge、回归测试怎么搭。"
 ---
 
-## "AI 工程师不是炼丹师"
+**快速回答**
 
-很多人以为做 AI 工程师就是 fine-tune 模型。**99% 场景你不需要 fine-tune**。
+AI 工程师的日常更接近“写测试、看数据”，而不是“炼丹”。多数问题先靠 Prompt 和检索（RAG）解决，再靠评测确认真的变好了；只有风格、延迟、领域知识或隐私上有硬需求，才轮到微调。
 
-理由：
+- 微调解决的是“怎么说”和“稳定性”，不解决“知道最新信息”，那是 RAG 的活
+- 托管微调的现状变化很快：OpenAI 自助微调已于 2026-12-15 关闭，Gemini API 目前没有可微调的模型
+- 开源权重模型仍然可以自己用 LoRA / QLoRA 微调
+- 评测分三档：golden set 关键词检查、LLM-as-a-judge、人工评审
+- 每次改 prompt、换模型、上线前都跑一遍回归评测
 
-- Fine-tune 一次几千刀（OpenAI / Anthropic 都开了 fine-tune API，但贵）
-- 改数据要重训
-- 不容易回滚
-- 把推理成本拉高（用 fine-tuned 模型 token price > 通用模型）
-- 大概率被一个新版本基础模型反超（GPT-4 fine-tune 投入很大的项目，GPT-5 一出全废）
+## AI 工程师真的要会微调模型吗？
 
-**先用 RAG + Prompt Engineering 把效果做到 80%，剩下 20% 真的需要再考虑 fine-tune。** 而 80% 通常已经够用。
+很多人以为做 AI 工程师就是 fine-tune 模型。实际上，大部分产品问题不需要它：
 
-## 什么时候真的需要 Fine-tuning
+- 改数据要重训，不容易回滚
+- 微调后的模型要自己维护，基础模型一升级，之前的投入可能要重做
+- “模型不知道我公司的新信息”“回答不准”，多半是检索或 prompt 的问题，微调解决不了
 
-只有满足以下**任一**才考虑：
+顺序建议：先用 RAG 加 Prompt Engineering 把效果做到能用，再用评测找出还差在哪，差距确实卡在模型行为上，再考虑微调。三种手段怎么选，可以看 [RAG、长上下文、微调怎么选](/blog/rag-vs-long-context-vs-fine-tuning)。
 
-### ① 风格 / 格式要求极严
+## 现在还能去哪里微调？
 
-法律文书、医疗报告、品牌一致的客服回复——必须每次都用某种特定格式 + 行话。Prompt 里写"请用 XX 格式"模型只能学个大概，fine-tune 才能稳定。
+这一块变化最快，写代码前先看官方页面：
 
-### ② 调用 latency 要 < 200ms
+| 平台 | 现状 | 来源 |
+|---|---|---|
+| OpenAI | 自助微调 API 和控制台已于 2026-12-15 关闭；已有的微调模型可继续用到其基础模型下线 | [官方微调指南](https://developers.openai.com/api/docs/guides/fine-tuning) |
+| Gemini API / AI Studio | 目前没有支持微调的模型，官方称没有近期恢复的计划；微调只在 Gemini Enterprise Agent Platform 上支持 | [官方模型调优页](https://ai.google.dev/gemini-api/docs/model-tuning) |
+| Anthropic | 本章不作结论，以官方文档为准 | [Claude 文档](https://platform.claude.com/docs) |
+| 开源权重模型 | 自己用 LoRA / QLoRA 微调，不依赖厂商开放接口 | 站内 [微调与 PEFT/QLoRA 章节](/learn/ai-engineer/fine-tuning-peft-qlora) |
 
-聊天产品要"打字一样的速度"出回复。Sonnet 已经几百毫秒，要更快只有：
+所以“在云端点几下就微调一个大模型”这条路，现在对不少人是走不通的。真有微调需求，多半要落到开源权重模型上。
 
-1. 用 Haiku（但能力降一档）
-2. Fine-tune Haiku 让它在你的特定任务上表现接近 Sonnet
-3. 自己部署小开源模型（Llama 3.3 8B fine-tune）
+## 什么时候才该考虑微调？
 
-### ③ 强 domain knowledge 必须 baked-in
+满足以下任一条，再认真评估：
 
-医学影像描述、法律条款解析、特定行业 jargon——这些不在通用训练数据里，RAG 又没办法 "教会" 模型术语。**这种场景 fine-tune 真的有用**。
+### ① 风格和格式要求极严
 
-### ④ Privacy 不能调云端 API
+法律文书、医疗报告、品牌一致的客服回复，每次都要用同一种格式和行话。Prompt 里写“请用某某格式”，模型能学个大概；要稳定到几乎不出错，微调更靠得住。动手前先试试 few-shot 例子加结构化输出，能达标就不必微调。
 
-客户数据不能出公司。本地部署 Llama / Qwen，再 fine-tune 适配业务。澳洲很多保险 / 医疗客户走这条路。
+### ② 延迟要求很低
 
-### Fine-tune 不解决的问题（别幻想）
+聊天产品要“打字一样的速度”。可选做法：换小一档的模型；或者自己部署小的开源权重模型，在你的任务上微调，让它的表现接近大模型。
 
-- ❌ "模型不知道我公司新闻" → 用 RAG，fine-tune 不解决实时性
-- ❌ "幻觉太多" → fine-tune 反而可能加剧（数据有 bias 时）
-- ❌ "回答不准" → 通常是 prompt / RAG 检索的问题，不是模型能力问题
+### ③ 领域知识和术语不在通用数据里
 
-## Fine-tune 实操
+特定行业的术语、内部分类体系，RAG 能补事实，但“教会模型这套说话方式”有时还得靠微调。
 
-如果你确定要做：
+### ④ 数据不能出公司
 
-### Step 1：准备数据
+客户数据不能发给云端 API，就只能本地部署开源权重模型，再针对业务微调。
 
-至少 100 条标注数据起步（OpenAI 推荐 50-100，匠人实践 200+ 才稳定）。每条 JSONL 格式：
+### 微调不解决什么
+
+- 模型不知道最新信息：用 RAG，微调解决不了实时性
+- 幻觉太多：数据有偏差时，微调可能让问题更严重
+- 回答不准：先查 prompt 和检索召回的内容，再怪模型能力
+
+## 开源权重模型的微调大致怎么走？
+
+### 第一步：准备数据
+
+数据质量比数量重要。几十条精挑细选的样本，常常比几千条噪声大的更有用。具体多少条够，要靠评测（见下文）来判断，而不是靠某个固定数字。常见的对话式格式长这样：
 
 ```jsonl
 {"messages":[{"role":"system","content":"..."},{"role":"user","content":"..."},{"role":"assistant","content":"理想回复"}]}
 ```
 
-**数据质量 >>> 数据数量**。100 条精挑细选 > 5000 条噪声大的。
+### 第二步：用 LoRA / QLoRA 训练
 
-### Step 2：起 fine-tune job
+LoRA / QLoRA 只训练少量附加参数，显存需求比全量微调低得多。常用的是 Hugging Face 的 PEFT / TRL，或者 Unsloth 这类封装。需要多少显存、训练多久，取决于模型大小和数据量，开跑前以你选的模型和库的文档为准。完整流程见站内 [微调与 PEFT/QLoRA 章节](/learn/ai-engineer/fine-tuning-peft-qlora)。
 
-```python
-import openai
-client = openai.OpenAI()
+### 第三步：用评测验收
 
-file = client.files.create(file=open('train.jsonl', 'rb'), purpose='fine-tune')
+把微调前后的模型放在同一个 golden set 上跑，看提升是不是真的，有没有在别的任务上变差。没有评测，就没法回答“微调值不值”。这正是下一节的内容。
 
-job = client.fine_tuning.jobs.create(
-    training_file=file.id,
-    model='gpt-5-mini',
-    hyperparameters={'n_epochs': 3}
-)
+## 为什么 AI 产品必须做评测？
 
-# 等几小时～几天
-print(job.fine_tuned_model)  # ft:gpt-5-mini:my-org::abc123
-```
+不写测试的代码不该 ship，不做评测的 AI 产品也一样。常见翻车方式：改了一次 prompt，质量悄悄掉了一截，没人发现，直到用户投诉。
 
-### Step 3：用 fine-tuned model
+传统单元测试是 input 固定、output 必须相等。LLM 的输出是自然语言，没有唯一正确答案：
 
-```python
-client.chat.completions.create(
-    model='ft:gpt-5-mini:my-org::abc123',
-    messages=[...]
-)
-```
+- “马尔代夫在哪？” → “印度洋上”“南亚地区印度洋”“印度西南方的群岛国家”都对
+- 不能写 `assert output === "印度洋上"`
 
-价格通常是 base model 的 2-3 倍（GPT-5 mini fine-tune ≈ $1.5/1M input vs 原 $0.5）。
+所以要用更柔性的判断方法。
 
-### 开源路径（本地 fine-tune）
+OpenAI 悉尼 Applied AI Engineer 的招聘原文里，对评测的要求写得很直接：
 
-如果数据敏感不能上云，用 Hugging Face / Unsloth 在本地 fine-tune Llama 3.3 8B 或 Qwen 2.5 7B：
+> "Understand how to evaluate AI systems systematically using representative data, graders, production signals, and human judgment."
 
-- **GPU 需求**：单张 A100 80G 可以跑 Llama 3.3 8B QLoRA
-- **训练时间**：5K 样本约 4-8 小时
-- **推理部署**：vLLM 起服务，单机 4×H100 跑 Llama 70B QLoRA fine-tuned
+意思是：用有代表性的数据、打分器、线上信号和人工判断，系统地评估 AI 系统。下面的三档方法，对应的就是这几样东西。
 
-匠人 [LLM Lab](https://jracademy.ai/learn/llm-engineer-handbook) 有完整本地 fine-tune 教程。
+## 评测有哪三档方法？
 
-## Eval 体系：AI 产品的"测试"
+### Tier 1：Golden set 加关键词检查（最便宜）
 
-不写测试的代码不能 ship，**不做 eval 的 AI 产品也不能 ship**。但很多团队 ship 了再说——后果就是 prompt 改了一次性能从 90% 掉到 70% 没人发现，用户投诉才知道。
-
-### 为什么 LLM 需要专门的 eval
-
-传统 unit test：input 给定 → output 必须严格相等。
-
-LLM 的 output 是自然语言，**没有单一正确答案**：
-- "马尔代夫在哪？" → "印度洋上" / "南亚地区印度洋" / "印度西南方的群岛国家" 都对
-- 不能用 `assert output === "印度洋上"`
-
-需要更柔性的判断方法。
-
-### 三档 eval 方法
-
-#### Tier 1：Golden Set + 关键词检查（最便宜）
-
-50-100 个手工挑的 case，每个有"必须包含的关键词" + "禁止出现的关键词"：
+手工挑 50 到 100 个 case，每个写明“必须包含的关键词”和“禁止出现的关键词”：
 
 ```python
 {
@@ -130,11 +113,11 @@ LLM 的 output 是自然语言，**没有单一正确答案**：
 }
 ```
 
-跑完检查每个 case 命中率。**这种 eval 适合事实性任务**（QA / 提取 / 分类）。
+跑完看命中率。适合事实性任务：问答、信息提取、分类。
 
-#### Tier 2：LLM-as-a-Judge（最实用）
+### Tier 2：LLM-as-a-Judge（最实用）
 
-用一个**更强的 LLM** 给被测模型的输出打分。Anthropic / OpenAI 自己 paper 都用这个方法。
+用另一个 LLM 给被测输出打分。
 
 ```python
 judge_prompt = """
@@ -153,41 +136,42 @@ judge_prompt = """
 """
 
 result = await judge_llm.create({
-  model: "claude-opus-4-7",
+  model: "claude-opus-5-5",  // 示意：选一个不弱于被测模型的 judge
   system: judge_prompt.format(...),
   ...
 })
 ```
 
-**关键：judge model 要比被测 model 强**。用 Opus 评 Sonnet ✓；用 Sonnet 评 Sonnet 自己 ✗。
+几个要点：
 
-LLM-as-a-judge 准确率 80-90%（和人工 inter-rater agreement 差不多）。生产 eval 默认就用这个。
+- judge 尽量选不弱于被测模型的，最好和被测模型不是同一个，避免它偏爱自己的风格
+- 先拿一批人工已经打过分的样本，看 judge 和人一致不一致，再放心用
+- judge 的 prompt 本身也要版本管理，改了要重新校准
+- 站内有专门章节：[LLM-as-a-Judge 评估](/learn/ai-engineer/llm-judge-evaluation)
 
-#### Tier 3：人工评审（最准但最贵）
+### Tier 3：人工评审（最准也最贵）
 
 抽样让真人打分。适合：
 
 - 上线前最后一道关
-- 对比新旧 prompt 时一锤定音
-- 用户反馈"答得不好"的 case 找根因
+- 对比新旧 prompt 时的最终裁决
+- 用户反馈“答得不好”的 case 找根因
 
-每个 case ≈ 5-10 min 人工时间。50 个 case 一次评审 1 个工时。
+## 评测工具怎么选？
 
-### 工具
-
-| 工具 | 主打 | 价格 |
+| 工具 | 主打 | 类型 |
 |------|------|------|
-| **Langfuse** | 开源、自托管、track + eval 一站式 | Free / 自部署 |
-| **Braintrust** | SaaS、UI 漂亮、CI 集成好 | $39+/月 |
-| **OpenAI Evals** | 开源框架、很多内置 eval | Free |
-| **DeepEval** | 开源 Python lib | Free |
-| **Phoenix (Arize)** | 开源 + 商业版 | Free / 商业 |
+| Langfuse | 追踪和评测一站式，可自托管 | 开源 / 云服务 |
+| Braintrust | 云服务，评测和 CI 集成 | 商业 |
+| OpenAI Evals | 评测框架 | 开源 |
+| DeepEval | Python 评测库 | 开源 |
+| Phoenix (Arize) | 追踪和评测 | 开源 / 商业 |
 
-**起手推荐 Langfuse**：免费、能 self-host、log 和 eval 一起做。匠人内部用 Langfuse track 所有 LLM 调用 + 跑 daily eval。
+价格和功能会变，选之前看各自官网。起步可以先从开源且能自托管的开始，数据留在自己手里。
 
-### Regression Test：每次改 prompt 必跑
+## 回归评测怎么放进 CI？
 
-CI 里加一步：每次 prompt 文件改了，自动跑 golden set + LLM-as-judge：
+prompt 文件一改，就自动跑 golden set 和 judge：
 
 ```yaml
 # .github/workflows/llm-eval.yml
@@ -204,74 +188,61 @@ jobs:
       - run: npm install
       - run: npm run eval
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
       - name: Comment PR with eval results
         run: # post results to PR
 ```
 
-匠人内部 prompt 改动必须过 eval baseline 才能 merge。这是把"AI 质量"工程化的关键 lever。
+这样 prompt 的改动要先过 baseline 才能合并。注意：评测本身会调用模型，是要花钱的，先控制 golden set 的规模，用 Batch 之类的便宜通道跑离线评测。
 
-### Eval 不止改 prompt 时跑
+线上也要定时评测：同样的一批 query 每天跑一遍，模型被厂商更新、依赖变化时，分数漂移能第一时间发现，不必等用户投诉。
 
-生产监控里**每天定时跑 eval**：
+## 一个评测方案长什么样？
 
-- 同样的 50 个 query，每天跑一遍
-- 模型升级 / Anthropic 自己改了底层模型 → eval 分数漂移
-- 提前发现"还没人投诉但效果偷偷下降"
-
-匠人有一个 daily-eval cron，每天早上 9 点跑，分数低于 baseline 5% 就 page on-call。
-
-## 实战 Eval 例子（匠人简历分析功能）
-
-### 数据
-
-50 条真实简历样本（脱敏 + 标注后人工标准答案）。
-
-### Eval 维度
+以“简历分析”功能为例，先定指标，再对每个 case 算分：
 
 ```python
 metrics = {
-  "技能提取准确率": "提取的技能列表 vs 真实技能列表（F1）",
+  "技能提取准确率": "提取的技能列表 vs 标准答案（F1）",
   "工作年限误差": "abs(predicted_years - actual_years)",
   "教育背景分类": "exact match",
   "总评质量": "LLM-as-judge 1-5 分"
 }
-```
 
-### 跑 eval（伪代码）
-
-```python
 for case in golden_set:
   output = analyze_resume(case.resume)
-  
+
   metrics["技能提取准确率"].append(f1_score(output.skills, case.expected_skills))
   metrics["工作年限误差"].append(abs(output.years - case.expected_years))
   metrics["教育背景分类"].append(output.education == case.expected_education)
-  
+
   judge_score = await llm_judge(case.expected, output)
   metrics["总评质量"].append(judge_score)
 
 print(aggregate_metrics(metrics))
 ```
 
-### 结果（真实数据）
+每个 prompt 版本都跑一遍，记成一张表：版本、各项指标、每千次调用成本。选哪个版本上线，看的是这几列一起：质量略降但成本只有四分之一，可能就是更划算的选择；没有这张表，这个判断就只能靠感觉。
 
-| Prompt 版本 | 技能 F1 | 年限 MAE | 教育 acc | 总评（1-5） | Cost/1K calls |
-|-------------|---------|----------|----------|-------------|---------------|
-| v1.0 (Sonnet, no few-shot) | 0.71 | 1.3 | 0.83 | 3.4 | $4.50 |
-| v1.1 (+ 5 few-shot) | 0.85 | 0.8 | 0.91 | 4.1 | $4.80 |
-| v1.2 (+ XML output) | 0.89 | 0.7 | 0.94 | 4.2 | $4.80 |
-| v2.0 (Haiku, ported) | 0.84 | 0.9 | 0.92 | 4.0 | **$1.20** |
+## 常见误解
 
-最终上 v2.0：质量略降但成本降到 1/4，性价比最优。**没有 eval 你做不出这种决策**。
+| 说法 | 实际情况 |
+|---|---|
+| 做 AI 工程师就是微调模型 | 多数岗位日常是 prompt、检索、工具调用、评测和上线 |
+| 回答不准就该微调 | 先查 prompt 和检索召回，多数问题出在那里 |
+| 云端点几下就能微调 | OpenAI 自助微调已关闭，Gemini API 目前没有可微调模型 |
+| LLM 当 judge 就不用人看了 | judge 要先和人工打分对齐，高风险场景保留人工评审 |
 
-## 本章小结
+## 下一步
 
-- 99% 场景不要 fine-tune，优先 RAG + Prompt
-- 真要 fine-tune：风格严 / 极低 latency / 强 domain / privacy 必本地
-- Eval 三档：golden set 关键词 → LLM-as-judge → 人工
-- LLM-as-judge 必须用更强的模型评，否则有偏
-- prompt 改 / 模型变 / 上线前都跑 regression eval
-- 工具默认 Langfuse 自托管，CI 集成跑 eval
+- **主线**：[评测与质量监控章节](https://jracademy.ai/learn/ai-engineer/eval-quality-monitoring?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-06)，把本章的 golden set 和回归评测做成一套能跑的流程。
+- **想动手微调开源模型**：[微调与 PEFT/QLoRA 章节](https://jracademy.ai/learn/ai-engineer/fine-tuning-peft-qlora?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-06)。
+- **想系统做完一个能上线的 Agent**：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-06) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 
-下一章讲生产部署：latency / cost / observability / safety 四件套。
+## 资料来源
+
+- OpenAI 微调指南：https://developers.openai.com/api/docs/guides/fine-tuning
+- Gemini API 模型调优：https://ai.google.dev/gemini-api/docs/model-tuning
+- OpenAI Applied AI Engineer（Sydney）招聘原文：https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03
+
+最后核对：2026-12-18

@@ -1,17 +1,25 @@
 ---
-title: "Agent + Tool Use：让 LLM 不只回答，而是去执行"
+title: "Agent 和工具调用怎么做：让 LLM 不只回答，而是去执行"
 wiki: "ai-engineer"
 order: 5
-description: "Function calling / Tool use / ReAct / Multi-agent / MCP — 从单步工具到多 Agent 协作的完整地图"
+description: "让 LLM 去执行而不只是回答，靠的是工具调用：模型提出调用，你的代码执行并回传结果。本章讲 Tool use、Agent loop、多 Agent、MCP 和生产要解决的 5 个问题。"
 ---
 
-## 从"回答"到"执行"
+**快速回答**
 
-前 4 章的 LLM 都只在"出文字"。但生产里 70% 的 AI 产品最终要让模型**去做事**：查数据库、调 API、发邮件、改文件、操作浏览器。
+让 LLM 去“做事”，靠的是工具调用：模型只负责说“我想调用哪个工具、传什么参数”，真正执行的是你的代码，结果再作为 tool_result 回传给模型。把这一来一回放进循环里，就是 Agent。
 
-这一章讲 Agent + Tool Use 的完整体系。
+- 模型不执行任何东西，执行权和安全边界都在你的代码里
+- 多数任务先用单步工具调用，需要连续决策再上 Agent loop
+- Agent loop 必须有最大步数，否则可能一直转下去
+- MCP 把工具的定义和实现从各个客户端里拆出来，写一次，多处能用
+- 高风险动作（删数据、转账、发邮件）放人工确认后面
 
-## Tool Use / Function Calling 是什么
+## LLM 怎么从“回答”变成“执行”？
+
+前 4 章里的 LLM 都只在“出文字”。真实产品往往要让模型去查数据库、调 API、发邮件、改文件、操作浏览器。这一章讲这套机制怎么搭。
+
+## Tool Use / Function Calling 到底是什么？
 
 LLM 不能直接写 SQL 查数据库（也不该）。但它可以**告诉你它想查什么**，你执行后把结果返回，它再继续生成。这个机制叫 **Tool Use**（Anthropic 叫法）或 **Function Calling**（OpenAI 叫法）。
 
@@ -52,7 +60,7 @@ const tools: Anthropic.Tool[] = [{
 }];
 
 let response = await client.messages.create({
-  model: 'claude-sonnet-4-6',
+  model: 'claude-sonnet-5-5',
   max_tokens: 1024,
   tools,
   messages: [{ role: 'user', content: '我们 2025 年总营收？' }]
@@ -68,7 +76,7 @@ if (response.stop_reason === 'tool_use') {
   
   // 把结果塞回模型继续
   const finalResp = await client.messages.create({
-    model: 'claude-sonnet-4-6',
+    model: 'claude-sonnet-5-5',
     max_tokens: 1024,
     tools,
     messages: [
@@ -92,11 +100,25 @@ if (response.stop_reason === 'tool_use') {
 2. SQL 工具改成"调用预定义存储过程"，不是任意 SELECT
 3. 高风险动作（删数据、转账、发邮件）必须 human-in-the-loop 确认
 
-## Single-step vs Multi-step Agent
+### 各家的工具调用字段怎么对应？
+
+写代码前先对一下字段，换模型时最容易在这里踩坑：
+
+| | Anthropic Messages API | OpenAI Responses API |
+|---|---|---|
+| 模型想调工具 | `stop_reason: "tool_use"`，content 里有 tool_use 块 | 输出里有函数调用项 |
+| 回传结果 | 下一条 user 消息里放 tool_result 块（带 `tool_use_id`），放在 content 数组最前面 | `{"type": "function_call_output", "call_id": ..., "output": "..."}` |
+| 工具失败 | 也要回传 tool_result，并设 `is_error: true` | 把错误文本放进 output |
+| 选择策略 | `tool_choice`：auto（默认）/ any / tool / none | `tool_choice`：auto（默认）/ required / 指定函数 / none |
+| 并行调用 | 默认开启；关闭是在 tool_choice 对象里设 `disable_parallel_tool_use: true` | `parallel_tool_calls: false` 限制最多调 0 或 1 个 |
+| 严格模式 | 工具定义上 `strict: true`，输入保证符合 JSON Schema | `strict: true`，要求 `additionalProperties: false` 且所有字段都在 required 里 |
+
+两个容易忽略的限制：Anthropic 的 Fable 5.2、Opus 5.5、Sonnet 5.5 等模型上，`tool_choice` 设成 any 或 tool 会返回 400 错误，要强制调用工具时先查官方页面；OpenAI 新项目推荐用 Responses API，函数调用页还写明 GPT-6 Astra 等模型做工具调用需要 Responses API。Gemini 的函数调用有 auto / any / none / validated 几种模式，并支持并行和组合（链式）调用。
+## 单步调用和 Agent loop 怎么选？
 
 ### Single-step（一来一回）
 
-上面例子就是 single-step：模型决定调一个工具 → 执行 → 拿结果 → 给最终答。简单，可控，**90% 业务场景够用**。
+上面例子就是 single-step：模型决定调一个工具 → 执行 → 拿结果 → 给最终答。简单、可控，能用它解决的问题就别上 Agent。
 
 ### Multi-step（Agent loop）
 
@@ -117,7 +139,7 @@ Agent loop:
   5. 生成最终回复："已预定 Room A 14:00-15:00，编号 xyz"
 ```
 
-5 次 tool call 在一个对话 session 里完成，叫 **agent loop**。代码层面就是 while loop，直到 `stop_reason !== 'tool_use'`。
+5 次 tool call 在一个对话里完成，叫 **agent loop**。代码层面就是 while loop，直到 `stop_reason !== 'tool_use'`。Anthropic 一次响应里可能带多个 tool_use 块（并行调用默认开启），下面的代码就是把它们一起执行、一起回传。
 
 ```typescript
 async function runAgent(query: string) {
@@ -130,7 +152,7 @@ async function runAgent(query: string) {
     const toolBlocks = response.content.filter(b => b.type === 'tool_use');
     const toolResults = await Promise.all(toolBlocks.map(async (tb) => {
       const result = await executeTools(tb.name, tb.input); // 你的执行函数
-      return { type: 'tool_result', tool_use_id: tb.id, content: JSON.stringify(result) };
+      return { type: 'tool_result', tool_use_id: tb.id, content: JSON.stringify(result) }; // 失败时加 is_error: true
     }));
     
     messages.push({ role: 'user', content: toolResults });
@@ -141,9 +163,9 @@ async function runAgent(query: string) {
 }
 ```
 
-## ReAct Pattern：Agent 的祖师爷
+## ReAct 还需要手写吗？
 
-ReAct (Reasoning + Acting) 是 2022 年 Google 论文提出的 agent 框架，现在被几乎所有 agent 库借鉴。
+ReAct (Reasoning + Acting) 是 2022 年论文提出的 agent 思路，后来被很多 agent 库借鉴。
 
 核心思想：让模型每步都先**思考 (Thought)**，再**行动 (Action)**，再**观察结果 (Observation)**：
 
@@ -160,15 +182,15 @@ Thought: 现在 cross-check
 ...
 ```
 
-2026 年的 reasoning models（GPT-5 reasoning mode、Claude with extended thinking）内部已经在做这个，你不用手写 ReAct prompt。但**理解这个 pattern 让你能 debug agent**：当 agent 卡住时，让它输出 thought trace 你能看到它"哪里想错了"。
+现在主流的推理模型内部已经在做这件事，通常不用再手写 ReAct prompt。但**理解这个 pattern 能帮你 debug agent**：agent 卡住时，看它每一步的思考和观察，就能找到“哪里想错了”。
 
-## 多 Agent 协作
+## 什么时候该上多 Agent？
 
-单个 agent 处理跨领域复杂任务效果差。把任务拆给**多个专业 agent** 协作效果显著好。
+一个 agent 同时背着太多工具和太长的上下文，容易选错工具、忘掉前面的约束。这时可以把任务拆给**几个分工明确的 agent**。先别急着拆：能用单个 agent 加几个好工具解决的，就不要上多 Agent，调试成本会翻倍。
 
 ### 场景例子
 
-匠人内部一个产品文档生成 agent：
+一个文档生成流程可以这样拆：
 
 ```
                     ┌──────────────┐
@@ -190,7 +212,7 @@ Thought: 现在 cross-check
 - **Writer** 用资料写初稿
 - **Reviewer** 检查事实 + 改格式
 
-每个 agent 用最适合的模型——Research 用 Haiku（便宜快），Writer 用 Sonnet（质量），Reviewer 用 Opus（严格）。**总成本 < 让 Opus 一个人干**，质量 ≥。
+每个 agent 可以配不同档次的模型：检索类的用小模型，写作和审稿用更强的。小模型和大模型的价格差各家不同，以官方价格页为准（例如 [Claude 模型总览](https://platform.claude.com/docs/en/about-claude/models/overview)）。拆分后是否真的更省、更准，要用第 6 章的评测在你自己的任务上比，别凭感觉。
 
 ### 多 Agent 框架
 
@@ -199,15 +221,14 @@ Thought: 现在 cross-check
 | **LangGraph** | 状态机式、可视化 | 复杂流程、需要 checkpoint |
 | **CrewAI** | role-based、最易上手 | role 分工明确、demo 多 |
 | **AutoGen (Microsoft)** | conversation-based | 多 agent 互相讨论 |
-| **OpenAI Swarm** | 极简、官方出 | OpenAI 生态 |
 
-**新手起步推荐 CrewAI**：上手最快，代码最清。匠人 [Vibe Coding Lab](https://jracademy.ai/learn/vibe-coding-lab) 有 CrewAI 实战教程。
+框架更新很快，选之前先看它的官方文档和最近的提交记录。想对比几个框架，站内有 [Agent 框架对比](/learn/ai-engineer/agent-frameworks-compare)。下面是 CrewAI 的最小写法，模型名换成你实际用的：
 
 ```python
 from crewai import Agent, Task, Crew
 
-researcher = Agent(role="researcher", goal="...", llm="gpt-5-mini")
-writer = Agent(role="writer", goal="...", llm="claude-sonnet-4-6")
+researcher = Agent(role="researcher", goal="...", llm="<你选的模型 ID>")
+writer = Agent(role="writer", goal="...", llm="<你选的模型 ID>")
 
 research_task = Task(description="...", agent=researcher)
 write_task = Task(description="...", agent=writer)
@@ -216,9 +237,9 @@ crew = Crew(agents=[researcher, writer], tasks=[research_task, write_task])
 result = crew.kickoff()
 ```
 
-## MCP (Model Context Protocol)
+## MCP 解决什么问题？
 
-Anthropic 2024 年底推的协议，2025 年成为事实标准。**让 tool 的定义和实现解耦**——以前每个 client（Claude Desktop / Cursor / 自己应用）都要重写一遍 tool 适配，MCP 让 server 写一次，所有兼容 client 都能用。
+MCP (Model Context Protocol) 是 Anthropic 提出的开放协议，规范当前版本是 2026-07-28。它**让工具的定义和实现解耦**：以前每个客户端（Claude Code、VS Code、自己的应用）都要各写一遍工具适配，现在 server 写一次，兼容的客户端都能连。
 
 ### MCP 架构
 
@@ -262,20 +283,13 @@ async def call_tool(name: str, arguments: dict) -> list[TextContent]:
         return [TextContent(type="text", text=str(weather))]
 ```
 
-写完后 Claude Desktop / Cursor / 任何 MCP 兼容 client 通过配置文件就能用上你的 tool，不需要改 client 代码。
+写完后，MCP 兼容的客户端通过配置就能用上你的工具，不需要改客户端代码。各客户端的配置位置和写法不一样，见 [MCP 怎么接](/blog/mcp-client-setup)；第一次写 server 可以跟着 [写第一个 MCP Server](/blog/mcp-first-server-tutorial)。
 
-### 现成 MCP servers（直接用，不用自己写）
+### 有现成的 server 就别自己写
 
-- **filesystem** - 文件读写
-- **postgres** - SQL 查询  
-- **github** - issue / PR / commit
-- **slack** - 发消息 / 查频道
-- **playwright** - 浏览器自动化
-- **fetch** - HTTP 请求
+文件读写、数据库查询、GitHub、浏览器自动化（例如 Playwright）、HTTP 抓取都有现成的 MCP server。接第三方 server 前先看它的权限范围和维护状态：它能读写什么，你就把那部分权限交给了模型。
 
-匠人内部 Claude Code 工作流就大量用 MCP——`/Users/lightman/.claude/...` 已经接了 chrome-devtools / context7 / Notion / Canva / Gmail / fs / playwright 等十几个 server。
-
-## 生产 Agent 必须解决的 5 个问题
+## 生产 Agent 必须解决哪 5 个问题？
 
 ### ① Loop 长度限制
 
@@ -302,7 +316,7 @@ if (step === MAX_STEPS) throw new Error('Agent exceeded max steps');
 - **告诉模型让它重试或换工具**：把错误信息塞回 tool_result，模型自己决定
 - **直接 fail fast**：抛错给用户
 
-90% 场景选第一个，但要限制重试次数防止死循环。
+多数场景选第一个，但要限制重试次数防止死循环。
 
 ### ④ Human-in-the-loop
 
@@ -325,14 +339,21 @@ if (toolName === 'send_email_to_customer') {
 
 每次 tool call 必须打日志，**至少包括**：query / tool_name / tool_args / tool_result / step_index / latency / cost。出问题时能 trace 到底哪步走偏。
 
-第 7 章有完整 observability 方案。
+第 7 章有完整的 observability 方案。
 
-## 本章小结
+## 下一步
 
-- Tool Use 是 LLM 从"回答"升级到"执行"的桥梁，安全边界在你的执行代码
-- Single-step 90% 场景够用，复杂任务上 multi-step agent loop
-- 多 agent 协作可以混用模型档次省钱 + 质量同时优化
-- MCP 是 2025 年事实标准，能用 MCP server 别自己造轮子
-- 生产 agent 必须解决：步数上限 / token 控制 / 错误处理 / human-in-the-loop / observability
+- **主线**：[AI Agent 开发教程：从 0 写一个能调用工具的 Agent](https://jracademy.ai/wiki/ai-agent-guide?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-05)，把本章的 loop 和工具定义跑成一个完整项目。
+- **补字段细节**：[Function Calling / Tool Use 章节](https://jracademy.ai/learn/ai-engineer/function-calling-tool-use?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-05)，练工具定义和错误回传。
+- **想系统做完一个能上线的 Agent**：[AI Engineer 训练营](https://jracademy.ai/program-course/ai-engineer-bootcamp?utm_source=jracademy&utm_medium=content&utm_campaign=aie_cluster&utm_content=wiki-ai-engineer-05) 第 8 期 2027 年 1 月 17 日开班，早鸟价 AUD $3,800（2027 年 1 月 10 日截止），之后标准学费 AUD $4,600；13 周每周一节讲、一节做，围绕同一个项目做到能上线的 Agent。
 
-下一章讲 fine-tuning vs RAG 决策 + eval 体系——**怎么知道你的 AI 产品到底好不好**。
+## 资料来源
+
+- Anthropic 工具调用总览：https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+- Claude 模型总览：https://platform.claude.com/docs/en/about-claude/models/overview
+- OpenAI 函数调用：https://developers.openai.com/api/docs/guides/function-calling
+- OpenAI 迁移到 Responses API：https://developers.openai.com/api/docs/guides/migrate-to-responses
+- Gemini 函数调用：https://aistudio.google.com/docs/function-calling
+- MCP 规范：https://modelcontextprotocol.io/specification/latest
+
+最后核对：2026-12-18
