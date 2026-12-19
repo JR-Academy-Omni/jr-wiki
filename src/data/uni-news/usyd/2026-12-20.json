@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-20",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "悉大团队研究发现，澳洲写字楼空置率接近 15%，悉尼和墨尔本适合大规模把办公楼改成住宅。",
+      "悉大研究：新州 2012 至 2020 年的妊娠中，15% 在 20 周前发生妊娠丢失，另有近 15% 在 20 周前人工终止。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "办公楼改住宅研究",
+        "data": "空置率近 15%"
+      },
+      {
+        "num": "02",
+        "title": "新州孕早期结局研究",
+        "data": "62 万名女性数据"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研成果",
+      "h2Main": "悉大研究：空置写字楼可以帮忙增加住宅",
+      "h2Sub": "悉尼和墨尔本适合大规模办公楼改住宅",
+      "h2Highlight": "办公楼改住宅",
+      "lead": "悉尼大学官网 12 月 16 日发布：悉尼建筑、设计与规划学院牵头的新研究发现，澳洲大城市有一块尚未利用的住房机会，悉尼和墨尔本适合大规模把办公楼改成住宅。",
+      "bullets": [
+        {
+          "k": "空置率",
+          "v": "澳洲写字楼空置率现在接近 15%，有数百万平方米的闲置空间，很多位于交通方便的城区"
+        },
+        {
+          "k": "研究方式",
+          "v": "访谈 23 位住房和地产专家，并分析悉尼、墨尔本、柏林、伦敦、鹿特丹的案例；研究由 AHURI 委托"
+        },
+        {
+          "k": "主要障碍",
+          "v": "为新建住宅设计的规划框架往往不适合现有办公楼，审批时间长、成本更高"
+        },
+        {
+          "k": "德国做法",
+          "v": "德国 2026 年推出补助，覆盖合格改造成本的 30%，每套新增住宅上限 3 万欧元"
+        },
+        {
+          "k": "负责人观点",
+          "v": "Sandra Löschke 说这不是「灵丹妙药」，单靠它也解决不了住房危机，但应该有多种可行的供应方式一起发挥作用"
+        }
+      ],
+      "sourceQuote": "Office vacancy now stands at almost 15 per cent in Australia, representing millions of square metres of underused space, much of it in accessible, well-connected urban locations.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/16/could-empty-office-towers-help-deliver-more-homes-.html",
+      "source": "University of Sydney News · 2026-12-16"
+    },
+    {
+      "idx": "02",
+      "category": "科研成果",
+      "h2Main": "悉大研究：新州近三分之一妊娠在 20 周前结束",
+      "h2Sub": "包括妊娠丢失和人工终止，数据覆盖 2012 至 2020 年",
+      "h2Highlight": "近三分之一",
+      "lead": "悉尼大学官网 12 月 16 日发布：一项发表在《澳洲医学杂志》（Medical Journal of Australia）的新州人群研究发现，近三分之一的妊娠在 20 周前以妊娠丢失或人工终止结束；研究认为妊娠丢失的规模在澳洲全国健康统计里基本缺失。",
+      "bullets": [
+        {
+          "k": "数据规模",
+          "v": "关联新州 621,981 名女性的健康记录，识别出 2012 至 2020 年间的 1,047,373 次妊娠"
+        },
+        {
+          "k": "20 周前",
+          "v": "全部妊娠中，15% 在 20 周前发生妊娠丢失（pregnancy loss，含自然流产、宫外孕等），近 15% 在 20 周前人工终止（abortion）"
+        },
+        {
+          "k": "其他结局",
+          "v": "活产约占 68%，死产占 0.5%，1.3% 没有记录结局"
+        },
+        {
+          "k": "按女性统计",
+          "v": "从 2005 年起的生育健康史里，29% 的女性至少经历过一次妊娠丢失，28% 经历过人工终止妊娠，部分人两者都有"
+        },
+        {
+          "k": "数据缺口",
+          "v": "常规围产期统计只报告 20 周之后的活产和死产，20 周前没有对应的全国或各州常规系统"
+        }
+      ],
+      "sourceQuote": "Almost one in three pregnancies in NSW end in pregnancy loss or abortion before 20 weeks according to new University of Sydney research, providing one of the most comprehensive pictures of pregnancy outcomes in Australia.",
+      "sourceUrl": "https://www.sydney.edu.au/news-opinion/news/2026/12/16/almost-one-in-three-pregnancies-in-nsw-end-in-loss-or-abortion-study-finds.html",
+      "source": "University of Sydney News · 2026-12-16"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "悉大 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "办公楼改住宅研究",
+        "body": "悉大团队研究发现，澳洲写字楼空置率接近 15%，悉尼和墨尔本适合大规模把办公楼改成住宅。"
+      },
+      {
+        "n": "02",
+        "title": "新州孕早期结局研究",
+        "body": "悉大研究：新州 2012 至 2020 年的妊娠中，15% 在 20 周前发生妊娠丢失，另有近 15% 在 20 周前人工终止。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/20"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "悉大官网 12/16 两条研究",
+      "body": "悉大官网 12/16 发了两条研究：空置写字楼能不能改成住宅，以及新州 20 周前的妊娠结局数据。\n\n后面一张图说一条。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "空置写字楼能改成住宅吗",
+      "body": "悉大团队的新研究说，澳洲写字楼空置率现在接近 15%，有数百万平方米的闲置空间，很多在交通方便的地方。\n\n研究访谈了 23 位住房和地产专家，还看了悉尼、墨尔本、柏林、伦敦、鹿特丹的案例。结论是悉尼和墨尔本适合大规模办公楼改住宅。\n\n研究负责人也说，这不是灵丹妙药，单靠它解决不了住房危机。\n\n我觉得租房的人更关心租金，所以先看看这类项目到底能落地多少。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "德国怎么鼓励办公楼改住宅",
+      "body": "同一篇里提到德国 2026 年推出的补助：覆盖合格改造成本的 30%，每套新增住宅上限 3 万欧元。\n\n研究说，改造项目现在更复杂，为新建住宅设计的规划框架往往不适合现有办公楼，审批时间长、成本更高。\n\n研究认为德国的价值不在于现成的模式，而是展示了有针对性的激励、简化规划和技术指引怎样减少不确定性。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "全国统计里缺的那部分数据",
+      "body": "悉大官网 12/16 发布一项新州研究：2012 至 2020 年，关联 62 万多名女性的健康记录，识别出 100 多万次妊娠。\n\n这些妊娠中，15% 在 20 周前发生妊娠丢失，近 15% 在 20 周前人工终止。\n\n研究指出，澳洲常规围产期统计只报告 20 周之后的活产和死产，20 周前的结局没有对应的全国常规系统，所以这部分数据在全国统计里基本缺失。\n\n研究也支持建立全国妊娠丢失登记制度的建议。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "悉大日报 评论区聊聊",
+      "body": "两条都是研究类消息，数据的统计范围和口径以官网原文为准。\n\n还想看哪类学校新闻，评论区留言。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "悉尼大学：空置写字楼改住宅的研究，以及新州孕早期结局数据",
+    "lead": "悉尼大学官网 12 月 16 日的两条研究消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "悉大团队研究发现，澳洲写字楼空置率接近 15%，悉尼和墨尔本适合大规模把办公楼改成住宅。",
+        "悉大研究：新州 2012 至 2020 年的妊娠中，15% 在 20 周前发生妊娠丢失，另有近 15% 在 20 周前人工终止。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 4 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 悉大研究：空置写字楼可以帮忙增加住宅",
+        "paragraphs": [
+          "悉尼大学官网 12 月 16 日发布：悉尼建筑、设计与规划学院牵头的新研究发现，澳洲大城市有一块尚未利用的住房机会，悉尼和墨尔本适合大规模把办公楼改成住宅。研究由澳洲住房与城市研究院（AHURI）委托。",
+          "官网原文：Office vacancy now stands at almost 15 per cent in Australia, representing millions of square metres of underused space, much of it in accessible, well-connected urban locations.",
+          "背景是澳洲在《国家住房协议》（National Housing Accord）下承诺在 2024 年 7 月至 2029 年 6 月之间建成 120 万套位置合适的住宅，其中新州 37.7 万套，官网写新州目前比累计目标落后 40%。研究认为，要实现目标，政府需要启动更多种类的供应途径。",
+          "研究访谈了 23 位住房和地产专家，并分析了悉尼、墨尔本、柏林、伦敦和鹿特丹的案例。研究负责人 Sandra Löschke 说，办公楼改住宅不是「灵丹妙药」，单靠它也解决不了住房危机，但澳洲需要多种可信的住房供应方式一起发挥作用。",
+          "研究也指出障碍：为新建住宅设计的规划框架往往不适合现有办公楼，审批时间长、成本更高。德国 2026 年推出了联邦补助项目，覆盖合格改造成本的 30%，每套新增住宅上限 3 万欧元。康斯坦茨的 Telekom Tower 保留了 93% 的混凝土结构，避免了约 2,300 吨碳排放，现在有 98 套公寓。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-16 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/16/could-empty-office-towers-help-deliver-more-homes-.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 悉大研究：新州近三分之一妊娠在 20 周前结束",
+        "paragraphs": [
+          "悉尼大学官网 12 月 16 日发布：一项发表在《澳洲医学杂志》（Medical Journal of Australia）的新州人群研究，关联了 621,981 名女性的常规健康记录，识别出 2012 至 2020 年间的 1,047,373 次妊娠。",
+          "官网原文：Almost one in three pregnancies in NSW end in pregnancy loss or abortion before 20 weeks according to new University of Sydney research, providing one of the most comprehensive pictures of pregnancy outcomes in Australia.",
+          "按官网数字，全部妊娠中，15% 在 20 周前发生妊娠丢失（pregnancy loss，包括自然流产、宫外孕和葡萄胎），近 15% 在 20 周前人工终止（abortion）。活产约占 68%，死产占 0.5%，1.3% 没有记录结局。另外，从 2005 年起的生育健康史里，29% 的女性至少经历过一次妊娠丢失，28% 经历过人工终止妊娠，部分女性两者都有。前一组按妊娠次数算，后一组按女性人数算，不能混用。",
+          "研究说，澳洲常规围产期统计只报告 20 周之后的活产和死产，20 周前的结局没有对应的全国或各州常规系统。如果不做数据关联，研究里 75% 的人工终止妊娠和 40% 的妊娠丢失不会被记录到。研究也提到，需要医疗介入的自然流产一般归入妊娠丢失而不是人工终止妊娠，但不能排除少数分类有误。",
+          "牵头作者 Claudia Bruno 博士说，在人群层面，很多这类妊娠几乎是看不见的。研究支持澳洲健康与福利研究院（AIHW）提出的建立全国妊娠丢失登记制度的建议，并认为这种方法可以为全国数据提供参考。"
+        ],
+        "sourceHtml": "University of Sydney News · 2026-12-16 · <a href=\"https://www.sydney.edu.au/news-opinion/news/2026/12/16/almost-one-in-three-pregnancies-in-nsw-end-in-loss-or-abortion-study-finds.html\">sydney.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "悉大官网 12/16 发了两条研究：空置写字楼能不能改成住宅，以及新州 20 周前的妊娠结局数据。\n\n后面一张图说一条。\n\n第1条：悉大团队研究发现，澳洲写字楼空置率接近 15%，悉尼和墨尔本适合大规模把办公楼改成住宅。\n\n第2条：悉大研究：新州 2012 至 2020 年的妊娠中，15% 在 20 周前发生妊娠丢失，另有近 15% 在 20 周前人工终止。\n\n两条都是研究类消息，数据的统计范围和口径以官网原文为准。\n\n还想看哪类学校新闻，评论区留言。",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-20",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三",
+    "subLines": [
+      "UQ 团队在实验室里发现，体内炎症会增加蛋白 SAA27，加快阿尔茨海默病相关蛋白的堆积。",
+      "UQ 与 UTS 研究发现，觉得自己达不到社会对男性期待的澳洲男性，出现问题赌博的风险更高。",
+      "UQ 在 12 月毕业典礼期间向法律、神经科学和农业研究领域的三位人士颁发荣誉奖项。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "炎症与阿尔茨海默病",
+        "data": "实验室与动物模型"
+      },
+      {
+        "num": "02",
+        "title": "男性压力与赌博风险",
+        "data": "Social Problems 期刊"
+      },
+      {
+        "num": "03",
+        "title": "UQ 荣誉奖项",
+        "data": "三位获奖者"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研成果",
+      "h2Main": "UQ 研究：体内炎症可能加快阿尔茨海默病相关蛋白堆积",
+      "h2Sub": "绿茶化合物 EGCG 只在实验室和动物模型中测试过",
+      "h2Highlight": "SAA27",
+      "lead": "UQ 官网 12 月 18 日发布：UQ 研究团队发现，体内炎症会增加一种叫 SAA27 的蛋白的产生，这种蛋白会加快与阿尔茨海默病相关的淀粉样蛋白 beta（amyloid-beta）在大脑里堆积。研究者强调，实验结果不能说明喝绿茶能预防或治疗阿尔茨海默病。",
+      "bullets": [
+        {
+          "k": "新发现",
+          "v": "炎症会增加 SAA27 的产生，SAA27 加快 amyloid-beta 纤维形成，并加重它引起的细胞压力和炎症"
+        },
+        {
+          "k": "SAA27",
+          "v": "身体发炎时肝脏会产生大量血清淀粉样蛋白 A（SAA），SAA27 是其中的一个小片段"
+        },
+        {
+          "k": "EGCG 测试",
+          "v": "绿茶里的化合物 EGCG 在测试中减少了 amyloid-beta 纤维形成，缓和了细胞压力和炎症，保护了神经细胞连接，并改善了动物模型的运动"
+        },
+        {
+          "k": "研究者说明",
+          "v": "这不能说明喝绿茶能预防或治疗阿尔茨海默病，还需要更多研究"
+        },
+        {
+          "k": "背景数据",
+          "v": "阿尔茨海默病是最常见的痴呆类型，澳洲有超过 48 万人受影响；研究发表在 Journal of Neuroinflammation"
+        }
+      ],
+      "sourceQuote": "However, this does not show that drinking green tea prevents or treats Alzheimer’s, and further studies are needed",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-inflammation-could-fuel-alzheimers-green-tea-compound-may-help",
+      "source": "UQ News · 2026-12-18"
+    },
+    {
+      "idx": "02",
+      "category": "科研成果",
+      "h2Main": "UQ 与 UTS 研究：男性压力与问题赌博风险有关",
+      "h2Sub": "关键是「男性气质压力」，不是男性气质本身",
+      "h2Highlight": "男性气质压力",
+      "lead": "UQ 官网 12 月 16 日发布：UQ 和悉尼科技大学（UTS）研究者发现，觉得自己达不到社会对男性期待的澳洲男性，出现问题赌博的风险更高。",
+      "bullets": [
+        {
+          "k": "核心发现",
+          "v": "赌博伤害常与潜在的抑郁有关，诱因包括关系破裂、经济挫折，以及难以符合男性规范的压力"
+        },
+        {
+          "k": "概念区分",
+          "v": "「男性气质压力」指为达到男性期待而产生的压力、焦虑或失败感，和一个人觉得自己有多男性化是两回事"
+        },
+        {
+          "k": "数据来源",
+          "v": "澳洲男性健康纵向研究（Australian Longitudinal Study on Male Health）的数据，并用统计模型检验抑郁和焦虑的作用"
+        },
+        {
+          "k": "保护因素",
+          "v": "较高的教育水平和收入对问题赌博有保护作用；经济困难的人受到的伤害往往更大"
+        },
+        {
+          "k": "研究建议",
+          "v": "支持应针对背后的情绪压力，并优先关注社会经济背景较低的男性"
+        }
+      ],
+      "sourceQuote": "Australian men who feel they’re not meeting society’s expectations of masculinity are at greater risk of problem gambling, a new study has found.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-pressure-be-man-linked-higher-risk-problem-gambling",
+      "source": "UQ News · 2026-12-16"
+    },
+    {
+      "idx": "03",
+      "category": "校园荣誉",
+      "h2Main": "UQ 向三位人士颁发荣誉学位和 R.H. Roe Award",
+      "h2Sub": "法律、神经科学、农业研究领域",
+      "h2Highlight": "三位",
+      "lead": "UQ 官网 12 月 18 日发布：法律、神经科学和农业研究领域的人士在 12 月毕业典礼期间获得 UQ 荣誉奖项。",
+      "bullets": [
+        {
+          "k": "法学荣誉",
+          "v": "Susan Brown 法官，获颁 Doctor of Laws honoris causa"
+        },
+        {
+          "k": "理学荣誉",
+          "v": "神经科学家 Perry Bartlett 荣休教授（AO），获颁 Doctor of Science honoris causa"
+        },
+        {
+          "k": "Roe Award",
+          "v": "Kaye Basford 荣休教授（AM），奖励她在农业研究、全球粮食安全和统计科学方面的贡献"
+        },
+        {
+          "k": "校长评价",
+          "v": "校长 Deborah Terry 教授说，这些奖项表彰的是杰出人士的卓越成就"
+        },
+        {
+          "k": "提名",
+          "v": "UQ 荣誉奖项全年开放提名"
+        }
+      ],
+      "sourceQuote": "Leaders in law, neuroscience and agricultural research have been conferred honorary awards by The University of Queensland during December graduation ceremonies.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-honours-community-members-making-meaningful-change",
+      "source": "UQ News · 2026-12-18"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网三条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "炎症与阿尔茨海默病",
+        "body": "UQ 团队在实验室里发现，体内炎症会增加蛋白 SAA27，加快阿尔茨海默病相关蛋白的堆积。"
+      },
+      {
+        "n": "02",
+        "title": "男性压力与赌博风险",
+        "body": "UQ 与 UTS 研究发现，觉得自己达不到社会对男性期待的澳洲男性，出现问题赌博的风险更高。"
+      },
+      {
+        "n": "03",
+        "title": "UQ 荣誉奖项",
+        "body": "UQ 在 12 月毕业典礼期间向法律、神经科学和农业研究领域的三位人士颁发荣誉奖项。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/20"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "昆大官网三条新消息",
+      "body": "昆士兰大学官网 12/16 到 12/18 发了三条：炎症与阿尔茨海默病的实验室研究、男性压力与赌博风险的研究、12 月的荣誉奖项。\n\n后面一张图说一条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "炎症和阿尔茨海默病的研究",
+      "body": "12/18 官网发的：UQ 团队在实验室里发现，体内炎症会增加蛋白 SAA27 的产生，它会加快淀粉样蛋白 beta 在大脑里堆积。\n\n标题里还提到绿茶里的化合物 EGCG。测试里它减少了蛋白纤维形成，动物模型的运动也有改善。\n\n研究者说：这不能说明喝绿茶能预防阿尔茨海默病，还需要更多研究。\n\n所以这条只是实验室和动物模型的结果，别当成日常饮食建议。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "男性压力和问题赌博",
+      "body": "12/16 官网发的：UQ 和 UTS 的研究发现，觉得自己达不到社会对男性期待的澳洲男性，出现问题赌博的风险更高。\n\n研究者特别区分：问题不在男性气质本身，而是觉得自己做不到时的压力和焦虑。研究里自评更男性化的男性，抑郁水平反而偏低。\n\n研究建议支持要针对背后的情绪压力，而不是只盯着赌博这一件事。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "UQ 十二月荣誉奖项",
+      "body": "12/18 官网发的：法律、神经科学和农业研究领域的三位人士获得 UQ 荣誉奖项。\n\nSusan Brown 法官获颁法学荣誉博士，Perry Bartlett 荣休教授获颁理学荣誉博士，Kaye Basford 荣休教授获得 R.H. Roe Award。\n\n官网还写了，UQ 荣誉奖项全年开放提名。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "昆大日报 评论区聊聊",
+      "body": "三条里有两条是研究类消息，细节以官网原文为准。\n\n还想看哪类学校新闻，评论区留言。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：炎症与阿尔茨海默病的实验室研究、男性压力与赌博风险、12 月荣誉奖项",
+    "lead": "昆士兰大学官网 12 月 16 日至 18 日的三条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "UQ 团队在实验室里发现，体内炎症会增加蛋白 SAA27，加快阿尔茨海默病相关蛋白的堆积。",
+        "UQ 与 UTS 研究发现，觉得自己达不到社会对男性期待的澳洲男性，出现问题赌博的风险更高。",
+        "UQ 在 12 月毕业典礼期间向法律、神经科学和农业研究领域的三位人士颁发荣誉奖项。"
+      ]
+    },
+    "meta": {
+      "readTime": "约 4 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 研究：体内炎症可能加快阿尔茨海默病相关蛋白堆积",
+        "paragraphs": [
+          "UQ 官网 12 月 18 日发布：UQ 研究团队发现，体内炎症会增加一种叫 SAA27 的蛋白的产生，这种蛋白会加快与阿尔茨海默病相关的淀粉样蛋白 beta（amyloid-beta）在大脑里堆积。",
+          "官网原文：However, this does not show that drinking green tea prevents or treats Alzheimer’s, and further studies are needed",
+          "这句话是研究者 Aleksandr Kakinen 博士说的，来自 UQ 澳洲生物工程与纳米技术研究所。研究要弄清的是，身体其他部位的炎症如何加快阿尔茨海默病的进展。身体发炎时肝脏会产生大量血清淀粉样蛋白 A（SAA），SAA27 是其中的一个小片段。实验室测试显示，SAA27 加快了 amyloid-beta 纤维的形成，并加重了它造成的细胞压力和炎症。",
+          "研究者还测试了绿茶里的一种化合物 EGCG。测试中，它减少了 amyloid-beta 纤维的形成，缓和了细胞压力和炎症，保护了神经细胞连接，并改善了动物模型的运动。这些都是实验室和动物模型里的结果，官网明确说不能据此认为喝绿茶能预防或治疗阿尔茨海默病。",
+          "官网介绍，阿尔茨海默病是最常见的痴呆类型，澳洲有超过 48 万人受影响。研究者希望这些发现能推动针对炎症与阿尔茨海默病之间联系的新疗法研发。研究发表在 Journal of Neuroinflammation。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-18 · <a href=\"https://news.uq.edu.au/2026-12-inflammation-could-fuel-alzheimers-green-tea-compound-may-help\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 与 UTS 研究：男性压力与问题赌博风险有关",
+        "paragraphs": [
+          "UQ 官网 12 月 16 日发布：UQ 和悉尼科技大学（UTS）的研究者发现，赌博伤害常与潜在的抑郁有关，诱因包括关系破裂、经济挫折，以及难以符合男性规范的压力。",
+          "官网原文：Australian men who feel they’re not meeting society’s expectations of masculinity are at greater risk of problem gambling, a new study has found.",
+          "UQ 社会科学学院的 Renee Zahnow 说，问题不在男性气质本身，而是觉得无法达到外界期待时的压力和焦虑，研究把它称为「男性气质压力」（masculinity strain）。它和男性气质不同，后者指一个人觉得自己有多男性化。研究还发现，自评更男性化的男性，抑郁水平往往更低。",
+          "研究使用澳洲男性健康纵向研究的数据，并用统计模型检验抑郁和焦虑是否能解释这些关系。UTS 的牵头作者 Kai Lin 博士认为，赌博可能变成一种应对方式，而不只是娱乐；很多男性可能没意识到赌博已经造成伤害。",
+          "官网写道，较高的教育水平和收入对问题赌博有保护作用，但经济困难的人受到的伤害往往更大。研究者认为，支持措施不应只把赌博当作唯一问题，而要针对背后的情绪压力，并优先关注社会经济背景较低的男性。研究发表在 Social Problems。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-16 · <a href=\"https://news.uq.edu.au/2026-12-pressure-be-man-linked-higher-risk-problem-gambling\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "03 UQ 向三位人士颁发荣誉学位和 R.H. Roe Award",
+        "paragraphs": [
+          "UQ 官网 12 月 18 日发布：法律、神经科学和农业研究领域的人士在 12 月毕业典礼期间获得 UQ 荣誉奖项。",
+          "官网原文：Leaders in law, neuroscience and agricultural research have been conferred honorary awards by The University of Queensland during December graduation ceremonies.",
+          "Susan Brown 法官获颁法学荣誉博士。官网介绍，她在 UQ 完成文学士和法学士（一等荣誉），之后获奖学金赴剑桥大学读法学硕士；2011 年成为 Queen’s Counsel，2016 年起任昆士兰最高法院法官，2024 年起任昆士兰上诉法院法官。Perry Bartlett 荣休教授（AO）获颁理学荣誉博士，官网称他发现了成年大脑能产生新神经细胞，并在 2003 至 2015 年担任昆士兰脑研究所的创始所长。",
+          "Kaye Basford 荣休教授（AM）获得 UQ R.H. Roe Award，官网称这是学校最高荣誉之一，表彰她在农业研究、全球粮食安全和统计科学方面的贡献。官网说她的统计方法帮助科学家筛选产量更高、抗逆性更强的植物品种。",
+          "官网末尾写明，UQ 荣誉奖项全年开放提名。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-18 · <a href=\"https://news.uq.edu.au/2026-12-uq-honours-community-members-making-meaningful-change\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "昆士兰大学官网 12/16 到 12/18 发了三条：炎症与阿尔茨海默病的实验室研究、男性压力与赌博风险的研究、12 月的荣誉奖项。\n\n后面一张图说一条。\n\n第1条：UQ 团队在实验室里发现，体内炎症会增加蛋白 SAA27，加快阿尔茨海默病相关蛋白的堆积。研究者强调，这不能说明喝绿茶能预防阿尔茨海默病，还需要更多研究。\n\n第2条：UQ 与 UTS 研究发现，觉得自己达不到社会对男性期待的澳洲男性，出现问题赌博的风险更高。\n\n第3条：UQ 在 12 月毕业典礼期间向法律、神经科学和农业研究领域的三位人士颁发荣誉奖项。\n\n三条里有两条是研究类消息，细节以官网原文为准。\n\n还想看哪类学校新闻，评论区留言。",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
