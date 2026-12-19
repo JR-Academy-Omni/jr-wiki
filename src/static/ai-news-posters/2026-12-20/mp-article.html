@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 日报 2026-12-20 · 公众号文章（内部）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --mp-primary: #ff5757;
+  --mp-highlight: #ffce44;
+  --mp-dark: #10162f;
+}
+</style>
+<link rel="stylesheet" href="../../_lib/mp-page.v1.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div>
+      <h1>📰 AI 日报 · <span>公众号文章</span> · 2026-12-20</h1>
+      <div class="sub">左侧 375px 手机预览 · 右侧进度 + 操作。点「📋 复制富文本」后粘到公众号编辑器，图片自动抓取 re-host。</div>
+    </div>
+    <div class="acts">
+      <a class="btn" href="./">← 回海报库</a>
+      <button class="btn" id="btn-copy-html">📋 复制富文本</button>
+      <button class="btn primary" id="btn-download-all" disabled>⬇ 下载 5 张 PNG</button>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="phone-bar">
+          <span><span class="dot"></span>mp.weixin.qq.com</span>
+          <span>375px · 预览</span>
+        </div>
+        <article class="mp" id="mp-article">
+<div class="mp-title">Gemini Helium幻觉率升到18%，Meta 30B模型能本地跑，Anthropic下一个Opus拦截预训练研究，Perplexity推出多模型编程工具</div>
+<div class="mp-meta">
+  <span class="author">JR Academy AI 日报</span>
+  <span>·</span><span>2026-12-20</span>
+  <span>·</span><span>阅读约 8 分钟</span>
+</div>
+<div class="mp-lead">2026-12-20 AI 日报，今日 4 条：Gemini Helium上线，第三方测出幻觉率从8%升到18%；Meta放出Muse Glimmer 1.5，30B能本地跑，知识问答偏弱；Anthropic下一个Opus将拦截LLM预训练研究；Perplexity for Engineering上线，双模型配置只领先Copilot 0.1分。</div>
+<img class="mp-img" src="./poster-0.png" alt="图 1 · 合集海报" data-poster="poster-0" data-file="mp-01-summary.png">
+<div class="mp-caption">图 1 · 合集海报</div>
+<hr class="mp-divider">
+<div class="mp-hook">01 · AI模型</div>
+<div class="mp-h2">Gemini Helium上线，第三方测出幻觉率从8%升到18%</div>
+<img class="mp-img" src="./poster-1.png" alt="图 2 · 海报 01" data-poster="poster-1" data-file="mp-02-01-gemini-helium.png">
+<div class="mp-caption">图 2 · 海报 01</div>
+<div class="mp-oneline"><strong>一句话</strong>：价格每百万输入1.50美元、输出7.50美元，Artificial Analysis指数55分，但幻觉率比上一代高。</div>
+<p>12月18日，Google发布Gemini Helium。价格是每百万输入token 1.50美元、输出7.50美元，上下文窗口100万token。它正在Gemini API、Google AI Studio、Google Antigravity、Gemini for business、Gemini应用里推出，Google AI Pro和Ultra订阅用户也能在Google搜索的AI Mode里用到。</p>
+<p>Google自己的说法：默认思考档位下，它和Hydrogen的最高智能分持平，输出token少用40%以上。内部实时编程测试里，中档思考估算成本降低20%到30%，xhigh档完成编程回合最多快一倍。这些都是Google自测。</p>
+<p>第三方数字来自Artificial Analysis。Helium（xhigh）在Intelligence Index v5.1上得55分，比Hydrogen（xhigh，50分）高5分，比GPT-6.2 Sol（max，54分）高1分，和Claude Opus 5.5（max，55分）持平，单任务成本约为Opus的32%（3.80美元对11.99美元）。</p>
+<p>麻烦在幻觉。Google说它把编造的说法减少了近一半，同时把未被要求的操作减少了一半以上。Artificial Analysis在AA-Omniscience上测到，Hydrogen的幻觉率只有8%，Helium（xhigh）翻了一倍多，到18%。低档位更高：low是30%，minimal是59%。两边测的是不同的东西，数字不能直接对着比。另外，18%仍然比Opus 5.5（50%）和GPT-6.2 Sol（55%）低很多。</p>
+<p>还没确定的：Google的发布文没有提到这项幻觉率上升，你的任务会不会受影响，只能自己测。</p>
+<p>我的判断：做问答、检索类产品的人，别因为单价低就直接换。拿你自己的数据集，在你打算用的档位上测幻觉。如果为了省钱用低档，minimal的59%足够让产品出事故。写求职作品集的同学，可以把「同一个模型在不同档位的幻觉率对比」做成一个小评测，面试时比报跑分有说服力。</p>
+<div class="mp-source">来源：<a href="https://blog.google">blog.google</a> · <a href="https://artificialanalysis.ai">artificialanalysis.ai</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">02 · 本地模型</div>
+<div class="mp-h2">Meta放出Muse Glimmer 1.5，30B能本地跑，知识问答偏弱</div>
+<img class="mp-img" src="./poster-2.png" alt="图 3 · 海报 02" data-poster="poster-2" data-file="mp-03-02-muse-glimmer-1-5.png">
+<div class="mp-caption">图 3 · 海报 02</div>
+<div class="mp-oneline"><strong>一句话</strong>：30B稠密多模态模型，Apache 2.0，一张消费级显卡能跑，编程分大涨，知识问答是短板。</div>
+<p>12月18日，Meta发布Muse Glimmer 1.5。Meta的定位是：30B参数的稠密多模态模型，在Mac或单张消费级显卡的PC上做到同级最好的agent和编程表现。这句「最好」是Meta自己说的。许可证是Apache 2.0。</p>
+<p>硬件要求写得具体。用4-bit KV-cache量化，32GB内存就能跑100万token上下文。24GiB显卡能放下512K上下文，要跑1M则需要把视觉编码器卸载到CPU。</p>
+<p>第三方测评来自Artificial Analysis：它在40B以下的开放权重模型里领先7分。和初代Muse Glimmer比，Terminal-Bench 4.1从0.5%升到34.8%。短板也写得直白：AA-Omniscience准确率从28%降到21%，在比较的模型里属于最低一档；拒答率从初代的5%涨到51%，幻觉率因此从84%降到34%。换句话说，一半以上的知识题它选择不答。</p>
+<p>平台方面，MACCUS转述的要求是：Apple silicon上需要macOS 26.2或更新，或者Linux配NVIDIA显卡，或支持ROCm 10.0的AMD显卡。它还引了Meta入门文档的提醒：llama.cpp、vLLM这类第三方引擎的适配合入之前，不要指望最优速度。</p>
+<p>还没确定的：这些第三方引擎什么时候适配完，Meta没给时间。</p>
+<p>我的判断：想在自己机器上跑agent或写代码助手的开发者，可以试。知识问答类任务别用它，要配检索，让答案来自你给的资料。找工作的同学，把它接进一个本地代码助手，记下内存占用和上下文长度的实测，这类数据比「我用过某某模型」更有内容。</p>
+<div class="mp-source">来源：<a href="https://research.meta.ai">research.meta.ai</a> · <a href="https://artificialanalysis.ai">artificialanalysis.ai</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">03 · AI安全</div>
+<div class="mp-h2">Anthropic下一个Opus将拦截LLM预训练研究</div>
+<img class="mp-img" src="./poster-3.png" alt="图 4 · 海报 03" data-poster="poster-3" data-file="mp-04-03-anthropic-pretraining-block.png">
+<div class="mp-caption">图 4 · 海报 03</div>
+<div class="mp-oneline"><strong>一句话</strong>：从下一个Opus开始，预训练数据、分词器、架构、优化器和scaling相关工作会被拦截。</div>
+<p>12月18日，Anthropic发文宣布，从下一个Opus模型开始，会封锁关于LLM预训练数据、分词器、模型架构、优化器和scaling的工作，所有模型尺寸都算。Storyboard18的报道确认了这个范围，并写到Anthropic还把下一次主要预训练推迟了至少六周。</p>
+<p>理由是怕算法改进扩散。官方说，AI越来越会找让AI变强的算法，而这类算法一旦被发现就很难保密，它不想让Claude帮人造出没有防护的危险模型。</p>
+<p>不在范围内的：针对LLM以外模型的编码和机器学习工作，例如金融模型、推荐系统、反欺诈工具。大部分强化学习（RL）和kernel工作，在下一个Opus上也不会被封，但Anthropic预计未来模型会加更多封锁，可能包括RL。</p>
+<p>被拦截的请求怎么处理：拦截会让用户看到，在Anthropic自己的应用里自动退回较早的Claude模型，API开发者可以选择开启这个行为。</p>
+<p>有争议的几点，原文自己也写了。第一，拦截不会完美，可能误伤，尤其是和LLM训练相关的正常工作。第二，Anthropic承认，之前悄悄触发这类保护是错误的选择。第三，它的内部研究模型没有这些限制。</p>
+<p>还没确定的：「下一个Opus」没有给发布日期。</p>
+<p>我的判断：如果你的工作是微调、评测、训练流程调试，先弄清楚自己的请求会不会被误判。要写进工程流程里：被退回旧模型时，你的评测和提示词是否还能用。在这之前，不要把关键流程绑死在某一个模型的行为上，留好切换到别家模型的余地。</p>
+<div class="mp-source">来源：<a href="https://anthropic.com">anthropic.com</a> · <a href="https://storyboard18.com">storyboard18.com</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">04 · 编程工具</div>
+<div class="mp-h2">Perplexity for Engineering上线，双模型配置只领先Copilot 0.1分</div>
+<img class="mp-img" src="./poster-4.png" alt="图 5 · 海报 04" data-poster="poster-4" data-file="mp-05-04-perplexity-for-engineering.png">
+<div class="mp-caption">图 5 · 海报 04</div>
+<div class="mp-oneline"><strong>一句话</strong>：任务中途可换模型，也能让一个模型写、另一个审。跑分配置是Gemini写、Claude审。</div>
+<p>12月17日，Perplexity推出Perplexity for Engineering，在Mac应用和Perplexity CLI（macOS和Linux）里提供，所有Pro和Max套餐可用。</p>
+<p>核心功能是换模型不丢历史。官方原话：同一个任务里，两条消息之间，工程师可以换到另一家厂商的模型，任务保留历史。两个模型也可以配成一对，一个写代码、一个审代码。已经在用Claude Code或Codex的工程师，可以把聊天、skills和远程MCP服务器迁进Computer。</p>
+<p>跑分要读细。Perplexity CLI在Artificial Analysis的Coding Agent Index上得60.2分，来自多模型配置：Gemini 4 Carbon写代码，Claude Opus 5.5审代码。TNW的报道里，GitHub Copilot是60.1，Claude Code搭配Claude Fable 5.2是58.5。也就是说，领先Copilot只有0.1分。Perplexity还说自己的API成本比Claude Code低28%、比Codex低21%，这是它自己的测试，不来自独立指数。</p>
+<p>运行方式：agent本身跑在Perplexity云上，工具则跑在连接的机器上，比如Mac、开发机或GPU服务器。工程任务和Perplexity Computer共用同一份使用额度。</p>
+<p>还没确定的：省下的成本在你的项目上能不能复现，目前没有独立测试。</p>
+<p>我的判断：0.1分在跑分里等于打平，决定要不要用的是别的东西：你的任务是否常需要换模型，能否接受agent在云端、工具在本机的结构。现有Claude Code或Codex用户可以先迁一个小项目对比，别一次性全搬。「一个模型写、另一个审」这个思路本身值得学，自己用两个模型搭一个写加审的流程，是一个很好的作品集项目。</p>
+<div class="mp-source">来源：<a href="https://perplexity.ai">perplexity.ai</a> · <a href="https://thenextweb.com">thenextweb.com</a></div>
+<hr class="mp-divider">
+<div class="mp-quickview">
+  <h3>📌 今日速览</h3>
+  <ul>
+    <li><strong>AI模型</strong>：Gemini Helium上线，第三方测出幻觉率从8%升到18%</li>
+    <li><strong>本地模型</strong>：Meta放出Muse Glimmer 1.5，30B能本地跑，知识问答偏弱</li>
+    <li><strong>AI安全</strong>：Anthropic下一个Opus将拦截LLM预训练研究</li>
+    <li><strong>编程工具</strong>：Perplexity for Engineering上线，双模型配置只领先Copilot 0.1分</li>
+  </ul>
+</div>
+<div class="mp-cta">
+  <div class="big">🎯 想每天 9 点收到 AI 日报？</div>
+  <div class="sub">关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jracademy.ai/blog · 历史日报全开放</div>
+</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="card">
+        <h2>🎯 发稿就绪 <span class="tag">READY</span></h2>
+        <div class="render-status done" id="render-status">✅ 文章已就绪，点「📋 复制富文本」粘到公众号</div>
+        <p style="margin-top:10px">海报走同目录 <code>./poster-0.png</code> ~ <code>./poster-4.png</code>（CI 部署时 puppeteer 产出，WeChat 粘贴时自动抓取 re-host）。本地 <code>bun run render:posters</code> 手动生成。</p>
+      </div>
+
+      <div class="card">
+        <h2>📊 稿件信息 <span class="tag">META</span></h2>
+        <div class="stat-grid">
+          <div class="stat-item"><div class="v">3961</div><div class="k">字数</div></div>
+          <div class="stat-item"><div class="v">5</div><div class="k">海报</div></div>
+          <div class="stat-item"><div class="v">4</div><div class="k">新闻</div></div>
+          <div class="stat-item"><div class="v">10</div><div class="k">分钟读</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🚀 发稿 2 步 <span class="tag">FLOW</span></h2>
+        <ol>
+          <li><strong>点「📋 复制富文本」</strong>：图片 URL 自动转成 <code>https://jr-academy-ai.github.io/...</code> 绝对地址。</li>
+          <li><strong>粘到公众号编辑器</strong>：<code>mp.weixin.qq.com</code> → <code>⌘/Ctrl+V</code> → 图文自动 re-host → 预览 → 发布。</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>⚙️ 日志 <span class="tag">LOG</span></h2>
+        <div id="log"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="../../_lib/mp-inline.v1.js"></script>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：所有复制/粘贴逻辑在 ../../_lib/mp-inline.v1.js。
+ * 数据来源：src/data/ai-daily/2026-12-20.json → build/pipelines/ai-daily.pipeline.ts 生成。
+ * 请勿手改此文件。
+ * ------------------------------------------------------------------ */
+MpInline.init({
+  articleSel: '#mp-article',
+  copyBtnSel: '#btn-copy-html',
+  brand: {"primary":"#ff5757","highlight":"#ffce44","dark":"#10162f","onDark":"#ffffff"},
+  onStatus: (msg, kind) => {
+    const el = document.getElementById('render-status');
+    if (el) { el.textContent = msg; el.className = 'render-status ' + (kind || ''); }
+  },
+  onLog: (msg) => {
+    const log = document.getElementById('log');
+    if (log) log.textContent += msg + '\n';
+  },
+});
+</script>
+</body>
+</html>
