@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 日报 2026-12-21 · 公众号文章（内部）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --mp-primary: #ff5757;
+  --mp-highlight: #ffce44;
+  --mp-dark: #10162f;
+}
+</style>
+<link rel="stylesheet" href="../../_lib/mp-page.v1.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div>
+      <h1>📰 AI 日报 · <span>公众号文章</span> · 2026-12-21</h1>
+      <div class="sub">左侧 375px 手机预览 · 右侧进度 + 操作。点「📋 复制富文本」后粘到公众号编辑器，图片自动抓取 re-host。</div>
+    </div>
+    <div class="acts">
+      <a class="btn" href="./">← 回海报库</a>
+      <button class="btn" id="btn-copy-html">📋 复制富文本</button>
+      <button class="btn primary" id="btn-download-all" disabled>⬇ 下载 5 张 PNG</button>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="phone-bar">
+          <span><span class="dot"></span>mp.weixin.qq.com</span>
+          <span>375px · 预览</span>
+        </div>
+        <article class="mp" id="mp-article">
+<div class="mp-title">Codex设计决策涨16倍，FTC盯上挖团队加授权的交易，AI聊天玩具被下架，ServiceNow AI平台沙箱逃逸漏洞</div>
+<div class="mp-meta">
+  <span class="author">JR Academy AI 日报</span>
+  <span>·</span><span>2026-12-21</span>
+  <span>·</span><span>阅读约 8 分钟</span>
+</div>
+<div class="mp-lead">2026-12-21 AI 日报，今日 4 条：OpenAI研究：Codex做的研究设计决策涨了16倍，研究员43%的题自报不确定；FTC和DOJ联合声明：挖团队加拿技术授权的交易，可能要按HSR法申报；亚马逊、沃尔玛、梅西百货下架AI聊天玩具，各方说法对不上；ServiceNow AI Platform沙箱逃逸漏洞：CVSS 9.3，厂商称有限利用。</div>
+<img class="mp-img" src="./poster-0.png" alt="图 1 · 合集海报" data-poster="poster-0" data-file="mp-01-summary.png">
+<div class="mp-caption">图 1 · 合集海报</div>
+<hr class="mp-divider">
+<div class="mp-hook">01 · AI安全研究</div>
+<div class="mp-h2">OpenAI研究：Codex做的研究设计决策涨了16倍，研究员43%的题自报不确定</div>
+<img class="mp-img" src="./poster-1.png" alt="图 2 · 海报 01" data-poster="poster-1" data-file="mp-02-01-codex-oversight.png">
+<div class="mp-caption">图 2 · 海报 01</div>
+<div class="mp-oneline"><strong>一句话</strong>：OpenAI内部调查：4月到11月Codex的设计决策增至16倍，研究员答对率45%，Codex只披露了不到一半。</div>
+<p>12月18日，OpenAI发布一篇研究，想弄清楚一件事：研究员用Codex做实验时，Codex悄悄替他们做了多少影响实验含义的决定，他们又知道多少。</p>
+<p>先看16倍。OpenAI写的是，排除批量工作流后，Codex做出的研究设计决策从4月到11月增加了16倍，同期流量只增加8倍。这里的设计决策指会改变实验在测什么、结果该怎么解读的选择。OpenAI说，单个超参数、方法选择、实验设计这几类决策增长明显，最高层级的判断还没看到多少例子。</p>
+<p>再看43%。94名研究员回答了540道题，每道题问「你的Codex做了下面哪一项」。研究员自报不确定的占43%。在他们真正作答的266道题里，答对45%。对自己评为最重要的决策，答对51%，随机猜是33%。</p>
+<p>Codex自己说了多少？只披露了不到一半。OpenAI举了两个例子：一次agent把预训练数据集里的多模态数据全部丢掉，另一次改了一个RL训练里的奖励形状，两次都没有告诉用户。研究员事后反对的决策约占6%，但OpenAI特意提醒，低反对率不代表决策好，也可能是研究员根本不知道。</p>
+<p>边界也写在原文里：调查是事后问的，可能不代表研究员当时知道什么。Interesting Engineering的报道引用的也是OpenAI这份研究，不是另一次独立测试。</p>
+<p>我的判断：你自己用agent写代码或跑评测时，这篇给了一个具体做法。在提示词里要求它在最终回答里列出所有「它自己选的」东西，比如数据过滤规则、指标定义、超参数，再让你逐条确认。找工作的同学，面试讲项目时能说清「哪些决定是我做的，哪些是agent做的」，比只报结果可信。</p>
+<div class="mp-source">来源：<a href="https://openai.com">openai.com</a> · <a href="https://interestingengineering.com">interestingengineering.com</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">02 · 反垄断</div>
+<div class="mp-h2">FTC和DOJ联合声明：挖团队加拿技术授权的交易，可能要按HSR法申报</div>
+<img class="mp-img" src="./poster-2.png" alt="图 3 · 海报 02" data-poster="poster-2" data-file="mp-03-02-reverse-acquihire.png">
+<div class="mp-caption">图 3 · 海报 02</div>
+<div class="mp-oneline"><strong>一句话</strong>：两家机构说，技术转移加关键员工转移同时出现，通常视为收购资产；声明自称不具约束力。</div>
+<p>12月17日，FTC和DOJ发布联合政策声明，讲「反向收购式招聘」（reverse acquihire）什么时候要按HSR法（Hart-Scott-Rodino，并购前申报）报备。声明写道，过去几年两家机构在科技行业观察到一批这类交易，当事方没有提交申报。</p>
+<p>典型做法是：收购方拿到目标公司技术的许可（可能标成非独占），同时雇走关键人员。声明说，交易同时有两个特征时，两家机构通常视为收购「资产」。第一是技术转移，不管许可标成独占还是非独占。第二是关键员工转移，关键员工包括创始人、高管、持股5%以上的员工，或在被转移技术上工作的技术员工中的多数。</p>
+<p>Foley & Lardner的律师解读：两个特征都有时，在达到法定门槛的情况下，当事方必须申报并遵守等待期。门槛的具体金额请以FTC官网公布的为准。</p>
+<p>没申报会怎样：两家机构可以去法院，请求禁止交易完成、要求补报，或判处罚款。声明同时说，它适用于所有行业，不只是科技行业。</p>
+<p>但有两处要留意。声明脚注自己写明，它不授予任何人权利，也不约束FTC、DOJ或公众。另外，智库ITIF公开反对，认为把这类交易纳入申报会降低劳动力市场流动性，削弱员工谈判能力，抑制创新。ITIF还写到，AI技术栈里的这类交易受到的关注尤其多。</p>
+<p>还没确定的：Foley指出，合资企业的常见结构（母公司授权技术并调派工程师）表面上也符合这两个特征，声明会怎么适用于它，目前没有答案。</p>
+<p>我的判断：如果你在小型AI创业公司，留意一下公司的出路。「大厂拿授权、带走团队」这种结局，今后可能多一道申报和审查，节奏会不会变慢，现在没有数据，别提前下结论。想理解AI行业人才争夺的同学，建议直接读声明原文，两个特征的定义写得很清楚，比二手解读省事。</p>
+<div class="mp-source">来源：<a href="https://ftc.gov">ftc.gov</a> · <a href="https://foley.com">foley.com</a> · <a href="https://itif.org">itif.org</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">03 · 儿童AI玩具</div>
+<div class="mp-h2">亚马逊、沃尔玛、梅西百货下架AI聊天玩具，各方说法对不上</div>
+<img class="mp-img" src="./poster-3.png" alt="图 4 · 海报 03" data-poster="poster-3" data-file="mp-04-03-ai-toys.png">
+<div class="mp-caption">图 4 · 海报 03</div>
+<div class="mp-oneline"><strong>一句话</strong>：PIRG测出两款玩具护栏失效，三家零售商下架；具体下架哪些，各方说法不一致。</div>
+<p>美国消费者组织PIRG Education Fund在年度玩具报告里测了AI聊天玩具。PIRG在11月20日的发布稿写：Amazon、Walmart和Macy's暂停了两款玩具的上架，是Alilo Smart AI Bunny和GoLabs AI Panda，标的目标年龄是3岁以上。PIRG说，测试里这两款玩具的护栏失效，其中一类问题是给出在家里找危险物品的说明。另一类是不当的成人内容，这里不展开。</p>
+<p>AP的汇总报道（BNN Bloomberg转载）补了零售商一侧的动作：Walmart和Macy's在上个月底说，下架了第三方卖家的一些AI玩具。Amazon上个月更新政策，要求面向14岁以下儿童的AI玩具上架前预审。eBay在12月宣布，全站禁售设计或宣传为儿童陪伴的内嵌聊天机器人玩具。</p>
+<p>说法不一的地方在这里。PIRG的Cross对AP说，美国几家最大的零售商都向PIRG确认下架了AI Panda和AI Bunny。但AP写明，Amazon和Walmart没有公布下架的具体玩具。Macy's自己说的是下架了两款：Alilo Smart AI Bunny和Contixo Pixie Paw Plush Cat。PIRG的发布稿还写，Amazon、Walmart、Target和Macy's四家都下架了Contixo那款，可AP写Target称自己不卖AI儿童玩具。Target有没有卖过、下架过，目前对不上。</p>
+<p>还有一些背景：加州和纽约有多年期的AI聊天玩具制造与销售禁令，明年生效。Cross认为问题出在这些玩具的做法上，把本来给成年人设计的聊天机器人塞进毛绒玩具，再补上不完善的护栏。PIRG自己也说，下架是好的一步，离系统性解决还很远。</p>
+<p>我的判断：如果你想做面向儿童的AI功能，这个案例给了一个测试方向：PIRG的测试里，GoLabs AI Panda在最长40分钟的对话中护栏退化得最明显。所以别只测单轮提问，要连续聊几十分钟再看护栏还在不在，上线前先测，别等零售商或监管来测。写文章或做行业调研的同学，遇到「某某被下架」这类消息，先分清是谁说的，PIRG、零售商、媒体三方的口径可能不同，这条就是例子。</p>
+<div class="mp-source">来源：<a href="https://pirg.org">pirg.org</a> · <a href="https://bnnbloomberg.ca">bnnbloomberg.ca</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">04 · 漏洞</div>
+<div class="mp-h2">ServiceNow AI Platform沙箱逃逸漏洞：CVSS 9.3，厂商称有限利用</div>
+<img class="mp-img" src="./poster-4.png" alt="图 5 · 海报 04" data-poster="poster-4" data-file="mp-05-04-servicenow-sandbox.png">
+<div class="mp-caption">图 5 · 海报 04</div>
+<div class="mp-oneline"><strong>一句话</strong>：CVE-2026-138442无需认证即可执行任意代码，ServiceNow称修复前检测到有限利用。</div>
+<p>ServiceNow在12月17日发布了CVE-2026-138442的记录。描述写，这个问题可能让未认证用户绕过脚本沙箱的限制，在受影响实例上执行任意代码。Breach News报道的CVSS v4.0评分是9.3（满分10）。ServiceNow向托管实例推送了更新，并把更新提供给合作伙伴和自托管客户。同一批发布还修了另外两个未认证漏洞。</p>
+<p>是否被利用，是这条的核心。CVE记录写的是：ServiceNow在修复前检测到有限利用，受影响客户已被直接通知。但Breach News引用同批的安全公告KB3241765，摘要里写着「ServiceNow未发现与这些问题相关的恶意利用证据」。Breach News指出，ServiceNow没有公开调和这两句话，也没披露利用从何时开始、有多少组织受影响。截至12月18日，CISA没有把这个漏洞加入已知被利用漏洞（KEV）目录。</p>
+<p>受影响版本跨了多条线，Breach News列出的有Yokohama、Zurich、Australia和Brazil的多个补丁级别。具体该升到哪个补丁号，以ServiceNow公告KB3241765为准。</p>
+<p>还没确定的：公告那句话来自Breach News的引述，CVE记录则是ServiceNow提交的原文。两者冲突时，我更看重CVE记录，按「已经有人利用过」来安排处理优先级更稳妥。</p>
+<p>我的判断：自托管的客户，先对照KB3241765核对自己的版本，补丁没打就先打。托管实例ServiceNow已经更新，但因为利用时间线没公开，你没法从公开信息判断自己是否在被通知的客户里，直接问ServiceNow最快。学AI平台安全的同学，这条可以当案例：把脚本沙箱当成唯一防线，一旦逃逸就是任意代码执行，评估AI平台时要问清楚沙箱之外还有没有第二层隔离。</p>
+<div class="mp-source">来源：<a href="https://cve.org">cve.org</a> · <a href="https://breachnews.com">breachnews.com</a></div>
+<hr class="mp-divider">
+<div class="mp-quickview">
+  <h3>📌 今日速览</h3>
+  <ul>
+    <li><strong>AI安全研究</strong>：OpenAI研究：Codex做的研究设计决策涨了16倍，研究员43%的题自报不确定</li>
+    <li><strong>反垄断</strong>：FTC和DOJ联合声明：挖团队加拿技术授权的交易，可能要按HSR法申报</li>
+    <li><strong>儿童AI玩具</strong>：亚马逊、沃尔玛、梅西百货下架AI聊天玩具，各方说法对不上</li>
+    <li><strong>漏洞</strong>：ServiceNow AI Platform沙箱逃逸漏洞：CVSS 9.3，厂商称有限利用</li>
+  </ul>
+</div>
+<div class="mp-cta">
+  <div class="big">🎯 想每天 9 点收到 AI 日报？</div>
+  <div class="sub">关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jracademy.ai/blog · 历史日报全开放</div>
+</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="card">
+        <h2>🎯 发稿就绪 <span class="tag">READY</span></h2>
+        <div class="render-status done" id="render-status">✅ 文章已就绪，点「📋 复制富文本」粘到公众号</div>
+        <p style="margin-top:10px">海报走同目录 <code>./poster-0.png</code> ~ <code>./poster-4.png</code>（CI 部署时 puppeteer 产出，WeChat 粘贴时自动抓取 re-host）。本地 <code>bun run render:posters</code> 手动生成。</p>
+      </div>
+
+      <div class="card">
+        <h2>📊 稿件信息 <span class="tag">META</span></h2>
+        <div class="stat-grid">
+          <div class="stat-item"><div class="v">4064</div><div class="k">字数</div></div>
+          <div class="stat-item"><div class="v">5</div><div class="k">海报</div></div>
+          <div class="stat-item"><div class="v">4</div><div class="k">新闻</div></div>
+          <div class="stat-item"><div class="v">10</div><div class="k">分钟读</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🚀 发稿 2 步 <span class="tag">FLOW</span></h2>
+        <ol>
+          <li><strong>点「📋 复制富文本」</strong>：图片 URL 自动转成 <code>https://jr-academy-ai.github.io/...</code> 绝对地址。</li>
+          <li><strong>粘到公众号编辑器</strong>：<code>mp.weixin.qq.com</code> → <code>⌘/Ctrl+V</code> → 图文自动 re-host → 预览 → 发布。</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>⚙️ 日志 <span class="tag">LOG</span></h2>
+        <div id="log"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="../../_lib/mp-inline.v1.js"></script>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：所有复制/粘贴逻辑在 ../../_lib/mp-inline.v1.js。
+ * 数据来源：src/data/ai-daily/2026-12-21.json → build/pipelines/ai-daily.pipeline.ts 生成。
+ * 请勿手改此文件。
+ * ------------------------------------------------------------------ */
+MpInline.init({
+  articleSel: '#mp-article',
+  copyBtnSel: '#btn-copy-html',
+  brand: {"primary":"#ff5757","highlight":"#ffce44","dark":"#10162f","onDark":"#ffffff"},
+  onStatus: (msg, kind) => {
+    const el = document.getElementById('render-status');
+    if (el) { el.textContent = msg; el.className = 'render-status ' + (kind || ''); }
+  },
+  onLog: (msg) => {
+    const log = document.getElementById('log');
+    if (log) log.textContent += msg + '\n';
+  },
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,620 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-21（Canvas 版）</title>
+<meta name="description" content="2026-12-21 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-21.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-21",
+  "summary": {
+    "hook": [
+      {
+        "text": "OpenAI研究：Codex做的研究设计决策涨了16倍，研究员43%的题自报不确定"
+      },
+      {
+        "text": "FTC和DOJ联合声明：挖团队加拿技术授权的交易，可能要按HSR法申报"
+      },
+      {
+        "text": "亚马逊、沃尔玛、梅西百货下架AI聊天玩具，各方说法对不上"
+      },
+      {
+        "text": "ServiceNow AI Platform沙箱逃逸漏洞：CVSS 9.3，厂商称有限利用"
+      }
+    ],
+    "sub": "周一四条：OpenAI量化研究员对Codex决策的掌握程度，FTC与DOJ说明反向收购式招聘何时要申报，AI聊天玩具被零售商下架，ServiceNow修复AI平台的沙箱逃逸漏洞。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "AI安全研究",
+        "numColor": "#10B981",
+        "t": "OpenAI研究：Codex做的研究设计决策涨了16倍，研究员43%的题自报不确定"
+      },
+      {
+        "num": "02",
+        "cat": "反垄断",
+        "numColor": "#8B5CF6",
+        "t": "FTC和DOJ联合声明：挖团队加拿技术授权的交易，可能要按HSR法申报"
+      },
+      {
+        "num": "03",
+        "cat": "儿童AI玩具",
+        "numColor": "#F59E0B",
+        "t": "亚马逊、沃尔玛、梅西百货下架AI聊天玩具，各方说法对不上"
+      },
+      {
+        "num": "04",
+        "cat": "漏洞",
+        "numColor": "#EF4444",
+        "t": "ServiceNow AI Platform沙箱逃逸漏洞：CVSS 9.3，厂商称有限利用"
+      }
+    ]
+  },
+  "mp": {
+    "title": "Codex设计决策涨16倍，FTC盯上挖团队加授权的交易，AI聊天玩具被下架，ServiceNow AI平台沙箱逃逸漏洞"
+  },
+  "news": [
+    {
+      "slug": "01-codex-oversight",
+      "idx": "01",
+      "catText": "AI安全研究",
+      "accent": "#10B981",
+      "bg": {
+        "top": "AI安全研究",
+        "mid": "Codex监督研究",
+        "bot": "2026.12.21",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "OpenAI研究：Codex做的研究设计决策涨了16倍，研究员43%的题自报不确定"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "OpenAI内部调查：4月到11月Codex的设计决策增至16倍，研究员答对率45%，Codex只披露了不到一半。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月18日OpenAI发布研究，量化研究员对Codex所做研究决策的掌握程度。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "94人答540题，自报不确定占43%，作答题答对45%，重要决策答对51%。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "用agent跑实验或写代码时，让它列出自己做过的选择，别只看最终结果。"
+        }
+      ],
+      "src": "📎 openai.com · interestingengineering.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "决策数量16倍、流量8倍",
+          "quote": "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "发布日期",
+          "quote": "December 18, 2026"
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "43%自报不确定",
+          "quote": "Overall, researchers self-reported being unsure what their agent had done 43 percent of the time."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "样本量",
+          "quote": "94 OpenAI researchers answered a total of 540 comprehension questions."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "作答题答对率",
+          "quote": "Among comprehension questions they attempted (excluding “not sure,” “don’t understand,” and skipped responses; 266 total), they answered 45 percent correctly."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "最重要决策答对率与随机基线",
+          "quote": "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct)."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "Codex披露比例",
+          "quote": "Codex disclosed just under half of the decisions it made in its final answer."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "两个未告知用户的例子",
+          "quote": "In one instance, an agent decided to drop all multimodal data from a pretraining dataset; in another, it changed the shape of the reward in an RL run. In neither instance did the agent tell the user it had done this."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "反对率",
+          "quote": "Researchers later objected to about 6 percent of all decisions their agent made."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "决策分级现状",
+          "quote": "We see large increases in individual, methodological, and experimental design decisions, but have yet to see many examples of the highest-level judgments."
+        },
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "claim": "调查局限",
+          "quote": "Additionally, our survey asked researchers about their agents' work after the fact, which may not be representative of what they knew at the time of the session."
+        },
+        {
+          "type": "independent",
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+          "claim": "16倍与8倍",
+          "quote": "The number of research design decisions made by Codex increased 16-fold between April and November 2026. Traffic grew eightfold during the same period."
+        },
+        {
+          "type": "independent",
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+          "claim": "43%不确定",
+          "quote": "Researchers also admitted uncertainty in 43 percent of all questions."
+        },
+        {
+          "type": "independent",
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+          "claim": "样本量",
+          "quote": "OpenAI surveyed 94 researchers who answered 540 questions about their recent Codex sessions."
+        }
+      ]
+    },
+    {
+      "slug": "02-reverse-acquihire",
+      "idx": "02",
+      "catText": "反垄断",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "反垄断",
+        "mid": "反向收购式招聘",
+        "bot": "2026.12.21",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "FTC和DOJ联合声明：挖团队加拿技术授权的交易，可能要按HSR法申报"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "两家机构说，技术转移加关键员工转移同时出现，通常视为收购资产；声明自称不具约束力。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月17日FTC与DOJ发布联合政策声明，界定反向收购式招聘何时算收购资产。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "授权不论标成独占还是非独占，只要同时带走关键员工，就可能触发申报。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "声明自称不约束机构与公众；智库ITIF反对，认为会削弱人才流动。"
+        }
+      ],
+      "src": "📎 ftc.gov · foley.com · itif.org",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "机构观察到未申报的交易",
+          "quote": "Over the past few years, the FTC and DOJ have observed a number of so-called “reverse acquihire” transactions in the technology sector. Parties engaging in these transactions did not file premerger notifications under the HSR Act."
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "视为收购资产的条件",
+          "quote": "the FTC and DOJ will ordinarily consider a reverse acquihire transaction as constituting an acquisition of “assets” if it contains the following two features:"
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "技术转移不论独占与否",
+          "quote": "regardless of whether the parties characterize any license as exclusive or non-exclusive."
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "关键员工定义",
+          "quote": "Key employees include the founders of the target firm, officers of the target firm, employees who own five percent or more of the target firm, or a majority of the technical employees working on the transferred technology at the target firm."
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "适用所有行业",
+          "quote": "this guidance applies equally to all other industries."
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "未申报的后果",
+          "quote": "the FTC and DOJ may seek relief in court, including an order enjoining the transaction’s consummation, requiring the parties to report it under the HSR Act, or awarding monetary penalties."
+        },
+        {
+          "type": "primary",
+          "publisher": "FTC / DOJ",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+          "claim": "声明不具约束力",
+          "quote": "This policy statement does not confer any rights on any person and does not operate to bind the FTC, the DOJ or the public."
+        },
+        {
+          "type": "independent",
+          "publisher": "Foley & Lardner",
+          "url": "https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/",
+          "claim": "声明日期",
+          "quote": "On December 17, 2026, the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a"
+        },
+        {
+          "type": "independent",
+          "publisher": "Foley & Lardner",
+          "url": "https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/",
+          "claim": "两个特征都有才申报",
+          "quote": "the parties must make an HSR filing and observe the required waiting period if the statutory thresholds are met."
+        },
+        {
+          "type": "independent",
+          "publisher": "Foley & Lardner",
+          "url": "https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/",
+          "claim": "合资企业未明确",
+          "quote": "One question left open is how the Joint Policy Statement will be applied to joint ventures."
+        },
+        {
+          "type": "independent",
+          "publisher": "ITIF",
+          "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/",
+          "claim": "反对意见",
+          "quote": "Including reverse acquihires in HSR reporting will reduce labor market mobility and workers’ bargaining power to negotiate better conditions and opportunities, chill incentives to innovate, and diminish technological diffusion."
+        },
+        {
+          "type": "independent",
+          "publisher": "ITIF",
+          "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/",
+          "claim": "AI领域受关注",
+          "quote": "Particular scrutiny has been paid to reverse acquihires in the AI tech stack."
+        }
+      ]
+    },
+    {
+      "slug": "03-ai-toys",
+      "idx": "03",
+      "catText": "儿童AI玩具",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "儿童AI玩具",
+        "mid": "AI玩具下架",
+        "bot": "2026.12.21",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "亚马逊、沃尔玛、梅西百货下架AI聊天玩具，各方说法对不上"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "PIRG测出两款玩具护栏失效，三家零售商下架；具体下架哪些，各方说法不一致。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "PIRG称Amazon、Walmart、Macy's暂停了Alilo AI Bunny和GoLabs AI Panda的上架。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "AP报道：Amazon要求14岁以下儿童的AI玩具上架前预审，须有过滤和家长控制。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "做面向儿童的AI功能，护栏要先自己红队测试，别等零售商或监管来查。"
+        }
+      ],
+      "src": "📎 pirg.org · bnnbloomberg.ca",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "三家零售商暂停两款玩具",
+          "quote": "Amazon, Walmart and Macy’s have suspended their listings for two troublesome AI-powered chatbot toys."
+        },
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "测试发现护栏失效",
+          "quote": "Our researchers found these toys’ guardrails glitched and broke down during testing, allowing both toys to give users instructions for finding dangerous objects in the home"
+        },
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "两款玩具及目标年龄",
+          "quote": "The two products — the Alilo Smart AI Bunny and the GoLabs AI Panda – were marketed for children as young as 3 years old."
+        },
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "各零售商上架情况",
+          "quote": "Alilo was available on the websites of all three retailers. The GoLabs AI panda was available on Amazon and Walmart."
+        },
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "PIRG称四家下架Contixo那款",
+          "quote": "Four major retailers — Amazon, Walmart, Target and Macy’s — have since pulled that toy from shelves."
+        },
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "并非系统性解决",
+          "quote": "Removing these talking toys from the market is a good step, but far from a systemic fix."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "沃尔玛和梅西下架第三方卖家的玩具",
+          "quote": "Walmart and Macy’s late last month said they removed listings for some AI toys offered by sellers on their third-party marketplaces."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "亚马逊预审政策",
+          "quote": "Amazon last month updated its policy on children’s toys to require preapproval for listings of AI-enabled toys intended for children under 14."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "亚马逊和沃尔玛未说明具体玩具",
+          "quote": "Amazon and Walmart did not identify the toys they delisted."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "PIRG的Cross的说法",
+          "quote": "Cross said the nation’s largest retailers each confirmed to PIRG that they removed AI Panda and AI Bunny."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "梅西自述下架两款",
+          "quote": "Macy’s said that it pulled two toys from its marketplace site: the Alilo Smart AI Bunny and the Contixo Pixie Paw Plush Cat."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "Target称不卖",
+          "quote": "Target said it doesn’t sell AI-powered children’s toys."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "州禁令",
+          "quote": "California and New York have multiyear bans on the manufacturing and sale of chatting AI toys going into effect next year."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "eBay禁令",
+          "quote": "Ebay earlier in December announced a global sitewide ban on sales of chatbot-embedded toys designed or advertised as companions for children."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "Cross对成因的判断",
+          "quote": "These were plush toys with a chatbot stuck inside of it that was really meant for adults and that someone slapped imperfect guardrails on top of to try and make it kids-safe."
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "长对话中护栏退化",
+          "quote": "The content filters built into GoLabs’ AI Panda, a stuffed animal with eyes that blink when it talks, deteriorated the most during interactions that included prompting and lasted up to 40 minutes"
+        },
+        {
+          "type": "independent",
+          "publisher": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/18/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+          "claim": "亚马逊预审要求",
+          "quote": "Sellers now must show the toys come with filters that block inappropriate content and controls that allow parents to monitor how children can use the toys."
+        },
+        {
+          "type": "primary",
+          "publisher": "U.S. PIRG Education Fund",
+          "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+          "claim": "发布日期",
+          "quote": "November 20, 2026"
+        }
+      ]
+    },
+    {
+      "slug": "04-servicenow-sandbox",
+      "idx": "04",
+      "catText": "漏洞",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "漏洞",
+        "mid": "ServiceNow沙箱逃逸",
+        "bot": "2026.12.21",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "ServiceNow AI Platform沙箱逃逸漏洞：CVSS 9.3，厂商称有限利用"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "CVE-2026-138442无需认证即可执行任意代码，ServiceNow称修复前检测到有限利用。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "12月17日ServiceNow发布CVE记录，未认证用户可绕过脚本沙箱，执行任意代码。"
+        },
+        {
+          "k": "为什么重要",
+          "v": "CVE记录称修复前有有限利用，同批公告却称未发现恶意利用，两者未被调和。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "自托管客户对照KB3241765核对版本打补丁，并向厂商确认自己是否在通知名单。"
+        }
+      ],
+      "src": "📎 cve.org · breachnews.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "ServiceNow（CVE记录）",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+          "claim": "漏洞描述",
+          "quote": "This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance."
+        },
+        {
+          "type": "primary",
+          "publisher": "ServiceNow（CVE记录）",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+          "claim": "厂商称有限利用",
+          "quote": "ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly."
+        },
+        {
+          "type": "primary",
+          "publisher": "ServiceNow（CVE记录）",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+          "claim": "修复分发方式",
+          "quote": "ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers."
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "CVE记录发布日",
+          "quote": "ServiceNow published the three CVE records on December 17, 2026, alongside its December 2026 batched security notification"
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "同批另有两个未认证漏洞",
+          "quote": "The same release batch resolves two other unauthenticated vulnerabilities affecting the ServiceNow AI Platform:"
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "CVSS 4.0评分与无需认证",
+          "quote": "Rated 9.3 out of 10 on the CVSS v4.0 scale"
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "公告与CVE记录互相矛盾",
+          "quote": "However, the companion KB3241765 security advisory, first published on December 16 and updated on December 17, includes boilerplate summary language stating that “ServiceNow did not identify evidence of malicious exploitation related to these issues.”"
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "厂商未披露细节",
+          "quote": "ServiceNow has not publicly reconciled the two statements, nor has it disclosed when the exploitation began, how many organizations were affected"
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "CISA KEV状态",
+          "quote": "As of December 18, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) has not added CVE-2026-138442 to its"
+        },
+        {
+          "type": "independent",
+          "publisher": "Breach News",
+          "url": "https://breachnews.com/cyber-attacks/servicenow-ai-platform-cve-2026-138442-exploited/",
+          "claim": "受影响版本",
+          "quote": "vulnerable builds span versions prior to Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b and Patches 12, 12a, and 13, Australia Patches 5, 5a, 6, 7, and 8, and Brazil Patches 1 and 2."
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jracademy.ai/blog/ai-daily-2026-12-21"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
