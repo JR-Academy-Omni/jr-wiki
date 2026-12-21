@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-22",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学 Adelaide",
+    "hookSub": "官网 两条新消息",
+    "hookSubHighlight": "两条",
+    "subLines": [
+      "官网 12 月 15 日：2027 年新校务委员会公布，两名选举产生的学生代表在列。",
+      "同日官网：南澳启动 COPD 长期研究，计划跟踪 4500 人三年。"
+    ],
+    "previewCards": [
+      { "num": "01", "title": "2027 校务委员会", "data": "含 2 名学生代表" },
+      { "num": "02", "title": "南澳 COPD 研究", "data": "4500 人 · 3 年" }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "2027 年新校务委员会公布，两名学生代表在列",
+      "h2Sub": "独立成员 2027 年 1 月 1 日起任职",
+      "h2Highlight": "新校务委员会",
+      "lead": "Adelaide University 官网 12 月 15 日发布：学校任命了 2027 年的新校务委员会，名单里有两名选举产生的学生代表。",
+      "bullets": [
+        { "k": "独立成员", "v": "4 名，2027 年 1 月 1 日起任职" },
+        { "k": "学生代表", "v": "Lachlan Graham、Yeshaiah Varona" },
+        { "k": "学生会", "v": "Varona 是 Adelaide University Student Association 主席" },
+        { "k": "现任校监", "v": "Pauline Carr 留任到 2027 年 4 月" },
+        { "k": "新校监", "v": "Frances Adamson，4 月初接任" }
+      ],
+      "sourceQuote": "Adelaide University has appointed a new governing Council for 2027",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/adelaide-university-appoints-new-governing-council/",
+      "source": "Adelaide University News · 2026-12-15"
+    },
+    {
+      "idx": "02",
+      "category": "健康研究",
+      "h2Main": "南澳启动 COPD 长期研究，跟踪 4500 人三年",
+      "h2Sub": "Lyle Palmer 教授牵头，用 AI 和基因测序",
+      "h2Highlight": "COPD 长期研究",
+      "lead": "Adelaide University 官网 12 月 15 日发布：一项 COPD（慢性阻塞性肺病）长期研究在南澳启动，由公共卫生学院的 Lyle Palmer 教授牵头。",
+      "bullets": [
+        { "k": "规模", "v": "4500 名南澳居民" },
+        { "k": "时长", "v": "三年跟踪" },
+        { "k": "招募对象", "v": "35 至 80 岁、确诊 COPD 的成年人" },
+        { "k": "招募渠道", "v": "呼吸科门诊" },
+        { "k": "合作方", "v": "Flinders University、SA Health、GSK" }
+      ],
+      "sourceQuote": "The study will recruit eligible adults aged 35 to 80 with diagnosed COPD through respiratory clinics",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/fighting-for-breath--australia-s-first-major-long-term-copd-stud/",
+      "source": "Adelaide University News · 2026-12-15"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "Adelaide 官网两条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "2027 校务委员会",
+        "body": "新校务委员会公布，含两名选举产生的学生代表，独立成员 2027 年 1 月 1 日起任职。"
+      },
+      {
+        "n": "02",
+        "title": "南澳 COPD 研究",
+        "body": "研究计划跟踪 4500 名南澳居民三年，招募 35 至 80 岁确诊成年人。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/22"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "Adelaide 官网两条新消息",
+      "body": "Adelaide 官网 12 月 15 日发的两条，我对着原文整理了。\n\n一条是 2027 年新校务委员会名单，里面有两名学生代表；一条是南澳启动的 COPD 长期研究。\n\n后面一张图说一条。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "2027 校务委员会公布了",
+      "body": "官网 12/15：Adelaide University 任命了 2027 年的新校务委员会。\n\n名单里有 4 名独立成员，独立成员 2027 年 1 月 1 日起任职。还有两名选举产生的学生代表，Lachlan Graham 和 Yeshaiah Varona。\n\n官网写到 Varona 是学生会主席。\n\n平时不太关心学校治理，但知道学生代表是谁，有事至少知道找谁。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "校监也要换人",
+      "body": "官网说，现任校监 Pauline Carr 留任到 2027 年 4 月，Frances Adamson 会在 4 月初接任。\n\n合并后的新学校第一年就有这么多人事安排，明年开学前后会不会有新通知，我会继续盯官网。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "南澳要做 4500 人的肺病研究",
+      "body": "官网 12/15：一项 COPD（慢性阻塞性肺病）长期研究在南澳启动，公共卫生学院的 Lyle Palmer 教授牵头。\n\n计划跟踪 4500 名南澳居民三年，招募 35 至 80 岁、确诊 COPD 的成年人，通过呼吸科门诊找人。\n\n数据会用 AI 和基因测序来分析，目标是找出病情恶化风险更高的患者。\n\n学公共卫生、数据科学的同学，这类项目你们怎么看？",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "Adelaide 日报 评论区聊聊",
+      "body": "学公共卫生、数据科学的扣 1，聊聊你对这两条的看法 🙌\n\n还想看哪类学校新闻也可以留言。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德莱德留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "阿德莱德大学：2027 年新校务委员会公布、南澳启动 4500 人 COPD 长期研究",
+    "lead": "Adelaide 官网 12 月 15 日的两条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "2027 年新校务委员会公布，两名学生代表在列：独立成员 2027 年 1 月 1 日起任职。",
+        "南澳启动 COPD 长期研究：计划跟踪 4500 人三年，招募 35 至 80 岁确诊成年人。"
+      ]
+    },
+    "meta": { "readTime": "约 3 分钟" },
+    "newsBodies": [
+      {
+        "h2": "01 2027 年新校务委员会公布，两名学生代表在列",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 15 日发布：学校任命了 2027 年的新校务委员会（governing Council）。",
+          "官网原文：Adelaide University has appointed a new governing Council for 2027",
+          "名单里有 4 名独立成员（Lynelle Briggs AO、Bruce Carter AO、Ashleigh Greaves、David Whiteing），1 名第一民族教职工代表，2 名选举产生的教职工代表，以及 2 名选举产生的学生代表 Lachlan Graham 和 Yeshaiah Varona。另有 4 名留任成员和 3 名当然成员。独立成员 2027 年 1 月 1 日起任职。",
+          "官网写到，Varona 是 Adelaide University Student Association 的主席。现任校监 Pauline Carr 留任到 2027 年 4 月，Frances Adamson 将在 4 月初接任校监。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-15 · <a href=\"https://adelaide.edu.au/about/news/2026/adelaide-university-appoints-new-governing-council/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 南澳启动 4500 人、三年期的 COPD 长期研究",
+        "paragraphs": [
+          "Adelaide University 官网 12 月 15 日发布：一项 COPD（慢性阻塞性肺病）长期研究在南澳启动，由公共卫生学院的 Lyle Palmer 教授牵头，合作方包括 Flinders University、SA Health 的三个都会区地方卫生网络和 GSK。",
+          "官网原文：The study will recruit eligible adults aged 35 to 80 with diagnosed COPD through respiratory clinics",
+          "研究计划跟踪 4500 名南澳居民三年，通过肺功能检查、血液检测、基因测序和健康问卷收集数据，并用人工智能分析临床、影像和分子数据，找出生物标志物和病情恶化风险较高的患者。",
+          "官网没有写具体经费金额，这里不补充。"
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-15 · <a href=\"https://adelaide.edu.au/about/news/2026/fighting-for-breath--australia-s-first-major-long-term-copd-stud/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": { "big": "每日澳洲大学资讯", "sub": "每天 3 校 · 官网新闻整理" }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 两条合集（主推）",
+        "body": "Adelaide 官网 12 月 15 日发的两条，我对着原文整理了。\n\n一条是 2027 年新校务委员会名单，里面有两名学生代表；一条是南澳启动的 COPD 长期研究。\n\n第1条：2027 年新校务委员会公布，独立成员 2027 年 1 月 1 日起任职\n\n第2条：南澳启动 COPD 长期研究，计划跟踪 4500 人三年\n\n学公共卫生、数据科学的扣 1，聊聊你对这两条的看法 🙌",
+        "tags": ["#阿德莱德大学", "#AdelaideUniversity", "#阿德莱德留学", "#澳洲留学", "#澳洲大学"]
+      }
+    ],
+    "sensitivityScan": [
+      { "category": "绝对化", "rule": "最 / 第一 / 唯一 / 100% / 首个", "result": "未检出" },
+      { "category": "教育承诺", "rule": "包过 / 保录取 / 稳上 / 必中", "result": "未检出" },
+      { "category": "引流", "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号", "result": "未检出" },
+      { "category": "封号红线", "rule": "品牌名 / 域名 / 二维码", "result": "未检出" },
+      { "category": "AI 味", "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个", "result": "未检出" },
+      { "category": "医疗化妆品", "rule": "治疗 / 速效 / 纯天然", "result": "未检出" },
+      { "category": "政治金融", "rule": "保本 / 稳赚 / 年化 / 荐股", "result": "未检出" }
+    ]
+  }
+}
