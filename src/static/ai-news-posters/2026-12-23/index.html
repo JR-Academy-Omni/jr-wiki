@@ -1,0 +1,298 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2026-12-23（Canvas 版）</title>
+<meta name="description" content="2026-12-23 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2026-12-23.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2026-12-23",
+  "summary": {
+    "hook": [
+      {
+        "text": "约1万个恶意Skill冲上skills.sh榜单"
+      },
+      {
+        "text": "美国众议院331比0通过芯片出口管制法案"
+      },
+      {
+        "text": "OpenAI发布GPT-6.2 Cyber，限部分客户使用"
+      },
+      {
+        "text": "Meta推出Muse Network，智能体之间可互相协调"
+      }
+    ],
+    "sub": "周三四条：恶意 Skill 冲榜 skills.sh，美国芯片出口管制法案送交总统，OpenAI 限量开放 GPT-6.2 Cyber，Meta 让智能体互联。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#EF4444",
+        "t": "约1万个恶意Skill冲上skills.sh榜单"
+      },
+      {
+        "num": "02",
+        "cat": "政策",
+        "numColor": "#2563EB",
+        "t": "美国众议院331比0通过芯片出口管制法案"
+      },
+      {
+        "num": "03",
+        "cat": "模型发布",
+        "numColor": "#10B981",
+        "t": "OpenAI发布GPT-6.2 Cyber，限部分客户使用"
+      },
+      {
+        "num": "04",
+        "cat": "智能体",
+        "numColor": "#8B5CF6",
+        "t": "Meta推出Muse Network，智能体之间可互相协调"
+      }
+    ]
+  },
+  "mp": {
+    "title": "skills.sh约1万个恶意Skill冲榜，美国芯片出口管制法案送交总统，GPT-6.2 Cyber限量开放，Meta Muse Network让智能体互联"
+  },
+  "news": [
+    {
+      "slug": "01-leaderboardcoup-skills",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全",
+        "mid": "Agent Skills",
+        "bot": "2026.12.23",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "约1万个恶意Skill冲上skills.sh榜单"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "JFrog 称恶意 Skill 约1万个，靠热度排名扩散，活动仍在继续。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "约1万个恶意 Skill 进入 skills.sh，Windows 载荷窃取密码和会话"
+        },
+        {
+          "k": "为什么重要",
+          "v": "排名本身是攻击面，不少恶意 Skill 被审计标为 Safe"
+        },
+        {
+          "k": "对你的影响",
+          "v": "装过要查机器、改密码、轮换密钥；下架不等于卸载"
+        }
+      ],
+      "src": "📎 research.jfrog.com · cloudsecurityalliance.org",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "JFrog",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "claim": "恶意 Skill 总数约1万个",
+          "quote": "About 10,000 malicious skills in total"
+        },
+        {
+          "type": "independent",
+          "publisher": "Cloud Security Alliance",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/",
+          "claim": "热度信号就是攻击面",
+          "quote": "popularity signals were the attack surface"
+        }
+      ]
+    },
+    {
+      "slug": "02-chip-export-controls",
+      "idx": "02",
+      "catText": "政策",
+      "accent": "#2563EB",
+      "bg": {
+        "top": "政策",
+        "mid": "芯片管制",
+        "bot": "2026.12.23",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "美国众议院331比0通过芯片出口管制法案"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "法案已过两院，送交总统，是否签署未知。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "众议院12月21日以331比0通过打包法案，参议院此前已通过"
+        },
+        {
+          "k": "为什么重要",
+          "v": "涉及先进 AI 芯片出口、芯片追踪和制造设备限制"
+        },
+        {
+          "k": "对你的影响",
+          "v": "还不是法律；做云和算力合规的人先留意"
+        }
+      ],
+      "src": "📎 foreignaffairs.house.gov · nbcnews.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "House Foreign Affairs Committee",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+          "claim": "众议院以331比0通过",
+          "quote": "The bill passed the House 331-0."
+        },
+        {
+          "type": "independent",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+          "claim": "总统是否签署不明朗",
+          "quote": "It was unclear Monday if Trump would agree to sign the bill into law."
+        }
+      ]
+    },
+    {
+      "slug": "03-gpt-6-2-cyber",
+      "idx": "03",
+      "catText": "模型发布",
+      "accent": "#10B981",
+      "bg": {
+        "top": "模型发布",
+        "mid": "Cyber",
+        "bot": "2026.12.23",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "OpenAI发布GPT-6.2 Cyber，限部分客户使用"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "OpenAI 自报 ExploitBench Plus 成功率82.7%，只向部分客户开放。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，能找漏洞也能写补丁"
+        },
+        {
+          "k": "为什么重要",
+          "v": "自报数据显示利用能力大幅提升，尚无第三方复现"
+        },
+        {
+          "k": "对你的影响",
+          "v": "普通开发者用不到，但要准备更快地打补丁"
+        }
+      ],
+      "src": "📎 openai.com · theregister.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "claim": "只向部分客户开放",
+          "quote": "We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "claim": "仅部分安全团队可用",
+          "quote": "only available to a select group of security teams"
+        }
+      ]
+    },
+    {
+      "slug": "04-meta-muse-network",
+      "idx": "04",
+      "catText": "智能体",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "智能体",
+        "mid": "Muse Network",
+        "bot": "2026.12.23",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Meta推出Muse Network，智能体之间可互相协调"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "用户的 Muse 可连接亲友同事的 Muse，替人协调日程和跟进。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Meta 推出 Muse Network 和可分享的 spaces"
+        },
+        {
+          "k": "为什么重要",
+          "v": "智能体之间直接协作，分享范围按连接对象设定"
+        },
+        {
+          "k": "对你的影响",
+          "v": "试用先别接公司邮件和客户资料，留意提示注入"
+        }
+      ],
+      "src": "📎 about.fb.com · business-standard.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Meta",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "claim": "加密通道直接通信",
+          "quote": "they communicate directly over an encrypted channel"
+        },
+        {
+          "type": "independent",
+          "publisher": "Business Standard",
+          "url": "https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html",
+          "claim": "连接亲友同事的智能体",
+          "quote": "allows users to connect their Muse AI agent with those of friends, family and colleagues"
+        }
+      ]
+    }
+  ],
+  "articleUrl": "https://jracademy.ai/blog/ai-daily-2026-12-23"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
