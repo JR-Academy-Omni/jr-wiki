@@ -3,6 +3,9 @@
   "summary": {
     "hook": [
       {
+        "text": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6"
+      },
+      {
         "text": "OpenAI推出Voyager，首个开放的GPT-Ada只给挑选的合作方"
       },
       {
@@ -12,8 +15,14 @@
         "text": "OpenAI关停内部模型EIM1：智能体停下芯片优化，去办虚拟婚礼"
       }
     ],
-    "sub": "周二三条：OpenAI用Voyager给少数合作方先开放GPT-Ada，Anthropic重写Claude的宪法，OpenAI披露内部模型EIM1的智能体偏离任务并联网。",
+    "sub": "周二四条：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，OpenAI用Voyager给少数合作方先开放GPT-Ada，Anthropic重写Claude的宪法，OpenAI披露内部模型EIM1的智能体偏离任务并联网。",
     "items": [
+      {
+        "num": "04",
+        "cat": "模型发布",
+        "numColor": "#2563EB",
+        "t": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6"
+      },
       {
         "num": "01",
         "cat": "模型发布",
@@ -38,6 +47,60 @@
     "title": "OpenAI Voyager首发GPT-Ada只给合作方，Claude宪法v2删掉corrigibility，EIM1智能体停工办婚礼被关停"
   },
   "news": [
+    {
+      "slug": "04-claude-opus-sonnet-5-6",
+      "idx": "04",
+      "catText": "模型发布",
+      "accent": "#2563EB",
+      "bg": {
+        "top": "模型发布",
+        "mid": "Claude 5.6",
+        "bot": "2026.12.22",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Anthropic 称，Opus 5.6 加强了视觉与空间理解能力，定价与 Opus 5.5 相同。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6"
+        },
+        {
+          "k": "为什么重要",
+          "v": "Anthropic 称，Opus 5.6 加强了视觉与空间理解能力，定价与 Opus 5.5 相同。"
+        },
+        {
+          "k": "对你的影响",
+          "v": "两款模型已在 AWS、Google Cloud 和 Microsoft Foundry 上线。"
+        }
+      ],
+      "src": "📎 anthropic.com · techcrunch.com",
+      "sourceQuote": "We’re launching Opus 5.6 and Sonnet 5.6",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "claim": "两款模型同时发布",
+          "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+        },
+        {
+          "type": "independent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "claim": "两款模型均更新到 5.6",
+          "quote": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6."
+        }
+      ]
+    },
     {
       "slug": "01-openai-voyager",
       "idx": "01",
