@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-23",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 三条新消息",
+    "hookSubHighlight": "三",
+    "subLines": [
+      "UNSW Raiders 连续四次拿下 Waratah Bowl。",
+      "女高中生的 AI 微证书创意，CA ANZ 正在推进。",
+      "皮肤为什么分不清衣服是湿还是凉。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "Waratah Bowl",
+        "data": "连续四次夺冠"
+      },
+      {
+        "num": "02",
+        "title": "商业营创意",
+        "data": "175 名女高中生"
+      },
+      {
+        "num": "03",
+        "title": "湿还是凉",
+        "data": "没有湿感受器"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "UNSW Raiders 连续四次拿下 Waratah Bowl",
+      "h2Sub": "UNSW Sport 12 月回顾：美式橄榄球、啦啦舞、游泳和雪上项目",
+      "h2Highlight": "连续四次",
+      "lead": "UNSW 官网 12 月 21 日发布 UNSW Sport 12 月回顾：Raiders 经过两个加时以 34–32 赢下 UTS Gators，拿到连续第四座 Waratah Bowl。",
+      "bullets": [
+        {
+          "k": "Raiders",
+          "v": "12 月 12 日两次加时 34–32 胜 UTS Gators"
+        },
+        {
+          "k": "啦啦舞",
+          "v": "Warriors 在 AASCF 全国锦标赛 11 套节目中 5 次登上领奖台"
+        },
+        {
+          "k": "游泳",
+          "v": "Alex Quach 在北京短池世锦赛男子 200 米蝶泳获第九"
+        },
+        {
+          "k": "自由式滑雪",
+          "v": "Charlotte Wilson 在芬兰 Ruka 世界杯雪上技巧获第九"
+        }
+      ],
+      "sourceQuote": "The UNSW Raiders claimed their fourth consecutive Waratah Bowl with a 34–32 double-overtime win over the UTS Gators at Blacktown International Sportspark on 12 December.",
+      "sourceUrl": "https://www.unsw.edu.au/news/2026/12/unsw-sport-december-recap",
+      "source": "UNSW News · 2026-12-21"
+    },
+    {
+      "idx": "02",
+      "category": "校园动态",
+      "h2Main": "高中女生的创意，CA ANZ 正在推进落地",
+      "h2Sub": "UNSW 2026 Girls in Business Camp，175 名女高中生参加",
+      "h2Highlight": "CA ANZ",
+      "lead": "UNSW 官网 12 月 16 日发布：2026 年 Girls in Business Camp 上，175 名女高中生围绕「会计新人如何做好 AI 准备」出方案，其中一个创意正在变成商业方案。",
+      "bullets": [
+        {
+          "k": "参与者",
+          "v": "175 名女高中生，4 天内 27 个团队向评委路演"
+        },
+        {
+          "k": "题目",
+          "v": "帮下一代会计从业者做好 AI 准备，同时保留人的能力"
+        },
+        {
+          "k": "落地方向",
+          "v": "CA ANZ 正推进在 NextCA 平台做「AI in accounting」微证书"
+        },
+        {
+          "k": "创意来源",
+          "v": "AI Ready - Human Led 团队，在 CA ANZ 评比中获第二名"
+        }
+      ],
+      "sourceQuote": "At UNSW’s 2026 Girls in Business Camp, 175 female high school students worked on helping make the next generation of accounting professionals AI-ready without losing human skills. Now one idea is turning into a business case.",
+      "sourceUrl": "https://www.unsw.edu.au/news/2026/12/the-student-idea-caanz-is-backing",
+      "source": "UNSW News · 2026-12-16"
+    },
+    {
+      "idx": "03",
+      "category": "科普",
+      "h2Main": "衣服是没干还是只是凉？皮肤分不出来",
+      "h2Sub": "人没有专门感知「湿」的感受器",
+      "h2Highlight": "分不出来",
+      "lead": "UNSW 官网 12 月 16 日刊出两位生理学学者的文章（转自 The Conversation）：人体没有专门感知湿度的感受器，湿的感觉是大脑综合多种信号推断出来的。",
+      "bullets": [
+        {
+          "k": "原理",
+          "v": "湿感来自冷感受器和摩擦感受器的组合输入，再结合过往经验"
+        },
+        {
+          "k": "为何难辨",
+          "v": "冷的东西和湿的东西都会激活冷感受器"
+        },
+        {
+          "k": "小办法",
+          "v": "捏一捏、搓一搓衣服，增加摩擦信息"
+        },
+        {
+          "k": "再一招",
+          "v": "用吹风机或哈气把一小块布料加热后再摸"
+        }
+      ],
+      "sourceQuote": "The less intuitive reality is that we humans completely lack any specialised sensors that respond to “wetness” in the first place.",
+      "sourceUrl": "https://www.unsw.edu.au/student/student-life/news/2026/12/is-the-laundry-damp-or-cold-why-skin-cant-tell-difference",
+      "source": "UNSW News · 2026-12-16"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UNSW 官网三条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "体育回顾",
+        "body": "Raiders 两个加时 34–32 胜出，连续四次拿下 Waratah Bowl。"
+      },
+      {
+        "n": "02",
+        "title": "AI 微证书",
+        "body": "CA ANZ 正推进女高中生在商业营提出的创意。"
+      },
+      {
+        "n": "03",
+        "title": "科普",
+        "body": "湿的感觉是大脑综合冷和摩擦等信号推断的。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/23"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 今天三条消息",
+      "body": "UNSW 官网 12/16 到 12/21 的三条：校队夺冠、高中女生的 AI 创意、皮肤感知湿度的科普。\n\n后面一张图说一条。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UNSW 美式橄榄球四连冠",
+      "body": "12/21 官网回顾：UNSW Raiders 在 12/12 打了两个加时，34–32 赢下 UTS Gators，连续四次拿下 Waratah Bowl。\n\n开局还是 0–14 落后的。\n\n开学后我打算找场校队比赛去看看 🏈",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "高中女生的AI创意被看中",
+      "body": "12/16 官网发的：175 名女高中生在 UNSW 的 Girls in Business Camp 做方案，CA ANZ 正推进其中一个想法，在 NextCA 上做 AI 会计微证书。\n\n上线时间和费用原文没写。\n\n我也想给简历攒点这类小证书。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "衣服是湿的还是凉的",
+      "body": "12/16 官网的科普：人没有专门感知湿的感受器，大脑靠冷、摩擦这些信号来猜。\n\n所以冬天收衣服很难分清。\n\n可以搓一搓，或者用吹风机热一小块再摸 👕",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UNSW 日报 聊聊",
+      "body": "收衣服时分不清干没干的扣 1 🙌\n\n还想看 UNSW 哪类消息，评论区告诉我。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW：Raiders 连续四次夺冠、高中女生的 AI 微证书创意、皮肤为何分不清湿和凉",
+    "lead": "UNSW 官网 12 月 16 日至 21 日的三条消息，对照原文整理如下。",
+    "quickview": {
+      "title": "三条速览",
+      "items": [
+        "Raiders 连续四次拿下 Waratah Bowl。",
+        "CA ANZ 正推进女高中生提出的 AI 会计微证书创意。",
+        "人没有专门感知湿的感受器。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UNSW Raiders 连续四次拿下 Waratah Bowl",
+        "paragraphs": [
+          "UNSW 官网 12 月 21 日发布了 UNSW Sport 的 12 月回顾。美式橄榄球队 UNSW Raiders 于 12 月 12 日在 Blacktown International Sportspark 经过两个加时，以 34–32 赢下 UTS Gators，拿到连续第四座 Waratah Bowl。Raiders 开局 0–14 落后，第四节开始时还是 14–26，常规时间结束时追成 26–26。Rusty Todd 获评 Waratah Bowl MVP。",
+          "UNSW Warriors 啦啦舞队在 AASCF 全国锦标赛的 11 套节目中 5 次登上领奖台，其中 HYPERION 拿到 Premier Pom 银牌，VENUS、ORION、NOVA、LUNAE 各获铜牌。",
+          "Alex Quach 在北京举行的短池世锦赛上完成澳洲队首秀，男子 200 米蝶泳获第九。Charlotte Wilson 在芬兰 Ruka 的自由式滑雪雪上技巧世界杯赛季开场站获第九。",
+          "学业方面，在读 UNSW 犯罪学与刑事司法本科的 Jacob Preston 获得 League Ahead 颁发的 NRL 学业优秀奖，他还剩两门课，预计 2027 年完成。Chloe Jackson 获得 NRLW 学业优秀奖。",
+          "官网原文：The UNSW Raiders claimed their fourth consecutive Waratah Bowl with a 34–32 double-overtime win over the UTS Gators at Blacktown International Sportspark on 12 December."
+        ],
+        "sourceHtml": "UNSW News · 2026-12-21 · <a href=\"https://www.unsw.edu.au/news/2026/12/unsw-sport-december-recap\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 高中女生的 AI 微证书创意，CA ANZ 正在推进",
+        "paragraphs": [
+          "UNSW 官网 12 月 16 日发布：Chartered Accountants Australia and New Zealand（CA ANZ）在 UNSW 商学院 2026 年 Girls in Business Camp 上出了一道题，参加者是 175 名女高中生。题目是：CA ANZ 怎样帮下一代从业者做好 AI 准备，同时保留让会计成为可信顾问的人的能力。",
+          "4 天里，27 个团队做出方案并向评委路演，想法包括面向高中生的三天会计营、给高中生和大学生用的游戏化培训平台、带真实业务挑战的网页版 AI 会计体验项目。",
+          "CA ANZ 目前正推进其中一个创意落地：在面向未来会计师的 NextCA 平台上开发一组「AI in accounting」微证书。提出它的是 AI Ready - Human Led 团队，在 CA ANZ 的评比中获第二名。原文没有写微证书的上线时间、费用和报名条件。",
+          "CA ANZ 的 Lizzie McGough 在文中说，学生告诉他们需要能写进简历的东西。对正在找实习的同学，这个思路可以参考：小型证书能成为面试时的一个话题。",
+          "官网原文：At UNSW’s 2026 Girls in Business Camp, 175 female high school students worked on helping make the next generation of accounting professionals AI-ready without losing human skills. Now one idea is turning into a business case."
+        ],
+        "sourceHtml": "UNSW News · 2026-12-16 · <a href=\"https://www.unsw.edu.au/news/2026/12/the-student-idea-caanz-is-backing\">unsw.edu.au</a>"
+      },
+      {
+        "h2": "03 衣服没干还是只是凉？皮肤分不出来",
+        "paragraphs": [
+          "UNSW 官网 12 月 16 日刊出生物医学科学学院 Kate Poole 副教授和讲师 Felix Aplin 的文章，原载 The Conversation。结论是：单靠皮肤并不能检测东西是否潮湿，人体没有专门响应「湿」的感受器。",
+          "皮肤神经末梢上有响应冷、热、损伤性高温的感受器，也有响应振动、摩擦、拉伸的感受器。湿的感觉来自冷感受器和摩擦感受器的组合输入，再经过过往经验修正，大脑还会参考视觉、气味、声音和当时的环境。",
+          "冬天收衣服难判断，是因为冷的东西和湿的东西都会激活冷感受器。泡温水澡时闭眼不动，也可能感觉不太出水下的皮肤是湿的。",
+          "作者给的办法：捏或搓衣服增加摩擦；轻轻拉开布料看颜色有没有差异；用吹风机或哈气把一小块加热，再判断干没干。",
+          "官网原文：The less intuitive reality is that we humans completely lack any specialised sensors that respond to “wetness” in the first place."
+        ],
+        "sourceHtml": "UNSW News · 2026-12-16 · <a href=\"https://www.unsw.edu.au/student/student-life/news/2026/12/is-the-laundry-damp-or-cold-why-skin-cant-tell-difference\">unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UNSW 官网三条：\n\n第1条：Raiders 两个加时 34–32 胜出，连续四次拿下 Waratah Bowl。\n\n第2条：175 名女高中生参加 UNSW 商业营，CA ANZ 正推进其中一个 AI 会计微证书创意。\n\n第3条：皮肤没有专门的湿感受器，所以收衣服时难分湿和凉。\n\n收衣服时分不清干没干的扣 1 🙌",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

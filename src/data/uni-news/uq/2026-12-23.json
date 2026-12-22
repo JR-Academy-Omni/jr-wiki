@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-23",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 四条新消息",
+    "hookSubHighlight": "四",
+    "subLines": [
+      "放射性药物相关技术授权给 Clarity，目前处于临床前阶段。",
+      "黏土载体平台授权给 Omerna，用于开发作物真菌病害产品。",
+      "两位研究者合计获 NHMRC 160 万澳元。",
+      "UQP 出版社的 10 本假期读物。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "癌症靶向技术授权",
+        "data": "临床前阶段"
+      },
+      {
+        "num": "02",
+        "title": "黏土载体授权",
+        "data": "作物真菌病害"
+      },
+      {
+        "num": "03",
+        "title": "NHMRC 经费",
+        "data": "160 万澳元"
+      },
+      {
+        "num": "04",
+        "title": "夏日书单",
+        "data": "10 本书"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "UQ 癌症靶向疗法相关技术授权给 Clarity",
+      "h2Sub": "技术处于临床前阶段",
+      "h2Highlight": "授权",
+      "lead": "UQ 官网 12 月 21 日发布：UniQuest 把一项放射性药物技术授权给 Clarity Pharmaceuticals，技术处于临床前阶段。",
+      "bullets": [
+        {
+          "k": "被授权方",
+          "v": "ASX 上市公司 Clarity Pharmaceuticals"
+        },
+        {
+          "k": "技术",
+          "v": "把放射性金属固定住的螯合剂"
+        },
+        {
+          "k": "研究阶段",
+          "v": "<b>临床前</b>，正在优化靶向递送"
+        },
+        {
+          "k": "来源",
+          "v": "Monash 与 UQ 的研究"
+        }
+      ],
+      "sourceQuote": "UQ's commercialisation company UniQuest has licensed the radiopharmaceutical technology to ASX-listed Clarity Pharmaceuticals to support its further development for potential cancer therapies.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-licences-technology-advance-targeted-cancer-treatments",
+      "source": "UQ News · 2026-12-21"
+    },
+    {
+      "idx": "02",
+      "category": "科研合作",
+      "h2Main": "UQ 黏土载体技术授权，用于作物真菌病害",
+      "h2Sub": "公司预计 2027 年启动监管申报",
+      "h2Highlight": "黏土载体",
+      "lead": "UQ 官网 12 月 21 日发布：UQ 开发的黏土载体平台授权给 Omerna BioSolutions，用于开发 RNA 类真菌病害产品。",
+      "bullets": [
+        {
+          "k": "被授权方",
+          "v": "农业科技公司 Omerna BioSolutions"
+        },
+        {
+          "k": "用途",
+          "v": "开发 RNA 产品控制植物和采后农产品真菌病害"
+        },
+        {
+          "k": "研发起点",
+          "v": "2012 年，盖茨基金会种子资金"
+        },
+        {
+          "k": "公司预期",
+          "v": "2027 年启动监管申报流程"
+        }
+      ],
+      "sourceQuote": "UQ’s commercialisation company UniQuest brokered the commercial licence for a clay-based carrier platform, enabling the development of targeted RNA-based products to control fungal diseases in plants and post-harvest produce.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-clay-technology-licensed-take-fungal-diseases-crops",
+      "source": "UQ News · 2026-12-21"
+    },
+    {
+      "idx": "03",
+      "category": "科研",
+      "h2Main": "UQ 两项研究合计获 NHMRC 160 万澳元",
+      "h2Sub": "退伍军人心理健康与细菌感染",
+      "h2Highlight": "160 万澳元",
+      "lead": "UQ 官网 12 月 21 日发布：两位研究者合计获 NHMRC 160 万澳元，方向是退伍军人心理健康和肺炎、脑膜炎新疗法。",
+      "bullets": [
+        {
+          "k": "经费",
+          "v": "NHMRC 合计 <b>160 万澳元</b>"
+        },
+        {
+          "k": "项目一",
+          "v": "Tarli Young 博士评估退伍军人联结项目"
+        },
+        {
+          "k": "项目二",
+          "v": "Waldemar Vollmer 教授指导肺炎球菌感染新疗法研发"
+        },
+        {
+          "k": "关注人群",
+          "v": "肺炎球菌感染对幼儿和老年人影响尤其大"
+        }
+      ],
+      "sourceQuote": "Two University of Queensland researchers aim to improve veteran mental health and develop new treatments for life-threatening bacterial infections, supported by a combined $1.6 million from the National Health and Medical Research Centre.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-research-improve-veteran-health-and-pneumonia-meningitis-therapies",
+      "source": "UQ News · 2026-12-21"
+    },
+    {
+      "idx": "04",
+      "category": "校园动态",
+      "h2Main": "UQP 夏日书单：假期可读的 10 本书",
+      "h2Sub": "来自 University of Queensland Press",
+      "h2Highlight": "10 本书",
+      "lead": "UQ 官网 12 月 22 日发布：University of Queensland Press 的 10 本假期读物。",
+      "bullets": [
+        {
+          "k": "数量",
+          "v": "10 本 UQP 图书"
+        },
+        {
+          "k": "类型",
+          "v": "惊悚、当代小说、非虚构、儿童与青少年读物等"
+        },
+        {
+          "k": "实体书店",
+          "v": "St Lucia 校区 Biological Sciences Building 一层"
+        },
+        {
+          "k": "线上",
+          "v": "UQP 网站购买"
+        }
+      ],
+      "sourceQuote": "Readers can browse these titles at the dedicated UQP Bookshop at UQ's St Lucia campus, located on the ground floor of the Biological Sciences Building, or purchase online via the UQP site.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uqp-summer-reads-10-books-add-your-holiday-reading-list",
+      "source": "UQ News · 2026-12-22"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "UQ 官网四条 · 对照官方原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "癌症靶向技术授权",
+        "body": "放射性药物相关技术授权给 Clarity，目前处于临床前阶段。"
+      },
+      {
+        "n": "02",
+        "title": "黏土载体授权",
+        "body": "黏土载体平台授权给 Omerna，用于开发作物真菌病害产品。"
+      },
+      {
+        "n": "03",
+        "title": "NHMRC 经费",
+        "body": "两位研究者合计获 NHMRC 160 万澳元。"
+      },
+      {
+        "n": "04",
+        "title": "夏日书单",
+        "body": "UQP 出版社的 10 本假期读物。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/23"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 这两天四条消息",
+      "body": "UQ 官网 12/21 到 12/22 的四条：两项技术授权、一笔研究经费、一份假期书单。\n\n我打算先看书单，再补科研那几条。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UQ 癌症研究技术授权了",
+      "body": "12/21 官网发的：UniQuest 把一项放射性药物技术授权给 Clarity Pharmaceuticals，继续开发潜在的癌症疗法。\n\n它像一个分子笼子，把放射性金属固定住。\n\n注意阶段：现在还是临床前研究。\n\n对放射化学感兴趣的，可以去看看 AIBN 的研究方向。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "UQ 黏土技术对付作物病害",
+      "body": "12/21 官网发的：UQ 的黏土载体平台授权给农业科技公司 Omerna BioSolutions，用来开发 RNA 类产品，控制作物真菌病害。\n\n研发从 2012 年开始。公司预计 2027 年启动监管申报流程，还要走审批这一步。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "UQ 两项研究拿到经费",
+      "body": "12/21 官网发的：两位研究者合计拿到 NHMRC 160 万澳元。\n\n一项评估退伍军人联结项目，看怎样在全澳推行；一项研发肺炎球菌感染（含肺炎、脑膜炎）的新疗法。\n\n都是接下来要做的研究，结果还要等。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "UQ 假期书单 10 本",
+      "body": "12/22 官网发了 UQP 出版社的 10 本假期读物，惊悚、小说、非虚构、童书都有。\n\n我想先翻以布里斯班和大学生活为灵感的《Life Drawing》。\n\n实体书店在 St Lucia 校区 Biological Sciences Building 一层。\n\n你假期想读哪本？评论区聊聊 📚",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：两项技术授权、160 万澳元研究经费和一份假期书单",
+    "lead": "UQ 官网 12 月 21 日至 22 日的四条消息，对照原文整理如下。",
+    "meta": {
+      "readTime": "4 分钟"
+    },
+    "quickview": {
+      "title": "四条速览",
+      "items": [
+        "放射性药物相关技术授权给 Clarity，目前处于临床前阶段。",
+        "黏土载体平台授权给 Omerna，用于开发作物真菌病害产品。",
+        "两位研究者合计获 NHMRC 160 万澳元。",
+        "UQP 出版社的 10 本假期读物。"
+      ]
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 癌症靶向疗法相关技术授权给 Clarity",
+        "paragraphs": [
+          "昆士兰大学官网 12 月 21 日发布：UQ 的商业化公司 UniQuest 把一项放射性药物技术授权给 ASX 上市公司 Clarity Pharmaceuticals，支持它继续开发，方向是潜在的癌症疗法。这项技术源自 Monash University 和 UQ 的研究。",
+          "核心是一种螯合剂（chelator）。UQ 的 Brett Paterson 副教授把它比作一个分子笼子，把放射性金属稳稳固定住；再接到能识别癌细胞特定靶点的分子上，研究怎样把辐射更精准地送到需要的位置。授权技术主要面向 actinium-225 这类释放 α 粒子的同位素，这种同位素正在临床试验中接受研究。",
+          "研究阶段要看清：官网写明该技术处于临床前阶段，研究团队和 Clarity 正在研究如何优化放射性药物化合物的靶向递送。螯合剂技术起源于 Paterson 副教授 2019 年在 Monash 理学院主导的研究，他 2021 年底转到 UQ，现在带领 AIBN 的放射化学团队。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-21 · <a href=\"https://news.uq.edu.au/2026-12-uq-licences-technology-advance-targeted-cancer-treatments\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 UQ 黏土载体技术授权，用于作物真菌病害",
+        "paragraphs": [
+          "昆士兰大学官网 12 月 21 日发布：UniQuest 促成一项商业授权，把 UQ 开发的黏土载体平台交给农业科技公司 Omerna BioSolutions，用来开发基于 RNA 的靶向产品，控制植物和采后农产品的真菌病害。",
+          "UQ 农业与食品创新联盟（QAAFI）的 Donald Gardiner 博士介绍，RNA 干扰（RNAi）用双链 RNA 分子让真菌生长、致病或繁殖的关键基因沉默，难点在于怎么把有效的 RNA 递送进去。发表在 Nature Plants 上的研究显示，黏土结合的 RNA 能保护植物抵御一种病毒至少 20 天；后续研究显示对引起灰霉病的 Botrytis cinerea 也有较长时间的保护。",
+          "这项载体技术 2012 年靠盖茨基金会的种子资金起步。Omerna 的 CEO Gal Admati 表示，公司有一个经过田间测试的可用配方，预计 2027 年启动监管申报流程。Omerna 成立于 2023 年，位于以色列南部。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-21 · <a href=\"https://news.uq.edu.au/2026-12-uq-clay-technology-licensed-take-fungal-diseases-crops\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "03 UQ 两项研究合计获 NHMRC 160 万澳元",
+        "paragraphs": [
+          "昆士兰大学官网 12 月 21 日发布：两位 UQ 研究者获得澳洲国家健康与医学研究委员会（NHMRC）合计 160 万澳元支持，一项关于退伍军人心理健康，一项关于危及生命的细菌感染的新疗法。",
+          "Tarli Young 博士将评估 Veteran Connection Program，研究它怎样在全澳规模化推行，改善退伍军人的心理健康和福祉。项目经费来自 Targeted Calls for Research 计划，针对退伍军人面临的更高孤独与心理健康风险。",
+          "Waldemar Vollmer 教授将指导开发针对肺炎球菌感染（包括肺炎和脑膜炎）的新疗法，这类感染对幼儿和老年人的影响尤其大。项目由 International Collaborations 计划支持，会用先进的生物科学技术寻找细菌的弱点，应对抗生素耐药问题。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-21 · <a href=\"https://news.uq.edu.au/2026-12-uq-research-improve-veteran-health-and-pneumonia-meningitis-therapies\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "04 UQP 夏日书单：假期可读的 10 本书",
+        "paragraphs": [
+          "昆士兰大学官网 12 月 22 日发布了一份假期书单，10 本书都来自 University of Queensland Press（UQP），覆盖惊悚、当代小说、非虚构、历史小说、儿童和青少年读物。",
+          "成人向的几本：Ian Kemish《Two Islands》（政治惊悚）、Emily Lighezzolo《Life Drawing》（以布里斯班和大学生活为灵感）、Sally Piper《People Like Us》、Larissa Behrendt《Finding Justice》（非虚构）、Jordan Prosser《Blue Giant》、Lenny Robinson《And in the Morning》（2026 Quentin Bryce Award 获奖作品）、UQ 博士生 Gillian Hagenus 的短篇集《Common Places》。",
+          "给孩子和青少年的：Peter Carnavas《Kid》（6 岁以上）、Meg Caddy《A Flash in the Dust》、Allison Rocca《Joey and the Junjardy》。想翻实体书可以去 St Lucia 校区 Biological Sciences Building 一层的 UQP Bookshop，也可以在 UQP 网站线上买。价格以官网为准。"
+        ],
+        "sourceHtml": "UQ News · 2026-12-22 · <a href=\"https://news.uq.edu.au/2026-12-uqp-summer-reads-10-books-add-your-holiday-reading-list\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UQ 官网 12/21 到 12/22 的四条消息，我理了一下。\n\n1. 放射性药物相关技术授权给 Clarity Pharmaceuticals，方向是潜在的癌症疗法，现在处于临床前阶段。\n\n2. 黏土载体平台授权给 Omerna BioSolutions，开发对付作物真菌病害的 RNA 产品。\n\n3. 两位研究者合计拿到 NHMRC 160 万澳元，做退伍军人心理健康和肺炎、脑膜炎新疗法研究。\n\n4. UQP 出版社的 10 本假期读物，我打算挑一本带去海边 📚\n\n想读研的话，建议顺着感兴趣的方向去查导师主页。\n\n你假期想读哪本？",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上 / 此外",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
