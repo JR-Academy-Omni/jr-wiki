@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-18T19:10:48.503Z",
+  "lockedAt": "2026-12-22T23:35:28.533Z",
   "version": 1,
   "slugs": [
     {
@@ -1364,6 +1364,26 @@
     },
     {
       "type": "article",
+      "slug": "it-daily-2026-12-19"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-20"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-21"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-22"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-23"
+    },
+    {
+      "type": "article",
       "slug": "kmart-nail-glue-button-battery-accc-case-2026"
     },
     {
@@ -1657,6 +1677,10 @@
     {
       "type": "article",
       "slug": "uni-news-adelaide-2026-12-19"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-adelaide-2026-12-22"
     },
     {
       "type": "article",
@@ -2052,6 +2076,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-umelb-2026-12-22"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-unsw-2026-04-25"
     },
     {
@@ -2305,6 +2333,10 @@
     {
       "type": "article",
       "slug": "uni-news-unsw-2026-12-19"
+    },
+    {
+      "type": "article",
+      "slug": "uni-news-unsw-2026-12-23"
     },
     {
       "type": "article",
@@ -2584,6 +2616,10 @@
     },
     {
       "type": "article",
+      "slug": "uni-news-uq-2026-12-23"
+    },
+    {
+      "type": "article",
       "slug": "uni-news-usyd-2026-04-22"
     },
     {
@@ -2817,22 +2853,6 @@
     {
       "type": "article",
       "slug": "uni-news-usyd-2026-12-20"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-adelaide-2026-12-22"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-umelb-2026-12-22"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-unsw-2026-12-23"
-    },
-    {
-      "type": "article",
-      "slug": "uni-news-uq-2026-12-23"
     },
     {
       "type": "article",
