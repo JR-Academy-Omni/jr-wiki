@@ -34,16 +34,18 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ## 多币种自动切换
 
-匠人按 IP 自动检测国家显示对应货币：
+匠人按 IP 自动检测国家显示对应货币。会员现价是基础版 A$19.9、进阶版 A$39、高级版 A$95 每月，按澳元（AUD）结算。
 
-| 国家 | 货币 | BASIC 月费 |
-|------|------|-----------|
-| 🇦🇺 Australia | AUD | $8 |
-| 🇺🇸 USA / Puerto Rico / Guam | USD | $5.99 |
-| 🇨🇳 China + 🇹🇼 Taiwan + 🇭🇰 HK | CNY | ¥39 |
-| 🇸🇬 Singapore | SGD | S$8 |
-| 🇲🇾 Malaysia | MYR | RM 25 |
-| 🇬🇧 United Kingdom | GBP | £4.99 |
+| 国家 | 货币 |
+|------|------|
+| 🇦🇺 Australia | AUD |
+| 🇺🇸 USA / Puerto Rico / Guam | USD |
+| 🇨🇳 China + 🇹🇼 Taiwan + 🇭🇰 HK | CNY |
+| 🇸🇬 Singapore | SGD |
+| 🇲🇾 Malaysia | MYR |
+| 🇬🇧 United Kingdom | GBP |
+
+网站显示的其他货币按固定汇率折算，仅供参考。
 
 其他国家默认 AUD。
 
@@ -76,18 +78,9 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ### 退订（要钱回来）
 
-按 [Refund Policy](https://jracademy.ai/refund-policy) 处理。简单版：
+退款以[退款政策](https://jracademy.ai/cancellation-refund-policy)为准，申请前先看一眼。
 
-| 服务类型 | 退订规则 |
-|---------|---------|
-| 月度会员 | 14 天内 + 没用关键功能可全额退 |
-| 年度会员 | 14 天内全额退 |
-| Bootcamp 自学版 | 14 天内 + 完成进度 < 30% 可退 |
-| Bootcamp 教学版 | 14 天内 + 没参加 live session 可退 |
-| Bootcamp 陪跑版 | 14 天内 + 没用 mentor 时长可退 |
-| 已完成的 Cohort | 不退 |
-
-退订邮箱 hello@jiangren.com.au + 订单号 + 退订原因。一般 3-5 工作日处理。
+申请时发邮件到 hello@jiangren.com.au，写上订单号和退订原因。
 
 ## 发票 / Invoice / Receipt
 

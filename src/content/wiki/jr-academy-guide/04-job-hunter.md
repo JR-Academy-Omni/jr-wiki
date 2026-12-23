@@ -30,7 +30,7 @@ description: "Web 工具 + Chrome 插件全套求职装备：简历优化、JD �
 
 ### AI 面试模拟
 
-PLUS / PREMIUM 会员独有。流程：
+流程：
 
 ```
 选岗位（Software Engineer / Data Analyst / PM / 等）
@@ -89,11 +89,11 @@ Chrome Web Store 搜 "Job Hunter JR Academy"。**核心三个功能**：
 | **Question** | 单题深度解析（含 STAR 答法） | `/job-interview/question/{id}` |
 | **Experience** | 真实面经（用户提交，匠人审核） | `/job-interview/{key}` |
 | **System Design Handbook** | 系统设计面试手册 | `/job-interview/system-design-handbook` |
-| **Mock Interview** | 真人陪练（PREMIUM 含 4 小时/月） | `/job-interview/mock-interview` |
+| **Mock Interview** | 模拟面试练习（高级版权益含每月 1 次模拟面试） | `/job-interview/mock-interview` |
 
 覆盖公司：CBA / ANZ / Westpac / NAB / Macquarie / Atlassian / Canva / SafetyCulture / Google / Amazon / Microsoft / Meta / TikTok / Bytedance / 各大 consulting / 银行 / 保险 / SaaS。
 
-500+ 公司 process，几千道题，全部免费。**会员价值在于 AI 面试模拟 + 简历改写工具**，不是题库本身。
+500+ 公司 process，几千道题，全部免费。**会员价值在于职聘桌面版的 AI 简历定制（不限次），高级版还有简历修改服务和每月 1 次模拟面试**，不是题库本身。
 
 ## 投递策略建议（澳洲场景）
 
@@ -121,13 +121,13 @@ Chrome Web Store 搜 "Job Hunter JR Academy"。**核心三个功能**：
 - 简历过 ATS 测试
 - 面试模拟 transcript
 - 投递记录和 follow-up 节奏
-- 1:1 mentor 真人 review（PREMIUM）
+- 简历修改服务（PREMIUM）
 
 offer 是你自己拿的。我们让"拿"这件事更高效。
 
 ## 客服
 
-- **求职策略咨询**（PREMIUM）：mentor 1:1 时长按月分配，[`/account/mentor`](https://jracademy.ai/account/mentor) 预约
+- **职业发展规划咨询**：高级版 PREMIUM 权益
 - **简历审稿** issue：邮箱 hello@jiangren.com.au + 附简历 PDF
 - **插件 bug**：插件设置面板有反馈按钮
 

@@ -98,14 +98,16 @@ $29 引流课（完整 quick win，1-2 节）
 
 ## Bootcamp 不在会员里
 
-第 2 章提过：**Bootcamp 是单独购买的**，不含 BASIC / PLUS。
+第 2 章提过：**Bootcamp 班课要单独购买**，会员里给的是课程折扣。
 
-- BASIC / PLUS 会员可以**免费看 self-paced bootcamp 部分章节**（前 1-2 周作为试听）
-- 完整 self-paced 在 PLUS / PREMIUM
-- Live cohort 一律单独购买
-- PREMIUM 每年送 2 次 cohort 名额（额外福利）
+| 会员档位 | 基础版 Basic | 进阶版 Plus | 高级版 Premium |
+|----------|-------------|-------------|----------------|
+| 月付的课程折扣 | 95 折 | 95 折 | 92 折 |
+| 年付的课程折扣 | 9 折 | 9 折 | 8 折 |
 
-为什么不打包到会员？因为 cohort 课程涉及讲师真实工时 + 1:1 mentor 时间，跟"内容"性质不一样，不能按 $19.90 包月覆盖。
+三档会员都能免费学本站列出的视频课，其中含部分训练营录播。不过看录播和报班是两回事，Live cohort 班课要单独报名。想找一对一导师，也是单独预约付费，会员有折扣。
+
+打算报班的话，先想好要哪一档课，再看看会员折扣划不划算。
 
 ## 学习中心 / Study Center
 
@@ -123,7 +125,7 @@ $29 引流课（完整 quick win，1-2 节）
 
 ## 客服 / 退订
 
-- **Bootcamp 退订**：14 天 cooling-off 期内可退（如果还没参加超过 1 节 live session），过 14 天看具体 [refund-policy](https://jracademy.ai/refund-policy)
+- **Bootcamp 退订**：以[退款政策](https://jracademy.ai/cancellation-refund-policy)为准
 - **延期 / 转期**：[`/account/billing`](https://jracademy.ai/account/billing) 支持转下一期 cohort（每个 bootcamp 限 1 次免费转期）
 - **课程内容投诉**：邮箱 hello@jiangren.com.au
 
