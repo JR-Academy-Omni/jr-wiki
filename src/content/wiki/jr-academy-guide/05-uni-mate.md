@@ -134,6 +134,6 @@ T2 KPI：付费转化≥5%、$99 销售≥100、插件 D30≥30%。**这是匠�
 
 - **课程数据缺**（"我学校 / 我课没数据"）：[`/contact`](https://jracademy.ai/contact) 提交
 - **答疑质量问题**（"它说的不对"）：在工具里点回答下方 "👎 反馈"
-- **学术诚信 grey area**（"这个能问吗"）：直接问，模型会判断；判断不清楚邮箱 hello@jiangren.com.au
+- **学术诚信 grey area**（"这个能问吗"）：直接问，模型会判断；判断不清楚邮箱 hello@jracademy.ai
 
 下一章讲 Bootcamp + 三档主课系统。

@@ -140,7 +140,7 @@ Week 6: Mock Exam 跑 3-5 套，错题继续二刷
 ## 客服 / 题目报错
 
 - **题目错误**：题目页底部 "🚩 报错"
-- **账号 / 支付问题**：邮箱 hello@jiangren.com.au
+- **账号 / 支付问题**：邮箱 hello@jracademy.ai
 - **App 闪退 / Bug**：App 内 "设置 → 反馈"，会进 Sentry 日志
 - **想要新认证**：给 [`/contact`](https://jracademy.ai/contact) 提需求，按用户呼声排期
 

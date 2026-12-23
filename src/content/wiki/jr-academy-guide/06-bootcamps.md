@@ -125,6 +125,6 @@ $29 引流课（完整 quick win，1-2 节）
 
 - **Bootcamp 退订**：以[退款政策](https://jracademy.ai/cancellation-refund-policy)为准
 - **延期 / 转期**：发邮件到 hello@jracademy.ai 申请转下一期 cohort（每个 bootcamp 限 1 次免费转期）
-- **课程内容投诉**：邮箱 hello@jiangren.com.au
+- **课程内容投诉**：邮箱 hello@jracademy.ai
 
 下一章讲账户 + 支付 + 多 currency。

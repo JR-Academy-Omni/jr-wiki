@@ -128,7 +128,7 @@ offer 是你自己拿的。我们让"拿"这件事更高效。
 ## 客服
 
 - **职业发展规划咨询**：高级版 PREMIUM 权益
-- **简历审稿** issue：邮箱 hello@jiangren.com.au + 附简历 PDF
+- **简历审稿** issue：邮箱 hello@jracademy.ai + 附简历 PDF
 - **插件 bug**：插件设置面板有反馈按钮
 
 下一章讲牛小匠 Uni Mate——给澳洲在校大学生的 AI 课业助手。

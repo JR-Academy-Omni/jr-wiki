@@ -69,7 +69,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ### 取消订阅（关闭自动续）
 
-- 路径：`/account?tab=membership` → "管理订阅" → "取消自动续订"
+- 路径：`/account?tab=membership` → “取消订阅” → 按提示确认
 - 立即生效：是
 - 已扣金额退还：否（服务继续到周期结束止）
 
@@ -77,7 +77,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 退款以[退款政策](https://jracademy.ai/cancellation-refund-policy)为准，申请前先看一眼。
 
-申请时发邮件到 hello@jiangren.com.au，写上订单号和退订原因。
+申请时发邮件到 hello@jracademy.ai，写上订单号和退订原因。
 
 ## 发票 / Invoice / Receipt
 
@@ -129,7 +129,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ## 客服
 
-- **支付 / 账单 / 退订**：邮箱 hello@jiangren.com.au + 订单号（必填）
+- **支付 / 账单 / 退订**：邮箱 hello@jracademy.ai + 订单号（必填）
 - **账号被盗 / 异常登录**：紧急联系，标题写 "URGENT"
 - **企业 / 团购方案**：[`/contact`](https://jracademy.ai/contact)
 
