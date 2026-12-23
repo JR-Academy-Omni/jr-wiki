@@ -93,7 +93,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 完整规则见[退款政策](https://jracademy.ai/cancellation-refund-policy)。课程、Bootcamp、单独购买的 AI 会员和单独付费的服务，按该页各自的规定。
 
-申请时发邮件到 hello@jracademy.ai，写上订单号和退订原因。
+会员退款不用说明理由，发邮件到 hello@jracademy.ai，写上订单号和注册邮箱就行。课程和其他服务申请退款，要写上订单号和退订原因。
 
 ## 发票 / Invoice / Receipt
 
