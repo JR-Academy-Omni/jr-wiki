@@ -124,7 +124,7 @@ $29 引流课（完整 quick win，1-2 节）
 ## 客服 / 退订
 
 - **Bootcamp 退订**：以[退款政策](https://jracademy.ai/cancellation-refund-policy)为准
-- **延期 / 转期**：发邮件到 hello@jracademy.ai 申请转下一期 cohort（每个 bootcamp 限 1 次免费转期）
+- **延期 / 转期**：分两种情况。开课前想换到另一期，找你的销售顾问申请，不另收费，但两期有差价要补上，前提是开课前还没有激活课程。因为签证、生病、搬家这类个人原因，可以申请延到同一门课以后的一期，只能延一次，要在原购买日起 12 个月内用掉；发邮件到 hello@jracademy.ai，附上拒签信、医生证明之类的材料，我们会看有没有名额、逐个审核，不保证批准。完整规则看[退款政策](https://jracademy.ai/cancellation-refund-policy)
 - **课程内容投诉**：邮箱 hello@jracademy.ai
 
 下一章讲账户 + 支付 + 多 currency。
