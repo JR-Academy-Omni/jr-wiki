@@ -81,8 +81,6 @@ $29 引流课（完整 quick win，1-2 节）
 
 引流课 $29 有完整闭环 → 主课才好转化。**不是骗你买完没用**。
 
-详细漏斗设计见 [`/course-funnel-architect`](https://github.com/JR-Academy-AI/jr-academy-ai/tree/main/curriculum) 文档体系。
-
 ## Cohort 开课时间
 
 不同 Bootcamp 开课节奏不同：
@@ -105,7 +103,7 @@ $29 引流课（完整 quick win，1-2 节）
 | 月付的课程折扣 | 95 折 | 95 折 | 92 折 |
 | 年付的课程折扣 | 9 折 | 9 折 | 8 折 |
 
-三档会员都能免费学本站列出的视频课，其中含部分训练营录播。不过看录播和报班是两回事，Live cohort 班课要单独报名。想找一对一导师，也是单独预约付费，会员有折扣。
+会员免费学的视频课按档位开放，档位越高能看的越多，以[会员页](https://jracademy.ai/membership)列表为准，其中含部分训练营录播。不过看录播和报班是两回事，Live cohort 班课要单独报名。想找一对一导师，也是单独预约付费，会员有折扣。
 
 打算报班的话，先想好要哪一档课，再看看会员折扣划不划算。
 
@@ -126,7 +124,7 @@ $29 引流课（完整 quick win，1-2 节）
 ## 客服 / 退订
 
 - **Bootcamp 退订**：以[退款政策](https://jracademy.ai/cancellation-refund-policy)为准
-- **延期 / 转期**：[`/account/billing`](https://jracademy.ai/account/billing) 支持转下一期 cohort（每个 bootcamp 限 1 次免费转期）
+- **延期 / 转期**：发邮件到 hello@jracademy.ai 申请转下一期 cohort（每个 bootcamp 限 1 次免费转期）
 - **课程内容投诉**：邮箱 hello@jiangren.com.au
 
 下一章讲账户 + 支付 + 多 currency。

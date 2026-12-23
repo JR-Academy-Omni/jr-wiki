@@ -8,13 +8,10 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 ## 账户管理一张图
 
 ```
-[`/account`](https://jracademy.ai/account) — 学员中心总入口
-   ├── /profile        基本信息
-   ├── /billing        会员订阅 + 历史账单
-   ├── /purchases      Bootcamp / cert 一次性购买
-   ├── /preferences    通知、邮件、语言
-   ├── /security       密码、2FA、登录历史
-   └── /referral       邀请好友送时长
+/account                        账户页，打开就是基本信息
+   ├── /account?tab=membership  会员订阅 + 付款记录
+   ├── /account?tab=security    密码、注销账号
+   └── /account?tab=referral    邀请好友
 ```
 
 ## 支付方式
@@ -54,7 +51,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 如果检测到货币不对（VPN 用户常见），可以：
 
 1. URL 加 query 参数：`?currency=USD` （会写 cookie 30 天）
-2. 或者 [`/account/preferences`](https://jracademy.ai/account/preferences) 手动选
+2. 或者用页面顶部的货币切换手动选
 
 ⚠️ **微信内嵌浏览器** 跳过自动检测（路由 IP 不准），默认 AUD，可以手动切。
 
@@ -66,13 +63,13 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 | 年度订阅 | 自动续 | 每年在购买日自动扣，**到期前 7 天邮件提醒** |
 | Bootcamp 一次性 | — | 不自动续 |
 
-[`/account/billing`](https://jracademy.ai/account/billing) 可以一键关闭自动续订。关闭后服务继续到当前周期结束。
+[`/account?tab=membership`](https://jracademy.ai/account?tab=membership) 可以一键关闭自动续订。关闭后服务继续到当前周期结束。
 
 ## 取消 / 退订流程
 
 ### 取消订阅（关闭自动续）
 
-- 路径：`/account/billing` → "管理订阅" → "取消自动续订"
+- 路径：`/account?tab=membership` → "管理订阅" → "取消自动续订"
 - 立即生效：是
 - 已扣金额退还：否（服务继续到周期结束止）
 
@@ -89,7 +86,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 - **澳洲用户**：含 GST（10%）注明，可入账报销
 - **国际用户**：含国际付款 receipt，可用于公司报销
 
-历史发票随时在 `/account/billing` 下载。**澳洲企业用户**可以填 ABN 让发票出现在 GST 表里。
+历史发票随时在 `/account?tab=membership` 下载。**澳洲企业用户**可以发邮件到 hello@jracademy.ai 提供 ABN，让发票出现在 GST 表里。
 
 ## 跨设备同步
 
@@ -106,7 +103,7 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ## 邀请好友 / Referral
 
-[`/account/referral`](https://jracademy.ai/account/referral) 拿到你的邀请码：
+[`/account?tab=referral`](https://jracademy.ai/account?tab=referral) 拿到你的邀请码：
 
 - 你邀请的人首次付费 → 你的会员延 30 天
 - TA 用你的邀请码注册 → TA 自己也送 14 天免费 Trial
@@ -116,10 +113,9 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 ## 安全 / Privacy
 
 - **密码**：bcrypt 哈希，不可逆
-- **2FA**：[`/account/security`](https://jracademy.ai/account/security) 可开
-- **登录历史**：能看每次登录时间 / IP / 设备，异常可一键登出全部
-- **数据导出**：按 GDPR / 澳洲 Privacy Act，[`/account/data-export`](https://jracademy.ai/account/data-export) 可申请导出你的全部数据（24-48h 邮件给 ZIP）
-- **删除账号**：[`/account/delete`](https://jracademy.ai/account/delete)，删后 30 天内可恢复，过 30 天物理删
+- **修改密码**：在 [`/account?tab=security`](https://jracademy.ai/account?tab=security) 修改
+- **数据导出**：按 GDPR / 澳洲 Privacy Act，发邮件到 hello@jracademy.ai 可申请导出你的全部数据
+- **删除账号**：在 [`/account?tab=security`](https://jracademy.ai/account?tab=security) 注销。页面上写明注销后订单和数据会丢失、无法找回，所以先想好再点
 
 ## 账单遇到问题
 
@@ -127,14 +123,14 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 |------|------|
 | 扣款失败，订阅暂停 | 更新支付方式 → 自动恢复 |
 | 重复扣款 | 邮箱提供两次扣款时间 + 金额，3 工作日内退多扣的 |
-| 不认识的扣款 | 看 `/account/billing` 历史；不是你的 → 可能账号被盗，立刻改密码 + 联系客服 |
-| 货币不对 | 加 `?currency=AUD` query 或 `/account/preferences` 切 |
-| 发票要 GST 信息 | `/account/profile` 填 ABN，下次发票自动带 |
+| 不认识的扣款 | 看 `/account?tab=membership` 历史；不是你的 → 可能账号被盗，立刻改密码 + 联系客服 |
+| 货币不对 | 加 `?currency=AUD` query 或用页面顶部的货币切换 |
+| 发票要 GST 信息 | 把 ABN 和订单号发到 hello@jracademy.ai |
 
 ## 客服
 
 - **支付 / 账单 / 退订**：邮箱 hello@jiangren.com.au + 订单号（必填）
 - **账号被盗 / 异常登录**：紧急联系，标题写 "URGENT"
-- **企业 / 团购方案**：[`/contact-sales`](https://jracademy.ai/contact-sales)
+- **企业 / 团购方案**：[`/contact`](https://jracademy.ai/contact)
 
 下一章是 FAQ 兜底，不在前面章节的零碎问题都汇总在那。

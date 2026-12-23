@@ -37,7 +37,7 @@ A:
 2. 清浏览器缓存
 3. 切换 CDN：URL 加 `?cdn=cn` 走中国 CDN（默认 AU）
 
-视频通过 [JR Video System](https://github.com/JR-Academy-AI/jr-academy-videos) 独立 repo 维护，2026 H2 切换到 R2 + ElevenLabs 配音的下一代 pipeline，质量会再提升。
+视频通过 JR Video System 维护，2026 H2 切换到 R2 + ElevenLabs 配音的下一代 pipeline，质量会再提升。
 
 ### Q: 我学到一半 Bootcamp 进度没了
 
@@ -87,7 +87,7 @@ A: 这是 by design，不是 bug。学术诚信红线我们守得很硬。两个
 
 ### Q: 牛小匠没我学校 / 我课的数据
 
-A: [`/contact-sales`](https://jracademy.ai/contact-sales) 提交学校 + 课程代码，**通常 2-4 周加进去**。匠人 IT 辅导员团队按用户呼声排期。
+A: 到 [`/contact`](https://jracademy.ai/contact) 联系我们，说一下学校 + 课程代码，**通常 2-4 周加进去**。匠人 IT 辅导员团队按用户呼声排期。
 
 ## Bootcamp / 课程
 
@@ -100,7 +100,7 @@ A: 14 天内 + 没用过下一档独有功能可换。比如自学买完想升�
 A: 后补两个选项：
 
 1. **回看录播**：cohort live session 都录，错过当周可看回放，但失去群里实时互动
-2. **转下一期**：每个 bootcamp 限 1 次免费转期，[`/account/purchases`](https://jracademy.ai/account/purchases) 申请
+2. **转下一期**：每个 bootcamp 限 1 次免费转期，发邮件到 hello@jracademy.ai 申请
 
 ### Q: Bootcamp 完了能拿什么证书
 
@@ -114,7 +114,7 @@ A:
 
 ### Q: 信用卡扣款失败但订阅没自动暂停
 
-A: 我们会重试 3 次（间隔 1/3/7 天）。3 次都失败才暂停。**期间你能正常用**。如果你想立刻换支付方式，去 `/account/billing`。
+A: 我们会重试 3 次（间隔 1/3/7 天）。3 次都失败才暂停。**期间你能正常用**。如果你想立刻换支付方式，去 `/account?tab=membership`。
 
 ### Q: 我用一个 BASIC 账号，能不能给家人也用
 
@@ -122,7 +122,7 @@ A: 技术上可以但违反 ToS（同时登录上限、内容授权按 seat 计�
 
 ### Q: 公司报销发票要 ABN
 
-A: `/account/profile` 填 ABN，下次扣款发票自动带。已经扣过的发票补 ABN：邮箱 hello@jiangren.com.au + 订单号。
+A: 把 ABN 和订单号发邮件到 hello@jracademy.ai。已经扣过的发票要补 ABN，也是这么办。
 
 ### Q: 退订申请提交了但没回复
 
@@ -137,7 +137,7 @@ A: 一般 3-5 工作日。**周末 / 澳洲公假**会延长。超过 7 工作�
 | **微信公众号 / 客服微信** | 中国大陆用户，工作时间 | 实时 |
 | **App 内反馈** | App / 小程序 bug | 24-48h |
 | **题目报错按钮** | 题库错误 | 7 天内 review |
-| **`/contact-sales`** | 企业 / 团购 / 课程定制 | 1-3 工作日 |
+| **`/contact`** | 企业 / 团购 / 课程定制 | 1-3 工作日 |
 
 **紧急情况**（账号被盗、严重金额异常）邮件标题写 "URGENT" 会优先处理。
 
@@ -146,7 +146,7 @@ A: 一般 3-5 工作日。**周末 / 澳洲公假**会延长。超过 7 工作�
 匠人产品迭代很快，欢迎提反馈：
 
 - **新功能建议**：邮件 product@jiangren.com.au
-- **内容建议**（想要某门课 / 某个 cert / 某个工具教程）：[`/contact-sales`](https://jracademy.ai/contact-sales)
+- **内容建议**（想要某门课 / 某个 cert / 某个工具教程）：[`/contact`](https://jracademy.ai/contact)
 - **bug 报告**：邮箱 + 截图 + 复现步骤
 
 公开 issue tracker 还没开放（roadmap 里），暂时走邮箱。
@@ -154,7 +154,7 @@ A: 一般 3-5 工作日。**周末 / 澳洲公假**会延长。超过 7 工作�
 ## 找朋友 / 内推 / 学员社区
 
 - **Bootcamp 同学群**：买 cohort 后开课前发群邀请
-- **GitHub 学员组织**：[github.com/JR-Academy-AI](https://github.com/JR-Academy-AI) 有公开 repo（jr-wiki / jr-academy-videos 等），欢迎 star + 提 PR
+- **GitHub 学员组织**：[github.com/JR-Academy-AI](https://github.com/JR-Academy-AI) 有公开 repo（jr-wiki 等），欢迎 star + 提 PR
 
 ## 还有问题？
 

@@ -44,7 +44,7 @@ LLM 扮演面试官 30 分钟对话
 完整 transcript + 评分（多维度）+ 改进建议
 ```
 
-模拟面试用 Claude Sonnet 跑，背后接 [真实面试题库](https://jracademy.ai/job-interview/process) 的题，所以问题都是真实公司问过的，不是 LLM 编的。
+模拟面试用 Claude Sonnet 跑，背后接 [真实面试题库](https://jracademy.ai/job-interview) 的题，所以问题都是真实公司问过的，不是 LLM 编的。
 
 ### JD 匹配评分
 
@@ -89,7 +89,7 @@ Chrome Web Store 搜 "Job Hunter JR Academy"。**核心三个功能**：
 | **Question** | 单题深度解析（含 STAR 答法） | `/job-interview/question/{id}` |
 | **Experience** | 真实面经（用户提交，匠人审核） | `/job-interview/{key}` |
 | **System Design Handbook** | 系统设计面试手册 | `/job-interview/system-design-handbook` |
-| **Mock Interview** | 模拟面试练习（高级版权益含每月 1 次模拟面试） | `/job-interview/mock-interview` |
+| **Mock Interview** | 模拟面试练习（高级版权益含每月 1 次模拟面试） | `/job-interview/mock` |
 
 覆盖公司：CBA / ANZ / Westpac / NAB / Macquarie / Atlassian / Canva / SafetyCulture / Google / Amazon / Microsoft / Meta / TikTok / Bytedance / 各大 consulting / 银行 / 保险 / SaaS。
 
