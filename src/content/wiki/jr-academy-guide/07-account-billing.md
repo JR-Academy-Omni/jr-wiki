@@ -103,12 +103,12 @@ description: "怎么开会员、支付方式、续订机制、退订流程、6 �
 
 ## 邀请好友 / Referral
 
-[`/account?tab=referral`](https://jracademy.ai/account?tab=referral) 拿到你的邀请码：
+[`/account?tab=referral`](https://jracademy.ai/account?tab=referral) 复制你的邀请链接（里面带着你的邀请码），发给好友：
 
-- 你邀请的人首次付费 → 你的会员延 30 天
-- TA 用你的邀请码注册 → TA 自己也送 14 天免费 Trial
+- 好友打开你的链接，用邮箱注册成功 → 你马上得 50 Credits，不用等好友付费
+- 注意：得从你的链接进注册页、用邮箱注册才算；改用 Google 等第三方账号注册，这次邀请就记不到你名下。每个好友只算一次
 
-没有上限，邀请越多送得越多。**禁止滥用**：自己注册多账号刷邀请会被风控，发现后清零。
+**禁止滥用**：自己注册多账号刷邀请会被风控，发现后清零。
 
 ## 安全 / Privacy
 
