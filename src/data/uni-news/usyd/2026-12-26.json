@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-26",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "官网 两件要弄清的事",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "联合 BAS 学位 2027 年起停招，在读不受影响。",
+      "学生签证新规：境内续签条件要先核对。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "BAS 停招",
+        "data": "2027/1/1 生效"
+      },
+      {
+        "num": "02",
+        "title": "签证新规",
+        "data": "10/2 起"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "课程",
+      "h2Main": "悉大联合 Bachelor of Advanced Studies 学位：2027 年起停招",
+      "h2Sub": "最后一批新生 2026 S2 入学，在读按原计划读完",
+      "h2Highlight": "停招",
+      "lead": "停招只针对 2027 年 1 月 1 日起的新录取。决定已于 2026 年 8 月 7 日经 Senate 批准。",
+      "bullets": [
+        {
+          "k": "生效日期",
+          "v": "2027 年 1 月 1 日起停止新录取"
+        },
+        {
+          "k": "最后入学批次",
+          "v": "2026 年第二学期"
+        },
+        {
+          "k": "在读学生",
+          "v": "可按原计划读完，拿联合学位"
+        },
+        {
+          "k": "国际生",
+          "v": "eCoE 和签证不受这项决定影响"
+        },
+        {
+          "k": "休学",
+          "v": "最长 12 个月，更长需说明和证明材料"
+        }
+      ],
+      "sourceQuote": "the University of Sydney has made the decision to discontinue the combined Bachelor of Advanced Studies degrees, effective 1 January 2027. The University's Academic Board has approved the discontinuation and the Senate endorsed this on 7 August 2026. The final new commencing intake is Semester 2, 2026. … If you're an international student, this decision won't affect your electronic Confirmation of Enrolment (eCoE) or visa. … The change only applies to new admissions from 1 January 2027. … Students may suspend for up to 12 months. However, if a longer suspension is required, you will need to provide an explanation and supporting documents",
+      "sourceUrl": "https://www.sydney.edu.au/students/news/announcements/bas-information.html",
+      "source": "University of Sydney Current Students · 页面更新于 2026-11-26"
+    },
+    {
+      "idx": "02",
+      "category": "签证",
+      "h2Main": "悉大学生签证说明页：10 月 2 日新规下，境内续签要先看清",
+      "h2Sub": "现有签证不受影响，下一次申请可能受影响",
+      "h2Highlight": "境内续签",
+      "lead": "新规自 2026 年 10 月 2 日起执行。这里整理的是悉大官网问答页，签证结果由 Home Affairs 判定。",
+      "bullets": [
+        {
+          "k": "现有签证",
+          "v": "不受影响，但可能影响以后的申请"
+        },
+        {
+          "k": "旧申请",
+          "v": "10/2 前递交的按旧规审"
+        },
+        {
+          "k": "600 / 485",
+          "v": "要在澳洲境外申请学生签"
+        },
+        {
+          "k": "境内再申请",
+          "v": "主申请人须符合六项豁免之一才可能"
+        },
+        {
+          "k": "eCoE 延期",
+          "v": "不等于有境内递签资格"
+        }
+      ],
+      "sourceQuote": "The information on this page is general guidance based on the Student visa reforms introduced by the Australian Government on 2 October 2026. … No. The changes do not affect your current Student visa but may affect a future Student visa application. … Visitor visa (subclass 600) and Temporary Graduate visa (subclass 485) holders must apply for a Student visa outside Australia. … you may be eligible to apply in Australia if you meet one of the six exemptions … No. Secondary Student visa holders cannot apply as primary student visa applicants while in Australia. … No, an eCoE extension is not equal to confirmation of eligibility to apply onshore.",
+      "sourceUrl": "https://www.sydney.edu.au/students/news/announcements/student-visa-reforms.html",
+      "source": "University of Sydney Current Students · 页面更新于 2026-11-26"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "USYD 官网两页 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "联合 BAS 停招",
+        "body": "2027 年 1 月 1 日起不再新录取，在读按原计划读完。"
+      },
+      {
+        "n": "02",
+        "title": "学生签新规",
+        "body": "10 月 2 日起执行，eCoE 延期不等于能境内递签。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 官网信息整理",
+      "badge": "12/26"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "悉大两件事，假期看一眼",
+      "body": "翻了悉大官网两页：联合 Bachelor of Advanced Studies 学位停招，还有学生签证新规问答。\n\n都和后面的学习安排有关，分开说。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #学生签证"
+    },
+    "p2": {
+      "title": "悉大联合BAS明年停招",
+      "body": "combined Bachelor of Advanced Studies 自 2027 年 1 月 1 日起停止新录取，最后一批是 2026 年第二学期入学。\n\n在读的别慌：可以按原计划读完拿学位，国际生的 eCoE 和签证不受这项决定影响 📚",
+      "tags": "#悉尼大学 #USYD #悉大本科 #选课 #澳洲留学"
+    },
+    "p3": {
+      "title": "想休学的先算时间",
+      "body": "联合 BAS 在读、又想休学的同学，官网写明休学最长 12 个月。更长的要交说明和证明材料。\n\n我会先找 academic advisor 把返校后能修的课问清楚，再填申请。",
+      "tags": "#悉尼大学 #休学 #悉尼留学 #USYD #澳洲大学"
+    },
+    "p4": {
+      "title": "续学生签先看这几条",
+      "body": "10 月 2 日起的新规：持 600 或 485 签证的，要在澳洲境外申请学生签。主申请人学生签想在境内再申请，要符合六项豁免之一才可能。\n\n现有签证不受影响。具体以 Home Affairs 为准，拿不准就找注册移民代理。",
+      "tags": "#学生签证 #500签证 #悉尼大学 #澳洲签证 #澳洲留学"
+    },
+    "p5": {
+      "title": "eCoE延期≠能境内递签",
+      "body": "这条单独拎出来：学校给你延了 eCoE，不代表你能在澳洲境内递新的学生签。\n\n课程要延期的同学，递签地点先核对再订机票 ✈️\n\n正在算毕业时间的扣 1",
+      "tags": "#eCoE #学生签证 #悉尼大学 #USYD #澳洲留学"
+    }
+  },
+  "mp": {
+    "title": "悉尼大学：联合 BAS 学位停招与学生签证新规问答",
+    "lead": "对照悉大官网两个说明页整理，页面最后更新于 2026 年 11 月 26 日，不是本周新发布的公告。",
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "联合 Bachelor of Advanced Studies 学位自 2027 年 1 月 1 日起停止新录取，在读学生不受影响。",
+        "学生签证新规 10 月 2 日起执行，eCoE 延期不等于有境内递签资格。"
+      ]
+    },
+    "newsBodies": [
+      {
+        "h2": "01 悉大联合 Bachelor of Advanced Studies 学位：2027 年起停招",
+        "paragraphs": [
+          "悉尼大学决定停办联合 Bachelor of Advanced Studies 学位（combined Bachelor of Advanced Studies），自 2027 年 1 月 1 日起生效，最后一批新生是 2026 年第二学期入学。这不是本周新公告：决定在 2026 年 8 月 7 日经 Senate 批准，官网说明页最后更新于 11 月 26 日。离生效只剩几天，在读的同学值得看一眼。",
+          "在读学生不受影响，包括 2026 年第二学期入学的同学，可以按原计划读完并拿到联合学位。官网原文：The change only applies to new admissions from 1 January 2027. 国际生的 eCoE 和签证也不受这项决定影响。Honours 的路径仍然保留；2024 年 7 月 1 日及之后入学的同学，可以在本科毕业后申请对应学科的 Honours 学位，例如 Bachelor of Arts (Honours)。",
+          "想休学的同学要多留意时间安排。官网写明休学最长 12 个月，需要更长时间的，要提交说明和证明材料交给相关学院的 associate dean 考虑。休学回来后能否继续，可能按个人返校时间和课程开设情况单独评估，建议先找 academic advisor 聊。"
+        ],
+        "sourceHtml": "University of Sydney · <a href=\"https://www.sydney.edu.au/students/news/announcements/bas-information.html\">sydney.edu.au</a>"
+      },
+      {
+        "h2": "02 悉大学生签证说明页：10 月 2 日新规下，境内续签要先看清",
+        "paragraphs": [
+          "澳洲政府 2026 年 10 月 2 日起对学生签证（500）和学生监护人签证（590）实行新规，改了谁能在澳洲境内申请并获批、家属能不能一起加进申请。悉大官网有一页专门的问答（最后更新 2026 年 11 月 26 日），下面挑几条和续签有关的。",
+          "手上现有的学生签证不受影响；10 月 2 日之前递交的申请按旧规审。持访客签证（600）或毕业工签（485）的人，要在澳洲境外申请学生签。现在拿主申请人学生签的，只有符合 Home Affairs 页面列出的六项豁免之一，才可能在境内再申请。学生签副申请人不能在境内转成主申请人。",
+          "容易误会的一点：学校给你延了 eCoE，不代表你能在境内递签。官网原文：No, an eCoE extension is not equal to confirmation of eligibility to apply onshore. 页面也写明这是一般性说明，不构成移民或法律建议；是否符合条件由 Home Affairs 判定，做决定前请看 DHA 官网或咨询 OMARA 注册移民代理。"
+        ],
+        "sourceHtml": "University of Sydney · <a href=\"https://www.sydney.edu.au/students/news/announcements/student-visa-reforms.html\">sydney.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "官网信息整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集",
+        "body": "悉大官网两件事。\n\n1. 联合 Bachelor of Advanced Studies 学位 2027 年 1 月 1 日起停止新录取。在读的按原计划读完，国际生 eCoE 和签证不受这项决定影响。\n\n2. 学生签证 10 月 2 日起执行新规。持 600 或 485 的要在境外申请学生签；eCoE 延期不等于能境内递签。\n\n正在算毕业时间的扣 1 🙌",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#学生签证",
+          "#悉尼留学",
+          "#澳洲留学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上 / 此外",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
