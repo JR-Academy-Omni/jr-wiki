@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-26",
+  "summary": {
+    "hook": [
+      {
+        "text": "PaperCut遭AI生成攻击链利用，补丁29日发布"
+      },
+      {
+        "text": "GLM-5.4放出权重，当天下调许可证营收门槛"
+      },
+      {
+        "text": "腾讯开放Hy4.1 flash权重，支持100万token"
+      }
+    ],
+    "sub": "今天三条：打印服务器要赶紧挡住公网访问，两个国产开放权重模型部署前先读许可证。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#EF4444",
+        "t": "PaperCut遭AI生成攻击链利用，补丁29日发布"
+      },
+      {
+        "num": "02",
+        "cat": "开源模型",
+        "numColor": "#8B5CF6",
+        "t": "GLM-5.4放出权重，当天下调许可证营收门槛"
+      },
+      {
+        "num": "03",
+        "cat": "开源模型",
+        "numColor": "#2563EB",
+        "t": "腾讯开放Hy4.1 flash权重，支持100万token"
+      }
+    ]
+  },
+  "news": [
+    {
+      "slug": "01-papercut-ai-attacks",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全",
+        "mid": "PaperCut NG/MF",
+        "bot": "2026.12.26",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "PaperCut遭AI生成攻击链利用，补丁29日发布"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "补丁还没发，公网可访问的打印服务器要先挡住。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "PaperCut 预告有人用 AI 生成的多步攻击打 NG/MF 服务器"
+        },
+        {
+          "k": "为什么重要",
+          "v": "公司已看到针对公网服务器的定向利用"
+        },
+        {
+          "k": "对你的影响",
+          "v": "先在防火墙拦公网入站，周二装 26.0.8 或 25.0.15"
+        }
+      ],
+      "src": "📎 papercut.com · thenextweb.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "PaperCut",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+          "claim": "AI 生成的多步攻击正在针对 NG/MF，公网服务器已被定向利用",
+          "quote": "We have received confidential briefings from security intelligence groups and Anthropic’s security research lab, that complex AI generated multi-step attacks are currently being developed and used against PaperCut NG/MF. We are aware of targeted exploitation of servers that can be reached from the internet."
+        },
+        {
+          "type": "independent",
+          "publisher": "TNW",
+          "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+          "claim": "漏洞尚无修复，公司要求服务器下公网",
+          "quote": "PaperCut has told customers to take its print servers off the internet, because hackers are attacking them through flaws that have no fix yet."
+        }
+      ]
+    },
+    {
+      "slug": "02-glm-54-weights-license",
+      "idx": "02",
+      "catText": "开源模型",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "开源模型",
+        "mid": "GLM-5.4",
+        "bot": "2026.12.26",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "GLM-5.4放出权重，当天下调许可证营收门槛"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "权重上传当天，许可证门槛从100亿美元改成10亿美元。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "Z.ai 把 GLM-5.4 权重传上 Hugging Face"
+        },
+        {
+          "k": "为什么重要",
+          "v": "超10亿美元营收的模型即服务商，商用前要过安全审查"
+        },
+        {
+          "k": "对你的影响",
+          "v": "下载权重时，把当时的 LICENSE 和提交号一起存档"
+        }
+      ],
+      "src": "📎 huggingface.co · opentools.ai",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Z.ai",
+          "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+          "claim": "许可证第2条的营收门槛是10亿美元",
+          "quote": "If the Licensee or any of its affiliates operates a Model as a Service business, and the aggregate revenue of the Licensee and its affiliates exceeds 1 billion US dollars (or the equivalent in other currencies) in total over any consecutive 12 months, the Licensee must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose."
+        },
+        {
+          "type": "independent",
+          "publisher": "OpenTools",
+          "url": "https://opentools.ai/news/zai-glm-5-4-open-weights-loop-transformer-license",
+          "claim": "门槛在12月23日从100亿美元改为10亿美元",
+          "quote": "A license update at 10:32 a.m. ET on December 23 changed that figure to $1 billion."
+        }
+      ]
+    },
+    {
+      "slug": "03-tencent-hy41-flash",
+      "idx": "03",
+      "catText": "开源模型",
+      "accent": "#2563EB",
+      "bg": {
+        "top": "开源模型",
+        "mid": "Hy4.1 flash",
+        "bot": "2026.12.26",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "腾讯开放Hy4.1 flash权重，支持100万token"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "2200亿总参数，每个 token 激活约120亿。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "腾讯混元放出 Hy4.1 flash 及 INT4 量化版权重"
+        },
+        {
+          "k": "为什么重要",
+          "v": "支持图文输入和100万 token 上下文"
+        },
+        {
+          "k": "对你的影响",
+          "v": "做 API 服务的大公司要另取授权，先读许可证第10条"
+        }
+      ],
+      "src": "📎 huggingface.co · pandaily.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Tencent Hunyuan",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash",
+          "claim": "参数规模与上下文长度",
+          "quote": "**Hy4.1 flash** is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens."
+        },
+        {
+          "type": "independent",
+          "publisher": "Pandaily",
+          "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
+          "claim": "权重以自定义腾讯混元许可证发布",
+          "quote": "The weights are distributed under the custom Tencent Hy License rather than an OSI-approved license such as MIT or Apache 2.0."
+        }
+      ]
+    }
+  ],
+  "mp": {
+    "title": "PaperCut遭AI生成攻击链利用，GLM-5.4放权重改许可证，腾讯开放Hy4.1 flash"
+  }
+}
