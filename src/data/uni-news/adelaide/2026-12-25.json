@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-25",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学",
+    "hookSub": "官网 两条消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "图书馆假期安排：咨询暂停到 1 月 3 日，1 月 4 日重开。",
+      "三位学者获 Laureate Fellowship，方向是 AI、纳米医学、住房。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "图书馆放假",
+        "data": "1/4 重开"
+      },
+      {
+        "num": "02",
+        "title": "科研经费",
+        "data": "超 1200 万澳元"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园动态",
+      "h2Main": "图书馆假期安排：1 月 4 日重开",
+      "h2Sub": "咨询服务暂停，部分自习空间凭学生卡进入",
+      "h2Highlight": "1 月 4 日",
+      "lead": "Adelaide University 图书馆公布假期安排：Ask Library 从 12 月 23 日下午 3 点停到 1 月 3 日。",
+      "bullets": [
+        {
+          "k": "线上资源",
+          "v": "假期内 24/7 可用"
+        },
+        {
+          "k": "咨询",
+          "v": "12/23 15:00 – 1/3 暂停"
+        },
+        {
+          "k": "自习",
+          "v": "Jeffrey Smart Building 1–4 层凭 AU ID card，12/25 除外"
+        },
+        {
+          "k": "重开",
+          "v": "1/4 08:00（Waite 为 09:00）"
+        }
+      ],
+      "sourceQuote": "Ask Library service will be unavailable from 3pm, 23 December 2026 - 3 January 2027 (inclusive). Access to 24/7 library study spaces will be available via AU ID card at Jeffrey Smart Building Levels 1 – 4 only over the break (except 25 December 2026). Barr Smith Library (level 3 only) will be open 24/7 from the 2 nd of January .",
+      "sourceUrl": "https://adelaide.edu.au/library/news-events/",
+      "source": "Adelaide University Library · 2026-12-23"
+    },
+    {
+      "idx": "02",
+      "category": "科研合作",
+      "h2Main": "三位学者获 ARC Laureate Fellowship",
+      "h2Sub": "AI、纳米医学、住房政策三个方向，合计超过 1200 万澳元",
+      "h2Highlight": "超过 1200 万",
+      "lead": "12 月 22 日学校官网发布：三位学者获 2027 年度 Australian Laureate Fellowship，合计超过 1200 万澳元。",
+      "bullets": [
+        {
+          "k": "van den Hengel",
+          "v": "$4,076,869 · 让机器通过使用记忆和学习"
+        },
+        {
+          "k": "Chin-Xia Zhao",
+          "v": "$4,076,866 · T 细胞工程纳米颗粒"
+        },
+        {
+          "k": "Emma Baker",
+          "v": "$4,070,405 · 住房证据系统"
+        }
+      ],
+      "sourceQuote": "The Australian Research Council’s 2027 Australian Laureate Fellowships program has awarded more than $12 million in funding to three Adelaide University academics working in the fields of artificial intelligence, nanomedicine and housing policy.",
+      "sourceUrl": "https://adelaide.edu.au/about/news/2026/adelaide-university-academics-awarded-prestigious-australian-lau/",
+      "source": "Adelaide University News · 2026-12-22"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "图书馆放假",
+        "body": "图书馆假期安排：咨询暂停到 1 月 3 日，1 月 4 日重开。"
+      },
+      {
+        "n": "02",
+        "title": "科研经费",
+        "body": "三位学者获 Laureate Fellowship，方向是 AI、纳米医学、住房。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/25"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "阿德放假图书馆怎么开🎄",
+      "body": "假期留在阿德的同学看这条：图书馆安排出来了，顺手再说一个科研消息。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "自习去哪？带好学生卡",
+      "body": "假期 24/7 自习空间只开 Jeffrey Smart Building 1–4 层，刷 AU ID card 进，12/25 当天不开。\n\nBarr Smith Library 3 层 1 月 2 日起 24/7。八个图书馆 1/4 早 8 点重开，Waite 是 9 点。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "AI 方向拿到大额经费",
+      "body": "12/22 官网：三位学者拿到 ARC Laureate Fellowship，合计超过 1200 万澳元。\n\nAI 那位是机器学习教授 van den Hengel，做机器的记忆架构。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "假期赶东西的提醒",
+      "body": "Ask Library 咨询停到 1/3，有要问馆员的问题等开馆。线上资源 24/7 能用。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "假期你在哪自习？📚",
+      "body": "我会先把要看的资料在线下好，再决定要不要跑学校。留在阿德的扣 1～",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "阿德莱德大学：图书馆假期安排、三位学者获超 1200 万澳元研究经费",
+    "lead": "Adelaide University 官网两条：图书馆假期开放安排；三位学者获 ARC Laureate Fellowship。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "图书馆假期安排：咨询暂停到 1 月 3 日，1 月 4 日重开。",
+        "三位学者获 Laureate Fellowship，方向是 AI、纳米医学、住房。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 图书馆假期安排：1 月 4 日重开",
+        "paragraphs": [
+          "假期里线上资源照常 24/7 可用。Ask Library 咨询服务从 12 月 23 日下午 3 点起暂停，到 1 月 3 日（含当天）。",
+          "要去校园自习的同学注意：假期内的 24/7 学习空间只开 Jeffrey Smart Building 的 1–4 层，凭 AU ID card 进入，12 月 25 日当天不开放。Barr Smith Library 从 1 月 2 日起 24/7 开放，仅限 3 层。",
+          "八个图书馆 1 月 4 日早上 8 点重开，Waite 图书馆是早上 9 点。",
+          "官网原文：Ask Library service will be unavailable from 3pm, 23 December 2026 - 3 January 2027 (inclusive). Access to 24/7 library study spaces will be available via AU ID card at Jeffrey Smart Building Levels 1 – 4 only over the break (except 25 December 2026). Barr Smith Library (level 3 only) will be open 24/7 from the 2 nd of January ."
+        ],
+        "sourceHtml": "Adelaide University Library · 2026-12-23 · <a href=\"https://adelaide.edu.au/library/news-events/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 三位学者获 ARC Laureate Fellowship",
+        "paragraphs": [
+          "澳大利亚研究理事会（ARC）的 2027 年度 Australian Laureate Fellowships 向 Adelaide University 三位学者拨款超过 1200 万澳元。",
+          "机器学习教授 Anton van den Hengel 获 4,076,869 澳元，研究让机器通过使用来记忆和学习的记忆架构。Chin-Xia Zhao 教授获 4,076,866 澳元，做面向 T 细胞工程的纳米颗粒。Emma Baker 教授获 4,070,405 澳元，建立新的住房证据系统。",
+          "学校表示，它在本轮获资助机构中排进前三。想读研做科研的同学，可以按这三个方向查导师主页。",
+          "官网原文：The Australian Research Council’s 2027 Australian Laureate Fellowships program has awarded more than $12 million in funding to three Adelaide University academics working in the fields of artificial intelligence, nanomedicine and housing policy."
+        ],
+        "sourceHtml": "Adelaide University News · 2026-12-22 · <a href=\"https://adelaide.edu.au/about/news/2026/adelaide-university-academics-awarded-prestigious-australian-lau/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "阿德假期图书馆安排📚\n\n咨询服务停到 1/3。24/7 自习空间在 Jeffrey Smart Building 1–4 层，刷学生卡进，12/25 不开。Barr Smith 3 层 1/2 起 24/7。1/4 图书馆重开。\n\n留在阿德过节的扣 1～",
+        "tags": [
+          "#阿德莱德大学",
+          "#AdelaideUniversity",
+          "#阿德留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

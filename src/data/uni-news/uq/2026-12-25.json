@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-25",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "ARC 四类资助：137 个 UQ 项目共 9320 万澳元。",
+      "原住民主导的儿童心理健康项目获 500 万澳元。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "ARC 经费",
+        "data": "9320 万澳元"
+      },
+      {
+        "num": "02",
+        "title": "儿童心理健康",
+        "data": "500 万澳元"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "UQ 联合科研项目数并列全国首位",
+      "h2Sub": "ARC 四类资助共 137 个项目、9320 万澳元",
+      "h2Highlight": "9320 万",
+      "lead": "12 月 24 日 UQ 官网发布：在 ARC Linkage Projects 上并列全国首位。",
+      "bullets": [
+        {
+          "k": "Linkage",
+          "v": "并列首位 · 20 项 · $11.5M"
+        },
+        {
+          "k": "Discovery",
+          "v": "全国第 3 · 72 项 · $57M"
+        },
+        {
+          "k": "DECRA",
+          "v": "全国第 4 · 42 人 · $21.7M"
+        },
+        {
+          "k": "设备设施",
+          "v": "3 项 · $2.8M"
+        }
+      ],
+      "sourceQuote": "Across four ARC funding schemes, 137 UQ-led projects received a combined $93.2 million to advance research spanning science, engineering, health and the humanities.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-uq-1st-nationally-research-industry-and-community-partners",
+      "source": "UQ News · 2026-12-24"
+    },
+    {
+      "idx": "02",
+      "category": "科研合作",
+      "h2Main": "原住民主导的儿童心理健康研究获 500 万",
+      "h2Sub": "Adungadoo Rising 项目由 Dr Lorelle Holland 牵头",
+      "h2Highlight": "500 万",
+      "lead": "12 月 23 日 UQ 官网发布：Adungadoo Rising 项目获 MRFF 500 万澳元支持。",
+      "bullets": [
+        {
+          "k": "项目",
+          "v": "Adungadoo Rising"
+        },
+        {
+          "k": "经费",
+          "v": "$5M · Medical Research Future Fund"
+        },
+        {
+          "k": "对象",
+          "v": "原住民和托雷斯海峡岛民儿童"
+        }
+      ],
+      "sourceQuote": "The First Nations-led project Adungadoo Rising is supported by $5 million from the Medical Research Future Fund through a scheme designed to support children’s mental health and wellbeing.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-indigenous-led-research-aims-support-childrens-mental-health",
+      "source": "UQ News · 2026-12-23"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "ARC 经费",
+        "body": "ARC 四类资助：137 个 UQ 项目共 9320 万澳元。"
+      },
+      {
+        "n": "02",
+        "title": "儿童心理健康",
+        "body": "原住民主导的儿童心理健康项目获 500 万澳元。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/25"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 科研经费单出来了",
+      "body": "UQ 官网圣诞前两条研究消息，想读研的同学可以扫一眼。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "9320 万澳元怎么分",
+      "body": "137 个 UQ 项目、四类 ARC 资助。和产业合作的 Linkage 拿了 20 项，并列全国首位。\n\nDiscovery 72 项，全国第 3。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "儿童心理健康有新项目",
+      "body": "Adungadoo Rising，原住民主导，MRFF 支持 500 万澳元。\n\n读心理、公卫方向的可以留意。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "想找研究方向？",
+      "body": "项目题目里有数据中心能耗、偏远地区师资、新发疾病。\n\n我的做法是先挑感兴趣的题目，再去看牵头老师主页。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "你想做哪个方向？🔬",
+      "body": "能耗、教育还是健康？评论区聊聊～",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "昆士兰大学：ARC 四类资助拿到 9320 万澳元、儿童心理健康研究获 500 万",
+    "lead": "UQ 官网两条：ARC 资助结果汇总；原住民主导的儿童心理健康研究项目。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "ARC 四类资助：137 个 UQ 项目共 9320 万澳元。",
+        "原住民主导的儿童心理健康项目获 500 万澳元。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 UQ 联合科研项目数并列全国首位",
+        "paragraphs": [
+          "昆士兰大学在澳大利亚研究理事会（ARC）的 Linkage Projects 项目数上并列全国第一，这类项目是和政府、产业、社区一起做的研究。",
+          "四类 ARC 资助加起来，UQ 牵头的 137 个项目拿到 9320 万澳元。分项是：Linkage 20 项 1150 万；Discovery 72 项 5700 万（全国第 3）；DECRA 青年研究员 42 人 2170 万（全国第 4）；设备设施 3 项 280 万。",
+          "项目题目包括解决偏远地区学校缺老师、降低数据中心能耗、预测和管理新发疾病。另有 Kate Schroder 和 Eve McDonald-Madden 两位教授获 Laureate Fellowship，合计 783 万澳元。",
+          "官网原文：Across four ARC funding schemes, 137 UQ-led projects received a combined $93.2 million to advance research spanning science, engineering, health and the humanities."
+        ],
+        "sourceHtml": "UQ News · 2026-12-24 · <a href=\"https://news.uq.edu.au/2026-12-uq-1st-nationally-research-industry-and-community-partners\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 原住民主导的儿童心理健康研究获 500 万",
+        "paragraphs": [
+          "UQ 研究员拿到经费，和社区一起设计支持原住民及托雷斯海峡岛民儿童心理健康的办法。",
+          "项目名叫 Adungadoo Rising，由原住民主导，首席研究员是 Dr Lorelle Holland，获 Medical Research Future Fund 500 万澳元支持。内容是提供文化安全的心理健康、家庭、学校和社区支持。",
+          "官网原文：The First Nations-led project Adungadoo Rising is supported by $5 million from the Medical Research Future Fund through a scheme designed to support children’s mental health and wellbeing."
+        ],
+        "sourceHtml": "UQ News · 2026-12-23 · <a href=\"https://news.uq.edu.au/2026-12-indigenous-led-research-aims-support-childrens-mental-health\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UQ 圣诞前的两条研究消息🔬\n\nARC 四类资助：137 个项目、9320 万澳元，Linkage 项目数并列全国首位。\n原住民主导的儿童心理健康项目 Adungadoo Rising 获 500 万澳元。\n\n想读研的同学扣 1～",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

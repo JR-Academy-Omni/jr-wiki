@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-25",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "三个产业合作项目获近 800 万澳元。",
+      "18 个 Linkage 项目获超 975 万澳元。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "产业项目",
+        "data": "近 800 万澳元"
+      },
+      {
+        "num": "02",
+        "title": "Linkage 资助",
+        "data": "超 975 万澳元"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "三个产业合作项目获近 800 万澳元",
+      "h2Sub": "便携脑部扫描、AI 语音理解、生物甲烷储存",
+      "h2Highlight": "近 800 万",
+      "lead": "UNSW 官网 12 月 21 日发布：三个 CRC-P 项目获近 800 万澳元。",
+      "bullets": [
+        {
+          "k": "脑部扫描",
+          "v": "更便携的脑成像 · $3M"
+        },
+        {
+          "k": "语音",
+          "v": "提升复杂环境下 AI 的语音理解"
+        },
+        {
+          "k": "能源",
+          "v": "更安全高效地储存大量生物甲烷"
+        }
+      ],
+      "sourceQuote": "Three UNSW Sydney initiatives have received almost $8 million in funding for Cooperative Research Centre Projects (CRC-P) to work on research that will help businesses find real solutions and develop new products and technologies.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/unsw-researchers-awarded-almost-8m-to-pursue-industry-led-projects",
+      "source": "UNSW Newsroom · 2026-12-21"
+    },
+    {
+      "idx": "02",
+      "category": "科研合作",
+      "h2Main": "18 个 Linkage 项目获超 975 万澳元",
+      "h2Sub": "含急救人员减压 AI 项目、海草微生物研究",
+      "h2Highlight": "18 个",
+      "lead": "UNSW 官网 12 月 18 日发布：18 个项目获超过 975 万澳元 ARC Linkage 资助。",
+      "bullets": [
+        {
+          "k": "总额",
+          "v": "超过 $9.75M · 18 项"
+        },
+        {
+          "k": "急救人员",
+          "v": "AI 减压数字项目 · $546,086"
+        },
+        {
+          "k": "海草",
+          "v": "微生物与气候韧性 · $418,493"
+        }
+      ],
+      "sourceQuote": "Researchers have received more than $9.75 million for Linkage Projects to support initiatives developed with industry, government and community partners.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/unsw-projects-boosted-by-australian-research-council-grants",
+      "source": "UNSW Newsroom · 2026-12-18"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "产业项目",
+        "body": "三个产业合作项目获近 800 万澳元。"
+      },
+      {
+        "n": "02",
+        "title": "Linkage 资助",
+        "body": "18 个 Linkage 项目获超 975 万澳元。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/25"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 和企业在做什么",
+      "body": "UNSW 官网两条产业合作消息，工科、心理、商科的同学可以看看。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "脑扫描仪想做成便携的",
+      "body": "近 800 万澳元给了三个项目：便携脑扫描、AI 语音理解、生物甲烷储存。\n\n脑成像那个单项 300 万。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "18 个项目超 975 万",
+      "body": "ARC Linkage 资助。有帮急救人员减压的 AI 项目，也有海草微生物研究。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "找毕设灵感可以翻翻",
+      "body": "这些题目都带产业伙伴。我会先看和自己专业沾边的那一个，再查老师发过的论文。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "哪个项目你想参观？🧠",
+      "body": "脑扫描、语音 AI 还是海草？评论区说～",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW：产业合作项目获近 800 万澳元、18 个 Linkage 项目获超 975 万",
+    "lead": "UNSW 官网两条：CRC-P 产业合作项目；ARC Linkage 资助。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "三个产业合作项目获近 800 万澳元。",
+        "18 个 Linkage 项目获超 975 万澳元。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 三个产业合作项目获近 800 万澳元",
+        "paragraphs": [
+          "UNSW 三个项目拿到 Cooperative Research Centre Projects（CRC-P）近 800 万澳元，都是和企业合作做产品和技术。",
+          "三个方向分别是：更便携的脑部扫描仪、提升 AI 在复杂环境下的语音理解、更安全高效地储存大量生物甲烷。",
+          "其中心理学院 Dr Erin Goddard 和 Q-CTRL、Thaum 合作的脑成像项目获 300 万澳元，目标是不再依赖昂贵的大型磁屏蔽房。",
+          "官网原文：Three UNSW Sydney initiatives have received almost $8 million in funding for Cooperative Research Centre Projects (CRC-P) to work on research that will help businesses find real solutions and develop new products and technologies."
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-21 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/unsw-researchers-awarded-almost-8m-to-pursue-industry-led-projects\">www.unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 18 个 Linkage 项目获超 975 万澳元",
+        "paragraphs": [
+          "ARC 向 UNSW 18 个研究项目拨款超过 975 万澳元，覆盖工程、理学、艺术设计与建筑、商科几个学院。",
+          "Richard Bryant 教授获 546,086 澳元，做帮助急救人员减压的 AI 数字项目；Paul Gribben 教授获 418,493 澳元，研究微生物怎样影响受威胁海草应对气候变化的能力。其他项目还有不锈钢里的太阳能技术、地下采矿的 AI 岩土评估平台。",
+          "官网原文：Researchers have received more than $9.75 million for Linkage Projects to support initiatives developed with industry, government and community partners."
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-18 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/unsw-projects-boosted-by-australian-research-council-grants\">www.unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UNSW 两条产业合作消息🧠\n\n三个 CRC-P 项目近 800 万澳元：便携脑扫描、AI 语音、生物甲烷储存。\n18 个 Linkage 项目超 975 万澳元。\n\n对 AI 方向感兴趣的扣 1～",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
