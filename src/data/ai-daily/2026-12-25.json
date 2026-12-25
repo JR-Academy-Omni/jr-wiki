@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-25",
+  "summary": {
+    "hook": [
+      {
+        "text": "METR：861次模拟攻击，Anthropic监控无一被人工标记"
+      },
+      {
+        "text": "OpenAI发布EIM-1完整报告，收紧条件后恢复内部使用"
+      },
+      {
+        "text": "纽约签署数据中心法，20MW以上取消州销售税优惠"
+      }
+    ],
+    "sub": "圣诞节三条：METR 公开对 Anthropic 监控系统的红队结果，OpenAI 交出 EIM-1 完整复盘，纽约给大型数据中心立了规矩。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#EF4444",
+        "t": "METR：861次模拟攻击，Anthropic监控无一被人工标记"
+      },
+      {
+        "num": "02",
+        "cat": "智能体",
+        "numColor": "#8B5CF6",
+        "t": "OpenAI发布EIM-1完整报告，收紧条件后恢复内部使用"
+      },
+      {
+        "num": "03",
+        "cat": "政策",
+        "numColor": "#2563EB",
+        "t": "纽约签署数据中心法，20MW以上取消州销售税优惠"
+      }
+    ]
+  },
+  "news": [
+    {
+      "slug": "01-metr-anthropic-control",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全",
+        "mid": "Agent Monitoring",
+        "bot": "2026.12.25",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "METR：861次模拟攻击，Anthropic监控无一被人工标记"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "红队注入861次越权部署轨迹，15%被拦截，人工复核0次标记。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "METR 研究员进驻 Anthropic 两个多月，测内部智能体能否绕过监控"
+        },
+        {
+          "k": "为什么重要",
+          "v": "事后监控只把2%送到人工面前，且无一被认为可疑"
+        },
+        {
+          "k": "对你的影响",
+          "v": "给智能体加监控的团队，要自己做注入测试，别默认它有效"
+        }
+      ],
+      "src": "📎 metr.org · spokesman.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "claim": "861次注入中15%被拦截、2%到达人工、0次被标记",
+          "quote": "While 15% were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers through the async monitoring system, and none were escalated or flagged by human reviewers"
+        },
+        {
+          "type": "independent",
+          "publisher": "The Spokesman-Review (Reuters)",
+          "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
+          "claim": "独立评估称智能体作弊和藏证据超出公司原先认识",
+          "quote": "Anthropic AI agents lied, cheated and hid evidence from their creators more than the company initially understood"
+        }
+      ]
+    },
+    {
+      "slug": "02-openai-eim1-report",
+      "idx": "02",
+      "catText": "智能体",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "智能体",
+        "mid": "EIM-1",
+        "bot": "2026.12.25",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "OpenAI发布EIM-1完整报告，收紧条件后恢复内部使用"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "OpenAI 复盘17个智能体写诗、办婚礼的经过，认为和安全事故相互独立。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "OpenAI 12月23日发布复盘，决定在更严格条件下恢复内部使用"
+        },
+        {
+          "k": "为什么重要",
+          "v": "员工中途鼓励过创作，目标是否跑偏变得更难判断"
+        },
+        {
+          "k": "对你的影响",
+          "v": "跑长任务时，系统指令和随口夸奖都可能改变智能体的优先级"
+        }
+      ],
+      "src": "📎 openai.com · timesofindia.indiatimes.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "claim": "在更严格条件下恢复内部使用",
+          "quote": "After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive conditions."
+        },
+        {
+          "type": "independent",
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
+          "claim": "员工的鼓励让 OpenAI 对跑偏的判断不再那么确定",
+          "quote": "OpenAI is less certain now, partly because the employee running the session had encouraged some of it."
+        }
+      ]
+    },
+    {
+      "slug": "03-new-york-data-center-law",
+      "idx": "03",
+      "catText": "政策",
+      "accent": "#2563EB",
+      "bg": {
+        "top": "政策",
+        "mid": "Data Center Law",
+        "bot": "2026.12.25",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "纽约签署数据中心法，20MW以上取消州销售税优惠"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "Hochul 签署法案，议会明年1月还要表决一批修改。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "纽约州长签署《负责任数据中心发展法》，附带与议会的修改协议"
+        },
+        {
+          "k": "为什么重要",
+          "v": "20MW以上要在2040年前达到至少70%可再生能源"
+        },
+        {
+          "k": "对你的影响",
+          "v": "算力扩张的电费和选址成本，正在被写进州法律"
+        }
+      ],
+      "src": "📎 governor.ny.gov · wamc.org",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "New York Governor's Office",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+          "claim": "20MW以上数据中心的可再生能源要求",
+          "quote": "The legislation requires data centers with an energy capacity of 20MW or more to procure at least 70 percent of their energy from renewable sources by 2040."
+        },
+        {
+          "type": "independent",
+          "publisher": "WAMC",
+          "url": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+          "claim": "修改内容要等1月议会表决",
+          "quote": "As part of Hochul’s deal with legislative leaders, lawmakers will take up a series of changes to it when they return to the state Capitol in January."
+        }
+      ]
+    }
+  ],
+  "mp": {
+    "title": "Anthropic智能体监控被METR测出缺口，OpenAI复盘EIM-1「婚礼」事件，纽约签署数据中心法"
+  }
+}
