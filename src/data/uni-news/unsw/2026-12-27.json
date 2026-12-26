@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-27",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "官网 两条消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "MRFF 近 330 万澳元：儿童脑癌与膝关节术后感染研究。",
+      "研究者呼吁把智力障碍健康内容放进医护专业教学。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "医学经费",
+        "data": "近 330 万澳元"
+      },
+      {
+        "num": "02",
+        "title": "医护课程",
+        "data": "智力障碍健康"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "科研合作",
+      "h2Main": "两个医学研究项目获近 330 万澳元",
+      "h2Sub": "儿童脑癌 CAR-T 研究与膝关节术后感染试验",
+      "h2Highlight": "近 330 万",
+      "lead": "UNSW 官网 12 月 22 日发布：两个项目获 MRFF 近 330 万澳元。",
+      "bullets": [
+        {
+          "k": "脑癌研究",
+          "v": "$1,786,000 · CAR-T"
+        },
+        {
+          "k": "感染试验",
+          "v": "$1.5M · PIVOT"
+        },
+        {
+          "k": "试验规模",
+          "v": "8384 名患者 · 32 家医院"
+        }
+      ],
+      "sourceQuote": "UNSW researchers have secured almost $3.3 million from the Medical Research Future Fund (MRFF) to advance a promising treatment for childhood brain cancer and investigate ways to reduce infection risk following knee replacement surgery.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/unsw-researchers-awarded-3-3-million-for-cancer-and-surgical-research",
+      "source": "UNSW Newsroom · 2026-12-22"
+    },
+    {
+      "idx": "02",
+      "category": "学位课程",
+      "h2Main": "研究者呼吁医护课程补上智力障碍健康内容",
+      "h2Sub": "UNSW 研究者关注医学与护理教育",
+      "h2Highlight": "医护课程",
+      "lead": "UNSW 官网 12 月 22 日发布：研究者呼吁医护教育纳入智力障碍健康。",
+      "bullets": [
+        {
+          "k": "人群",
+          "v": "澳洲约 56 万人"
+        },
+        {
+          "k": "2016 年研究",
+          "v": "整个学位平均 3 小时教学"
+        },
+        {
+          "k": "建议",
+          "v": "融入现有课程与实习"
+        }
+      ],
+      "sourceQuote": "UNSW researchers are calling for intellectual disability health to be more consistently embedded in health education to help prepare the next generation of health professionals.",
+      "sourceUrl": "https://www.unsw.edu.au/newsroom/news/2026/12/people-intellectual-disability-let-down-health-system-what-can-be-done",
+      "source": "UNSW Newsroom · 2026-12-22"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "医学经费",
+        "body": "MRFF 近 330 万澳元：儿童脑癌与膝关节术后感染研究。"
+      },
+      {
+        "n": "02",
+        "title": "医护课程",
+        "body": "研究者呼吁把智力障碍健康内容放进医护专业教学。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/27"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 医学方向两条",
+      "body": "UNSW 官网 12 月 22 日的两条消息：一条是研究经费，一条聊医护课程。读医学、护理、公卫的可以看看。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "近 330 万研究经费",
+      "body": "MRFF 给了两个项目：儿童脑癌的 CAR-T 研究 178.6 万澳元，膝关节术后感染试验 150 万澳元。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "医护课里缺了什么",
+      "body": "2016 年的研究发现，澳洲医学和护理学生整个学位里，关于智力障碍人群健康的教学平均只有 3 小时。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "实习时可以多留意",
+      "body": "研究者建议把相关内容放进现有案例和实习。我会想想，问诊时换成简单的话和图片该怎么说。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "你们课上讲过吗？",
+      "body": "医学护理的同学，课程里有讲过怎么和智力障碍患者沟通吗？评论区聊聊～",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW：医学研究获近 330 万澳元，学者呼吁医护课程补短板",
+    "lead": "UNSW 官网两条：MRFF 医学研究经费；智力障碍健康教育。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "MRFF 近 330 万澳元：儿童脑癌与膝关节术后感染研究。",
+        "研究者呼吁把智力障碍健康内容放进医护专业教学。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 两个医学研究项目获近 330 万澳元",
+        "paragraphs": [
+          "UNSW 研究者从澳洲医学研究未来基金（MRFF）拿到近 330 万澳元，支持两个项目：儿童脑癌研究，以及膝关节置换手术后的感染风险研究。",
+          "其中 178.6 万澳元用于弥漫性中线胶质瘤（DMG）的 CAR-T 免疫疗法研究，由 A/Prof. Maria Tsoli 牵头。官网介绍，脑癌方向使用 CAR-T 目前仍处于实验阶段。",
+          "另外 150 万澳元用于 PIVOT 试验，由 A/Prof. Giovanni Ferreira 牵头，计划在全国 32 家医院招募 8384 名患者，比较术中骨内注射万古霉素能否降低感染率。",
+          "官网原文：UNSW researchers have secured almost $3.3 million from the Medical Research Future Fund (MRFF) to advance a promising treatment for childhood brain cancer and investigate ways to reduce infection risk following knee replacement surgery."
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-22 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/unsw-researchers-awarded-3-3-million-for-cancer-and-surgical-research\">www.unsw.edu.au</a>"
+      },
+      {
+        "h2": "02 研究者呼吁医护课程补上智力障碍健康内容",
+        "paragraphs": [
+          "UNSW 官网这篇文章提到，澳洲约有 56 万人有智力障碍，他们使用医疗服务的比例高于普通人群。",
+          "UNSW 牵头的一项 2016 年研究发现，澳洲医学和护理学生在整个学位期间，关于这一人群健康需求的教学平均只有 3 小时。研究者 Dr Jenna Zhao 认为此后变化不大。",
+          "她建议不一定要新增课程，可以改造现有内容，例如在糖尿病或肾病的教学案例里加入有智力障碍的患者；澳洲政府卫生部门也已制定相关能力框架。",
+          "官网原文：UNSW researchers are calling for intellectual disability health to be more consistently embedded in health education to help prepare the next generation of health professionals."
+        ],
+        "sourceHtml": "UNSW Newsroom · 2026-12-22 · <a href=\"https://www.unsw.edu.au/newsroom/news/2026/12/people-intellectual-disability-let-down-health-system-what-can-be-done\">www.unsw.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UNSW 医学方向两条🧠\n\nMRFF 近 330 万澳元：儿童脑癌研究、膝关节术后感染试验。\n还有研究者呼吁医护课程补上智力障碍健康内容。\n\n读医护的同学课上讲过吗？",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
