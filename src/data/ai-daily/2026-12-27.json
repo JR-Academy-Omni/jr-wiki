@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-27",
+  "summary": {
+    "hook": [
+      {
+        "text": "印度发布AI监管咨询稿，问智能体越权谁负责"
+      },
+      {
+        "text": "ChatGPT能生成音效配乐，付费套餐可用"
+      },
+      {
+        "text": "ProgramBench Pro最高分69.1，自测不等于做对"
+      }
+    ],
+    "sub": "今天三条：智能体的责任和验收都被摆上台面，ChatGPT多了生成声音的能力。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "监管",
+        "numColor": "#EF4444",
+        "t": "印度发布AI监管咨询稿，问智能体越权谁负责"
+      },
+      {
+        "num": "02",
+        "cat": "产品",
+        "numColor": "#8B5CF6",
+        "t": "ChatGPT能生成音效配乐，付费套餐可用"
+      },
+      {
+        "num": "03",
+        "cat": "评测",
+        "numColor": "#2563EB",
+        "t": "ProgramBench Pro最高分69.1，自测不等于做对"
+      }
+    ]
+  },
+  "mp": {
+    "title": "印度问AI智能体越权谁负责，ChatGPT能生成声音，重做软件评测最高69.1分"
+  },
+  "news": [
+    {
+      "slug": "01-india-ai-consultation",
+      "idx": "01",
+      "catText": "监管",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "监管",
+        "mid": "MeitY",
+        "bot": "2026.12.27",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "印度发布AI监管咨询稿，问智能体越权谁负责"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "意见收到2027年1月31日，目前没有新义务。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "印度MeitY发布20页AI监管咨询稿，共26个问题"
+        },
+        {
+          "k": "为什么重要",
+          "v": "智能体支付、分享数据、给授权时，责任怎么分被正式提出"
+        },
+        {
+          "k": "对你的影响",
+          "v": "上线智能体前检查权限可撤销、操作日志和人工确认"
+        }
+      ],
+      "src": "📎 meity.gov.in · ppc.land",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "MeitY",
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+          "claim": "智能体相关的责任原则",
+          "quote": "Legal responsibility must remain traceable to the person or entity granting or exercising authority."
+        },
+        {
+          "type": "independent",
+          "publisher": "PPC Land",
+          "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+          "claim": "意见征集截止日，目前无变化",
+          "quote": "Nothing changes for now: comments are open until January 31, 2027, and the ministry has not said what it will do afterwards."
+        }
+      ]
+    },
+    {
+      "slug": "02-chatgpt-sound-generation",
+      "idx": "02",
+      "catText": "产品",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "产品",
+        "mid": "ChatGPT",
+        "bot": "2026.12.27",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "ChatGPT能生成音效配乐，付费套餐可用"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "网页和桌面端可用，目前没有API。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "ChatGPT和Codex可按文字生成音效、环境声、纯音乐和语音"
+        },
+        {
+          "k": "为什么重要",
+          "v": "做视频和游戏可以直接在项目里配声音"
+        },
+        {
+          "k": "对你的影响",
+          "v": "不能唱歌、不能克隆声音，做产品集成还没有API"
+        }
+      ],
+      "src": "📎 help.openai.com · thenextweb.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "claim": "可用范围",
+          "quote": "Sound generation is available globally on all paid ChatGPT plans on web and desktop."
+        },
+        {
+          "type": "independent",
+          "publisher": "TNW",
+          "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+          "claim": "套餐要求和限制",
+          "quote": "It needs a paid plan from Go up and Work mode on web or desktop. It cannot make songs with vocals, copy artists or edit uploaded audio, and output carries a SynthID watermark."
+        }
+      ]
+    },
+    {
+      "slug": "03-programbench-pro",
+      "idx": "03",
+      "catText": "评测",
+      "accent": "#2563EB",
+      "bg": {
+        "top": "评测",
+        "mid": "ProgramBench",
+        "bot": "2026.12.27",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "ProgramBench Pro最高分69.1，自测不等于做对"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "自测平均通过97.2%，实际平均分46.0。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "新评测让智能体8小时重做37个应用，最高69.1分"
+        },
+        {
+          "k": "为什么重要",
+          "v": "自测通过不代表功能和原软件一致"
+        },
+        {
+          "k": "对你的影响",
+          "v": "验收用例自己从使用场景写，别只看测试全绿"
+        }
+      ],
+      "src": "📎 arxiv.org · aiweekly.co",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.33947",
+          "claim": "最高分与低分模型数",
+          "quote": "Across 21 model-effort combinations of 11 frontier models, the best score is 69.1, and 7 models score below 35 at their best configurations"
+        },
+        {
+          "type": "independent",
+          "publisher": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/programbench-pro-top-coding-agent-hits-691-rebuilding-37-gui-apps",
+          "claim": "自测与实际得分差距",
+          "quote": "Mean reported self-test pass rate across runs is 97.2%; the actual mean task score is 46.0."
+        }
+      ]
+    }
+  ]
+}
