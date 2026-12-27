@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-28",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "官网 两条消息",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "农业科学本科 2027 年改版。",
+      "节日里不花钱也能帮到别人。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "农科改版",
+        "data": "2027 S1"
+      },
+      {
+        "num": "02",
+        "title": "假期生活",
+        "data": "志愿服务"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "学位课程",
+      "h2Main": "农业科学本科 2027 年改版",
+      "h2Sub": "设作物科学和动物科学两个方向",
+      "h2Highlight": "2027 年",
+      "lead": "UQ 官网 12 月 17 日发布：改版后的农业科学本科从 2027 年第一学期开始。",
+      "bullets": [
+        {
+          "k": "开始时间",
+          "v": "2027 年第一学期"
+        },
+        {
+          "k": "专业方向",
+          "v": "作物科学 / 动物科学"
+        },
+        {
+          "k": "实践环节",
+          "v": "实地考察 · 行业活动"
+        }
+      ],
+      "sourceQuote": "From Semester 1 2027, the refreshed program places greater emphasis on emerging technologies, sustainability and biosecurity, and will offer specialist pathways in Crop Science and Animal Science.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-future-focused-agricultural-science-degree-uq-2027",
+      "source": "UQ News · 2026-12-17"
+    },
+    {
+      "idx": "02",
+      "category": "校园生活",
+      "h2Main": "手头紧，节日里也能帮到别人",
+      "h2Sub": "志愿服务、慈善商店、一起吃顿饭",
+      "h2Highlight": "帮到别人",
+      "lead": "UQ 官网 12 月 21 日文章：不花额外的钱也有办法表达善意。",
+      "bullets": [
+        {
+          "k": "出时间",
+          "v": "做志愿者"
+        },
+        {
+          "k": "买礼物",
+          "v": "逛慈善商店"
+        },
+        {
+          "k": "约饭",
+          "v": "邀请独自过节的人"
+        }
+      ],
+      "sourceQuote": "Not all generosity requires extra financial outlay.",
+      "sourceUrl": "https://news.uq.edu.au/2026-12-more-australians-say-they-cant-afford-give-charity-yet-money-isnt-only-way-help",
+      "source": "UQ News · 2026-12-21"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "农科改版",
+        "body": "2027 年第一学期起，分作物科学和动物科学两个方向。"
+      },
+      {
+        "n": "02",
+        "title": "假期生活",
+        "body": "做志愿者、逛慈善商店、约独自过节的人吃饭。"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理",
+      "badge": "12/28"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 假期两条消息",
+      "body": "农科本科要改版了，还有一篇讲节日里怎么不花钱帮人。\n\n在布里斯班过假期的，往后翻👉",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UQ 农科 2027 改版",
+      "body": "12-17 官网发的：Bachelor of Agricultural Science 从 2027 年第一学期换新版，方向分 Crop Science 和 Animal Science。\n\n想学农又喜欢数据的，可以去课程页看看🌱",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "课上会接触什么",
+      "body": "新版更看重新兴技术、可持续和生物安全，还有实地考察、行业活动和工作融合式学习。\n\n我自己会先对比一下两个方向的课表再决定。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "假期做点小事",
+      "body": "钱包紧的话可以出点时间：做志愿者、逛慈善商店，或者喊一个独自过节的朋友吃饭。\n\n捐旧物记得先问店里收不收。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "你假期怎么过？",
+      "body": "留在布里斯班的同学，这周有什么安排？评论区聊聊～",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ：农业科学本科 2027 年改版，假期不花钱也能帮人",
+    "lead": "UQ 官网两条：农业科学本科改版；节日里的几种善意做法。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "农业科学本科 2027 年第一学期起改版。",
+        "节日里不花额外的钱也能帮到别人。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 农业科学本科 2027 年改版",
+        "paragraphs": [
+          "昆士兰大学改版了农业科学本科（Bachelor of Agricultural Science），从 2027 年第一学期开始实行。",
+          "新版更看重新兴技术、可持续发展和生物安全，设两个专业方向：作物科学（Crop Science）和动物科学（Animal Science）。农业与食品可持续学院院长 Sagadevan Mundree 教授提到，毕业生需要懂数字技术、数据分析和基于数据的决策。",
+          "实践部分包括实地考察、行业交流活动和工作融合式学习（work-integrated learning）。学费和入学要求这篇新闻没有写，申请前请到 UQ 官网课程页核对。",
+          "官网原文：From Semester 1 2027, the refreshed program places greater emphasis on emerging technologies, sustainability and biosecurity, and will offer specialist pathways in Crop Science and Animal Science."
+        ],
+        "sourceHtml": "UQ News · 2026-12-17 · <a href=\"https://news.uq.edu.au/2026-12-future-focused-agricultural-science-degree-uq-2027\">news.uq.edu.au</a>"
+      },
+      {
+        "h2": "02 手头紧，节日里也能帮到别人",
+        "paragraphs": [
+          "UQ 官网 12 月 21 日的一篇文章谈到：和去年同期相比，更多澳洲人感到经济吃紧。文章提到，不花额外的钱也能在节日里帮到别人。",
+          "几个做法：抽一到几个小时做志愿者，不少慈善机构会办礼物募集或圣诞午餐；去慈善商店买二手礼物；邀请身边没有家人在附近的人一起吃顿饭。",
+          "文章也提醒，捐旧物要捐干净、质量好的，12 月底到 1 月不少慈善商店捐赠爆仓，去之前先问清楚收什么、几点收。",
+          "官网原文：Not all generosity requires extra financial outlay."
+        ],
+        "sourceHtml": "UQ News · 2026-12-21 · <a href=\"https://news.uq.edu.au/2026-12-more-australians-say-they-cant-afford-give-charity-yet-money-isnt-only-way-help\">news.uq.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "UQ 官网两条，假期慢慢看🌿\n\n农业科学本科 2027 年第一学期改版，分作物科学和动物科学。\n还有一篇讲节日里怎么不花钱帮人：做志愿者、逛慈善商店、约独自过节的人吃饭。\n\n对农科感兴趣的扣 1～",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
