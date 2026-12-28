@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-29",
+ "summary": {
+  "hook": [
+   {
+    "text": "中国AI法草案首次提请审议，共81条"
+   },
+   {
+    "text": "新加坡起诉Megaspeed，涉576台英伟达服务器"
+   },
+   {
+    "text": "SK海力士提前量产8层HBM4E"
+   }
+  ],
+  "sub": "今天三条：AI立法、芯片流向追责、下一代AI内存。",
+  "items": [
+   {
+    "num": "01",
+    "cat": "立法",
+    "numColor": "#EF4444",
+    "t": "中国AI法草案首次提请审议，共81条"
+   },
+   {
+    "num": "02",
+    "cat": "合规",
+    "numColor": "#F59E0B",
+    "t": "新加坡起诉Megaspeed，涉576台英伟达服务器"
+   },
+   {
+    "num": "03",
+    "cat": "芯片",
+    "numColor": "#2563EB",
+    "t": "SK海力士提前量产8层HBM4E"
+   }
+  ]
+ },
+ "news": [
+  {
+   "slug": "01-china-ai-law-draft",
+   "idx": "01",
+   "catText": "立法",
+   "accent": "#EF4444",
+   "bg": {
+    "top": "立法",
+    "mid": "新华社",
+    "bot": "2026.12.29",
+    "topRight": ""
+   },
+   "title": [
+    {
+     "text": "中国AI法草案首次提请审议，共81条"
+    }
+   ],
+   "oneline": [
+    {
+     "text": "只是一审，还没通过。"
+    }
+   ],
+   "bullets": [
+    {
+     "k": "发生了什么",
+     "v": "12月28日，人工智能法草案提请全国人大常委会初次审议，共6章81条"
+    },
+    {
+     "k": "为什么重要",
+     "v": "分级分类治理、关键AI特别规定和法律责任写进了草案"
+    },
+    {
+     "k": "对你的影响",
+     "v": "做面向中国市场的AI产品，先盯草案全文和分级标准"
+    }
+   ],
+   "src": "📎 gmw.cn（新华社稿） · resultsense.com",
+   "sourceEvidence": [
+    {
+     "type": "primary",
+     "publisher": "新华网（光明网转载）",
+     "url": "https://legal.gmw.cn/2026-12/28/content_39178387.htm",
+     "claim": "草案提请初次审议",
+     "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。"
+    },
+    {
+     "type": "primary",
+     "publisher": "新华网（光明网转载）",
+     "url": "https://legal.gmw.cn/2026-12/28/content_39178387.htm",
+     "claim": "治理机制",
+     "quote": "建立分级分类治理机制以及科学有效、动态适应的监管体系，提出人工智能伦理准则和安全治理的一般规定，对关键人工智能的治理作出特别规定。"
+    },
+    {
+     "type": "independent",
+     "publisher": "Resultsense",
+     "url": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/",
+     "claim": "全文与后续审议时间未知",
+     "quote": "Neither Reuters nor RTHK says when the full text will be published or how many further readings are expected."
+    }
+   ]
+  },
+  {
+   "slug": "02-singapore-megaspeed-charge",
+   "idx": "02",
+   "catText": "合规",
+   "accent": "#F59E0B",
+   "bg": {
+    "top": "合规",
+    "mid": "SPF",
+    "bot": "2026.12.29",
+    "topRight": ""
+   },
+   "title": [
+    {
+     "text": "新加坡起诉Megaspeed，涉576台英伟达服务器"
+    }
+   ],
+   "oneline": [
+    {
+     "text": "这是指控，法院尚未判决。"
+    }
+   ],
+   "bullets": [
+    {
+     "k": "发生了什么",
+     "v": "新加坡警方起诉Megaspeed，指其合谋非法转移576台服务器，价值约1.6184亿美元"
+    },
+    {
+     "k": "为什么重要",
+     "v": "它是本案第七家被起诉的公司，另有5名个人被起诉"
+    },
+    {
+     "k": "对你的影响",
+     "v": "采购和转售GPU服务器，要留好最终用户和去向记录"
+    }
+   ],
+   "src": "📎 police.gov.sg · aljazeera.com",
+   "sourceEvidence": [
+    {
+     "type": "primary",
+     "publisher": "Singapore Police Force",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+     "claim": "指控内容",
+     "quote": "Megaspeed has been charged with conspiring with another company, Aperia International Pte Ltd (“ Aperia ”), to illegally transfer 576 servers containing Nvidia chips (valued at approximately USD 161.84 million), to Superphi Pte Ltd"
+    },
+    {
+     "type": "independent",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+     "claim": "新加坡是首个对其提起刑事程序的地区",
+     "quote": "The charges announced on Monday make Singapore the first jurisdiction to bring criminal proceedings against Megaspeed International"
+    }
+   ]
+  },
+  {
+   "slug": "03-sk-hynix-hbm4e",
+   "idx": "03",
+   "catText": "芯片",
+   "accent": "#2563EB",
+   "bg": {
+    "top": "芯片",
+    "mid": "SK hynix",
+    "bot": "2026.12.29",
+    "topRight": ""
+   },
+   "title": [
+    {
+     "text": "SK海力士提前量产8层HBM4E"
+    }
+   ],
+   "oneline": [
+    {
+     "text": "先量产32GB的8层版，客户和出货量没公布。"
+    }
+   ],
+   "bullets": [
+    {
+     "k": "发生了什么",
+     "v": "SK海力士12月27日宣布完成HBM4E开发并开始量产8层版"
+    },
+    {
+     "k": "为什么重要",
+     "v": "公司称单引脚速率超16Gbps，能效比HBM4高20%以上"
+    },
+    {
+     "k": "对你的影响",
+     "v": "短期内别指望云上GPU因此降价，客户认证还没走完"
+    }
+   ],
+   "src": "📎 news.skhynix.com · koreaherald.com",
+   "sourceEvidence": [
+    {
+     "type": "primary",
+     "publisher": "SK hynix",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+     "claim": "完成开发并开始量产",
+     "quote": "announced today that it has completed the development of ‘HBM4E,’ its next-generation, ultra-high-performance DRAM for AI, and has started mass production."
+    },
+    {
+     "type": "primary",
+     "publisher": "SK hynix",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+     "claim": "性能数据",
+     "quote": "With industry-leading data processing speeds of over 16Gbps per pin and over 20% better power efficiency"
+    },
+    {
+     "type": "independent",
+     "publisher": "The Korea Herald (Yonhap)",
+     "url": "https://www.koreaherald.com/article/10980844",
+     "claim": "三星计划明年上半年量产",
+     "quote": "Samsung said during an earnings conference call in October that it plans to begin mass producing HBM4E in the first half of next year"
+    }
+   ]
+  }
+ ],
+ "mp": {
+  "title": "中国AI法草案首审共81条，新加坡起诉Megaspeed，SK海力士量产HBM4E"
+ }
+}
