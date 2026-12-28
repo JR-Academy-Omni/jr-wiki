@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-29",
+  "school": "adelaide",
+  "summary": {
+    "hookMain": "阿德莱德大学",
+    "hookSub": "2027 关键日期和四件事",
+    "hookSubHighlight": "2027",
+    "subLines": [
+      "2 月 8 日 Orientation，2 月 22 日开课，3 月 26 日 Census。",
+      "7 月 26 日 Orientation，8 月 2 日开课，9 月 3 日 Census。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "S1 日期",
+        "data": "2/22 开课"
+      },
+      {
+        "num": "02",
+        "title": "S2 日期",
+        "data": "8/2 开课"
+      },
+      {
+        "num": "03",
+        "title": "选课规则",
+        "data": "Census 后仍收费"
+      },
+      {
+        "num": "04",
+        "title": "签证提醒",
+        "data": "OSHC 全程有效"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "课程 · 校历",
+      "h2Main": "2027 第一学期：2 月 8 日 Orientation，3 月 26 日 Census",
+      "h2Sub": "开课、选课截止、退课和考试周",
+      "h2Highlight": "3 月 26 日",
+      "lead": "Adelaide University 学年日历已列出 2027 年第一学期日期：2 月 22 日开课，3 月 26 日 Census。",
+      "bullets": [
+        {
+          "k": "Orientation",
+          "v": "2 月 8 日（周一）"
+        },
+        {
+          "k": "开课",
+          "v": "2 月 22 日"
+        },
+        {
+          "k": "选课 / Census",
+          "v": "3 月 5 日截止选课，3 月 26 日 Census"
+        },
+        {
+          "k": "考试周",
+          "v": "6 月 7 日 – 6 月 20 日"
+        }
+      ],
+      "sourceQuote": "Mon 8 Feb Orientation; Mon 22 Feb Start of Teaching; Fri 5 Mar Enrol by date; Fri 26 Mar Census date; Fri 9 Apr Withdrawal not Fail (W) date; Fri 7 May Withdrawal Fail (WF) date; Mon 7 Jun - Sun 20 Jun Exam period",
+      "sourceUrl": "https://adelaide.edu.au/students/manage-study/academic-calendar/",
+      "source": "Adelaide University Academic Calendar · 页面未标发布日期"
+    },
+    {
+      "idx": "02",
+      "category": "课程 · 校历",
+      "h2Main": "2027 第二学期：7 月 26 日 Orientation，9 月 3 日 Census",
+      "h2Sub": "年中入学的同学看这组",
+      "h2Highlight": "9 月 3 日",
+      "lead": "第二学期 8 月 2 日开课，Census 是 9 月 3 日，考试周 11 月 15 日到 28 日。",
+      "bullets": [
+        {
+          "k": "Orientation",
+          "v": "7 月 26 日（周一）"
+        },
+        {
+          "k": "开课",
+          "v": "8 月 2 日"
+        },
+        {
+          "k": "选课 / Census",
+          "v": "8 月 13 日截止选课，9 月 3 日 Census"
+        },
+        {
+          "k": "考试周",
+          "v": "11 月 15 日 – 11 月 28 日"
+        }
+      ],
+      "sourceQuote": "Mon 26 July Orientation; Mon 2 Aug Start of Teaching; Fri 13 Aug Enrol by date; Fri 3 Sep Census date; Fri 17 Sep Withdrawal not Fail (W) date; Mon 27 Sep - Fri 8 Oct Mid-semester break; Mon 15 Nov - Sun 28 Nov Exam period; Tues 14 Dec Primary grade release",
+      "sourceUrl": "https://adelaide.edu.au/students/manage-study/academic-calendar/",
+      "source": "Adelaide University Academic Calendar · 页面未标发布日期"
+    },
+    {
+      "idx": "03",
+      "category": "课程 · 学费",
+      "h2Main": "选课规则：开课前要选好，Census 后退课照样收费",
+      "h2Sub": "国际生能在线选课就在抵达前完成",
+      "h2Highlight": "Census",
+      "lead": "学校选课页写明：必须在开课前选课；Census date 之后退课，费用照付。",
+      "bullets": [
+        {
+          "k": "时间",
+          "v": "开课前完成选课"
+        },
+        {
+          "k": "国际生",
+          "v": "能在线办就在抵达前办，或 Orientation Week 找人帮忙"
+        },
+        {
+          "k": "Census 之后",
+          "v": "退课仍需付费"
+        }
+      ],
+      "sourceQuote": "Enrol online before you arrive if you can, or get help during Orientation Week. You must enrol before classes start. ... If you drop a course after the census date, you still pay for it.",
+      "sourceUrl": "https://adelaide.edu.au/students/manage-study/enrolment/enrol/",
+      "source": "Adelaide University Enrol · 页面未标发布日期"
+    },
+    {
+      "idx": "04",
+      "category": "签证",
+      "h2Main": "学生签证：续签要在到期前办，OSHC 要覆盖整个签证期",
+      "h2Sub": "延长学习的同学先核对签证要求",
+      "h2Highlight": "到期前",
+      "lead": "学校的学生签证页提醒：护照和签证保持有效，OSHC 要覆盖签证全程。",
+      "bullets": [
+        {
+          "k": "续签",
+          "v": "到期前申请"
+        },
+        {
+          "k": "保险",
+          "v": "整个签证期持有有效 OSHC"
+        },
+        {
+          "k": "后果",
+          "v": "不合规可能导致 CoE 被取消，进而影响签证"
+        }
+      ],
+      "sourceQuote": "Keep your passport and visa current, and apply for renewals before they expire. ... Hold valid Overseas Student Health Cover (OSHC) for the entire duration of your visa. ... If you do not comply with the above requirements your Confirmation of Enrolment (CoE) may be cancelled by the University, which may result in the cancellation of your student visa by the Department of Home Affairs.",
+      "sourceUrl": "https://adelaide.edu.au/students/student-services/international-student/your-student-visa/",
+      "source": "Adelaide University International Students · 页面未标发布日期"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网四条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "S1 日期",
+        "body": "2 月 8 日 Orientation，2 月 22 日开课，3 月 26 日 Census。"
+      },
+      {
+        "n": "02",
+        "title": "S2 日期",
+        "body": "7 月 26 日 Orientation，8 月 2 日开课，9 月 3 日 Census。"
+      },
+      {
+        "n": "03",
+        "title": "选课规则",
+        "body": "开课前要选好课；Census 之后退课照样收费。"
+      },
+      {
+        "n": "04",
+        "title": "签证提醒",
+        "body": "签证续签要在到期前办，OSHC 覆盖签证全程。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯",
+      "badge": "12/29"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "阿德2027关键日期📅",
+      "body": "趁假期把阿德明年的日期记进日历：两个学期的开课和 Census，加上选课、签证两件事。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "第一学期这几天要记",
+      "body": "2/8 Orientation，2/22 开课。\n\n3/5 选课截止，3/26 Census，6/7–6/20 考试周。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "第二学期日期在这",
+      "body": "7/26 Orientation，8/2 开课，9/3 Census。\n\n考试周 11/15–11/28，订回国机票前先对一下。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "Census后退课还收费",
+      "body": "学校选课页写得很直接：开课前要选好课，Census date 之后退掉的课照样付费。\n\n每门课的日期在 myEnrolment 里查。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "签证和OSHC别忘了",
+      "body": "续签要在到期前申请，OSHC 要覆盖整个签证期。\n\n我会先把 Census 和签证到期日一起设提醒⏰ 你们用什么记？评论区聊聊。",
+      "tags": "#阿德莱德大学 #AdelaideUniversity #阿德留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "阿德莱德大学 2027 关键日期：开课、Census、选课和签证提醒",
+    "lead": "整理自 Adelaide University 官网的学年日历、选课页和学生签证页。",
+    "quickview": {
+      "title": "四条速览",
+      "items": [
+        "2 月 8 日 Orientation，2 月 22 日开课，3 月 26 日 Census。",
+        "7 月 26 日 Orientation，8 月 2 日开课，9 月 3 日 Census。",
+        "开课前要选好课；Census 之后退课照样收费。",
+        "签证续签要在到期前办，OSHC 覆盖签证全程。"
+      ]
+    },
+    "meta": {
+      "readTime": "4 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 2027 第一学期：2 月 8 日 Orientation，3 月 26 日 Census",
+        "paragraphs": [
+          "学校学年日历的 2027 年部分已经列出两个学期的日期。第一学期 Orientation 是 2 月 8 日（周一），2 月 22 日开课。",
+          "三个容易混的日期：3 月 5 日是 Enrol by date（选课截止），3 月 26 日是 Census date，4 月 9 日是 Withdrawal not Fail（W）日期，5 月 7 日是 Withdrawal Fail（WF）日期。",
+          "期中假期是 4 月 19 日到 4 月 30 日，考试周是 6 月 7 日到 6 月 20 日，7 月 6 日出主要成绩。学校另有 Study Period 等其他时段，日期不同，以自己课程在 myEnrolment 里显示的为准。",
+          "官网原文：Mon 8 Feb Orientation; Mon 22 Feb Start of Teaching; Fri 5 Mar Enrol by date; Fri 26 Mar Census date; Fri 9 Apr Withdrawal not Fail (W) date; Fri 7 May Withdrawal Fail (WF) date; Mon 7 Jun - Sun 20 Jun Exam period"
+        ],
+        "sourceHtml": "Adelaide University Academic Calendar · 页面未标发布日期 · <a href=\"https://adelaide.edu.au/students/manage-study/academic-calendar/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "02 2027 第二学期：7 月 26 日 Orientation，9 月 3 日 Census",
+        "paragraphs": [
+          "第二学期 7 月 26 日 Orientation，8 月 2 日开课。8 月 13 日是选课截止，9 月 3 日是 Census date，9 月 17 日是 W 日期。",
+          "期中假期 9 月 27 日到 10 月 8 日，考试周 11 月 15 日到 28 日，12 月 14 日出主要成绩。打算假期回国的同学，订机票前先对一下考试周。",
+          "官网原文：Mon 26 July Orientation; Mon 2 Aug Start of Teaching; Fri 13 Aug Enrol by date; Fri 3 Sep Census date; Fri 17 Sep Withdrawal not Fail (W) date; Mon 27 Sep - Fri 8 Oct Mid-semester break; Mon 15 Nov - Sun 28 Nov Exam period; Tues 14 Dec Primary grade release"
+        ],
+        "sourceHtml": "Adelaide University Academic Calendar · 页面未标发布日期 · <a href=\"https://adelaide.edu.au/students/manage-study/academic-calendar/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "03 选课规则：开课前要选好，Census 后退课照样收费",
+        "paragraphs": [
+          "学校给国际生的建议是：能在线选课就在抵达前完成，办不了就在 Orientation Week 找工作人员。开课前必须选好课。",
+          "选课页还写明，加课换课看 Enrol by date，退课看 Withdraw Fail 日期；Census date 之后退掉的课，费用照付。具体到每门课的日期在 myEnrolment 里查。",
+          "官网原文：Enrol online before you arrive if you can, or get help during Orientation Week. You must enrol before classes start. ... If you drop a course after the census date, you still pay for it."
+        ],
+        "sourceHtml": "Adelaide University Enrol · 页面未标发布日期 · <a href=\"https://adelaide.edu.au/students/manage-study/enrolment/enrol/\">adelaide.edu.au</a>"
+      },
+      {
+        "h2": "04 学生签证：续签要在到期前办，OSHC 要覆盖整个签证期",
+        "paragraphs": [
+          "页面列出的要求包括：护照和签证保持有效，续签要在到期前申请；整个签证期间持有有效的 Overseas Student Health Cover（OSHC）。打算延长学习的，要确认仍满足签证要求。",
+          "学校写明，不符合要求时 CoE 可能被学校取消，内政部可能因此取消学生签证。个人情况以 Department of Home Affairs 官网为准。",
+          "官网原文：Keep your passport and visa current, and apply for renewals before they expire. ... Hold valid Overseas Student Health Cover (OSHC) for the entire duration of your visa. ... If you do not comply with the above requirements your Confirmation of Enrolment (CoE) may be cancelled by the University, which may result in the cancellation of your student visa by the Department of Home Affairs."
+        ],
+        "sourceHtml": "Adelaide University International Students · 页面未标发布日期 · <a href=\"https://adelaide.edu.au/students/student-services/international-student/your-student-visa/\">adelaide.edu.au</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网新闻整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "主推",
+        "title": "阿德2027关键日期📅",
+        "body": "阿德的同学，假期花两分钟把明年日期记一下：\n\nS1 是 2/22 开课，3/26 Census；S2 是 8/2 开课，9/3 Census。\n\nCensus 之后退课照样收费，这条我会单独设提醒。你们打算哪天回来？",
+        "tags": [
+          "#阿德莱德大学",
+          "#AdelaideUniversity",
+          "#阿德留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      },
+      {
+        "heading": "备选",
+        "title": "开学前先看选课和签证",
+        "body": "学校建议国际生能在线选课就在抵达前办好，开课前必须选完。\n\n签证快到期的先处理续签，OSHC 别断。",
+        "tags": [
+          "#阿德莱德大学",
+          "#AdelaideUniversity",
+          "#阿德留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
