@@ -147,7 +147,7 @@ lerobot-eval \
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，看看自己离做这类项目还缺哪几块。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fembodied-ai-guide-01-robot-foundation-models)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，看看自己离做这类项目还缺哪几块。
 - [机器人为什么先在仿真里练](https://jracademy.ai/wiki/embodied-ai-guide/02-robot-simulation-sim2real)
 - [机器人能做完一整件家务吗](https://jracademy.ai/wiki/embodied-ai-guide/03-long-horizon-robot-tasks)
 

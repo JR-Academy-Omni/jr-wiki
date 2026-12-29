@@ -127,7 +127,7 @@ YouTube 在 2026 年 12 月 4 日宣布了三项变化，和 AI 音乐直接相�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Frealtime-multimodal-guide-07-ai-music-generation)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 配乐要配画面，看 [AI 视频生成和世界生成怎么选](https://jracademy.ai/wiki/realtime-multimodal-guide/06-video-and-world-generation)
 - 想做会开口说话的应用，看 [AI 语音智能体怎么做](https://jracademy.ai/wiki/realtime-multimodal-guide/01-voice-agents)
 - 今天就能做的一件事：录 10 秒你想要的节奏，再按上面六项写一版提示词

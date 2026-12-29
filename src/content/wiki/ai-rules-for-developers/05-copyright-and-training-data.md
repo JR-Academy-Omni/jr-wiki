@@ -128,7 +128,7 @@ robots.txt 是网站告诉爬虫哪些别抓的文本文件。它是常见的退
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-rules-for-developers-05-copyright-and-training-data)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 生成的内容发出去要不要标，看 [AI 内容标识](https://jracademy.ai/wiki/ai-rules-for-developers/06-ai-content-labels)
 - 想知道美国各层规则怎么叠，看 [美国的 AI 规则](https://jracademy.ai/wiki/ai-rules-for-developers/04-us-ai-rules)
 

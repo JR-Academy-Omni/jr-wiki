@@ -133,7 +133,7 @@ NVIDIA 的 Cosmos-Predict2.5 是一例，它用视频形式预测世界的未来
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，方便你判断从哪块补起。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fembodied-ai-guide-02-robot-simulation-sim2real)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，方便你判断从哪块补起。
 - [机器人基础模型是什么](https://jracademy.ai/wiki/embodied-ai-guide/01-robot-foundation-models)
 - [机器人能做完一整件家务吗](https://jracademy.ai/wiki/embodied-ai-guide/03-long-horizon-robot-tasks)
 

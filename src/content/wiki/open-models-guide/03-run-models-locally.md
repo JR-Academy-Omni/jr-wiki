@@ -160,7 +160,7 @@ curl http://localhost:11434/api/chat -d '{
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fopen-models-guide-03-run-models-locally)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [开放权重模型怎么选](https://jracademy.ai/wiki/open-models-guide/01-how-to-choose-open-models)
 - [开放模型的许可证怎么看](https://jracademy.ai/wiki/open-models-guide/02-open-model-licenses)
 - [近期开放模型对照](https://jracademy.ai/wiki/open-models-guide/04-open-model-families)

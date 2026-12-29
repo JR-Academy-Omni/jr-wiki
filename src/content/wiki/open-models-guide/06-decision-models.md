@@ -140,7 +140,7 @@ OpenAI 文档也建议用你应用里带标注的例子来定阈值。榜单考�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fopen-models-guide-06-decision-models)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 想系统做评测，看 [智能体评测](https://jracademy.ai/wiki/ai-agent-guide/section/production/evals)。
 - 想自己部署模型来做判断，回到 [近期开放模型对照](https://jracademy.ai/wiki/open-models-guide/04-open-model-families)。
 - 还在纠结选哪类模型，看 [开放权重模型怎么选](https://jracademy.ai/wiki/open-models-guide/01-how-to-choose-open-models)。

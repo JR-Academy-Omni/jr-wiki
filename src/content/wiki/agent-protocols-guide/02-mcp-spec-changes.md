@@ -137,7 +137,7 @@ HTTP 状态码也有了明确要求：调用了服务器没实现的方法，返
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，顺手检查协议和工程基础扎不扎实。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-02-mcp-spec-changes)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，顺手检查协议和工程基础扎不扎实。
 - 回头看全局：[智能体协议地图](https://jracademy.ai/wiki/agent-protocols-guide/01-agent-protocols-map)
 - 继续看扩展里最直观的一个：[MCP Apps](https://jracademy.ai/wiki/agent-protocols-guide/03-mcp-apps)
 

@@ -114,7 +114,7 @@ A2A 也一样。一个智能体配几个工具能搞定的事，不必硬拆成�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，看看自己离做智能体项目还差哪块。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-01-agent-protocols-map)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，看看自己离做智能体项目还差哪块。
 - 接着看 [MCP 最新规范改了什么](https://jracademy.ai/wiki/agent-protocols-guide/02-mcp-spec-changes)
 - 想让工具在对话里长出按钮和图表，看 [MCP Apps](https://jracademy.ai/wiki/agent-protocols-guide/03-mcp-apps)
 

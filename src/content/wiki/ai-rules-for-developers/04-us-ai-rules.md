@@ -147,7 +147,7 @@ description: "美国没有一部统一的联邦 AI 法，要分层看：总统�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-rules-for-developers-04-us-ai-rules)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 继续看版权这一关：[训练数据和版权](https://jracademy.ai/wiki/ai-rules-for-developers/05-copyright-and-training-data)
 - 对比另一个市场：[澳洲的 AI 规则](https://jracademy.ai/wiki/ai-rules-for-developers/03-australia-ai-rules)
 

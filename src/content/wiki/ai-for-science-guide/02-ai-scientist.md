@@ -114,7 +114,7 @@ OpenAI 介绍过两位业余天文爱好者的经历。其中 Kevin Bond 是 Ope
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，方便你看清动手跑实验前还缺什么。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-for-science-guide-02-ai-scientist)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，方便你看清动手跑实验前还缺什么。
 - [AI 证明数学猜想是怎么回事](https://jracademy.ai/wiki/ai-for-science-guide/01-ai-math-proofs-and-lean)：看看哪类结论可以交给机器验收。
 - [智能体评测](https://jracademy.ai/wiki/ai-agent-guide/section/production/evals)：想判断一个系统到底行不行，先学会测它。
 

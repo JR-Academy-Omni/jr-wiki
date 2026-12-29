@@ -126,7 +126,7 @@ Gemini 弃用页还提醒，表里的停用日期是最早可能下线的时间�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Frealtime-multimodal-guide-06-video-and-world-generation)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 片子还缺配乐，看 [AI 音乐生成怎么用](https://jracademy.ai/wiki/realtime-multimodal-guide/07-ai-music-generation)
 - 对机器人训练里的仿真好奇，看 [机器人为什么先在仿真里练](https://jracademy.ai/wiki/embodied-ai-guide/02-robot-simulation-sim2real)
 - 今天就能做的一件事：把你想做的内容写成一句话，圈出动词，再写三个镜头

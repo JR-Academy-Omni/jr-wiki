@@ -121,7 +121,7 @@ df = campaign.recommend(
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，看看自己离写好这类工程系统还差什么。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-for-science-guide-03-self-driving-labs)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，看看自己离写好这类工程系统还差什么。
 - [AI 科学家是什么](https://jracademy.ai/wiki/ai-for-science-guide/02-ai-scientist)：闭环之外的想法和写作环节。
 - [机器人为什么先在仿真里练](https://jracademy.ai/wiki/embodied-ai-guide/02-robot-simulation-sim2real)：和实验室一样，都要面对理想和现实的落差。
 

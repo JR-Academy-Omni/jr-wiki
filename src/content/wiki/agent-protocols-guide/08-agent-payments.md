@@ -134,7 +134,7 @@ x402 和 ACP，我们查到的这几页资料里没有讲退款和争议流程�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-08-agent-payments)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [智能体怎么登录和授权](https://jracademy.ai/wiki/agent-protocols-guide/07-agent-identity-authorization)
 - [网站怎么给智能体用](https://jracademy.ai/wiki/agent-protocols-guide/09-agent-ready-website)
 - [智能体安全风险地图](https://jracademy.ai/wiki/agent-security-guide/01-agent-security-map)

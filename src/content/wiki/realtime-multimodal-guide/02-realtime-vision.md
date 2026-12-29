@@ -127,7 +127,7 @@ Duplex 1 有两点要留意。它主要针对英文优化，其他语言表现�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Frealtime-multimodal-guide-02-realtime-vision)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 光看不动手还不够？读[AI 操作电脑是怎么做到的](https://jracademy.ai/wiki/realtime-multimodal-guide/03-computer-use-agents)。
 - 回到声音部分：[AI 语音智能体怎么做](https://jracademy.ai/wiki/realtime-multimodal-guide/01-voice-agents)。
 

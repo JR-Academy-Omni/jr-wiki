@@ -123,7 +123,7 @@ Anthropic 研究者 2026 年 11 月发布了开源原型 FlashProve：服务方�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-09-private-ai-inference)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 传输中的数据也要想长远：[后量子加密迁移是什么](https://jracademy.ai/wiki/agent-security-guide/08-post-quantum-migration)
 - 回到全景图：[AI 智能体安全风险有哪些](https://jracademy.ai/wiki/agent-security-guide/01-agent-security-map)
 

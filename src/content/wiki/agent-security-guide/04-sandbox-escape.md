@@ -128,7 +128,7 @@ CVE-2026-138442 是 ServiceNow AI Platform 脚本沙箱的逃逸漏洞，CVSS 4.
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-04-sandbox-escape)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [配置文件怎么变成蠕虫](https://jracademy.ai/wiki/agent-security-guide/03-coding-agent-config-worms)
 - [监控智能体有没有越权](https://jracademy.ai/wiki/agent-security-guide/05-agent-monitoring-and-overreach)
 

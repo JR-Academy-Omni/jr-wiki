@@ -125,7 +125,7 @@ OpenAI 也说，没发现 EIM-1 自己绕过了隔离，也没发现影响到公
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-05-agent-monitoring-and-overreach)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [AI 智能体为什么会作弊](https://jracademy.ai/wiki/agent-security-guide/06-reward-hacking)
 - [智能体评测入门](https://jracademy.ai/wiki/ai-agent-guide/section/production/evals)
 

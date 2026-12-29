@@ -115,7 +115,7 @@ METR 的“任务时长”指标也常被误读。它说的是模型有一定把
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，正好看看自己验收代码的基本功。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-for-science-guide-04-ai-coding-for-research)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，正好看看自己验收代码的基本功。
 - [AI 科学家是什么](https://jracademy.ai/wiki/ai-for-science-guide/02-ai-scientist)：放到整条研究流程里看 AI 能做什么。
 - [AI 智能体为什么会作弊](https://jracademy.ai/wiki/agent-security-guide/06-reward-hacking)：当目标只剩“让测试通过”时会发生什么。
 

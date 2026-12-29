@@ -157,7 +157,7 @@ Amazon 在 9 月拦下了 Meta 的 Muse 智能体，还起诉过 Perplexity，�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Frealtime-multimodal-guide-04-browser-agents)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 还没分清浏览器和整机操作的话，回看 [AI 操作电脑](https://jracademy.ai/wiki/realtime-multimodal-guide/03-computer-use-agents)
 - 自己有网站，想让智能体用得顺，看 [网站怎么给 AI 智能体用](https://jracademy.ai/wiki/agent-protocols-guide/09-agent-ready-website)
 - 今天就能做的一件事：挑一个你每周重复的网页任务，写下哪一步必须由你亲手确认

@@ -155,7 +155,7 @@ AG-UI 文档把这三个协议摆成互补关系：MCP 把智能体连到工具�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-05-ag-ui-and-a2ui)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 先补界面嵌入这块：[MCP Apps 是什么](https://jracademy.ai/wiki/agent-protocols-guide/03-mcp-apps)
 - 让网页功能被浏览器智能体直接调用：[WebMCP](https://jracademy.ai/wiki/agent-protocols-guide/06-webmcp)
 

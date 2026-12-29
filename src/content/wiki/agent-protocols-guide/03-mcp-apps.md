@@ -119,7 +119,7 @@ A2UI 用数据描述界面，由应用拿自己的原生组件画出来，不需
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，做界面类智能体项目前可以先摸个底。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-03-mcp-apps)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，做界面类智能体项目前可以先摸个底。
 - 了解扩展机制和升级事项：[MCP 最新规范改了什么](https://jracademy.ai/wiki/agent-protocols-guide/02-mcp-spec-changes)
 - 看各协议怎么分工：[智能体协议地图](https://jracademy.ai/wiki/agent-protocols-guide/01-agent-protocols-map)
 

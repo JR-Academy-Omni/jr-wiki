@@ -118,7 +118,7 @@ OpenAI 在 Realtime 文档里写明，使用者要自己负责合规，包括取
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Frealtime-multimodal-guide-01-voice-agents)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 想让助手同时看见画面，读[实时视觉模型怎么用](https://jracademy.ai/wiki/realtime-multimodal-guide/02-realtime-vision)。
 - 想让它去操作软件，读[AI 操作电脑是怎么做到的](https://jracademy.ai/wiki/realtime-multimodal-guide/03-computer-use-agents)。
 - 工具接入的常用协议见 [MCP 入门](https://jracademy.ai/wiki/ai-agent-guide/section/frameworks/mcp-guide)。

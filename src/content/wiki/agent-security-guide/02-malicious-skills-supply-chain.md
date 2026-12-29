@@ -134,7 +134,7 @@ macOS 和 Linux 也别直接放心。JFrog 更新指出，12 月 21 日 11:57 UT
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-02-malicious-skills-supply-chain)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [配置文件蠕虫怎么守](https://jracademy.ai/wiki/agent-security-guide/03-coding-agent-config-worms)
 - [沙箱会被绕过吗](https://jracademy.ai/wiki/agent-security-guide/04-sandbox-escape)
 

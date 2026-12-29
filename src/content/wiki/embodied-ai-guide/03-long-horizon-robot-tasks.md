@@ -129,7 +129,7 @@ Gemini Robotics 1.5 的某些任务也类似：放瓶子进衣柜，放进去记
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，练练怎么把评测指标讲清楚会很有用。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fembodied-ai-guide-03-long-horizon-robot-tasks)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，练练怎么把评测指标讲清楚会很有用。
 - [机器人基础模型是什么](https://jracademy.ai/wiki/embodied-ai-guide/01-robot-foundation-models)
 - [机器人为什么先在仿真里练](https://jracademy.ai/wiki/embodied-ai-guide/02-robot-simulation-sim2real)
 

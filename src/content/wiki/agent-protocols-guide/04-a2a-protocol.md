@@ -131,7 +131,7 @@ A2A 沿用普通 Web 服务的做法。卡片里声明安全方案，客户端�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-04-a2a-protocol)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 看清几个协议各管哪一段：[智能体协议地图](https://jracademy.ai/wiki/agent-protocols-guide/01-agent-protocols-map)
 - 想把过程实时显示给用户：[AG-UI 和 A2UI](https://jracademy.ai/wiki/agent-protocols-guide/05-ag-ui-and-a2ui)
 

@@ -116,7 +116,7 @@ Skydive 通过 ChatGPT 桌面应用使用，会在发消息、永久删除文件
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Frealtime-multimodal-guide-03-computer-use-agents)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 网页任务为主，接着读[浏览器智能体怎么选](https://jracademy.ai/wiki/realtime-multimodal-guide/04-browser-agents)。
 - 想边看边聊而不是让它动手，读[实时视觉模型怎么用](https://jracademy.ai/wiki/realtime-multimodal-guide/02-realtime-vision)。
 

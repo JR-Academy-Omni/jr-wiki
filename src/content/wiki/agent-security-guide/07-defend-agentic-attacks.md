@@ -113,7 +113,7 @@ description: "代理式攻击是让 AI 智能体自己侦察、试密码、扩�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-07-defend-agentic-attacks)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 回到全景图：[AI 智能体安全风险有哪些](https://jracademy.ai/wiki/agent-security-guide/01-agent-security-map)
 - 自家智能体也要看住：[怎么监控智能体有没有越权](https://jracademy.ai/wiki/agent-security-guide/05-agent-monitoring-and-overreach)
 

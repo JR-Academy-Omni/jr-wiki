@@ -171,7 +171,7 @@ Google 的爬虫页面写着，计划在 2027 年初支持一个共享的训练�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-search-guide-04-ai-crawler-control)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [AI 搜索怎么选网站来引用](https://jracademy.ai/wiki/ai-search-guide/01-how-ai-search-cites-websites)
 - [llms.txt 有用吗](https://jracademy.ai/wiki/ai-search-guide/03-llms-txt)
 

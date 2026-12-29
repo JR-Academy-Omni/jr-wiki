@@ -147,7 +147,7 @@ llms.txt 别理解错：Google 说它的搜索不使用这类文件，放了不�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-09-agent-ready-website)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [WebMCP 是什么](https://jracademy.ai/wiki/agent-protocols-guide/06-webmcp)
 - [智能体怎么付款](https://jracademy.ai/wiki/agent-protocols-guide/08-agent-payments)
 - [智能体协议地图](https://jracademy.ai/wiki/agent-protocols-guide/01-agent-protocols-map)

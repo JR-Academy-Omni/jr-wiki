@@ -136,7 +136,7 @@ AI Hulud 要扩散，靠的是能写仓库的令牌。AIR 记录到，一个被�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-03-coding-agent-config-worms)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [智能体安全风险总览](https://jracademy.ai/wiki/agent-security-guide/01-agent-security-map)
 - [怎么监控智能体越权](https://jracademy.ai/wiki/agent-security-guide/05-agent-monitoring-and-overreach)
 

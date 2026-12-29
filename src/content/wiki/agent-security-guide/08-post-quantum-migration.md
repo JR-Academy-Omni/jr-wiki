@@ -125,7 +125,7 @@ OpenAI 和 Anthropic 随后的联合声明写得更具体：这些弱点不影�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-08-post-quantum-migration)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 看看眼前更急的威胁：[代理式攻击怎么防](https://jracademy.ai/wiki/agent-security-guide/07-defend-agentic-attacks)
 - 数据在云端处理时谁能看到：[AI 私有推理是什么](https://jracademy.ai/wiki/agent-security-guide/09-private-ai-inference)
 

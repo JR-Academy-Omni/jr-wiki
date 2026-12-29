@@ -124,7 +124,7 @@ FBI 说至少从 2026 年 10 月起就有这类行动，目标包括政府、执
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-security-guide-01-agent-security-map)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [恶意 Skill 怎么防：装之前要查的 8 件事](https://jracademy.ai/wiki/agent-security-guide/02-malicious-skills-supply-chain)
 - [AI 编程工具的配置文件怎么守](https://jracademy.ai/wiki/agent-security-guide/03-coding-agent-config-worms)
 - [AI 智能体怎么登录和授权](https://jracademy.ai/wiki/agent-protocols-guide/07-agent-identity-authorization)

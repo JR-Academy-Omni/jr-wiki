@@ -143,7 +143,7 @@ description: "欧盟 AI 法案按用途的风险高低分级管理，人不在�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-rules-for-developers-01-eu-ai-act)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 产品也面向中国用户，接着看 [中国的 AI 规则](https://jracademy.ai/wiki/ai-rules-for-developers/02-china-ai-rules)。
 - 人在澳洲，看 [澳洲的 AI 规则走到哪一步](https://jracademy.ai/wiki/ai-rules-for-developers/03-australia-ai-rules)。
 

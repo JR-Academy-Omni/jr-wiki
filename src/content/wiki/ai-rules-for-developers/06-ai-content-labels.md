@@ -132,7 +132,7 @@ OpenAI 的帮助页面说得更保守：它用到的水印能扛常见改动，�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-rules-for-developers-06-ai-content-labels)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 欧盟的整体时间表看 [欧盟 AI 法案](https://jracademy.ai/wiki/ai-rules-for-developers/01-eu-ai-act)
 - 美国各层规则看 [美国的 AI 规则](https://jracademy.ai/wiki/ai-rules-for-developers/04-us-ai-rules)
 

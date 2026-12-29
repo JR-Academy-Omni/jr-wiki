@@ -139,7 +139,7 @@ Sutherland 的另一页核验记录显示各项检查通过，范围是 1,081 �
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里，顺手看看自己离“会核对 AI 产出”还差哪几块。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-for-science-guide-01-ai-math-proofs-and-lean)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里，顺手看看自己离“会核对 AI 产出”还差哪几块。
 - [用 AI 编程做研究靠谱吗](https://jracademy.ai/wiki/ai-for-science-guide/04-ai-coding-for-research)：同样的查账思路，用在数据和实验代码上。
 - [AI 智能体为什么会作弊](https://jracademy.ai/wiki/agent-security-guide/06-reward-hacking)：理解为什么检查器本身也要防着钻空子。
 

@@ -146,7 +146,7 @@ Inkling 2 Mini 总参数 26.4B、激活 3.4B，官方说整体内存占用约 20
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fopen-models-guide-04-open-model-families)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 还没想清楚要不要自己部署，回到 [开放权重模型怎么选](https://jracademy.ai/wiki/open-models-guide/01-how-to-choose-open-models)。
 - 想动手跑起来，看 [开放模型本地部署](https://jracademy.ai/learn/ai-engineer/open-weight-models-local-deploy)。
 - 只是做分类、审核这类小判断，先看 [AI 决策模型是什么](https://jracademy.ai/wiki/open-models-guide/06-decision-models)。

@@ -118,7 +118,7 @@ description: "澳洲政府在二零二六年十一月宣布为前沿 AI 公司�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-rules-for-developers-03-australia-ai-rules)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 做中国市场的，看 [中国的 AI 规则](https://jracademy.ai/wiki/ai-rules-for-developers/02-china-ai-rules)。
 - 想了解内容标识，看 [AI 生成内容要怎么标](https://jracademy.ai/wiki/ai-rules-for-developers/06-ai-content-labels)。
 

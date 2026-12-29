@@ -121,7 +121,7 @@ goose 和 OpenCode 这边，我们查到的仓库首页里没有完整的安全�
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fopen-models-guide-05-personal-agents-open-source)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - 想搞懂智能体怎么接工具，看 [MCP 入门](https://jracademy.ai/wiki/ai-agent-guide/section/frameworks/mcp-guide)。
 - 想给智能体配本地模型，回到 [近期开放模型对照](https://jracademy.ai/wiki/open-models-guide/04-open-model-families)。
 - 担心权限失控，接着读 [AI 智能体安全风险地图](https://jracademy.ai/wiki/agent-security-guide/01-agent-security-map)。

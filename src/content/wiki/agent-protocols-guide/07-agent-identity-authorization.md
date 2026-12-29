@@ -152,7 +152,7 @@ Cloudflare 已经把它当作验证机器人和智能体的一种方法。接入
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fagent-protocols-guide-07-agent-identity-authorization)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [A2A 协议：两个智能体怎么互相派活](https://jracademy.ai/wiki/agent-protocols-guide/04-a2a-protocol)
 - [智能体怎么付款：AP2、x402、ACP](https://jracademy.ai/wiki/agent-protocols-guide/08-agent-payments)
 - [智能体安全基础](https://jracademy.ai/wiki/ai-agent-guide/section/production/security)

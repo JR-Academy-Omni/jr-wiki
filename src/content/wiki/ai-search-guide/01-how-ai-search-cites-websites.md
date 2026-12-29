@@ -137,7 +137,7 @@ GEO 是“生成式引擎优化”的缩写。有一篇同名论文，2023 年 1
 
 ## 下一步
 
-- **先免费注册：** [注册匠人账号](https://jracademy.ai/user/sign-up?redirectTo=%2Freadiness-assessment)，不花钱。注册后可以做 AI Engineer 面试准备度自测，结果留在账号里。
+- **先免费注册：** [注册匠人账号](/user/sign-up?redirectTo=%2Fblog%2Fai-search-guide-01-how-ai-search-cites-websites)，不花钱，注册完会回到这一篇。注册后可以做 [AI Engineer 面试准备度自测](https://jracademy.ai/readiness-assessment)，结果留在账号里。
 - [Search Console 里的 AI 搜索数据怎么看](https://jracademy.ai/wiki/ai-search-guide/02-search-console-ai-data)
 - [网站怎么给 AI 智能体用](https://jracademy.ai/wiki/agent-protocols-guide/09-agent-ready-website)
 
