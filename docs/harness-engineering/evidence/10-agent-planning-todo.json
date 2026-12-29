@@ -1,0 +1,114 @@
+{
+ "chapter": "10-agent-planning-todo",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "计划模式先读文件、跑命令、写计划",
+   "source": "cc-permission-modes",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "quote": "Plan mode tells Claude to research and propose changes before starting the work. Claude reads files, runs shell commands to explore, and writes a plan."
+  },
+  {
+   "claim": "批准前文件工具编辑通常被拦住，但规划阶段的 shell 命令仍可能改文件",
+   "source": "cc-permission-modes",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "quote": "Edits through Claude's file tools are usually blocked until you approve the edit or the plan, but a shell command that runs during planning can change your files."
+  },
+  {
+   "claim": "可用 --permission-mode plan 启动",
+   "source": "cc-permission-modes",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "quote": "To start a session in plan mode, pass the `--permission-mode plan` flag:"
+  },
+  {
+   "claim": "让 Claude 采访你直到能写出规格",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "When you don't know exactly what you want yet, you don't have to work it all out before you prompt. Ask Claude to interview you instead:"
+  },
+  {
+   "claim": "然后开新会话照规格实现",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "Once `SPEC.md` exists, start a fresh session to build from it, so the build begins with a clean context and a written definition of done."
+  },
+  {
+   "claim": "规划智能体只定交付物和高层设计，避免错误传导",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "This emphasis was due to the concern that if the planner tried to specify granular technical details upfront and got something wrong, the errors in the spec would cascade into the downstream implementation."
+  },
+  {
+   "claim": "小改动用临时计划，复杂工作用带进度和决策记录的执行计划并提交进仓库",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "Ephemeral lightweight plans are used for small changes, while complex work is captured in execution plans"
+  },
+  {
+   "claim": "运行时访问不到的内容对智能体等于不存在",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "From the agent’s point of view, anything it can’t access in-context while running effectively doesn’t exist."
+  },
+  {
+   "claim": "两种失败：一口气做完、过早宣布完成",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "After some features had already been built, a later agent instance would look around, see that progress had been made, and declare the job done."
+  },
+  {
+   "claim": "功能清单超过 200 项且初始全标未通过",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "In the claude.ai clone example, this meant over 200 features"
+  },
+  {
+   "claim": "初始全部标记为 failing",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "These features were all initially marked as “failing” so that later coding agents would have a clear outline of what full functionality looked like."
+  },
+  {
+   "claim": "选 JSON 是因为模型较少乱改覆盖",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "we landed on using JSON for this, as the model is less likely to inappropriately change or overwrite JSON files compared to Markdown files."
+  },
+  {
+   "claim": "Manus 典型任务平均约 50 次工具调用",
+   "source": "manus-ctx",
+   "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+   "quote": "A typical task in Manus requires around 50 tool calls on average."
+  },
+  {
+   "claim": "重写 todo 把目标放到上下文末尾",
+   "source": "manus-ctx",
+   "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+   "quote": "By constantly rewriting the todo list, Manus is reciting its objectives into the end of the context."
+  },
+  {
+   "claim": "Opus 4.6 上去掉了分段冲刺",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "I started by removing the sprint construct entirely."
+  },
+  {
+   "claim": "没有规划角色时模型做得偏少",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "Without the planner, the generator under-scoped"
+  },
+  {
+   "claim": "大幅删减后分不清哪些部件起作用，改为一次拿掉一个",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "removing one component at a time and reviewing what impact it had on the final result."
+  },
+  {
+   "claim": "智能体钻牛角尖，同一错误路线改 10 次以上",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "Agents can be myopic once they’ve decided on a plan which results in “doom loops” that make small variations to the same broken approach (10+ times in some traces)."
+  }
+ ]
+}

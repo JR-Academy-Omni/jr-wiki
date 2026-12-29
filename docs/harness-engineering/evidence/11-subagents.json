@@ -1,0 +1,132 @@
+{
+ "chapter": "11-subagents",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "支线任务会淹掉主对话且之后不再引用时用子智能体，只返回摘要",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Use one when a side task would flood your main conversation with search results, logs, or file contents you won't reference again"
+  },
+  {
+   "claim": "Codex 文档称之为上下文污染",
+   "source": "cx-subagents",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+   "quote": "Context pollution: useful information gets buried under noisy intermediate output."
+  },
+  {
+   "claim": "子智能体工作流比单智能体更费 token",
+   "source": "cx-subagents",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+   "quote": "Subagent workflows consume more tokens than comparable single-agent runs"
+  },
+  {
+   "claim": "智能体约 4 倍、多智能体约 15 倍于聊天",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "In our data, agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats."
+  },
+  {
+   "claim": "内部研究评测上多智能体高 90.2%",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "outperformed single-agent Claude Opus 4 by 90.2% on our internal research eval."
+  },
+  {
+   "claim": "多数编码任务可并行部分少于研究",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "most coding tasks involve fewer truly parallelizable tasks than research"
+  },
+  {
+   "claim": "先从读多写少的任务开始，并行写要小心",
+   "source": "cx-subagents",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+   "quote": "Be more careful with parallel"
+  },
+  {
+   "claim": "非 fork 子智能体从零开始，需要时间收集上下文",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "starts fresh and may need time to gather context"
+  },
+  {
+   "claim": "派活要有目标、输出格式、工具来源指引、边界",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "Each subagent needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries."
+  },
+  {
+   "claim": "模糊指令导致重复劳动",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "one subagent explored the 2021 automotive chip crisis while 2 others duplicated work investigating current 2025 supply chains"
+  },
+  {
+   "claim": "很多子智能体返回详细结果会占大量上下文",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Running many subagents that each return detailed results can consume significant context"
+  },
+  {
+   "claim": "只有 name 和 description 必填",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Only `name` and `description` are required."
+  },
+  {
+   "claim": "tools 省略则继承全部可用工具",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Inherits every tool available to subagents if omitted."
+  },
+  {
+   "claim": "子智能体拿到自己的系统提示词而非 Claude Code 系统提示词",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "not the Claude Code system prompt."
+  },
+  {
+   "claim": "16 个智能体写 C 编译器",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "I tasked 16 agents with writing a Rust-based C compiler, from scratch"
+  },
+  {
+   "claim": "用 current_tasks/ 文本文件占任务锁",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "Claude takes a \"lock\" on a task by writing a text file to current_tasks/"
+  },
+  {
+   "claim": "内核编译时撞同一 bug 互相覆盖",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "Every agent would hit the same bug, fix that bug, and then overwrite each other's changes."
+  },
+  {
+   "claim": "用 GCC 作对照让各智能体修不同文件",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "The fix was to use GCC as an online known-good compiler oracle to compare against."
+  },
+  {
+   "claim": "同改一个文件会覆盖",
+   "source": "cc-agent-teams",
+   "url": "https://code.claude.com/docs/en/agent-teams",
+   "quote": "Two teammates editing the same file leads to overwrites."
+  },
+  {
+   "claim": "isolation worktree 给子智能体独立副本",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Set to `worktree` to run the subagent in a temporary [git worktree](https://code.claude.com/docs/en/worktrees.md)"
+  },
+  {
+   "claim": "早期会为简单问题开 50 个子智能体",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "Early agents made errors like spawning 50 subagents for simple queries"
+  }
+ ]
+}

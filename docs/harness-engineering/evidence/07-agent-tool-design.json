@@ -1,0 +1,90 @@
+{
+ "chapter": "07-agent-tool-design",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "常见错误：把现有接口原样包成工具",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "A common error we’ve observed is tools that merely wrap existing software functionality or API endpoints"
+  },
+  {
+   "claim": "SWE-agent 认为智能体是一类新的终端用户",
+   "source": "swe-agent-aci",
+   "url": "https://arxiv.org/abs/2405.15793",
+   "quote": "LM agents represent a new category of end users with their own needs and abilities"
+  },
+  {
+   "claim": "界面设计影响智能体表现",
+   "source": "swe-agent-aci",
+   "url": "https://arxiv.org/abs/2405.15793",
+   "quote": "provide insight on how the design of the ACI can impact agents' behavior and performance."
+  },
+  {
+   "claim": "前缀或后缀命名空间有差别，因模型而异",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "We have found selecting between prefix- and suffix-based namespacing to have non-trivial effects on our tool-use evaluations. Effects vary by LLM"
+  },
+  {
+   "claim": "工具可以合并多步操作",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "Tools can consolidate functionality, handling potentially multiple discrete operations (or API calls) under the hood."
+  },
+  {
+   "claim": "把 UUID 换成有含义的标识提高精度、减少幻觉",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "merely resolving arbitrary alphanumeric UUIDs to more semantically meaningful and interpretable language (or even a 0-indexed ID scheme) significantly improves Claude’s precision in retrieval tasks by reducing hallucinations."
+  },
+  {
+   "claim": "详细版 206 token，精简版 72 token",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "Here’s an example of a detailed tool response (206 tokens):"
+  },
+  {
+   "claim": "精简版 72 token",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "Here’s an example of a concise tool response (72 tokens):"
+  },
+  {
+   "claim": "Claude Code 默认工具返回限制 25,000 token",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "For Claude Code, we restrict tool responses to 25,000 tokens by default."
+  },
+  {
+   "claim": "报错应说明问题和下一步",
+   "source": "cl-handle",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+   "quote": "include what went wrong and what Claude should try next"
+  },
+  {
+   "claim": "MCP 客户端应把执行错误交给模型",
+   "source": "mcp-tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Clients **SHOULD** provide tool execution errors to language models to enable self-correction."
+  },
+  {
+   "claim": "不可信服务器的标注不可信",
+   "source": "mcp-tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "consider tool annotations to\n> be untrusted unless they come from trusted servers."
+  },
+  {
+   "claim": "用留出集防止过拟合",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "We relied on held-out test sets to ensure we did not overfit to our “training” evaluations."
+  },
+  {
+   "claim": "论文建议从单个 bash 工具开始",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "Begin with just a bash tool. Add more tools only in response to observed failure modes."
+  }
+ ]
+}

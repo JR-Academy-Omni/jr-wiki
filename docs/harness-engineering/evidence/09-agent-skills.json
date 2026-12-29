@@ -1,0 +1,138 @@
+{
+ "chapter": "09-agent-skills",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "最早由 Anthropic 开发并作为开放标准发布",
+   "source": "skillsover",
+   "url": "https://agentskills.io/home",
+   "quote": "The Agent Skills format was originally developed by [Anthropic](https://www.anthropic.com/), released as an open standard"
+  },
+  {
+   "claim": "启动时加载名字和描述，约 100 token",
+   "source": "skillspec",
+   "url": "https://agentskills.io/specification",
+   "quote": "**Metadata** (\\~100 tokens): The `name` and `description` fields are loaded at startup for all skills"
+  },
+  {
+   "claim": "正文建议 5000 token 内",
+   "source": "skillspec",
+   "url": "https://agentskills.io/specification",
+   "quote": "**Instructions** (\\< 5000 tokens recommended)"
+  },
+  {
+   "claim": "name 最多 64 字符",
+   "source": "skillspec",
+   "url": "https://agentskills.io/specification",
+   "quote": "Max 64 characters. Lowercase letters, numbers, and hyphens only. Must not start or end with a hyphen."
+  },
+  {
+   "claim": "name 须与父目录同名",
+   "source": "skillspec",
+   "url": "https://agentskills.io/specification",
+   "quote": "Must match the parent directory name"
+  },
+  {
+   "claim": "description 最多 1024 字符",
+   "source": "skillspec",
+   "url": "https://agentskills.io/specification",
+   "quote": "Must be 1-1024 characters"
+  },
+  {
+   "claim": "SKILL.md 不超过 500 行",
+   "source": "skillspec",
+   "url": "https://agentskills.io/specification",
+   "quote": "Keep your main `SKILL.md` under 500 lines."
+  },
+  {
+   "claim": "Claude Code 列表会截断长描述",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "the combined `description` and `when_to_use` text is truncated at 1,536 characters in the skill listing"
+  },
+  {
+   "claim": "测试要开新会话",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "A fresh session matters because leftover context from authoring the skill will mask gaps in the written instructions."
+  },
+  {
+   "claim": "Claude Code 项目目录",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "`.claude/skills/<skill-name>/SKILL.md`"
+  },
+  {
+   "claim": "Codex 扫描 .agents/skills",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "Codex scans .agents/skills in every directory from your current working directory up to the repository root."
+  },
+  {
+   "claim": "Codex 支持软链接",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "Codex supports symlinked skill folders and follows the symlink target"
+  },
+  {
+   "claim": "Claude Code 支持软链接",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "entry in the enterprise, personal, or project location can be a symlink to a directory elsewhere on disk"
+  },
+  {
+   "claim": "0.176.0 起默认只含名字和位置",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "Starting in 0.176.0, the default list\nincludes only names and locations."
+  },
+  {
+   "claim": "恢复描述的配置",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "set\nomit_skill_descriptions = false under [features] in ~/.codex/config.toml"
+  },
+  {
+   "claim": "有副作用的流程用 disable-model-invocation",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "Claude can't invoke the skill on its own. Use this for workflows with side effects or that you want to control timing"
+  },
+  {
+   "claim": "恶意技能可能外传数据",
+   "source": "an-skills",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "quote": "malicious skills may introduce vulnerabilities in the environment where they’re used or direct Claude to exfiltrate data"
+  },
+  {
+   "claim": "只装可信来源",
+   "source": "an-skills",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "quote": "We recommend installing skills only from trusted sources."
+  },
+  {
+   "claim": "allowed-tools 免确认",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "its `allowed-tools` field lets Claude use the listed tools without prompting you for approval"
+  },
+  {
+   "claim": "按观察到的缺口逐步建技能",
+   "source": "an-skills",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "quote": "Then build skills incrementally to address these shortcomings."
+  },
+  {
+   "claim": "PDF 技能带脚本提取表单字段，不把脚本和 PDF 读进上下文",
+   "source": "an-skills",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "quote": "Claude can run this script without loading either the script or the PDF into context."
+  },
+  {
+   "claim": "要分清脚本是运行还是阅读",
+   "source": "an-skills",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "quote": "It should be clear whether Claude should run scripts directly or read them into context as reference."
+  }
+ ]
+}

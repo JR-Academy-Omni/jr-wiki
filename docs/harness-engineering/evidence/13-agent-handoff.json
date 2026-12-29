@@ -1,0 +1,72 @@
+{
+ "chapter": "13-agent-handoff",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "压缩是总结后同一智能体继续",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "where earlier parts of the conversation are summarized in place so the same agent can keep going on a shortened history."
+  },
+  {
+   "claim": "压缩保连续但没有干净开局，急于收尾倾向可能仍在",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "it doesn't give the agent a clean slate, which means context anxiety can still persist."
+  },
+  {
+   "claim": "重置要求交接物有足够状态",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "at the cost of the handoff artifact having enough state for the next agent to pick up the work cleanly."
+  },
+  {
+   "claim": "重置增加编排复杂度",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "adds orchestration complexity, token overhead, and latency to each harness run."
+  },
+  {
+   "claim": "根 CLAUDE.md 压缩后从磁盘重载",
+   "source": "cc-context-window",
+   "url": "https://code.claude.com/docs/en/context-window",
+   "quote": "| Project-root CLAUDE.md and unscoped rules | Reloaded from disk |"
+  },
+  {
+   "claim": "路径规则与子目录 CLAUDE.md 会被总结掉",
+   "source": "cc-context-window",
+   "url": "https://code.claude.com/docs/en/context-window",
+   "quote": "nested CLAUDE.md files load into the conversation history on demand, so compaction can summarize them away with everything else."
+  },
+  {
+   "claim": "进度文件配 git 历史让新会话快速了解状态",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "which is accomplished with the claude-progress.txt file alongside the git history."
+  },
+  {
+   "claim": "会话结束写提交和进度",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "End the session by writing a git commit and progress update."
+  },
+  {
+   "claim": "先确认基本功能再做新功能",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "run through a basic end-to-end test before implementing a new feature."
+  },
+  {
+   "claim": "压缩提示词先保召回再提精度",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "Start by maximizing recall to ensure your compaction prompt captures every relevant piece of information from the trace, then iterate to improve precision"
+  },
+  {
+   "claim": "计划、进度、决策记录进仓库版本管理",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "Active plans, completed plans, and known technical debt are all versioned and co-located, allowing agents to operate without relying on external context."
+  }
+ ]
+}

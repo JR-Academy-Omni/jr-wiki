@@ -1,0 +1,144 @@
+{
+ "chapter": "34-harness-engineer-job",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "harness 是循环、分发工具、管理上下文、从错误恢复",
+   "source": "job-anth-managed",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5395767008",
+   "quote": "The harness is the loop that calls Claude, routes tool calls, manages context (caching, compaction, memory), and recovers from errors."
+  },
+  {
+   "claim": "LM Studio 要求模型可靠使用文件、搜索、Git、命令行等工具",
+   "source": "job-lm-studio-Software_Engineer_Agent_Harness",
+   "url": "https://jobs.ashbyhq.com/lm-studio/87a31fb9-6c5e-4f8a-b226-f3adb44ec7c7",
+   "quote": "Make local and cloud models reliable at using files, search, Git, the shell, web tools, and document tools"
+  },
+  {
+   "claim": "Anthropic 要求改进 harness 并用评测证明",
+   "source": "job-anth-managed",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5395767008",
+   "quote": "Evolve the harness — and prove it with evals."
+  },
+  {
+   "claim": "应届岗要读轨迹查失败原因",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "Read agent traces and model outputs to work out why something failed, then fix the cause"
+  },
+  {
+   "claim": "多智能体岗要做权限、护栏和人工监督",
+   "source": "job-anth-multiagent",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+   "quote": "Build the permissions, guardrails, and human oversight that let agents act safely on production systems"
+  },
+  {
+   "claim": "LM Studio 要求有分量的生产经验",
+   "source": "job-lm-studio-Software_Engineer_Agent_Harness",
+   "url": "https://jobs.ashbyhq.com/lm-studio/87a31fb9-6c5e-4f8a-b226-f3adb44ec7c7",
+   "quote": "Significant experience building production software involving language models, developer tools, or automation"
+  },
+  {
+   "claim": "应届岗要求 2027 年夏前完成学位",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "completed or finishing by summer 2027"
+  },
+  {
+   "claim": "应届岗要求能端到端讲清做过的智能体或模型项目",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "Something you have built with models or agents and can explain end to end"
+  },
+  {
+   "claim": "应届岗要求不靠 AI 工具独立写和调试代码",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "Ability to write, debug, and explain complex code independently without relying on AI tools"
+  },
+  {
+   "claim": "应届岗只招 U.S. person",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "to be hired for this position, you must be a U.S. person"
+  },
+  {
+   "claim": "Scout AI 社招要求 5 年以上全栈",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing",
+   "url": "https://jobs.ashbyhq.com/scout-ai/f459c0d8-2de5-4e70-a28c-e73bcf6ed9fc",
+   "quote": "5+ years of full-stack engineering experience"
+  },
+  {
+   "claim": "Managed Agents 要求 8 年以上后端等经验",
+   "source": "job-anth-managed",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5395767008",
+   "quote": "Have a minimum of 8 years of practical experience as a backend, distributed systems, or infrastructure engineer"
+  },
+  {
+   "claim": "多智能体岗要 Linux、Kubernetes、云平台",
+   "source": "job-anth-multiagent",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+   "quote": "Working knowledge of Linux, Kubernetes, and at least one major cloud platform"
+  },
+  {
+   "claim": "Armis 页面已关闭",
+   "source": "job-armis",
+   "url": "https://jobs.insightpartners.com/companies/armis-2-7dd38698-010f-44f2-9b26-4f2cf261dcf2/jobs/81621014-ai-harness-engineer",
+   "quote": "This job is no longer accepting applications"
+  },
+  {
+   "claim": "Armis 要求 5 年以上后端",
+   "source": "job-armis",
+   "url": "https://jobs.insightpartners.com/companies/armis-2-7dd38698-010f-44f2-9b26-4f2cf261dcf2/jobs/81621014-ai-harness-engineer",
+   "quote": "5+ years of backend software engineering experience."
+  },
+  {
+   "claim": "Nomic 页面已关闭",
+   "source": "job-nomic",
+   "url": "https://jobs.svangel.com/companies/nomic-ai-2/jobs/81265487-harness-engineer",
+   "quote": "This job is no longer accepting applications"
+  },
+  {
+   "claim": "Viktor 页面已关闭",
+   "source": "job-viktor",
+   "url": "https://dynamitejobs.com/company/viktorcom/remote-job/agent-harness-engineer",
+   "quote": "This job is closed"
+  },
+  {
+   "claim": "Viktor：没做过智能体就不适合",
+   "source": "job-viktor",
+   "url": "https://dynamitejobs.com/company/viktorcom/remote-job/agent-harness-engineer",
+   "quote": "If you've never built an agent, this isn't the role."
+  },
+  {
+   "claim": "Viktor 不用智能体框架",
+   "source": "job-viktor",
+   "url": "https://dynamitejobs.com/company/viktorcom/remote-job/agent-harness-engineer",
+   "quote": "No agent framework, no orchestration library. We build the harness ourselves, from the loop up."
+  },
+  {
+   "claim": "Specialized Group 要求 3 年以上",
+   "source": "job-special",
+   "url": "https://freehire.me/jobs/ai-harness-engineer-ai-agents-llm-infrastructure-specialized-group-sidffhpx",
+   "quote": "3+ years of professional software engineering experience"
+  },
+  {
+   "claim": "Specialized Group 要商务日语",
+   "source": "job-special",
+   "url": "https://freehire.me/jobs/ai-harness-engineer-ai-agents-llm-infrastructure-specialized-group-sidffhpx",
+   "quote": "Business Japanese level"
+  },
+  {
+   "claim": "Viktor：harness 决定模型的聪明有多少变成实际工作",
+   "source": "job-viktor",
+   "url": "https://dynamitejobs.com/company/viktorcom/remote-job/agent-harness-engineer",
+   "quote": "Models keep getting better on their own; the harness decides how much of that intelligence turns into real work."
+  },
+  {
+   "claim": "harness 里的假设会随模型进步过期",
+   "source": "job-anth-managed",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5395767008",
+   "quote": "Harnesses encode assumptions about what the model can't yet do on its own, and those assumptions go stale as models improve."
+  }
+ ]
+}

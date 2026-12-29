@@ -1,0 +1,9 @@
+title: "Harness Engineering 智能体外围工程"
+description: "模型外面那一整层怎么搭：循环、工具、上下文、权限、检查、评测，36 篇从概念到动手，附能跑的 Python 代码"
+tags:
+  - harness-engineering
+  - ai-agent
+  - claude-code
+  - codex
+  - context-engineering
+order: 20

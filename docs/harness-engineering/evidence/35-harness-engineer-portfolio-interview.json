@@ -1,0 +1,54 @@
+{
+ "chapter": "35-harness-engineer-portfolio-interview",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "应届岗要求能端到端讲清做过的智能体或模型项目",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "Something you have built with models or agents and can explain end to end"
+  },
+  {
+   "claim": "应届岗要求不靠 AI 独立写、调试、解释代码",
+   "source": "job-scout-ai-Software_Engineer_Agent_Harnessing_New_G",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "quote": "Ability to write, debug, and explain complex code independently without relying on AI tools"
+  },
+  {
+   "claim": "Viktor 要求能讲清取舍",
+   "source": "job-viktor",
+   "url": "https://dynamitejobs.com/company/viktorcom/remote-job/agent-harness-engineer",
+   "quote": "can describe the trade-offs you made"
+  },
+  {
+   "claim": "Viktor 页面已关闭",
+   "source": "job-viktor",
+   "url": "https://dynamitejobs.com/company/viktorcom/remote-job/agent-harness-engineer",
+   "quote": "This job is closed"
+  },
+  {
+   "claim": "招聘要求可复现的评测和诊断",
+   "source": "job-lm-studio-Software_Engineer_Agent_Harness",
+   "url": "https://jobs.ashbyhq.com/lm-studio/87a31fb9-6c5e-4f8a-b226-f3adb44ec7c7",
+   "quote": "Build repeatable evaluations and diagnostics for understanding where and why an agent fails"
+  },
+  {
+   "claim": "LangChain 从 52.8 到 66.5，模型不变",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "13.7 points from 52.8 to 66.5 on Terminal Bench 2.0. We only tweaked the harness and kept the model fixed"
+  },
+  {
+   "claim": "Anthropic 建议 20-50 个真实失败任务起步",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "20-50 simple tasks drawn from real failures is a great start"
+  },
+  {
+   "claim": "逐个拿掉组件观察影响",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "removing one component at a time and reviewing what impact it had on the final result"
+  }
+ ]
+}

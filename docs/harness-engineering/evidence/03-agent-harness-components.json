@@ -1,0 +1,102 @@
+{
+  "chapter": "03-agent-harness-components",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "论文认为每个系统都要对七个子系统表态，包括故意不做",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "must take a position on the same seven subsystems (Figure 1)—even when that position is deliberate absence."
+    },
+    {
+      "claim": "Mini-SWE-Agent 约 100 行实现七个子系统",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Mini-SWE-Agent implements all seven subsystems in roughly 100 lines"
+    },
+    {
+      "claim": "先写直线循环，三个以上独立的每轮规则再改结构",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Upgrade path: once you need three or more independent turn-level policies"
+    },
+    {
+      "claim": "模型接入负责协议、拼提示词、缓存、思考强度、路由",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Speaks provider protocols; assembles the prompt; manages caching, thinking, routing"
+    },
+    {
+      "claim": "建议从一个 bash 工具起步，按观察到的失败再加",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Begin with just a bash tool. Add more tools only in response to observed failure modes."
+    },
+    {
+      "claim": "论文统计 Claude Code 有 43 个带类型工具、延迟加载",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Claude Code: 43 typed tools with deferred loading"
+    },
+    {
+      "claim": "Claude Code 的分析来自流传的源码快照，正式版可能不同",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Claude Code cells here and in the other July-dated tables reflect the March-2026 source snapshot, the newest source available to us"
+    },
+    {
+      "claim": "Aider 按设计是单智能体",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Aider: none (single-agent by design)"
+    },
+    {
+      "claim": "先保持单智能体，直到有明确的并行探索场景",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Stay single-agent until you can point to a concrete breadth-first exploration phase where parallel context isolation clearly beats serial search."
+    },
+    {
+      "claim": "Meng 等人按六个治理功能拆分",
+      "source": "meng",
+      "url": "https://github.com/Gloriaameng/Awesome-Agent-Harness",
+      "quote": "We analyze a harness as **H = (E, T, C, S, L, V)**: six governance functions that repeatedly appear across public systems."
+    },
+    {
+      "claim": "LangChain 清单包含基础设施、编排、钩子等",
+      "source": "lc-anatomy",
+      "url": "https://www.langchain.com/blog/the-anatomy-of-an-agent-harness",
+      "quote": "Bundled Infrastructure (filesystem, sandbox, browser)"
+    },
+    {
+      "claim": "Anthropic 把会话、harness、沙箱分开",
+      "source": "an-managed",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "quote": "a session (the append-only log of everything that happened), a harness (the loop that calls Claude and routes Claude’s tool calls to the relevant infrastructure), and a sandbox"
+    },
+    {
+      "claim": "harness 挂了换一个，从事件日志继续",
+      "source": "an-managed",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "quote": "Because the session log sits outside the harness, nothing in the harness needs to survive a crash."
+    },
+    {
+      "claim": "沙箱容器挂了当成工具报错",
+      "source": "an-managed",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "quote": "If the container died, the harness caught the failure as a tool-call error and passed it back to Claude."
+    },
+    {
+      "claim": "还有界面层和会话底座两个横切面",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Two cross-cutting surfaces sit alongside the seven: the interface layer"
+    },
+    {
+      "claim": "11 个系统的运行时没有用通用智能体框架",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "0/11 production harnesses in the corpus use these frameworks"
+    }
+  ]
+}

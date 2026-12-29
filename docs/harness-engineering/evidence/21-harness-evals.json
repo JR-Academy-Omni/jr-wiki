@@ -1,0 +1,126 @@
+{
+ "chapter": "21-harness-evals",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "任务是带输入和成功标准的单个测试",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "A task (a.k.a problem or test case) is a single test with defined inputs and success criteria."
+  },
+  {
+   "claim": "结果是试次结束时环境的最终状态",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "The outcome is the final state in the environment at the end of the trial."
+  },
+  {
+   "claim": "单次 75% 连做 3 次全过约 42%",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "If your agent has a 75% per-trial success rate and you run 3 trials, the probability of passing all three is (0.75)³ ≈ 42%."
+  },
+  {
+   "claim": "20 到 50 个真实失败任务起步",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "20-50 simple tasks drawn from real failures is a great start"
+  },
+  {
+   "claim": "两位专家应得出一致判定",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "A good task is one where two domain experts would independently reach the same pass/fail verdict."
+  },
+  {
+   "claim": "参考解法证明可解且评分器配置正确",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "create a reference solution: a known working output that passes all graders"
+  },
+  {
+   "claim": "只考该搜索会得到什么都搜的智能体",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "if you only test whether the agent searches when it should, you might end up with an agent that searches for almost everything"
+  },
+  {
+   "claim": "内部评测见过 Claude 靠之前试次的 git 历史占便宜",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "we observed Claude gaining an unfair advantage on some tasks by examining the git history from previous trials"
+  },
+  {
+   "claim": "Harbor 是 Terminal-Bench 2.0 官方运行器",
+   "source": "harbor",
+   "url": "https://github.com/laude-institute/harbor",
+   "quote": "Harbor is the official harness for [Terminal-Bench-2.0]"
+  },
+  {
+   "claim": "同模型同 harness 同任务只改资源差 6 个百分点",
+   "source": "an-infranoise",
+   "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+   "quote": "the gap between the most- and least-resourced setups on Terminal-Bench 2.0 was 6 percentage points"
+  },
+  {
+   "claim": "通过率随时间波动，未正式量化",
+   "source": "an-infranoise",
+   "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+   "quote": "We have observed anecdotally, for instance, that pass rates fluctuate with time of day"
+  },
+  {
+   "claim": "3 个百分点以内的榜单差距要存疑",
+   "source": "an-infranoise",
+   "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+   "quote": "leaderboard differences below 3 percentage points deserve skepticism until the eval configuration is documented and matched"
+  },
+  {
+   "claim": "CORE-Bench 初始 42%，修复后 95%",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "After fixing bugs and using a less constrained scaffold, Opus 4.5’s score jumped to 95%."
+  },
+  {
+   "claim": "LangChain 自报固定模型只改 harness 从 52.8 到 66.5",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "We used a simple recipe to iteratively improve deepagents-cli (our coding agent) 13.7 points from 52.8 to 66.5 on Terminal Bench 2.0. We only tweaked the harness and kept the model fixed, gpt-5.2-codex."
+  },
+  {
+   "claim": "过拟合改动会导致其他任务退步",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "Changes that overfit to a task are bad for generalization and can lead to regressions in other Tasks."
+  },
+  {
+   "claim": "回归评测应接近 100%",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "should have a nearly 100% pass rate"
+  },
+  {
+   "claim": "Cursor 用保留率衡量",
+   "source": "cursor-harness",
+   "url": "https://cursor.com/blog/continually-improving-agent-harness",
+   "quote": "we track what fraction of those remain in the user’s codebase after fixed intervals of time"
+  },
+  {
+   "claim": "不建议要求固定的工具调用顺序",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "We’ve found this approach too rigid and results in overly brittle tests"
+  },
+  {
+   "claim": "Cursor 线上 A/B 看延迟、token 效率等",
+   "source": "cursor-harness",
+   "url": "https://cursor.com/blog/continually-improving-agent-harness",
+   "quote": "we deploy two or more harness variants side by side and A/B test them on real usage"
+  },
+  {
+   "claim": "接近满分的评测不再提供改进信号",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "An eval at 100% tracks regressions but provides no signal for improvement."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+  "chapter": "02-harness-vs-prompt-context-engineering",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "提示词工程研究指令怎么写，上下文工程管推理时放进窗口的整套信息",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "Context engineering refers to the set of strategies for curating and maintaining the optimal set of tokens (information) during LLM inference"
+    },
+    {
+      "claim": "整套信息包括系统指令、工具、外部数据、对话历史",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "we need strategies for managing the entire context state (system instructions, tools, Model Context Protocol (MCP), external data, message history, etc)"
+    },
+    {
+      "claim": "上下文越多，模型准确找回信息的能力下降（context rot）",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "as the number of tokens in the context window increases, the model’s ability to accurately recall information from that context decreases."
+    },
+    {
+      "claim": "Harrison Chase 把 LangChain、LangGraph、DeepAgents 分别称为框架、运行时、harness",
+      "source": "lc-fw",
+      "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+      "quote": "LangChain is an agent framework, LangGraph is an agent runtime, DeepAgents is an agent harness."
+    },
+    {
+      "claim": "运行时提供断点续跑、流式、人工介入等",
+      "source": "lc-fw",
+      "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+      "quote": "The main one that comes to mind is durable execution, but I would also put considerations like support for streaming, human-in-the-loop support"
+    },
+    {
+      "claim": "harness 带默认提示词、规划工具、文件系统",
+      "source": "lc-fw",
+      "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+      "quote": "It adds in default prompts, opinionated handling for tool calls, tools for planning, has access to a filesystem, and more."
+    },
+    {
+      "claim": "作者承认边界模糊",
+      "source": "lc-fw",
+      "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+      "quote": "Now, I will readily admit that the lines are blurry. LangGraph is probably best described as both a runtime and a framework, for example."
+    },
+    {
+      "claim": "论文：框架是导入的库，harness 是在里面干活的运行时；界线正在消失",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "A framework (LangChain, AutoGen, CrewAI) is a library the developer imports to build an agent; a harness is a runtime the developer works inside of. The distinction was clean in 2025 and is dissolving in 2026"
+    },
+    {
+      "claim": "Böckeler：用户侧 harness 是上下文工程的一种特定形式",
+      "source": "fowler",
+      "url": "https://martinfowler.com/articles/harness-engineering.html",
+      "quote": "Engineering a user harness for a coding agent is a specific form of context engineering."
+    },
+    {
+      "claim": "LangChain：harness 很大程度上是交付上下文工程的载体",
+      "source": "lc-anatomy",
+      "url": "https://www.langchain.com/blog/the-anatomy-of-an-agent-harness",
+      "quote": "Harnesses today are largely delivery mechanisms for good context engineering."
+    },
+    {
+      "claim": "评测 harness 是把评测从头跑到尾的基础设施",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "An evaluation harness is the infrastructure that runs evals end-to-end."
+    },
+    {
+      "claim": "评测 harness 和 agent harness 包的方向相反",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "an agent harness wraps a model to make it act. Same word, opposite direction of wrapping."
+    },
+    {
+      "claim": "Anthropic 建议从最简单的方案开始",
+      "source": "an-agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "we recommend finding the simplest solution possible, and only increasing complexity when needed."
+    },
+    {
+      "claim": "建议先直接调 API，很多模式几行代码可实现",
+      "source": "an-agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "We suggest that developers start by using LLM APIs directly: many patterns can be implemented in a few lines of code."
+    }
+  ]
+}

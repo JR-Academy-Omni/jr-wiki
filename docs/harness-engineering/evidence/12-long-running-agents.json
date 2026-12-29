@@ -1,0 +1,138 @@
+{
+ "chapter": "12-long-running-agents",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "新会话对之前一无所知",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "each new session begins with no memory of what came before."
+  },
+  {
+   "claim": "一口气做、上下文用光功能半成品",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "this led to the model running out of context in the middle of its implementation, leaving the next session to start with a feature half-implemented and undocumented."
+  },
+  {
+   "claim": "过早宣布完工",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "declare the job done."
+  },
+  {
+   "claim": "单测过了但端到端不通",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "but would fail recognize that the feature didn’t work end-to-end."
+  },
+  {
+   "claim": "光压缩不够",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "However, compaction isn’t sufficient."
+  },
+  {
+   "claim": "初始化会话写 init.sh、进度文件、初始提交",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "an init.sh script, a claude-progress.txt file that keeps a log of what agents have done, and an initial git commit"
+  },
+  {
+   "claim": "应用坏着时继续加功能会更糟",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "If the agent had instead started implementing a new feature, it would likely make the problem worse."
+  },
+  {
+   "claim": "会话、harness、沙箱三者分开",
+   "source": "an-managed",
+   "url": "https://www.anthropic.com/engineering/managed-agents",
+   "quote": "We virtualized the components of an agent: a session (the append-only log of everything that happened), a harness"
+  },
+  {
+   "claim": "harness 崩溃后新实例从最后事件恢复",
+   "source": "an-managed",
+   "url": "https://www.anthropic.com/engineering/managed-agents",
+   "quote": "Because the session log sits outside the harness, nothing in the harness needs to survive a crash."
+  },
+  {
+   "claim": "容器挂了作为工具报错返回",
+   "source": "an-managed",
+   "url": "https://www.anthropic.com/engineering/managed-agents",
+   "quote": "If the container died, the harness caught the failure as a tool-call error and passed it back to Claude."
+  },
+  {
+   "claim": "InMemorySaver 重启即丢",
+   "source": "lg-persist",
+   "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+   "quote": "When the process restarts, all checkpoints are lost."
+  },
+  {
+   "claim": "中断恢复时节点从头重跑",
+   "source": "lg-interrupt",
+   "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+   "quote": "so any code before the [`interrupt`](https://reference.langchain.com/python/langgraph/types/interrupt) runs again"
+  },
+  {
+   "claim": "长时间暂停后重读外部状态",
+   "source": "lg-interrupt",
+   "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+   "quote": "After a long interrupt, re-read external state (price, inventory, policy) before the mutating side effect."
+  },
+  {
+   "claim": "每个提示建检查点",
+   "source": "cc-checkpointing",
+   "url": "https://code.claude.com/docs/en/checkpointing",
+   "quote": "Every prompt you send that starts a turn creates a new checkpoint"
+  },
+  {
+   "claim": "只被 bash 改的文件不跟踪",
+   "source": "cc-checkpointing",
+   "url": "https://code.claude.com/docs/en/checkpointing",
+   "quote": "A file that only Bash commands changed isn't tracked and stays as it is."
+  },
+  {
+   "claim": "子智能体编辑多数不还原",
+   "source": "cc-checkpointing",
+   "url": "https://code.claude.com/docs/en/checkpointing",
+   "quote": "Claude Code usually doesn't capture those edits in your session's checkpoints."
+  },
+  {
+   "claim": "用 git 撤坏代码回到可用状态",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "This allowed the model to use git to revert bad code changes and recover working states of the code base."
+  },
+  {
+   "claim": "Ralph 是 bash 循环",
+   "source": "ralph",
+   "url": "https://ghuntley.com/ralph/",
+   "quote": "In its purest form, Ralph is a Bash loop."
+  },
+  {
+   "claim": "会遇到编译不过的代码库",
+   "source": "ralph",
+   "url": "https://ghuntley.com/ralph/",
+   "quote": "you'll wake up to a broken codebase that doesn't compile from time to time"
+  },
+  {
+   "claim": "作者认为适合新项目起步",
+   "source": "ralph",
+   "url": "https://ghuntley.com/ralph/",
+   "quote": "This works best as a technique for bootstrapping Greenfield"
+  },
+  {
+   "claim": "Hermes 默认 90 轮预算加收尾调用",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "IterationBudget (default 90, with execute_code iterations refunded and a final grace call that lets the model summarize when the budget expires)."
+  },
+  {
+   "claim": "Opus 4.5 上拿掉了上下文重置",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "Opus 4.5 largely removed that behavior on its own, so I was able to drop context resets from this harness entirely."
+  }
+ ]
+}

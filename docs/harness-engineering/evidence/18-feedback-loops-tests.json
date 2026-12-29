@@ -1,0 +1,90 @@
+{
+ "chapter": "18-feedback-loops-tests",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "Hashimoto 认为要给智能体快而可靠的工具自动告诉它哪里错了",
+   "source": "mh",
+   "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+   "quote": "give the agent fast, high quality tools to automatically tell it"
+  },
+  {
+   "claim": "前馈是动手前引导，反馈是动手后的感应器",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "Guides (feedforward controls) - anticipate the agent's behaviour and aim to steer it before it acts."
+  },
+  {
+   "claim": "只有一边会重复犯错或不知规则是否起效",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "you get either an agent that keeps repeating the same mistakes (feedback-only) or an agent that encodes rules but never finds out whether they worked"
+  },
+  {
+   "claim": "确定性检查快且结果可靠，模型判断更慢更贵更不确定",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "Inferential - Semantic analysis, AI code review, “LLM as judge”. Typically run by a GPU or NPU. Slower and more expensive; results are more non-deterministic."
+  },
+  {
+   "claim": "Minions 推送时按经验规则挑 lint 本地运行，不到五秒",
+   "source": "stripe1",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+   "quote": "The first line of defense is an automated local executable, which uses heuristics to select and automatically run selected lints on each git push. This takes less than five seconds."
+  },
+  {
+   "claim": "Stripe 测试超过三百万个，推送后 CI 按需运行",
+   "source": "stripe1",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+   "quote": "CI selectively runs tests from Stripe’s battery of tests—there are over three million of them—upon a push."
+  },
+  {
+   "claim": "Claude Code 建议要求给出命令和输出作为证据",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "ask Claude for *evidence*: the command it ran and its output"
+  },
+  {
+   "claim": "OpenAI 自定义 lint 报错里写修复指引进入智能体上下文",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "we write the error messages to inject remediation instructions into agent context"
+  },
+  {
+   "claim": "OpenAI 让应用按 git worktree 启动并接入浏览器调试协议",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "we made the app bootable per git worktree, so Codex could launch and drive one instance per change. We also wired the Chrome DevTools Protocol into the agent runtime"
+  },
+  {
+   "claim": "Stripe 只跑一到两轮 CI，第二次后交回给人",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "After the second push and CI run, we send the branch back to its human operator for manual scrutiny."
+  },
+  {
+   "claim": "Stripe 认为完整 CI 多轮收益递减",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "there are diminishing marginal returns if an LLM is running against indefinitely many rounds of a full CI loop"
+  },
+  {
+   "claim": "Stop 钩子连续拦截八次且中间无工具调用会被覆盖",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "If the hook blocks [eight stops in a row](https://code.claude.com/docs/en/hooks.md#stop-input) with no tool call between them, Claude Code overrides the next block and ends the turn."
+  },
+  {
+   "claim": "权限规则匹配工具调用而非意图",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "Rules match tool calls, not intent"
+  },
+  {
+   "claim": "只依赖 AI 生成测试证明功能正确还不够",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "This approach puts a lot of faith into the AI-generated tests, that's not good enough yet."
+  }
+ ]
+}

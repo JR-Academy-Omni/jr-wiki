@@ -1,0 +1,126 @@
+{
+  "chapter": "23-agent-cost-latency",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "缓存命中时推理开销线性，否则平方级",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "When we get cache hits, sampling the model is linear rather than quadratic."
+    },
+    {
+      "claim": "缓存只认精确前缀",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "Cache hits are only possible for exact prefix matches within a prompt."
+    },
+    {
+      "claim": "5 分钟缓存写入 1.25 倍",
+      "source": "cl-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Cache write tokens with a 5-minute TTL are 1.25 times the base input tokens price."
+    },
+    {
+      "claim": "读取 0.1 倍，有按模型例外",
+      "source": "cl-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Cache read tokens are 0.1 times the base input tokens price (see the table footnote for per-model exceptions)."
+    },
+    {
+      "claim": "层级 tools、system、messages",
+      "source": "cl-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Changes at each level invalidate that level and all subsequent levels."
+    },
+    {
+      "claim": "改工具定义整段失效",
+      "source": "cl-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Modifying tool definitions (names, descriptions, parameters) invalidates the entire cache"
+    },
+    {
+      "claim": "改推理强度可能让缓存部分失效，视模型而定",
+      "source": "cl-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "value can invalidate message blocks, and on some models tool and system caches too"
+    },
+    {
+      "claim": "默认缓存 5 分钟，命中续期",
+      "source": "cl-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "By default, the cache has a 5-minute lifetime. The cache is refreshed for no additional cost each time the cached content is used."
+    },
+    {
+      "claim": "换模型打断缓存",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "Changing the model that is the target of the Responses API request"
+    },
+    {
+      "claim": "Codex 曾因 MCP 工具顺序不一致打不中缓存",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "our initial support for MCP tools introduced a bug where we failed to enumerate the tools in a consistent order"
+    },
+    {
+      "claim": "环境变化时追加新消息",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "we handle configuration changes that happen mid-conversation by appending a new message to"
+    },
+    {
+      "claim": "时间戳会毁掉命中率",
+      "source": "manus-ctx",
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "quote": "A common mistake is including a timestamp—especially one precise to the second—at the beginning of the system prompt."
+    },
+    {
+      "claim": "JSON 键顺序要稳定",
+      "source": "manus-ctx",
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "quote": "Many programming languages and libraries don't guarantee stable key ordering when serializing JSON objects, which can silently break the cache."
+    },
+    {
+      "claim": "钩子可预处理数据",
+      "source": "cc-costs",
+      "url": "https://code.claude.com/docs/en/costs",
+      "quote": "can preprocess data before Claude sees it."
+    },
+    {
+      "claim": "换任务用 /clear",
+      "source": "cc-costs",
+      "url": "https://code.claude.com/docs/en/costs",
+      "quote": "to start fresh when switching to unrelated work. Stale context wastes tokens on every subsequent message."
+    },
+    {
+      "claim": "并行最多缩短研究时间 90%",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "These changes cut research time by up to 90% for complex queries"
+    },
+    {
+      "claim": "多智能体约 15 倍 token",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "multi-agent systems use about 15× more tokens than chats."
+    },
+    {
+      "claim": "全程 xhigh 53.9%，high 63.6%",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "Running only at xhigh scored poorly at 53.9% due to agent timeouts compared to 63.6% at high."
+    },
+    {
+      "claim": "分配后到 66.5%",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "so we stuck with our approach which pushed the score to 66.5%."
+    },
+    {
+      "claim": "按需起容器后 TTFT p50 降约 60%、p95 超 90%",
+      "source": "an-managed",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "quote": "our p50 TTFT dropped roughly 60% and p95 dropped over 90%."
+    }
+  ]
+}

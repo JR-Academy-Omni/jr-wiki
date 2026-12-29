@@ -1,0 +1,102 @@
+{
+ "chapter": "01-what-is-harness-engineering",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "2025-10-25 Harrison Chase 的文章",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "October 25, 2025"
+  },
+  {
+   "claim": "Chase：agent harness 开始被更多使用，不是他发明的",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "“Agent Harness” is a term I’m just starting to see be used more (I didn’t come up with it)."
+  },
+  {
+   "claim": "Chase：还没有很清楚的定义",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "I don’t think there is yet a super clear definition of any of these."
+  },
+  {
+   "claim": "Anthropic 称 Claude Agent SDK 为通用 agent harness",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "The Claude Agent SDK is a powerful, general-purpose agent harness"
+  },
+  {
+   "claim": "Hashimoto 文章日期",
+   "source": "mh",
+   "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+   "quote": "February 5, 2026"
+  },
+  {
+   "claim": "Hashimoto 不确定有公认叫法",
+   "source": "mh",
+   "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+   "quote": "I don't know if there is a broad industry-accepted term for this yet, but I've grown to calling this \"harness engineering.\""
+  },
+  {
+   "claim": "Hashimoto 的做法定义",
+   "source": "mh",
+   "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+   "quote": "anytime you find an agent makes a mistake, you take the time to engineer a solution such that the agent never makes that mistake again."
+  },
+  {
+   "claim": "OpenAI 2026-02-11 发文",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "February 11, 2026"
+  },
+  {
+   "claim": "OpenAI 代码全部由 Codex 写",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "every line of code—application logic, tests, CI configuration, documentation, observability, and internal tooling—has been written by Codex."
+  },
+  {
+   "claim": "论文：2 月进入流通，Hashimoto 顺带用，Trivedy 定义",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "the term harness engineering entered circulation in February 2026: first used in passing by Mitchell Hashimoto, then defined and elaborated by Trivedy"
+  },
+  {
+   "claim": "LangChain 的定义",
+   "source": "lc-anatomy",
+   "url": "https://www.langchain.com/blog/the-anatomy-of-an-agent-harness",
+   "quote": "A harness is every piece of code, configuration, and execution logic that isn't the model itself."
+  },
+  {
+   "claim": "Böckeler 认为定义很宽需收窄",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "That is a very wide definition, and therefore worth narrowing down for common categories of agents."
+  },
+  {
+   "claim": "OpenAI：设计环境、意图、反馈回路",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "to design environments, specify intent, and build feedback loops"
+  },
+  {
+   "claim": "Claude Code 文档的 agentic harness",
+   "source": "cc-how-claude-code-works",
+   "url": "https://code.claude.com/docs/en/how-claude-code-works",
+   "quote": "This surrounding layer is what the term agentic harness refers to."
+  },
+  {
+   "claim": "状态、执行代码等是 harness 层功能",
+   "source": "lc-anatomy",
+   "url": "https://www.langchain.com/blog/the-anatomy-of-an-agent-harness",
+   "quote": "These are all harness level features."
+  },
+  {
+   "claim": "Mini-SWE-Agent 约 100 行覆盖七个子系统",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "Mini-SWE-Agent implements all seven subsystems in roughly 100 lines"
+  }
+ ]
+}

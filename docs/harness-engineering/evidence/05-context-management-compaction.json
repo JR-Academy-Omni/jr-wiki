@@ -1,0 +1,114 @@
+{
+  "chapter": "05-context-management-compaction",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "Chroma 评测 18 个模型，输入变长表现不均匀下降",
+      "source": "chroma-rot",
+      "url": "https://www.trychroma.com/research/context-rot",
+      "quote": "An evaluation across 18 LLMs, including leading closed-source and open-weights models, revealing nonuniform performance with increasing input length."
+    },
+    {
+      "claim": "任务复杂度固定，只改变输入长度；2025 年 7 月",
+      "source": "chroma-rot",
+      "url": "https://www.trychroma.com/research/context-rot",
+      "quote": "our experiments hold task complexity constant while varying only the input length"
+    },
+    {
+      "claim": "即时取用：保留路径等轻量标识，用时再加载",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "maintain lightweight identifiers (file paths, stored queries, web links, etc.) and use these references to dynamically load data into context at runtime using tools."
+    },
+    {
+      "claim": "context editing 处于 beta，需要请求头",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "Context editing is in beta with support for tool result clearing and thinking block clearing. To enable it, use the beta header `context-management-2025-06-27`"
+    },
+    {
+      "claim": "默认超过 100,000 输入 token 启动",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "| `trigger` | 100,000 input tokens |"
+    },
+    {
+      "claim": "默认保留最近 3 组工具调用",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "| `keep` | 3 tool uses |"
+    },
+    {
+      "claim": "清理会使缓存前缀失效，clear_at_least 用来保证清得够",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "Invalidates cached prompt prefixes when content is cleared. To account for this, clear enough tokens to make the cache invalidation worthwhile."
+    },
+    {
+      "claim": "服务端压缩处于 beta",
+      "source": "cl-compact",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+      "quote": "Although both it and [Compaction at a token threshold](https://platform.claude.com/docs/en/build-with-claude/compaction-threshold) are in beta"
+    },
+    {
+      "claim": "根目录 CLAUDE.md 压缩后从磁盘重新读",
+      "source": "cc-context-window",
+      "url": "https://code.claude.com/docs/en/context-window",
+      "quote": "| Project-root CLAUDE.md and unscoped rules | Reloaded from disk |"
+    },
+    {
+      "claim": "读过改过的文件：给最近修改的几个路径",
+      "source": "cc-context-window",
+      "url": "https://code.claude.com/docs/en/context-window",
+      "quote": "Claude gets the paths of up to five of the most recently modified files, so it can read them again"
+    },
+    {
+      "claim": "技能正文按限额加回，大的会截断",
+      "source": "cc-context-window",
+      "url": "https://code.claude.com/docs/en/context-window",
+      "quote": "Skill bodies are added back after compaction, but large skills are truncated to fit the per-skill cap"
+    },
+    {
+      "claim": "/compact 可带重点",
+      "source": "cc-context-window",
+      "url": "https://code.claude.com/docs/en/context-window",
+      "quote": "like `/compact focus on the auth bug fix`"
+    },
+    {
+      "claim": "Manus 建议保留失败动作",
+      "source": "manus-ctx",
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "quote": "leave the wrong turns in the context."
+    },
+    {
+      "claim": "压缩提示词先保召回再提精度",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "Start by maximizing recall to ensure your compaction prompt captures every relevant piece of information from the trace"
+    },
+    {
+      "claim": "Manus 压缩可还原：网址、路径保留",
+      "source": "manus-ctx",
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "quote": "the content of a web page can be dropped from the context as long as the URL is preserved"
+    },
+    {
+      "claim": "Manus 反复重写 todo 把目标拉到末尾",
+      "source": "manus-ctx",
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "quote": "By constantly rewriting the todo list, Manus is reciting its objectives into the end of the context."
+    },
+    {
+      "claim": "Sonnet 4.5 有 context anxiety，光压缩不够",
+      "source": "an-harnessdesign",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+      "quote": "we found Claude Sonnet 4.5 exhibited context anxiety strongly enough that compaction alone wasn't sufficient"
+    },
+    {
+      "claim": "Opus 4.5 基本消除该行为，重置被拿掉",
+      "source": "an-harnessdesign",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+      "quote": "Opus 4.5 largely removed that behavior on its own, so I was able to drop context resets from this harness entirely."
+    }
+  ]
+}

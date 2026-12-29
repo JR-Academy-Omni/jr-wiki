@@ -1,0 +1,138 @@
+{
+ "chapter": "28-open-source-agent-harness",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "11 系统均未用通用框架和向量检索",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "no agent runtime imports a general-purpose agentic framework"
+  },
+  {
+   "claim": "版本固定在 2026 年 7 月",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "We study eleven systems at source level, pinned to July 2026 releases."
+  },
+  {
+   "claim": "Claude Code 读的是流传快照",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "Claude Code (Anthropic, TypeScript, via a circulated source snapshot)"
+  },
+  {
+   "claim": "约 100 行",
+   "source": "mini-swe",
+   "url": "https://github.com/SWE-agent/mini-swe-agent",
+   "quote": "Just some 100 lines of python for the [agent class]"
+  },
+  {
+   "claim": "只有 bash",
+   "source": "mini-swe",
+   "url": "https://github.com/SWE-agent/mini-swe-agent",
+   "quote": "**Does not have any tools other than bash**"
+  },
+  {
+   "claim": "自报超过 74%",
+   "source": "mini-swe",
+   "url": "https://github.com/SWE-agent/mini-swe-agent",
+   "quote": "Scores >74% on the [SWE-bench verified benchmark]"
+  },
+  {
+   "claim": "花费上限默认 3 美元",
+   "source": "mini-swe-default",
+   "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py",
+   "quote": "cost_limit: float = 3.0"
+  },
+  {
+   "claim": "默认压缩",
+   "source": "mini-swe-default",
+   "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py",
+   "quote": "Compacts by default"
+  },
+  {
+   "claim": "Pi 极简可扩展",
+   "source": "pi",
+   "url": "https://github.com/badlogic/pi-mono",
+   "quote": "Pi is a minimal, extensible agent harness that you can make your own."
+  },
+  {
+   "claim": "Pi 不内置子智能体和计划模式",
+   "source": "pi",
+   "url": "https://github.com/badlogic/pi-mono",
+   "quote": "skips features like sub-agents and plan mode"
+  },
+  {
+   "claim": "Pi 循环约 790 行无上限",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "functional core with no planner, no reflection step, no turn cap, no stuck detection, and no cost kill-switch"
+  },
+  {
+   "claim": "截断时不执行工具调用",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "when the assistant message was cut off at the length limit, all of its tool calls are failed unexecuted"
+  },
+  {
+   "claim": "Deep Agents 能力与 LangGraph",
+   "source": "deepagents",
+   "url": "https://github.com/langchain-ai/deepagents",
+   "quote": "built on LangGraph (streaming, persistence, checkpointing)"
+  },
+  {
+   "claim": "任务清单需开启",
+   "source": "deepagents-docs",
+   "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+   "quote": "Starting in v0.7 task planning is opt-in only."
+  },
+  {
+   "claim": "信任模型，边界在工具层",
+   "source": "deepagents",
+   "url": "https://github.com/langchain-ai/deepagents",
+   "quote": "Enforce boundaries at the tool/sandbox level, not by expecting the model to self-police."
+  },
+  {
+   "claim": "OpenHands 本地远程平移与服务",
+   "source": "openhands-sdk",
+   "url": "https://arxiv.org/abs/2511.03690",
+   "quote": "it delivers seamless local-to-remote execution portability, integrated REST/WebSocket services"
+  },
+  {
+   "claim": "事件日志",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "every event is appended to a persistent EventLog"
+  },
+  {
+   "claim": "打转检测默认开",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "now with configurable thresholds and enabled by default"
+  },
+  {
+   "claim": "Gemini CLI 打转检测两层",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "SHA-256 hashing catches the common failure modes cheaply"
+  },
+  {
+   "claim": "Codex CLI 仓库公开",
+   "source": "oai-loop",
+   "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+   "quote": "check out our open source repository at https://github.com/openai/codex"
+  },
+  {
+   "claim": "循环复杂度不预测分数",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "loop sophistication does not predict benchmark performance"
+  },
+  {
+   "claim": "论文移除自报分数",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "We have removed them from the comparison table"
+  }
+ ]
+}

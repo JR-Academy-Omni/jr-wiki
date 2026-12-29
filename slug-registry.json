@@ -2968,6 +2968,10 @@
     },
     {
       "type": "book",
+      "slug": "harness-engineering"
+    },
+    {
+      "type": "book",
       "slug": "jr-academy-guide"
     },
     {
@@ -3995,6 +3999,186 @@
       "type": "chapter",
       "book": "claude-code-guide",
       "slug": "09-subagent-design"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "01-what-is-harness-engineering"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "02-harness-vs-prompt-context-engineering"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "03-agent-harness-components"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "04-agent-loop"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "05-context-management-compaction"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "06-agents-md-claude-md"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "07-agent-tool-design"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "08-mcp-tool-overload"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "09-agent-skills"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "10-agent-planning-todo"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "11-subagents"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "12-long-running-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "13-agent-handoff"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "14-agent-memory"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "15-sandbox-permissions"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "16-human-in-the-loop"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "17-agent-hooks"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "18-feedback-loops-tests"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "19-self-verification-evaluator"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "20-agent-friendly-codebase"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "21-harness-evals"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "22-agent-observability-traces"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "23-agent-cost-latency"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "24-model-routing"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "25-agent-failure-modes"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "26-prompt-injection-agent-security"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "27-claude-code-vs-codex-harness"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "28-open-source-agent-harness"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "29-build-minimal-harness"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "30-harness-permissions-hooks-tutorial"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "31-resumable-agent-tutorial"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "32-harness-eval-tutorial"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "33-harness-engineering-case-studies"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "34-harness-engineer-job"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "35-harness-engineer-portfolio-interview"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "36-harness-checklist"
     },
     {
       "type": "chapter",

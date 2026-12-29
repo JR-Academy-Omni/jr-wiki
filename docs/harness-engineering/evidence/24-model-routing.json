@@ -1,0 +1,108 @@
+{
+  "chapter": "24-model-routing",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "opusplan 规划用 opus",
+      "source": "cc-model-config",
+      "url": "https://code.claude.com/docs/en/model-config",
+      "quote": "uses `opus` for complex reasoning and architecture decisions"
+    },
+    {
+      "claim": "执行时换 sonnet",
+      "source": "cc-model-config",
+      "url": "https://code.claude.com/docs/en/model-config",
+      "quote": "automatically switches to `sonnet` for code generation and implementation"
+    },
+    {
+      "claim": "缓存按供应商和模型分开",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "caches are provider- and model-specific, so switching means a cache miss and a slower, more expensive first turn."
+    },
+    {
+      "claim": "两家模型习惯的编辑格式不同",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "OpenAI's models are trained to edit files using a patch-based format, while Anthropic's models are trained on string replacement."
+    },
+    {
+      "claim": "给不熟的工具格式多花推理 token、多犯错",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "giving it the unfamiliar one costs extra reasoning tokens and produces more mistakes."
+    },
+    {
+      "claim": "切换时补专门说明",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "we add custom instructions that tell the model when it's taking over mid-chat from another model."
+    },
+    {
+      "claim": "一般建议一段对话一个模型",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "We generally recommend staying with one model for the duration of a conversation unless you have a reason to switch."
+    },
+    {
+      "claim": "子智能体从新上下文开始",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "instead use a subagent, which starts from a fresh context window."
+    },
+    {
+      "claim": "model 字段可用值",
+      "source": "cc-sub-agents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "quote": "a full model ID such as `claude-opus-5-5`, or `inherit`"
+    },
+    {
+      "claim": "自定义子智能体默认跟主对话同一模型",
+      "source": "cc-sub-agents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "quote": "By default, a subagent you define runs on the same model as the conversation that starts it."
+    },
+    {
+      "claim": "Codex 自定义智能体目录",
+      "source": "cx-subagents",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "quote": ".codex/agents/ for project-scoped"
+    },
+    {
+      "claim": "Codex 三项必填",
+      "source": "cx-subagents",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "quote": "Every standalone custom agent file must define:"
+    },
+    {
+      "claim": "Codex 模型字段",
+      "source": "cx-subagents",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "quote": "Use model, model_reasoning_effort, model_reasoning_summary, and"
+    },
+    {
+      "claim": "Codex 未配置时继承父级",
+      "source": "cx-subagents",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "quote": "subagent inherits the parent agent’s model and reasoning effort."
+    },
+    {
+      "claim": "RouteLLM 自报成本和质量",
+      "source": "routellm",
+      "url": "https://github.com/lm-sys/RouteLLM",
+      "quote": "**reduce costs by up to 85%** while maintaining **95% GPT-4 performance** on widely-used benchmarks like MT Bench."
+    },
+    {
+      "claim": "阈值要按自己的请求校准",
+      "source": "routellm",
+      "url": "https://github.com/lm-sys/RouteLLM",
+      "quote": "We should calibrate this based on the types of queries we receive to maximize routing performance."
+    },
+    {
+      "claim": "路由适用条件",
+      "source": "an-agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Routing works well for complex tasks where there are distinct categories that are better handled separately, and where classification can be handled accurately"
+    }
+  ]
+}

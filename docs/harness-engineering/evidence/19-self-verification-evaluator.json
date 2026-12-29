@@ -1,0 +1,108 @@
+{
+ "chapter": "19-self-verification-evaluator",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "LangChain 最常见失败：写完、重读代码、觉得没问题就停",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "The most common failure pattern was that the agent wrote a solution, re-read its own code, confirmed it looks ok, and stopped."
+  },
+  {
+   "claim": "没有明确提示时 Claude 容易没测好端到端就认为完成",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "Absent explicit prompting, Claude tended to make code changes, and even do testing with unit tests or curl commands against a development server, but would fail recognize that the feature didn’t work end-to-end."
+  },
+  {
+   "claim": "智能体评价自己的成果倾向于自信夸奖",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "agents tend to respond by confidently praising the work—even when, to a human observer, the quality is obviously mediocre"
+  },
+  {
+   "claim": "即使任务有可验证结果，判断失误仍会发生",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "even on tasks that do have verifiable outcomes, agents still sometimes exhibit poor judgment"
+  },
+  {
+   "claim": "退出前拦截并提醒按任务要求验证",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "We use a PreCompletionChecklistMiddleware that intercepts the agent before it exits and reminds it to run a verification pass against the Task spec."
+  },
+  {
+   "claim": "Stop 提示钩子返回 ok false 时理由喂回给 Claude",
+   "source": "cc-hooks-guide",
+   "url": "https://code.claude.com/docs/en/hooks-guide",
+   "quote": "`Stop` and `SubagentStop`: the `reason` is fed back to Claude so it keeps working"
+  },
+  {
+   "claim": "功能清单用 JSON，初始全部标记失败",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "These features were all initially marked as “failing” so that later coding agents would have a clear outline of what full functionality looked like."
+  },
+  {
+   "claim": "编码智能体只改 passes 字段",
+   "source": "an-longrun",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "quote": "We prompt coding agents to edit this file only by changing the status of a passes field"
+  },
+  {
+   "claim": "单独调一个挑剔的评审比让作者自我批评容易",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "tuning a standalone evaluator to be skeptical turns out to be far more tractable than making a generator critical of its own work"
+  },
+  {
+   "claim": "早期评审找到问题又说服自己放行",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "I watched it identify legitimate issues, then talk itself into deciding they weren't a big deal and approve the work anyway."
+  },
+  {
+   "claim": "每条标准有硬门槛，任一不达标即失败",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "Each criterion had a hard threshold, and if any one fell below it, the sprint failed"
+  },
+  {
+   "claim": "模型评分器要给 Unknown 出口",
+   "source": "an-evals",
+   "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+   "quote": "give the LLM a way out, like providing an instruction to return “Unknown” when it doesn’t have enough information"
+  },
+  {
+   "claim": "只读工具的评审子智能体",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "Give a custom subagent in `.claude/agents/` only `tools: Read, Grep, Glob`."
+  },
+  {
+   "claim": "被要求找问题的评审总能找出东西",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "A reviewer that's asked to find problems will always find *something*."
+  },
+  {
+   "claim": "那次实验单跑 20 分钟 9 美元，全套 6 小时 200 美元，模型 Opus 4.5",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "Solo\n20 min\n$9\nFull harness\n6 hr\n$200"
+  },
+  {
+   "claim": "Opus 4.6 上能力范围内的任务评审成了多余开销",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "for tasks within that boundary, the evaluator became unnecessary overhead"
+  },
+  {
+   "claim": "验证时对照任务要求而非自己的代码",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "compare against what was asked (not against your own code)"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"chapter":"30-harness-permissions-hooks-tutorial","checkedAt":"2026-12-29","claims":[
+{"claim":"Anthropic 观察到 Claude 没充分测试就把功能标成完成","source":"an-longrun","url":"https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents","quote":"One final major failure mode that we observed was Claude’s tendency to mark a feature as complete without proper testing."},
+{"claim":"Claude Code 在 Stop 钩子连续拦八次且中间没有工具调用后放行","source":"cc-hooks-guide","url":"https://code.claude.com/docs/en/hooks-guide","quote":"Claude Code overrides a Stop hook after it blocks eight times in a row with no tool call from Claude in between."},
+{"claim":"钩子是固定时机执行的确定性控制","source":"cc-hooks-guide","url":"https://code.claude.com/docs/en/hooks-guide","quote":"Claude Code runs them at specific points in its lifecycle, which gives you deterministic control"},
+{"claim":"论文比较各系统的权限和沙箱设计","source":"arx-anatomy-html","url":"https://arxiv.org/html/2609.00006","quote":"OS-level sandboxing is one of the most code-expensive capabilities in the corpus"}
+]}

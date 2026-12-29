@@ -1,0 +1,114 @@
+{
+ "chapter": "06-agents-md-claude-md",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "AGENTS.md 是给智能体的补充说明，装构建、测试和约定",
+   "source": "agentsmd",
+   "url": "https://agents.md/",
+   "quote": "AGENTS.md complements this by containing the extra, sometimes detailed context coding agents need: build steps, tests, and conventions"
+  },
+  {
+   "claim": "普通 Markdown，没有必填字段",
+   "source": "agentsmd",
+   "url": "https://agents.md/",
+   "quote": "No. AGENTS.md is just standard Markdown. Use any headings you like"
+  },
+  {
+   "claim": "由 Linux 基金会下的 Agentic AI Foundation 维护",
+   "source": "agentsmd",
+   "url": "https://agents.md/",
+   "quote": "AGENTS.md is now stewarded by the Agentic AI Foundation under the Linux Foundation."
+  },
+  {
+   "claim": "Ghostty 的 AGENTS.md 每一行来自一次错误行为",
+   "source": "mh",
+   "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+   "quote": "Each line in that file is based on a bad agent behavior"
+  },
+  {
+   "claim": "Codex 全局层先读 override",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "Codex reads AGENTS.override.md if it exists. Otherwise, Codex reads AGENTS.md."
+  },
+  {
+   "claim": "Codex 从项目根走到当前目录，每层最多一个文件",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "Codex includes at most one file per directory."
+  },
+  {
+   "claim": "Codex 默认上限 32 KiB",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "reaches the limit defined by project_doc_max_bytes (32 KiB by default)"
+  },
+  {
+   "claim": "两种文件都有时默认只读 CLAUDE.md",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "By default, Claude reads `AGENTS.md` only when you have no `CLAUDE.md` in your working directory or above it."
+  },
+  {
+   "claim": "CLAUDE.local.md 也算数",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "Because `CLAUDE.local.md` counts, adding one"
+  },
+  {
+   "claim": "直接读 AGENTS.md 需要 v2.1.277",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "Reading `AGENTS.md` directly requires Claude Code v2.1.277 or later."
+  },
+  {
+   "claim": "OpenAI：大文件挤占上下文",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "A giant instruction file crowds out the task, the code, and the relevant docs"
+  },
+  {
+   "claim": "OpenAI：约 100 行的 AGENTS.md 当地图",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "A short AGENTS.md (roughly 100 lines) is injected into context and serves primarily as a map"
+  },
+  {
+   "claim": "OpenAI 用 lint 和 CI 检查知识库",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "Dedicated linters and CI jobs validate that the knowledge base is up to date, cross-linked, and structured correctly."
+  },
+  {
+   "claim": "建议 200 行以内",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "target under 200 lines per CLAUDE.md file. Longer files consume more context and reduce adherence."
+  },
+  {
+   "claim": "导入不省上下文",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "[Imports](#import-additional-files) help you organize a long file but don't reduce its context cost"
+  },
+  {
+   "claim": "项目说明是背景信息，不是强制配置",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "Claude treats CLAUDE.md files as context, not enforced configuration"
+  },
+  {
+   "claim": "冲突时模型可能任意挑一条",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "if two instructions contradict each other, Claude may pick one arbitrarily"
+  },
+  {
+   "claim": "/init 之后主要是删行",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "`/init` generates a starting version from your codebase. From there the work is mostly removing lines."
+  }
+ ]
+}

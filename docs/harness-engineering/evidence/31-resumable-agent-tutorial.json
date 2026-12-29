@@ -1,0 +1,7 @@
+{"chapter":"31-resumable-agent-tutorial","checkedAt":"2026-12-29","claims":[
+{"claim":"Managed Agents 的会话日志在 harness 外面","source":"an-managed","url":"https://www.anthropic.com/engineering/managed-agents","quote":"Because the session log sits outside the harness, nothing in the harness needs to survive a crash."},
+{"claim":"harness 挂了可以启动新的、取回事件日志接着跑","source":"an-managed","url":"https://www.anthropic.com/engineering/managed-agents","quote":"use getSession(id) to get back the event log, and resume from the last event"},
+{"claim":"跨会话靠进度文件和 git 历史接力","source":"an-longrun","url":"https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents","quote":"which is accomplished with the claude-progress.txt file alongside the git history"},
+{"claim":"LangGraph 把图状态存成检查点","source":"lg-persist","url":"https://docs.langchain.com/oss/python/langgraph/persistence","quote":"persist a thread's graph state as checkpoints"},
+{"claim":"内存版检查点存储在进程重启后丢失","source":"lg-persist","url":"https://docs.langchain.com/oss/python/langgraph/persistence","quote":"store checkpoints in RAM. When the process restarts, all checkpoints are lost."}
+]}

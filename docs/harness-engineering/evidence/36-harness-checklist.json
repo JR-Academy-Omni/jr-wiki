@@ -1,0 +1,84 @@
+{
+ "chapter": "36-harness-checklist",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "Hashimoto：发现犯错就做个机制让它别再犯",
+   "source": "mh",
+   "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+   "quote": "anytime you find an agent makes a mistake, you take the time to engineer"
+  },
+  {
+   "claim": "Böckeler：问题多次出现就改进前馈和反馈",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "Whenever an issue happens multiple times, the feedforward and feedback controls should be improved"
+  },
+  {
+   "claim": "OpenAI 一个大 AGENTS.md 的做法失败",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "It failed in predictable ways"
+  },
+  {
+   "claim": "OpenAI 改成约 100 行的目录",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "A short AGENTS.md (roughly 100 lines) is injected into context and serves primarily as a map"
+  },
+  {
+   "claim": "CLAUDE.md 只写模型自己推不出来的",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "it only holds what Claude couldn't work out from the code itself"
+  },
+  {
+   "claim": "Stripe 左移反馈",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "We try to operate under the principle of “shifting feedback left”"
+  },
+  {
+   "claim": "Stop 钩子退出码 2 会打回",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "sends Claude back to work if the script exits with code 2"
+  },
+  {
+   "claim": "Stripe 只给一到两轮 CI",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "Why have only one or two rounds of CI?"
+  },
+  {
+   "claim": "Stripe 之后交回给人",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "After the second push and CI run, we send the branch back to its human operator for manual scrutiny."
+  },
+  {
+   "claim": "必须遵守的规则用拒绝规则等",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "For a rule you don't want left to Claude's judgment, use a hook, a deny rule, or a managed setting."
+  },
+  {
+   "claim": "系统层限制要开沙箱",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "For an OS-level limit on filesystem or network access, turn on the"
+  },
+  {
+   "claim": "harness 部件编码了假设，会过期",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "every component in a harness encodes an assumption about what the model can't do on its own"
+  },
+  {
+   "claim": "一次拿掉一个部件",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "removing one component at a time and reviewing what impact it had on the final result"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "chapter": "04-agent-loop",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "ReAct 让模型交替产出推理和动作（2022）",
+      "source": "react",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "quote": "we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner"
+    },
+    {
+      "claim": "Codex 把一次用户输入到回复叫一个 turn，里面可有多次推理和工具调用",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "this conversation turn can include many iterations between the model inference and tool calls."
+    },
+    {
+      "claim": "Claude Code 描述三个阶段：收集上下文、动手、验证",
+      "source": "cc-how-claude-code-works",
+      "url": "https://code.claude.com/docs/en/how-claude-code-works",
+      "quote": "it works through three phases: **gather context**, **take action**, and **verify results**. These phases blend together."
+    },
+    {
+      "claim": "一个回合里可能调几百次工具，撑满窗口",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "an agent could decide to make hundreds of tool calls in a single turn, potentially exhausting the context window."
+    },
+    {
+      "claim": "Codex 让旧提示词是新提示词的精确前缀以利用缓存",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "note how the old prompt is an exact prefix of the new prompt. This is intentional"
+    },
+    {
+      "claim": "中途改工具、模型、沙箱设置会导致缓存未命中",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "Changing the sandbox configuration, approval mode, or current working directory."
+    },
+    {
+      "claim": "配置变化时尽量追加新消息而不改旧消息",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "we handle configuration changes that happen mid-conversation by appending a new message to input to reflect the change rather than modifying an earlier message"
+    },
+    {
+      "claim": "工具结果必须紧跟对应的工具调用",
+      "source": "cl-handle",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "Tool result blocks must immediately follow their corresponding tool use blocks in the message history."
+    },
+    {
+      "claim": "失败时用 is_error 回传，要限制重试次数",
+      "source": "cl-handle",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "When a client tool fails or a call is invalid, send a `tool_result` block with `is_error` set to `true`. Claude might then call the tool again with a new `tool_use` block, so limit how many retries your loop allows."
+    },
+    {
+      "claim": "Codex 循环持续到模型不再发工具调用",
+      "source": "oai-loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "quote": "This process repeats until the model stops emitting tool calls"
+    },
+    {
+      "claim": "mini-swe-agent 默认花费上限 3.0",
+      "source": "mini-swe-default",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py",
+      "quote": "cost_limit: float = 3.0"
+    },
+    {
+      "claim": "mini-swe-agent 连续 3 次格式错误退出",
+      "source": "mini-swe-default",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py",
+      "quote": "max_consecutive_format_errors: int = 3"
+    },
+    {
+      "claim": "步数和时间默认 0",
+      "source": "mini-swe-default",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py",
+      "quote": "wall_time_limit_seconds: int = 0"
+    },
+    {
+      "claim": "OpenCode 连续三次相同工具调用就询问用户",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "three consecutive byte-identical tool calls raise a doom_loop permission ask rather than an automated abort"
+    },
+    {
+      "claim": "论文：Claude Code 和 Codex 没有自动卡住检测，便宜的上限要有",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Claude Code and Codex still ship no automated stuck detection and deliver production-quality agents."
+    },
+    {
+      "claim": "Claude Code 按 Esc 立即停止并取消正在运行的工具",
+      "source": "cc-how-claude-code-works",
+      "url": "https://code.claude.com/docs/en/how-claude-code-works",
+      "quote": "to stop Claude immediately. The running tool call is canceled and Claude waits for your next instruction."
+    }
+  ]
+}

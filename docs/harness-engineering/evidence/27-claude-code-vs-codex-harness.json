@@ -1,0 +1,240 @@
+{
+ "chapter": "27-claude-code-vs-codex-harness",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "Claude Code 三段循环",
+   "source": "cc-how-claude-code-works",
+   "url": "https://code.claude.com/docs/en/how-claude-code-works",
+   "quote": "it works through three phases: **gather context**, **take action**, and **verify results**"
+  },
+  {
+   "claim": "Codex 循环到不再调工具",
+   "source": "oai-loop",
+   "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+   "quote": "This process repeats until the model stops emitting tool calls"
+  },
+  {
+   "claim": "Codex 自动压缩",
+   "source": "oai-loop",
+   "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+   "quote": "when the auto_compact_limit"
+  },
+  {
+   "claim": "Claude Code 自动压缩",
+   "source": "cc-how-claude-code-works",
+   "url": "https://code.claude.com/docs/en/how-claude-code-works",
+   "quote": "It compacts the conversation into a summary."
+  },
+  {
+   "claim": "上层启动加载，子目录按需",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "CLAUDE.md and CLAUDE.local.md files in the directory hierarchy above the working directory are loaded at launch. Files in subdirectories load on demand."
+  },
+  {
+   "claim": "AGENTS.md 默认仅在无 CLAUDE.md 时读",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "By default, Claude reads `AGENTS.md` only when you have no `CLAUDE.md` in your working directory or above it."
+  },
+  {
+   "claim": "需要 v2.1.277",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "Reading `AGENTS.md` directly requires Claude Code v2.1.277 or later."
+  },
+  {
+   "claim": "不读 AGENTS.override.md",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "**Not read**: `AGENTS.local.md`, `AGENTS.override.md`"
+  },
+  {
+   "claim": "@AGENTS.md 引用",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "putting an `@AGENTS.md` import in a `CLAUDE.md` next to it"
+  },
+  {
+   "claim": "Codex 从根走到当前目录",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "Codex walks down to your current working directory."
+  },
+  {
+   "claim": "每层最多一个文件",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "Codex includes at most one file per directory."
+  },
+  {
+   "claim": "到当前目录即停",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "Codex stops searching once it reaches your current directory"
+  },
+  {
+   "claim": "默认 32 KiB",
+   "source": "cx-guides-agents-md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "quote": "(32 KiB by default)"
+  },
+  {
+   "claim": "自动模式默认版本",
+   "source": "cc-permission-modes",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "quote": "With Claude Code v2.1.283 or later, auto mode is the built-in starting permission mode for interactive terminal and VS Code sessions."
+  },
+  {
+   "claim": "claude -p 默认手动",
+   "source": "cc-permission-modes",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "quote": "runs with [no permission mode set](#which-mode-a-session-starts-in) start in Manual mode"
+  },
+  {
+   "claim": "Claude 沙箱默认关",
+   "source": "cc-sandboxing",
+   "url": "https://code.claude.com/docs/en/sandboxing",
+   "quote": "Sandboxing is off until you [turn it on]"
+  },
+  {
+   "claim": "Claude 沙箱读范围",
+   "source": "cc-sandboxing",
+   "url": "https://code.claude.com/docs/en/sandboxing",
+   "quote": "commands can read most of your files, including many credentials"
+  },
+  {
+   "claim": "Codex 两层控制",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "Sandbox mode: What Codex can do technically"
+  },
+  {
+   "claim": "Codex 默认无网络",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "Defaults include no network access and write permissions limited to the active workspace."
+  },
+  {
+   "claim": "非版本控制目录只读",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "Non-version-controlled folders: read-only"
+  },
+  {
+   "claim": "Codex 钩子需信任",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": "Codex requires you to review and trust the exact hook"
+  },
+  {
+   "claim": "Codex 钩子位置",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": ".codex/hooks.json"
+  },
+  {
+   "claim": "Claude 钩子定义在 JSON 设置",
+   "source": "cc-hooks",
+   "url": "https://code.claude.com/docs/en/hooks",
+   "quote": "Hooks are defined in JSON settings files."
+  },
+  {
+   "claim": "Claude 项目技能目录",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "| Project | `.claude/skills/<skill-name>/SKILL.md` |"
+  },
+  {
+   "claim": "Claude 技能名与描述进上下文",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "Claude Code loads a listing of skill names and descriptions into context"
+  },
+  {
+   "claim": "Codex 技能目录",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "Codex scans .agents/skills in every directory"
+  },
+  {
+   "claim": "Codex 默认列表只含名字位置",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "includes only names and locations"
+  },
+  {
+   "claim": "Claude 自动派子智能体",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Claude automatically delegates tasks based on the task description in your request"
+  },
+  {
+   "claim": "本地 Codex 按要求派",
+   "source": "cx-subagents",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+   "quote": "Current local Codex releases delegate when you ask directly or when"
+  },
+  {
+   "claim": "Ultra 可主动分派",
+   "source": "cx-subagents",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+   "quote": "Ultra enables proactive delegation"
+  },
+  {
+   "claim": "Codex 自定义子智能体目录",
+   "source": "cx-subagents",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+   "quote": "~/.codex/agents/ for personal agents or .codex/agents/ for project-scoped"
+  },
+  {
+   "claim": "Claude 自动记忆默认开",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "Auto memory is on by default in local sessions."
+  },
+  {
+   "claim": "200 行或 25KB",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "the first 200 lines or 25KB of `MEMORY.md`, whichever comes first, load at session start"
+  },
+  {
+   "claim": "Codex 本地记忆默认关",
+   "source": "cx-memories",
+   "url": "https://learn.chatgpt.com/docs/customization/memories",
+   "quote": "Local Codex memories are off by default."
+  },
+  {
+   "claim": "Claude 续接命令",
+   "source": "cc-how-claude-code-works",
+   "url": "https://code.claude.com/docs/en/how-claude-code-works",
+   "quote": "Resuming a session with `claude --continue` or `claude --resume`"
+  },
+  {
+   "claim": "bash 单独改的文件不追踪",
+   "source": "cc-checkpointing",
+   "url": "https://code.claude.com/docs/en/checkpointing",
+   "quote": "A file that only Bash commands changed isn't tracked"
+  },
+  {
+   "claim": "Codex 会话启动来源含续接分叉",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": "Values are startup, resume, clear, compact, and fork"
+  },
+  {
+   "claim": "Gemini CLI 面向企业版",
+   "source": "gemcli",
+   "url": "https://github.com/google-gemini/gemini-cli",
+   "quote": "Designed for **Gemini Code Assist Standard / Enterprise** licenses"
+  },
+  {
+   "claim": "个人用户转 Antigravity",
+   "source": "gemcli",
+   "url": "https://github.com/google-gemini/gemini-cli",
+   "quote": "moved to [Antigravity CLI](https://antigravity.google/product/antigravity-cli) on June 18, 2026"
+  }
+ ]
+}

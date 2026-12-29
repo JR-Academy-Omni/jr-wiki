@@ -1,0 +1,96 @@
+{
+ "chapter": "20-agent-friendly-codebase",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "可驾驭性：强类型和清晰模块边界带来可用的检查",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "A codebase written in a strongly typed language naturally has type-checking as a sensor; clearly definable module boundaries afford architectural constraint rules"
+  },
+  {
+   "claim": "老项目最需要 harness 的地方最难建",
+   "source": "fowler",
+   "url": "https://martinfowler.com/articles/harness-engineering.html",
+   "quote": "the harness is most needed where it is hardest to build"
+  },
+  {
+   "claim": "运行时读不到的东西等于不存在",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "anything it can’t access in-context while running effectively doesn’t exist"
+  },
+  {
+   "claim": "短 AGENTS.md 约 100 行当目录",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "A short AGENTS.md (roughly 100 lines) is injected into context and serves primarily as a map"
+  },
+  {
+   "claim": "linter 和 CI 校验知识库",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "Dedicated linters and CI jobs validate that the knowledge base is up to date, cross-linked, and structured correctly."
+  },
+  {
+   "claim": "Stripe 规则几乎都按子目录或文件模式生效",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "we almost exclusively give minions context from files that are scoped to specific subdirectories or file patterns"
+  },
+  {
+   "claim": "11 个系统找代码没用向量检索",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "For code retrieval the result is unchanged and now spans eleven systems: zero."
+  },
+  {
+   "claim": "固定分层，用自定义 lint 和结构测试强制",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "These constraints are enforced mechanically via custom linters (Codex-generated, of course!) and structural tests."
+  },
+  {
+   "claim": "worktree 是新检出，忽略文件和依赖都没有",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "A worktree is a fresh checkout, which means gitignored files like `.env` aren't there and dependencies aren't installed."
+  },
+  {
+   "claim": "Stripe devbox 与生产和互联网隔离",
+   "source": "stripe1",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+   "quote": "They're isolated from production resources and the internet"
+  },
+  {
+   "claim": "Stripe devbox 10 秒就绪",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "we aim for it to be ready within 10 seconds"
+  },
+  {
+   "claim": "Codex 复制仓库已有模式包括不好的",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "Codex replicates patterns that already exist in the repository—even uneven or suboptimal ones."
+  },
+  {
+   "claim": "起初每周五清理，跟不上",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "Our team used to spend every Friday (20% of the week) cleaning up “AI slop.”"
+  },
+  {
+   "claim": "约百万行、约 1500 个 PR、3 个工程师后来 7 个",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "roughly 1,500 pull requests have been opened and merged with a small team of just three engineers driving Codex"
+  },
+  {
+   "claim": "自主程度依赖该仓库结构，不应假设可推广",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "This behavior depends heavily on the specific structure and tooling of this repository and should not be assumed to generalize without similar investment"
+  }
+ ]
+}

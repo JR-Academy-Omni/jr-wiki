@@ -1,0 +1,96 @@
+{
+  "chapter": "17-agent-hooks",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "钩子提供确定性控制，动作总会发生",
+      "source": "cc-hooks-guide",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "quote": "gives you deterministic control: certain actions always happen rather than relying on the LLM to choose to run them."
+    },
+    {
+      "claim": "退出 2 拦截",
+      "source": "cc-hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "**Blocking error**: your hook exits 2."
+    },
+    {
+      "claim": "退出 0 不等于批准",
+      "source": "cc-hooks-guide",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "quote": "the tool call still goes through the normal [permission flow](https://code.claude.com/docs/en/permissions.md), because exit 0 doesn't approve it."
+    },
+    {
+      "claim": "钩子失败默认照常执行",
+      "source": "cc-hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "On most events, when a hook fails or times out, Claude Code still carries out the action."
+    },
+    {
+      "claim": "onFailure block 需要 v2.1.295",
+      "source": "cc-hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "set `\"onFailure\": \"block\"` on a `command`, `http`, or `mcp_tool` hook. Requires Claude Code v2.1.295 or later."
+    },
+    {
+      "claim": "PostToolUse 不能撤销",
+      "source": "cc-hooks-guide",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "quote": "`PostToolUse` hooks can't undo actions since the tool has already executed."
+    },
+    {
+      "claim": "连续八次继续后强制结束",
+      "source": "cc-hooks-guide",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "quote": "Claude Code overrides a Stop hook after it blocks eight times in a row with no tool call from Claude in between."
+    },
+    {
+      "claim": "命令钩子默认超时 10 分钟",
+      "source": "cc-hooks-guide",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "quote": "`command`, `http`, `mcp_tool`: 10 minutes."
+    },
+    {
+      "claim": "Stop 钩子 No such file 时 exit 2 被当作非阻塞错误",
+      "source": "cc-hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "when stdout is blank and stderr contains `No such file` or `can't open` in any letter case, Claude Code assumes a missing script"
+    },
+    {
+      "claim": "Codex 非托管钩子须审查信任",
+      "source": "cx-hooks",
+      "url": "https://learn.chatgpt.com/docs/hooks",
+      "quote": "Non-managed hooks must be reviewed and trusted before they run."
+    },
+    {
+      "claim": "Codex apply_patch 参数在 tool_input.command",
+      "source": "cx-hooks",
+      "url": "https://learn.chatgpt.com/docs/hooks",
+      "quote": "Bash and apply_patch use tool_input.command."
+    },
+    {
+      "claim": "Codex PreToolUse 出错或超时可能放行",
+      "source": "cx-hooks",
+      "url": "https://learn.chatgpt.com/docs/hooks",
+      "quote": "A PreToolUse error, timeout, or malformed response can let the tool run."
+    },
+    {
+      "claim": "Stripe 用 pre-push 钩子修 lint",
+      "source": "stripe2",
+      "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+      "quote": "we have pre-push hooks to fix the most common lint issues."
+    },
+    {
+      "claim": "钩子用完整用户权限执行",
+      "source": "cc-hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "Command hooks execute shell commands with your full user permissions."
+    },
+    {
+      "claim": "-p 模式下未信任目录的仓库钩子也会运行",
+      "source": "cc-hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "so hooks committed in a repository's `.claude/settings.json` run in a folder you've never trusted"
+    }
+  ]
+}

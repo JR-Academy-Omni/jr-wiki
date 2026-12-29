@@ -1,0 +1,114 @@
+{
+  "chapter": "25-agent-failure-modes",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "智能体试图一口气做完",
+      "source": "an-longrun",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "quote": "First, the agent tended to try to do too much at once"
+    },
+    {
+      "claim": "后来的实例看到进展就宣布完成",
+      "source": "an-longrun",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "quote": "a later agent instance would look around, see that progress had been made, and declare the job done."
+    },
+    {
+      "claim": "功能清单初始标为未通过",
+      "source": "an-longrun",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "quote": "These features were all initially marked as “failing”"
+    },
+    {
+      "claim": "部分模型接近上下文上限时赶着收尾",
+      "source": "an-harnessdesign",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+      "quote": "in which they begin wrapping up work prematurely as they approach what they believe is their context limit."
+    },
+    {
+      "claim": "同一坏办法微调十次以上",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "make small variations to the same broken approach (10+ times in some traces)."
+    },
+    {
+      "claim": "Manus 重写 todo 把目标放到上下文末尾",
+      "source": "manus-ctx",
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "quote": "By constantly rewriting the todo list, Manus is reciting its objectives into the end of the context."
+    },
+    {
+      "claim": "Hashimoto 用 AGENTS.md 解决反复跑错命令",
+      "source": "mh",
+      "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+      "quote": "the agent repeatedly running the wrong commands or finding the wrong APIs, update the"
+    },
+    {
+      "claim": "智能体复制仓库里不理想的模式",
+      "source": "oai-harness",
+      "url": "https://openai.com/index/harness-engineering/",
+      "quote": "Codex replicates patterns that already exist in the repository—even uneven or suboptimal ones."
+    },
+    {
+      "claim": "团队曾每周五人工清理",
+      "source": "oai-harness",
+      "url": "https://openai.com/index/harness-engineering/",
+      "quote": "Our team used to spend every Friday (20% of the week) cleaning up “AI slop.” Unsurprisingly, that didn’t scale."
+    },
+    {
+      "claim": "lint 报错里写修复说明",
+      "source": "oai-harness",
+      "url": "https://openai.com/index/harness-engineering/",
+      "quote": "we write the error messages to inject remediation instructions into agent context."
+    },
+    {
+      "claim": "派活含糊导致重复和遗漏",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "Without detailed task descriptions, agents duplicate work, leave gaps, or fail to find necessary information."
+    },
+    {
+      "claim": "最常见失败：重读代码觉得行就停",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "The most common failure pattern was that the agent wrote a solution, re-read its own code, confirmed it looks ok, and stopped."
+    },
+    {
+      "claim": "单测和 curl 做了但端到端不通",
+      "source": "an-longrun",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "quote": "would fail recognize that the feature didn’t work end-to-end."
+    },
+    {
+      "claim": "只改 passes 字段",
+      "source": "an-longrun",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "quote": "We prompt coding agents to edit this file only by changing the status of a passes field"
+    },
+    {
+      "claim": "JSON 不易被乱改",
+      "source": "an-longrun",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "quote": "the model is less likely to inappropriately change or overwrite JSON files compared to Markdown files."
+    },
+    {
+      "claim": "Stripe 智能体跑在工程师同款开发机",
+      "source": "stripe2",
+      "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+      "quote": "by running on the same standard developer environment that Stripe engineers use: the devbox."
+    },
+    {
+      "claim": "Hashimoto 对 harness engineering 的说法",
+      "source": "mh",
+      "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+      "quote": "anytime you find an agent makes a mistake, you take the time to engineer"
+    },
+    {
+      "claim": "换到 Opus 4.5 后重置成累赘",
+      "source": "an-managed",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "quote": "The resets had become dead weight."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "chapter": "33-harness-engineering-case-studies",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "OpenAI 五个月不手写代码",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "building and shipping an internal beta of a software product with 0 lines of manually-written code"
+  },
+  {
+   "claim": "约百万行、1500 PR、三人",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "roughly 1,500 pull requests have been opened and merged with a small team of just three engineers driving Codex"
+  },
+  {
+   "claim": "增至七人",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "has grown to now seven engineers"
+  },
+  {
+   "claim": "十分之一时间为估计",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "We estimate that we built this in about 1/10th the time"
+  },
+  {
+   "claim": "AGENTS.md 约 100 行",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "A short AGENTS.md (roughly 100 lines)"
+  },
+  {
+   "claim": "不应假定可推广",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "should not be assumed to generalize without similar investment"
+  },
+  {
+   "claim": "Stripe blueprint 确定性节点",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "those particular nodes don’t invoke an LLM at all"
+  },
+  {
+   "claim": "每周超过 1300 PR",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "Over 1,300 Stripe pull requests"
+  },
+  {
+   "claim": "最多两轮 CI",
+   "source": "stripe1",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+   "quote": "we only have at most two rounds of CI"
+  },
+  {
+   "claim": "超过三百万测试",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "over three million of them"
+  },
+  {
+   "claim": "隔离开发机",
+   "source": "stripe1",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+   "quote": "isolated from production resources and the internet"
+  },
+  {
+   "claim": "单跑 20 分钟 9 美元、全套 6 小时 200 美元",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "Solo 20 min $9 Full harness 6 hr $200"
+  },
+  {
+   "claim": "评审起初放水",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "then talk itself into deciding they weren't a big deal and approve the work anyway"
+  },
+  {
+   "claim": "去掉分段冲刺",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "I started by removing the sprint construct entirely."
+  },
+  {
+   "claim": "16 个智能体、近 2000 会话、2 万美元",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "Over nearly 2,000 Claude Code sessions and $20,000 in API costs"
+  },
+  {
+   "claim": "任务锁文件",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "Claude takes a \"lock\" on a task by writing a text file to current_tasks/"
+  },
+  {
+   "claim": "LangChain 52.8 到 66.5",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "13.7 points from 52.8 to 66.5 on Terminal Bench 2.0"
+  },
+  {
+   "claim": "固定模型",
+   "source": "lc-improve",
+   "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+   "quote": "We only tweaked the harness and kept the model fixed, gpt-5.2-codex."
+  },
+  {
+   "claim": "Cursor 保留率",
+   "source": "cursor-harness",
+   "url": "https://cursor.com/blog/continually-improving-agent-harness",
+   "quote": "The first is the “Keep Rate” of agent-generated code."
+  },
+  {
+   "claim": "意外错误降一个数量级",
+   "source": "cursor-harness",
+   "url": "https://cursor.com/blog/continually-improving-agent-harness",
+   "quote": "we drove unexpected tool call errors down by an order of magnitude"
+  },
+  {
+   "claim": "重置成为累赘",
+   "source": "an-managed",
+   "url": "https://www.anthropic.com/engineering/managed-agents",
+   "quote": "The resets had become dead weight."
+  }
+ ]
+}

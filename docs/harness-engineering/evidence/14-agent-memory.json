@@ -1,0 +1,126 @@
+{
+  "chapter": "14-agent-memory",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "没法改模型权重时，添知识靠往上下文注入内容",
+      "source": "lc-anatomy",
+      "url": "https://www.langchain.com/blog/the-anatomy-of-an-agent-harness",
+      "quote": "Without access to edit model weights, the only way to \"add knowledge\" is via context injection."
+    },
+    {
+      "claim": "记忆常用文件系统存",
+      "source": "lc-anatomy",
+      "url": "https://www.langchain.com/blog/the-anatomy-of-an-agent-harness",
+      "quote": "For memory, the filesystem is again a core primitive."
+    },
+    {
+      "claim": "Claude Code 把 CLAUDE.md 和自动记忆当上下文，不是强制配置",
+      "source": "cc-memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "quote": "Claude treats CLAUDE.md files and auto memory as context. They aren't enforced configuration."
+    },
+    {
+      "claim": "自动记忆在本地会话默认开启",
+      "source": "cc-memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "quote": "Auto memory is on by default in local sessions."
+    },
+    {
+      "claim": "记忆目录含 MEMORY.md 索引和每条记忆的主题文件",
+      "source": "cc-memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "quote": "The directory contains a `MEMORY.md` index and one topic file per memory"
+    },
+    {
+      "claim": "开头加载 MEMORY.md 前 200 行或 25KB",
+      "source": "cc-memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "quote": "the first 200 lines or 25KB of `MEMORY.md`, whichever comes first, load at session start"
+    },
+    {
+      "claim": "能从代码推出的内容会跳过",
+      "source": "cc-memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "quote": "Claude skips anything it can derive from the codebase, such as architecture, file paths, or debugging fixes."
+    },
+    {
+      "claim": "自动记忆文件可随时改删",
+      "source": "cc-memory",
+      "url": "https://code.claude.com/docs/en/memory",
+      "quote": "Auto memory files are plain markdown you can edit or delete at any time."
+    },
+    {
+      "claim": "Codex 本地记忆默认关闭",
+      "source": "cx-memories",
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "quote": "Local Codex memories are off by default."
+    },
+    {
+      "claim": "Codex 在后台从旧对话生成记忆，不立刻生成",
+      "source": "cx-memories",
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "quote": "updates memories in the\nbackground instead of immediately at the end of every chat."
+    },
+    {
+      "claim": "必须遵守的规定放 AGENTS.md 或仓库文档",
+      "source": "cx-memories",
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "quote": "Keep required team guidance in AGENTS.md or checked-in documentation."
+    },
+    {
+      "claim": "不要靠手改生成的记忆文件控制行为",
+      "source": "cx-memories",
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "quote": "don’t rely on editing them by\nhand as your primary control surface."
+    },
+    {
+      "claim": "Codex 由智能体归并记忆，Gemini CLI 先进收件箱人审",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "Where Codex lets an agent consolidate memory autonomously, Gemini CLI inserts a human-gated review inbox between extraction and persistence"
+    },
+    {
+      "claim": "记忆工具由客户端执行",
+      "source": "cl-memtool",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "The memory tool operates client-side: Claude requests file operations, and your application runs them."
+    },
+    {
+      "claim": "路径穿越要在每条命令里校验",
+      "source": "cl-memtool",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "Your implementation must validate every path in every command to prevent directory traversal attacks."
+    },
+    {
+      "claim": "Claude 通常拒绝写敏感信息，要保证需自加校验",
+      "source": "cl-memtool",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "Claude usually refuses to write sensitive information to memory files. For stronger guarantees, add validation"
+    },
+    {
+      "claim": "限制记忆文件大小",
+      "source": "cl-memtool",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "Track memory file sizes and cap how large a file can grow."
+    },
+    {
+      "claim": "定期删长期没访问的记忆",
+      "source": "cl-memtool",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "Periodically delete memory files that haven’t been accessed in a long time."
+    },
+    {
+      "claim": "删除命令要拒绝记忆根目录",
+      "source": "cl-memtool",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "reject a `delete` whose path is the memory root."
+    },
+    {
+      "claim": "Hermes 扫描记忆写入等内容",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "promptware scanning of context files, memory writes, MCP tool descriptions, and skill installs"
+    }
+  ]
+}

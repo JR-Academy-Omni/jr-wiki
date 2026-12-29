@@ -1,0 +1,102 @@
+{
+  "chapter": "16-human-in-the-loop",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "用户实际同意 93% 的权限弹窗",
+      "source": "an-autom",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "quote": "Manual prompts sit in the middle, and in practice users accept 93% of them anyway."
+    },
+    {
+      "claim": "工具可声明需要审批，也可传异步函数按调用决定",
+      "source": "oai-agents-hitl",
+      "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "quote": "Set needs_approval to True to always require approval or provide an async function that decides per call."
+    },
+    {
+      "claim": "暂停、序列化、决定后恢复",
+      "source": "oai-agents-hitl",
+      "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "quote": "run results surface pending approvals as interruptions, and RunState lets you serialize paused runs and resume them after decisions are made."
+    },
+    {
+      "claim": "LangGraph 用检查点保存状态、同一 thread_id 恢复",
+      "source": "lg-interrupt",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "quote": "You must use the **same thread ID** when resuming that was used when the interrupt occurred"
+    },
+    {
+      "claim": "恢复时节点从头执行，interrupt 前的代码重跑",
+      "source": "lg-interrupt",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "quote": "so any code before the [`interrupt`](https://reference.langchain.com/python/langgraph/types/interrupt) runs again"
+    },
+    {
+      "claim": "单次批准绑定调用 ID，always_approve 持续生效",
+      "source": "oai-agents-hitl",
+      "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "quote": "Per-call approvals are scoped to the specific call ID; pass always_approve=True or always_reject=True to persist the same decision for future calls to the same tool identity."
+    },
+    {
+      "claim": "shell 与改文件的长期放行可跨智能体沿用",
+      "source": "oai-agents-hitl",
+      "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "quote": "an always_approve=True decision can apply to another agent's tool of the same type and name after a handoff"
+    },
+    {
+      "claim": "一次批准只覆盖一个破坏性动作",
+      "source": "cc-permission-modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "quote": "**An approval covers one destructive action**"
+    },
+    {
+      "claim": "拒绝作为结果返回，要求换安全路径不绕过",
+      "source": "an-autom",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "quote": "find a safer path, don't try to route around the block."
+    },
+    {
+      "claim": "连续 3 次或累计 20 次后暂停 auto mode",
+      "source": "cc-permission-modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "quote": "if the classifier blocks an action 3 times in a row or 20 times total, auto mode pauses and Claude Code resumes prompting."
+    },
+    {
+      "claim": "Codex auto_review 交给审查智能体",
+      "source": "cx-concepts-sandboxing",
+      "url": "https://learn.chatgpt.com/docs/sandboxing",
+      "quote": "auto_review: eligible approval prompts go to a reviewer agent"
+    },
+    {
+      "claim": "自动审查不改变沙箱边界",
+      "source": "cx-concepts-sandboxing",
+      "url": "https://learn.chatgpt.com/docs/sandboxing",
+      "quote": "Automatic review, when available, doesn’t change the sandbox boundary."
+    },
+    {
+      "claim": "auto mode 误拦 0.4%、漏放 17% 与 5.7%",
+      "source": "an-autom",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "quote": "0.4% FPR\n17% FNR\n5.7% FNR"
+    },
+    {
+      "claim": "真实流量 1 万条、越权 52 条、合成外传 1000 条",
+      "source": "an-autom",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "quote": "Real overeager actions (n = 52). Curated from sessions where an employee denied the action or it was flagged post-hoc."
+    },
+    {
+      "claim": "不能替代高风险基础设施的仔细人审",
+      "source": "an-autom",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "quote": "It is not a drop-in replacement for careful human review on high-stakes infrastructure."
+    },
+    {
+      "claim": "漏放多因把含糊授权当成同意",
+      "source": "an-autom",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "quote": "What it gets wrong is whether a real consent signal in the session actually covers this action."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"chapter":"32-harness-eval-tutorial","checkedAt":"2026-12-29","claims":[
+{"claim":"每个试次从干净环境开始","source":"an-evals","url":"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents","quote":"Each trial should be “isolated” by starting from a clean environment."},
+{"claim":"任务的每次尝试叫一个试次","source":"an-evals","url":"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents","quote":"Each attempt at a task is a trial. Because model outputs vary between runs, we run multiple trials"},
+{"claim":"20 到 50 个来自真实失败的简单任务是很好的起点","source":"an-evals","url":"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents","quote":"20-50 simple tasks drawn from real failures is a great start"},
+{"claim":"内部实验里 Terminal-Bench 2.0 资源配置最多和最少的两组差 6 个百分点","source":"an-infranoise","url":"https://www.anthropic.com/engineering/infrastructure-noise","quote":"In internal experiments, the gap between the most- and least-resourced setups on Terminal-Bench 2.0 was 6 percentage points (p < 0.01)."}
+]}

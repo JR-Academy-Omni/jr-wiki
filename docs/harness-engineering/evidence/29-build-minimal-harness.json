@@ -1,0 +1,8 @@
+{"chapter":"29-build-minimal-harness","checkedAt":"2026-12-29","claims":[
+{"claim":"Codex 的循环在模型不再发出工具调用、改为给用户回复时结束","source":"oai-loop","url":"https://openai.com/index/unrolling-the-codex-agent-loop/","quote":"This process repeats until the model stops emitting tool calls and instead produces a message for the user"},
+{"claim":"mini-swe-agent 有步数上限","source":"mini-swe-default","url":"https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py","quote":"Maximum number of steps the agent can take."},
+{"claim":"mini-swe-agent 有花费限制","source":"mini-swe-default","url":"https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py","quote":"Stop agent after exceeding (!) this cost."},
+{"claim":"mini-swe-agent 有时长限制","source":"mini-swe-default","url":"https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py","quote":"Stop agent after this many seconds of wall-clock time. 0 means no limit."},
+{"claim":"论文指出 mini-swe-agent 用约 100 行实现了七个子系统","source":"arx-anatomy-html","url":"https://arxiv.org/html/2609.00006","quote":"Mini-SWE-Agent implements all seven subsystems in roughly 100 lines"},
+{"claim":"mini-swe-agent 是一个很小的编码智能体","source":"mini-swe","url":"https://github.com/SWE-agent/mini-swe-agent","quote":"Just some 100 lines of python for the [agent class]"}
+]}

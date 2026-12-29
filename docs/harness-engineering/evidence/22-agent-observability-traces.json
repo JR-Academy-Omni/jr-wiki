@@ -1,0 +1,102 @@
+{
+  "chapter": "22-agent-observability-traces",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "订机票例子：说订好了，结果要看数据库里有没有订单",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "A flight-booking agent might say “Your flight has been booked” at the end of the transcript, but the outcome is whether a reservation exists in the environment’s SQL database."
+    },
+    {
+      "claim": "用户反馈找不到明显信息，团队看不出原因",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "users would report agents “not finding obvious information,” but we couldn't see why. Were the agents using bad search queries? Choosing poor sources? Hitting tool failures?"
+    },
+    {
+      "claim": "加上生产追踪后能系统定位",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "Adding full production tracing let us diagnose why agents failed and fix issues systematically."
+    },
+    {
+      "claim": "Cursor 按原因归类预期错误",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "We classify these expected errors by cause. InvalidArguments and UnexpectedEnvironment capture model mistakes and contradictions in the context window, while ProviderError captures vendor outages"
+    },
+    {
+      "claim": "另有 UserAborted 和 Timeout 类",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "We have several other classifications like UserAborted and Timeout which altogether encompass most expected errors."
+    },
+    {
+      "claim": "未知错误当作 harness bug",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "Any unknown error represents a bug in the harness, and we treat it accordingly."
+    },
+    {
+      "claim": "基线按工具和模型分别计算",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "We compute baselines per-tool and per-model, because different models may mess up tool calls at different rates."
+    },
+    {
+      "claim": "LangChain 并行派分析智能体，主智能体汇总",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "Spawn parallel error analysis agents → main agent synthesizes findings + suggestions"
+    },
+    {
+      "claim": "过拟合单题的改动可能让别的任务退步",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "Changes that overfit to a task are bad for generalization and can lead to regressions in other Tasks."
+    },
+    {
+      "claim": "Claude Code 通过 OTel 导出指标和事件",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "Claude Code exports metrics as time series data via the standard metrics protocol, events via the logs/events protocol"
+    },
+    {
+      "claim": "用户提示词内容默认不记录",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "Enable logging of user prompt content (default: disabled)"
+    },
+    {
+      "claim": "工具参数默认不记录",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "Enable logging of tool parameters in tool events and span attributes"
+    },
+    {
+      "claim": "prompt.id 串起一次提问的事件",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "To trace all activity triggered by a prompt, filter your events by a specific `prompt.id` value."
+    },
+    {
+      "claim": "链路追踪默认关闭且为 beta",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "Tracing is off by default. To enable it, set both `CLAUDE_CODE_ENABLE_TELEMETRY=1` and `CLAUDE_CODE_ENHANCED_TELEMETRY_BETA=1`"
+    },
+    {
+      "claim": "字段沿用 OTel GenAI 语义约定",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "Same value as `model`. OpenTelemetry GenAI semantic convention"
+    },
+    {
+      "claim": "20 到 50 个真实失败任务起步",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "20-50 simple tasks drawn from real failures is a great start."
+    }
+  ]
+}
