@@ -182,7 +182,7 @@ omit_skill_descriptions = false
 
 回想你这周对智能体重复交代过的那段流程，照上面的模板写成一个技能，开个新会话，不提技能名，用你平时的说法让它干一次，看它会不会自己打开。
 
-技能写顺手之后，可以接着补智能体的其他环节。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-09-agent-skills)后能保存学到哪一步，继续看免费的 AI 工程师学习内容；想对着全图挑下一站，打开 [AI 工程师学习路线](/learn/ai-engineer)。
+技能写顺手之后，可以接着补智能体的其他环节。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F09-agent-skills)后能保存学到哪一步，继续看免费的 AI 工程师学习内容；想对着全图挑下一站，打开 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

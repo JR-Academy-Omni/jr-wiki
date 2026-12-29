@@ -1,0 +1,108 @@
+{
+ "chapter": "48-agent-benchmarks",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "题目来自开源 Python 仓库的 GitHub issue",
+   "source": "swebv",
+   "url": "https://openai.com/index/introducing-swe-bench-verified/",
+   "quote": "Each sample in the SWE-bench test set is created from a resolved GitHub issue in one of 12 open-source Python repositories on GitHub."
+  },
+  {
+   "claim": "两类测试都通过才算解决",
+   "source": "swebv",
+   "url": "https://openai.com/index/introducing-swe-bench-verified/",
+   "quote": "Both sets of tests are required to pass for the edit to fully resolve the original GitHub issue."
+  },
+  {
+   "claim": "Verified 为 500 道人工筛过的题",
+   "source": "swebv",
+   "url": "https://openai.com/index/introducing-swe-bench-verified/",
+   "quote": "a subset of the original test set from SWE-bench, consisting of 500 samples verified to be non-problematic by our human annotators."
+  },
+  {
+   "claim": "默认视图同一 mini-SWE-agent 环境",
+   "source": "swebench",
+   "url": "https://www.swebench.com/",
+   "quote": "The default Verified view: every model in the same mini-SWE-agent environment."
+  },
+  {
+   "claim": "Terminal-Bench 2.0 有 89 个任务",
+   "source": "tbench-paper",
+   "url": "https://arxiv.org/abs/2601.11868",
+   "quote": "a carefully curated hard benchmark composed of 89 tasks in computer terminal environments"
+  },
+  {
+   "claim": "前沿模型得分低于 65%",
+   "source": "tbench-paper",
+   "url": "https://arxiv.org/abs/2601.11868",
+   "quote": "We show that frontier models and agents score less than 65"
+  },
+  {
+   "claim": "τ-bench 比对数据库状态",
+   "source": "taubench",
+   "url": "https://arxiv.org/abs/2406.12045",
+   "quote": "compares the database state at the end of a conversation with the annotated goal state."
+  },
+  {
+   "claim": "审计 138 道，占 27.6%，59.4% 有问题",
+   "source": "swebv-retire",
+   "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+   "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description"
+  },
+  {
+   "claim": "27.6% 子集至少 59.4% 测试有缺陷",
+   "source": "swebv-retire",
+   "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+   "quote": "We audited a 27.6% subset of the dataset that models often failed to solve"
+  },
+  {
+   "claim": "前沿模型都能复现部分原始修复或题面",
+   "source": "swebv-retire",
+   "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+   "quote": "all frontier models we tested were able to reproduce the original, human-written bug fix"
+  },
+  {
+   "claim": "建议改报 SWE-bench Pro",
+   "source": "swebv-retire",
+   "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+   "quote": "Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+  },
+  {
+   "claim": "同一模型换脚手架表现差别大",
+   "source": "an-swebench",
+   "url": "https://www.anthropic.com/research/swe-bench-sonnet",
+   "quote": "The performance of an agent on SWE-bench can vary significantly based on this scaffolding, even when using the same underlying AI model."
+  },
+  {
+   "claim": "资源最多最少之间差 6 个百分点",
+   "source": "an-infranoise",
+   "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+   "quote": "the gap between the most- and least-resourced setups on Terminal-Bench 2.0 was 6 percentage points (p < 0.01)."
+  },
+  {
+   "claim": "3 个百分点内存疑",
+   "source": "an-infranoise",
+   "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+   "quote": "leaderboard differences below 3 percentage points deserve skepticism until the eval configuration is documented and matched."
+  },
+  {
+   "claim": "2.0 与 1.x 成绩不可比",
+   "source": "taubench-gh",
+   "url": "https://github.com/sierra-research/tau2-bench",
+   "quote": "2.0 English runs are **not** input-identical to v1.0.1, so 2.0 scores are not\ncomparable with the 1.x leaderboard."
+  },
+  {
+   "claim": "2.0 沟通检查改用 LLM 判断",
+   "source": "taubench-gh",
+   "url": "https://github.com/sierra-research/tau2-bench",
+   "quote": "Communication checks use a semantic LLM judge instead of substring matching."
+  },
+  {
+   "claim": "pass^8 零售低于 25%，gpt-4o 成功率不到一半",
+   "source": "taubench",
+   "url": "https://arxiv.org/abs/2406.12045",
+   "quote": "succeed on <50% of the tasks, and are quite inconsistent (pass^8 <25% in retail)."
+  }
+ ]
+}

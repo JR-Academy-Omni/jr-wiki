@@ -142,7 +142,7 @@ Claude Code 在对话里口头授权也有类似规矩：按[权限模式文档]
 
 拿出你的智能体能调用的工具清单，每个标一个格子：自动做、做完通知、先说一声、必须点头。右下角那几个，今天就把确认加上。
 
-[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-16-human-in-the-loop)匠人账号后可以保存进度，下次接着看，免费的 AI 工程师内容也在里面。想先看整条路线，去 [AI 工程师学习路线](/learn/ai-engineer)。
+[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F16-human-in-the-loop)匠人账号后可以保存进度，下次接着看，免费的 AI 工程师内容也在里面。想先看整条路线，去 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

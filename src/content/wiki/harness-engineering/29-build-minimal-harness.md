@@ -266,7 +266,7 @@ python3 mini_harness.py
 
 把文件贴好跑一遍，然后打开 `trace.json` 从头读到尾。哪一步模型看到了什么、凭什么做下一个决定，读完你心里就有数了。
 
-下一步可以看[给它加权限和收工检查](/wiki/harness-engineering/30-harness-permissions-hooks-tutorial)。想记住学到哪了，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-29-build-minimal-harness)，保存进度，接着学免费的 AI 工程师内容。整体顺序参考 [AI 工程师学习路线](/learn/ai-engineer)。
+下一步可以看[给它加权限和收工检查](/wiki/harness-engineering/30-harness-permissions-hooks-tutorial)。想记住学到哪了，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F29-build-minimal-harness)，保存进度，接着学免费的 AI 工程师内容。整体顺序参考 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

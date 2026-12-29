@@ -144,7 +144,7 @@ LangChain 的做法可以参考：固定模型 `gpt-5.2-codex`，只改系统提
 
 建一个 `evals/` 目录，把最近三次智能体翻车写成三个任务文件，各配一条检查命令。三题不够下结论，可它让下一次“好像变好了”有地方验证。
 
-打算系统练评测的话，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-21-harness-evals)，学习记录会保留，也能继续学免费的 AI 工程师内容。想看评测在整条路线里的位置，去 [AI 工程师学习路线](/learn/ai-engineer)。
+打算系统练评测的话，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F21-harness-evals)，学习记录会保留，也能继续学免费的 AI 工程师内容。想看评测在整条路线里的位置，去 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

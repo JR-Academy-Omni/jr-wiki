@@ -227,7 +227,7 @@ python3 resumable_harness.py job
 
 拿你手上一个跑得久的脚本，列出它每一步的副作用，在旁边标“可重做”或“要先查”。标完你就知道恢复逻辑该写在哪。
 
-做完想接着学，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-31-resumable-agent-tutorial)，进度会替你记着，免费的 AI 工程师内容随时续上。最后一篇动手是[比较两套 harness](/wiki/harness-engineering/32-harness-eval-tutorial)，也可以先看 [AI 工程师学习路线](/learn/ai-engineer)。
+做完想接着学，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F31-resumable-agent-tutorial)，进度会替你记着，免费的 AI 工程师内容随时续上。最后一篇动手是[比较两套 harness](/wiki/harness-engineering/32-harness-eval-tutorial)，也可以先看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

@@ -1,0 +1,102 @@
+{
+ "chapter": "46-code-search-grep-vs-vector",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "代码智能插件支持跳到定义、查引用",
+   "source": "cc-how-claude-code-works",
+   "url": "https://code.claude.com/docs/en/how-claude-code-works",
+   "quote": "jump to definitions, find references (requires [code intelligence plugins]"
+  },
+  {
+   "claim": "十一个系统代码检索零个用向量嵌入",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "For code retrieval the result is unchanged and now spans eleven systems: zero."
+  },
+  {
+   "claim": "它们用 ripgrep、tree-sitter、glob 和项目说明文件",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "the field runs on hand-rolled async loops and deterministic retrieval (ripgrep, tree-sitter, glob, auto-discovered Markdown context files)."
+  },
+  {
+   "claim": "版本固定在 2026 年 7 月",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "We study eleven systems at source level, pinned to July 2026 releases."
+  },
+  {
+   "claim": "Claude Code 为流传的源码快照",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "Claude Code (Anthropic, TypeScript, via a circulated source snapshot)"
+  },
+  {
+   "claim": "有系统在聊天记忆上用嵌入，不用于读代码",
+   "source": "arx-anatomy-html",
+   "url": "https://arxiv.org/html/2609.00006",
+   "quote": "for chat recall, never for reading the source tree."
+  },
+  {
+   "claim": "按需读取绕开索引过期和语法树问题",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "effectively bypassing the issues of stale indexing and complex syntax trees."
+  },
+  {
+   "claim": "现场探索更慢",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "runtime exploration is slower than retrieving pre-computed data."
+  },
+  {
+   "claim": "指引不足会钻死胡同浪费上下文",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "an agent can waste context by misusing tools, chasing dead-ends, or failing to identify key information."
+  },
+  {
+   "claim": "Cursor 用自训嵌入模型",
+   "source": "cursor-semsearch",
+   "url": "https://cursor.com/blog/semsearch",
+   "quote": "we’ve trained our own embedding model and built indexing pipelines for fast retrieval."
+  },
+  {
+   "claim": "离线准确率平均高 12.5%，按模型 6.5% 到 23.5%",
+   "source": "cursor-semsearch",
+   "url": "https://cursor.com/blog/semsearch",
+   "quote": "Achieving on average 12.5% higher accuracy in answering questions (6.5%–23.5% depending on the model)."
+  },
+  {
+   "claim": "留存高 0.3%，大仓库 2.6%",
+   "source": "cursor-semsearch",
+   "url": "https://cursor.com/blog/semsearch",
+   "quote": "We see agent code retention increases by 0.3% when semantic search is available. This effect increases to 2.6% on large codebases with 1,000 files or more."
+  },
+  {
+   "claim": "没有语义搜索时不满意追问多 2.2%",
+   "source": "cursor-semsearch",
+   "url": "https://cursor.com/blog/semsearch",
+   "quote": "We observed a 2.2% increase in dissatisfied follow-up user requests when semantic search was not available."
+  },
+  {
+   "claim": "Cursor 认为和 grep 组合最好",
+   "source": "cursor-semsearch",
+   "url": "https://cursor.com/blog/semsearch",
+   "quote": "Our agent makes heavy use of grep as well as semantic search, and the combination of these two leads to the best outcomes."
+  },
+  {
+   "claim": "嵌入可能漏掉精确错误编号",
+   "source": "an-ctxret",
+   "url": "https://www.anthropic.com/research/contextual-retrieval",
+   "quote": "An embedding model might find content about error codes in general, but could miss the exact \"TS-999\" match."
+  },
+  {
+   "claim": "知识库小于 20 万 token 可整个放进提示词",
+   "source": "an-ctxret",
+   "url": "https://www.anthropic.com/research/contextual-retrieval",
+   "quote": "If your knowledge base is smaller than 200,000 tokens (about 500 pages of material), you can just include the entire knowledge base in the prompt"
+  }
+ ]
+}

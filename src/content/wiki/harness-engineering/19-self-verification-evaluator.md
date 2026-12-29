@@ -176,7 +176,7 @@ Anthropic 拿“做一个复古游戏制作器”试过一次，模型是 Opus 4
 
 下次它说做完了，先别点合并，只回一句：“把你跑过的命令和输出贴出来，再列一下没做完的部分。”看看第二次回答和第一次差多少，你就知道该上哪一档了。
 
-想继续练的话，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-19-self-verification-evaluator)，看到哪一节会记下来，下回接着学免费的 AI 工程师内容。还没想好学什么顺序，先翻一下 [AI 工程师学习路线](/learn/ai-engineer)。
+想继续练的话，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F19-self-verification-evaluator)，看到哪一节会记下来，下回接着学免费的 AI 工程师内容。还没想好学什么顺序，先翻一下 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

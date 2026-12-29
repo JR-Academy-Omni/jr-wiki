@@ -1,0 +1,60 @@
+{
+  "chapter": "56-subagent-tutorial",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "子智能体需要目标、输出格式、工具和来源指引、任务边界",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "Each subagent needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries."
+    },
+    {
+      "claim": "派活含糊会重复劳动或漏掉信息",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "Without detailed task descriptions, agents duplicate work, leave gaps, or fail to find necessary information."
+    },
+    {
+      "claim": "Hermes 的子智能体是全新对话、只交回摘要",
+      "source": "arx-anatomy-html",
+      "url": "https://arxiv.org/html/2609.00006",
+      "quote": "fresh conversation, focused system prompt, summary-only return"
+    },
+    {
+      "claim": "Claude Code 项目子智能体放在 .claude/agents/",
+      "source": "cc-sub-agents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "quote": "move it to that project's `.claude/agents/` directory"
+    },
+    {
+      "claim": "只有 name 和 description 必填",
+      "source": "cc-sub-agents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "quote": "Only `name` and `description` are required."
+    },
+    {
+      "claim": "子智能体看不到之前的对话",
+      "source": "cc-sub-agents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "quote": "Each subagent starts with a fresh, isolated context window. It doesn't see your conversation history"
+    },
+    {
+      "claim": "非 fork 子智能体初始上下文包含 CLAUDE.md 层级文件",
+      "source": "cc-sub-agents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "quote": "**CLAUDE.md files**: every level of the [CLAUDE.md hierarchy](https://code.claude.com/docs/en/memory.md#how-claude-md-files-load) the main conversation loads"
+    },
+    {
+      "claim": "多数编码任务可并行部分比研究任务少",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "most coding tasks involve fewer truly parallelizable tasks than research"
+    },
+    {
+      "claim": "智能体约为聊天的 4 倍 token，多智能体约 15 倍",
+      "source": "an-multi",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "quote": "In our data, agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats."
+    }
+  ]
+}

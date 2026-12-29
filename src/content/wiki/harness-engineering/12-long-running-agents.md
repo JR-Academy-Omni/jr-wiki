@@ -140,7 +140,7 @@ Anthropic 介绍他们托管的 [Managed Agents](https://www.anthropic.com/engin
 
 翻一下你的智能体能调用的工具，给每个标上“可重做”或“不可重做”。不可重做的那几个，先加上执行前记一笔。想亲手写一遍恢复逻辑，跟着[崩溃恢复动手教程](/wiki/harness-engineering/31-resumable-agent-tutorial)走。
 
-教程跟到一半要去忙别的也没关系，[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-12-long-running-agents)一个账号能把学习进度存下来，之后接着学免费的 AI 工程师内容。想知道这块在整条路上的位置，看 [AI 工程师学习路线](/learn/ai-engineer)。
+教程跟到一半要去忙别的也没关系，[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F12-long-running-agents)一个账号能把学习进度存下来，之后接着学免费的 AI 工程师内容。想知道这块在整条路上的位置，看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

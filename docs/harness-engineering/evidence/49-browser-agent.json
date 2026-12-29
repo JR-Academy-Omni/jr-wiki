@@ -1,0 +1,108 @@
+{
+ "chapter": "49-browser-agent",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "Claude 有时不核对结果就当动作成功",
+   "source": "cl-computer",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+   "quote": "Claude sometimes acts as if its actions succeeded without explicitly checking their results."
+  },
+  {
+   "claim": "Playwright MCP 用无障碍树，不需要视觉模型",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "No vision models needed, operates purely on structured data."
+  },
+  {
+   "claim": "默认用快照操作，vision 能力下按坐标点",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "Use browser_snapshot for actions by default. With the vision capability enabled, use screenshot coordinates"
+  },
+  {
+   "claim": "网页内任务浏览器工具更合适",
+   "source": "cl-computer",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+   "quote": "the closer fit: its member tools read and act on the page itself"
+  },
+  {
+   "claim": "命令行加技能更省 token",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "CLI invocations are more token-efficient"
+  },
+  {
+   "claim": "需要 Node.js 20",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "Node.js 20 or newer"
+  },
+  {
+   "claim": "Claude Code 安装命令",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "claude mcp add playwright npx @playwright/mcp@latest"
+  },
+  {
+   "claim": "默认持久化资料夹",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "You can run Playwright MCP with persistent profile like a regular browser (default)"
+  },
+  {
+   "claim": "isolated 不落盘",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "keep the browser profile in memory, do not save it to disk."
+  },
+  {
+   "claim": "allowed-origins 不是安全边界",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "Important: *does not* serve as a security boundary and *does not* affect redirects."
+  },
+  {
+   "claim": "browser-use 域名限制不是沙箱",
+   "source": "browseruse",
+   "url": "https://github.com/browser-use/browser-use",
+   "quote": "It is a guard for an aligned model, not a sandbox"
+  },
+  {
+   "claim": "browser-use 用 sensitive_data 传密码",
+   "source": "browseruse",
+   "url": "https://github.com/browser-use/browser-use",
+   "quote": "pass them as `sensitive_data`; the model types them with `type_secret(name)`"
+  },
+  {
+   "claim": "页面内容里的指令可能盖过用户要求",
+   "source": "cl-computer",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+   "quote": "Claude follows commands found in content even when they conflict with your instructions."
+  },
+  {
+   "claim": "致命三件套",
+   "source": "willison-tri",
+   "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+   "quote": "If your agent combines these three features, an attacker can easily trick it into accessing your private data"
+  },
+  {
+   "claim": "扩展可连现有标签页和登录",
+   "source": "pw-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "quote": "allows you to connect to existing browser tabs and leverage your logged-in sessions"
+  },
+  {
+   "claim": "OpenAI 接入浏览器调试协议",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "We also wired the Chrome DevTools Protocol into the agent runtime"
+  },
+  {
+   "claim": "依赖仓库投入，不可直接推广",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "should not be assumed to generalize without similar investment"
+  }
+ ]
+}

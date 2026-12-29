@@ -154,7 +154,7 @@ Codex 这边，[拆解循环的那篇文章](https://openai.com/index/unrolling-
 
 在你的仓库里分别打开两个工具，各问一句“列出你加载了哪些项目说明”。和你以为的对一下，对不上的那份就是下一个要修的地方。
 
-[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-27-claude-code-vs-codex-harness)之后，可以把看到哪篇记下来，顺着学免费的 AI 工程师内容。还没定方向的话，[AI 工程师学习路线](/learn/ai-engineer)能帮你排个先后。
+[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F27-claude-code-vs-codex-harness)之后，可以把看到哪篇记下来，顺着学免费的 AI 工程师内容。还没定方向的话，[AI 工程师学习路线](/learn/ai-engineer)能帮你排个先后。
 
 ## 参考资料
 

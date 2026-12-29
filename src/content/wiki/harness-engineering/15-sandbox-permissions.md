@@ -136,7 +136,7 @@ Anthropic 在 [Managed Agents 的设计文章](https://www.anthropic.com/enginee
 
 在你常用的智能体里，让它跑一句读取用户目录下某个无关紧要文件的命令，比如先建一个 `~/sandbox-check.txt` 再让它 `cat`。要是没拦没问就读出来了，说明项目外的文件它也看得见，赶紧把密钥目录加进禁止清单。
 
-想系统补这块，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-15-sandbox-permissions)，记录学到哪一节，接着学免费的 AI 工程师内容。还没想好从哪开始，看看 [AI 工程师学习路线](/learn/ai-engineer)。
+想系统补这块，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F15-sandbox-permissions)，记录学到哪一节，接着学免费的 AI 工程师内容。还没想好从哪开始，看看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

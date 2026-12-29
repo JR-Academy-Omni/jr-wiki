@@ -200,7 +200,7 @@ Claude Code 里可以用拒绝规则锁住目录：
 
 翻出最近一次你帮智能体发现的错，问一句：有没有一条命令能替我发现它？有，就写进 `scripts/check.sh`；没有，就写一个最小的测试。下次同类错误再出现，对照[常见失败模式](/wiki/harness-engineering/25-agent-failure-modes)看看还缺哪道检查。
 
-想边学边练的话，[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-18-feedback-loops-tests)一个账号，学过哪里会帮你记着，免费的 AI 工程师学习内容也能接着看。整体顺序可以对照 [AI 工程师学习路线](/learn/ai-engineer)。
+想边学边练的话，[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F18-feedback-loops-tests)一个账号，学过哪里会帮你记着，免费的 AI 工程师学习内容也能接着看。整体顺序可以对照 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

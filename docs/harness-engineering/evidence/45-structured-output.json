@@ -1,0 +1,96 @@
+{
+ "chapter": "45-structured-output",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "schema 编译成语法",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "The API compiles JSON schemas into grammars"
+  },
+  {
+   "claim": "两个功能：JSON 输出和严格工具",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "They include two features: JSON outputs (`output_config.format`), which set the format of Claude’s response, and strict tool use."
+  },
+  {
+   "claim": "JSON mode 与结构化输出区别",
+   "source": "oai-struct",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+   "quote": "While both ensure valid JSON is produced, only Structured Outputs ensure schema adherence."
+  },
+  {
+   "claim": "业务规则仍需自己校验",
+   "source": "oai-struct",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+   "quote": "validate any business rules that the schema does not express."
+  },
+  {
+   "claim": "user_id 比 user 清楚",
+   "source": "an-tools",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "quote": "instead of a parameter named user, try a parameter named user_id."
+  },
+  {
+   "claim": "对象的键要全部列出",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "List every key of an object in your schema"
+  },
+  {
+   "claim": "OpenAI 要求所有字段 required",
+   "source": "oai-struct",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+   "quote": "All fields must be required"
+  },
+  {
+   "claim": "字符串长度不强制",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "The API doesn’t enforce [string lengths]"
+  },
+  {
+   "claim": "解析前先看停止原因",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "Check the [stop reason](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons) before you parse. A refusal or the token limit can end a response early."
+  },
+  {
+   "claim": "拒答可由程序识别",
+   "source": "oai-struct",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+   "quote": "Safety-based model refusals are now programmatically detectable"
+  },
+  {
+   "claim": "少数情况可能不匹配 schema",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "In rare cases, a response might not match your schema."
+  },
+  {
+   "claim": "is_error 回传并限制重试",
+   "source": "cl-handle",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+   "quote": "Claude might then call the tool again with a new `tool_use` block, so limit how many retries your loop allows."
+  },
+  {
+   "claim": "报错写清下一步",
+   "source": "cl-handle",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+   "quote": "include what went wrong and what Claude should try next"
+  },
+  {
+   "claim": "与 citations 不兼容返回 400",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "The API returns a 400 error if you enable citations with `output_config.format`."
+  },
+  {
+   "claim": "改 format 使缓存失效",
+   "source": "cl-struct",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "quote": "Changing `output_config.format` invalidates any [prompt cache]"
+  }
+ ]
+}

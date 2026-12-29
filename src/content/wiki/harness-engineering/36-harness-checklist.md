@@ -165,7 +165,7 @@ npm test
 
 打开你的项目，写出 `scripts/check.sh`，亲手跑一次。跑不通的那一行，就是智能体本来会卡住的地方。
 
-想把清单做到哪一步记下来，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-36-harness-checklist)，保存学习进度，继续学免费的 AI 工程师内容。想看 harness 在整条技能路线里排第几，打开 [AI 工程师学习路线](/learn/ai-engineer)。
+想把清单做到哪一步记下来，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F36-harness-checklist)，保存学习进度，继续学免费的 AI 工程师内容。想看 harness 在整条技能路线里排第几，打开 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

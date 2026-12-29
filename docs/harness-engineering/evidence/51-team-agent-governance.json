@@ -1,0 +1,120 @@
+{
+  "chapter": "51-team-agent-governance",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "托管设置不被个人覆盖",
+      "source": "cc-settings",
+      "url": "https://code.claude.com/docs/en/settings",
+      "quote": "Nothing in your own settings files or `--settings` overrides a managed key."
+    },
+    {
+      "claim": "服务器下发限 Team/Enterprise",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "Claude for Teams or Claude for Enterprise plan"
+    },
+    {
+      "claim": "curl 规则可绕过",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "and misses `sh -c"
+    },
+    {
+      "claim": "Read 规则挡不住脚本和 MCP",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "can still open the denied files"
+    },
+    {
+      "claim": "启动拉取、每小时刷新",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "fetches settings from Anthropic's servers at startup and polls for updates hourly"
+    },
+    {
+      "claim": "拉取失败可能无托管设置运行",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "If the fetch fails, a session that does start runs without server-managed settings"
+    },
+    {
+      "claim": "Console API key 收不到",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "Settings you configure in claude.ai Admin Settings therefore don't reach a session that authenticates with that key"
+    },
+    {
+      "claim": "设备管理方式更难改",
+      "source": "cc-permissions-managed",
+      "url": "https://code.claude.com/docs/en/server-managed-settings",
+      "quote": "endpoint-managed settings provide stronger security guarantees"
+    },
+    {
+      "claim": "Codex requirements.toml",
+      "source": "cx-config-advanced",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+      "quote": "Administrators can enforce the exporters and individual logging settings in"
+    },
+    {
+      "claim": "allowed_approval_policies",
+      "source": "cx-agent-approvals-security",
+      "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+      "quote": "managed allowed_approval_policies must"
+    },
+    {
+      "claim": "团队规则可强制",
+      "source": "cu-rules",
+      "url": "https://docs.grok.com/build/agents-window/rules",
+      "quote": "When enabled, the rule is required for all team members"
+    },
+    {
+      "claim": "AI 指引不是唯一安全控制",
+      "source": "cu-rules",
+      "url": "https://docs.grok.com/build/agents-window/rules",
+      "quote": "AI guidance should not be your only security control."
+    },
+    {
+      "claim": "local 盖过共享",
+      "source": "cc-settings",
+      "url": "https://code.claude.com/docs/en/settings",
+      "quote": "Claude Code applies that file over the committed `.claude/settings.json`"
+    },
+    {
+      "claim": "Codex 项目配置需信任",
+      "source": "cx-config-advanced",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+      "quote": "Codex loads project-scoped config files only when the project is trusted."
+    },
+    {
+      "claim": "默认不记提示词",
+      "source": "cc-monitoring-usage",
+      "url": "https://code.claude.com/docs/en/monitoring-usage",
+      "quote": "User prompt content is not collected by default. Only prompt length is recorded."
+    },
+    {
+      "claim": "Codex OTel 默认关",
+      "source": "cx-config-advanced",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+      "quote": "Disabled by default; opt in via"
+    },
+    {
+      "claim": "提示词含敏感数据",
+      "source": "cx-agent-approvals-security",
+      "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+      "quote": "Prompts can include source code and sensitive data."
+    },
+    {
+      "claim": "先试点量基线",
+      "source": "cc-costs",
+      "url": "https://code.claude.com/docs/en/costs",
+      "quote": "start with a small pilot group"
+    },
+    {
+      "claim": "status 看来源",
+      "source": "cc-settings",
+      "url": "https://code.claude.com/docs/en/settings",
+      "quote": "run `/status`: the `Setting sources` line names the managed source"
+    }
+  ]
+}

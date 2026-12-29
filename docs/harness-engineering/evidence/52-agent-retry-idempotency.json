@@ -1,0 +1,84 @@
+{
+  "chapter": "52-agent-retry-idempotency",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "客户端错误拿同一请求再发一般不会成功，服务端错误下次可能成功",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "It indicates that client errors should not be retried with the same request because they aren't going to succeed later, while server errors may succeed on subsequent tries."
+    },
+    {
+      "claim": "现实里客户端错误和服务端错误的界线有时模糊",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "Unfortunately, eventual consistency in systems significantly blurs this line."
+    },
+    {
+      "claim": "超时不代表对方没做",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "A timeout or failure doesn't necessarily mean that side effects haven't happened."
+    },
+    {
+      "claim": "指数退避并封顶",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "To avoid retrying for too long, implementations typically cap their backoff to a maximum value."
+    },
+    {
+      "claim": "抖动把重试在时间上打散",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "Jitter adds some amount of randomness to the backoff to spread the retries around in time."
+    },
+    {
+      "claim": "五层调用每层三次，数据库出故障时负载放大到 243 倍",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "If each layer retries independently, the load on the database will increase 243x, making it unlikely to ever recover."
+    },
+    {
+      "claim": "任何远程调用都设超时",
+      "source": "aws-retry",
+      "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+      "quote": "A best practice in Amazon is to set a timeout on any remote call"
+    },
+    {
+      "claim": "Anthropic SDK 默认重试两次",
+      "source": "cl-errors",
+      "url": "https://platform.claude.com/docs/en/api/errors",
+      "quote": "By default, the SDK retries a failed request up to two times (three attempts in all)."
+    },
+    {
+      "claim": "Stripe 建议用 V4 UUID 等随机串，怎么生成由使用者决定",
+      "source": "stripe-idem",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "quote": "How you create unique keys is up to you, but we suggest using V4 UUIDs"
+    },
+    {
+      "claim": "不要用邮箱等敏感信息当幂等键",
+      "source": "stripe-idem",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "quote": "Avoid using sensitive data (for example, email addresses or personal identifiers) as idempotency keys."
+    },
+    {
+      "claim": "Stripe 比对参数，不一致会报错",
+      "source": "stripe-idem",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "quote": "The idempotency layer compares incoming parameters to those of the original request and errors if they’re not the same"
+    },
+    {
+      "claim": "Stripe v1 清理至少 24 小时前的键，复用视为新请求",
+      "source": "stripe-idem",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "quote": "For API v1, Stripe automatically removes keys after they’re at least 24 hours old. If you reuse a key after Stripe removes it, Stripe treats the request as new."
+    },
+    {
+      "claim": "Stripe v1 同一个键返回第一次保存的结果，包括 500",
+      "source": "stripe-idem",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "quote": "Retries with the same key return the saved response, including 500 errors."
+    }
+  ]
+}

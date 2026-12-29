@@ -245,7 +245,7 @@ python3 guarded_harness.py
 
 列出你的项目里智能体绝对不能碰的三类文件，写成 `deny` 规则，再用 `./`、大写、子目录三种写法各试一次。
 
-想把这几篇学习记录存下来，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-30-harness-permissions-hooks-tutorial)，之后接着上次的位置学免费的 AI 工程师内容。下一篇是[断点续跑](/wiki/harness-engineering/31-resumable-agent-tutorial)，全局顺序见 [AI 工程师学习路线](/learn/ai-engineer)。
+想把这几篇学习记录存下来，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F30-harness-permissions-hooks-tutorial)，之后接着上次的位置学免费的 AI 工程师内容。下一篇是[断点续跑](/wiki/harness-engineering/31-resumable-agent-tutorial)，全局顺序见 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

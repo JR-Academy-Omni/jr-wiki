@@ -168,7 +168,7 @@ extends = ":workspace"
 
 拿张纸给你手上的智能体列三栏：能读到哪些私密数据、会读到哪些外来内容、能从哪些口子往外发。三栏都不空的话，今天先关掉其中一个用不上的口子。
 
-想接着把智能体的其他部分补齐，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-26-prompt-injection-agent-security)，学习进度会存下来，免费的 AI 工程师内容也能接着看。先看整体顺序的话，翻 [AI 工程师学习路线](/learn/ai-engineer)。
+想接着把智能体的其他部分补齐，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F26-prompt-injection-agent-security)，学习进度会存下来，免费的 AI 工程师内容也能接着看。先看整体顺序的话，翻 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

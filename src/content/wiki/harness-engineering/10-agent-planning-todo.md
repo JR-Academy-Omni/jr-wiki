@@ -166,7 +166,7 @@ Manus 团队分享过一个[很朴素的招](https://manus.im/blog/Context-Engin
 
 挑一个你本来打算直接丢给智能体的任务，先花五分钟写“不做什么”和“验收”两节，再让它动手。跑完看看它越界了没有，这两节下次直接复用。
 
-想接着学的话，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-10-agent-planning-todo)匠人账号，保存学习进度，继续看免费的 AI 工程师学习内容。还不确定先学什么，翻一下 [AI 工程师学习路线](/learn/ai-engineer)。
+想接着学的话，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F10-agent-planning-todo)匠人账号，保存学习进度，继续看免费的 AI 工程师学习内容。还不确定先学什么，翻一下 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

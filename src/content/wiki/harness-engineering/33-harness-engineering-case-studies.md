@@ -154,7 +154,7 @@ description: "看 OpenAI、Stripe、Anthropic、LangChain、Cursor 各改了 har
 
 翻出智能体最近搞砸的一次任务，填上面那张卡。只填第一行和第四行也行，先把一处改动做出来。
 
-想把这些做法慢慢练熟，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-33-harness-engineering-case-studies)，记录自己看过哪些，接着学免费的 AI 工程师内容。要准备转行，再对照一下 [AI 工程师学习路线](/learn/ai-engineer)。
+想把这些做法慢慢练熟，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F33-harness-engineering-case-studies)，记录自己看过哪些，接着学免费的 AI 工程师内容。要准备转行，再对照一下 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

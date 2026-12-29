@@ -149,7 +149,7 @@ OpenAI 那个项目的数字很抢眼：他们自报五个月约一百万行代�
 
 把仓库重新克隆到一个临时目录，只给智能体一句“装好依赖并跑通测试”。它每问你一次、每猜错一次，都记一行。那张单子就是你的改造待办，而且大概率新同事也撞过同样的墙。
 
-想系统补一补这块，[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-20-agent-friendly-codebase)后能把阅读进度存下来，免费的 AI 工程师内容也可以一直往下学。路线图在 [AI 工程师学习路线](/learn/ai-engineer)。
+想系统补一补这块，[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F20-agent-friendly-codebase)后能把阅读进度存下来，免费的 AI 工程师内容也可以一直往下学。路线图在 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

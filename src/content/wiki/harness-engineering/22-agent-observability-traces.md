@@ -163,7 +163,7 @@ Anthropic 的建议是从真实失败里挑 20 到 50 个简单任务起步，�
 
 找出最近一次智能体搞砸的会话，从最后一步往前翻，停在第一个走歪的地方。写下三行：它当时看到了什么、做了什么、你打算改哪里。这就是你的第一条排错记录。
 
-第一次翻会觉得慢，翻过几条就知道该往哪看了。想接着学的话，[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-22-agent-observability-traces)后能保存学到哪一节，免费的 AI 工程师内容也能继续往下看。想知道可观测性在整条路上排第几，看看 [AI 工程师学习路线](/learn/ai-engineer)。
+第一次翻会觉得慢，翻过几条就知道该往哪看了。想接着学的话，[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F22-agent-observability-traces)后能保存学到哪一节，免费的 AI 工程师内容也能继续往下看。想知道可观测性在整条路上排第几，看看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

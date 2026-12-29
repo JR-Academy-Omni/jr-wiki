@@ -4182,6 +4182,106 @@
     },
     {
       "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "37-claude-code-setup"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "38-codex-setup"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "39-cursor-rules-hooks"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "40-headless-agent-ci"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "41-git-worktree-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "42-ai-code-review-agent"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "43-workflow-vs-agent"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "44-agent-system-prompt"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "45-structured-output"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "46-code-search-grep-vs-vector"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "47-agent-sdk-comparison"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "48-agent-benchmarks"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "49-browser-agent"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "50-spec-driven-development"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "51-team-agent-governance"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "52-agent-retry-idempotency"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "53-context-compaction-tutorial"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "54-mcp-server-tutorial"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "55-trace-analysis-tutorial"
+    },
+    {
+      "type": "chapter",
+      "book": "harness-engineering",
+      "slug": "56-subagent-tutorial"
+    },
+    {
+      "type": "chapter",
       "book": "prompt-engineering",
       "slug": "10-claude-md-practice"
     },

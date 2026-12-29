@@ -143,7 +143,7 @@ Anthropic 有个实验让 16 个智能体[合写一个 C 编译器](https://www.
 
 下次要跑全量测试或翻长日志时，在提示里加一句“用子智能体做，只返回失败项和原因”。然后看看主对话短了多少。
 
-想把这些练成手上功夫，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-11-subagents)，学习进度会帮你存着，免费的 AI 工程师内容接着看。想先看全局，有一张 [AI 工程师学习路线](/learn/ai-engineer)。
+想把这些练成手上功夫，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F11-subagents)，学习进度会帮你存着，免费的 AI 工程师内容接着看。想先看全局，有一张 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

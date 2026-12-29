@@ -1,0 +1,96 @@
+{
+ "chapter": "42-ai-code-review-agent",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "多智能体加验证步骤",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "A verification step checks findings against the code before they're reported."
+  },
+  {
+   "claim": "去重按严重度排序",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "the findings that remain are deduplicated and ranked by severity"
+  },
+  {
+   "claim": "Team 和 Enterprise 套餐",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "**Plans**: [Team and Enterprise]"
+  },
+  {
+   "claim": "默认聚焦正确性",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "By default, Code Review focuses on correctness"
+  },
+  {
+   "claim": "不构建不运行代码",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "without building or running your code"
+  },
+  {
+   "claim": "REVIEW.md 从基础分支读",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "[never from the pull request's own changes]"
+  },
+  {
+   "claim": "不批准不阻止",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "By itself, a review doesn't approve or block the pull request."
+  },
+  {
+   "claim": "可能漏报",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "may miss bugs, security vulnerabilities, or other issues"
+  },
+  {
+   "claim": "本地 /code-review 在新子智能体里",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "reviews the diff in a fresh subagent that hasn't seen your conversation"
+  },
+  {
+   "claim": "被要求找问题总会找出东西",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "A reviewer that's asked to find problems will always find *something*."
+  },
+  {
+   "claim": "只读工具限制由 Claude Code 强制",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "that limit is enforced by Claude Code rather than requested in a prompt"
+  },
+  {
+   "claim": "Codex 审查要求列触发输入、期望和实际",
+   "source": "cx-code-review",
+   "url": "https://learn.chatgpt.com/docs/code-review",
+   "quote": "For each finding, explain the triggering input,"
+  },
+  {
+   "claim": "Codex CLI /review 另起审查者",
+   "source": "cx-code-review",
+   "url": "https://learn.chatgpt.com/docs/code-review",
+   "quote": "Codex starts a dedicated reviewer"
+  },
+  {
+   "claim": "早期评审会说服自己放行",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "talk itself into deciding they weren't a big deal and approve the work anyway"
+  },
+  {
+   "claim": "REVIEW.md 和 CLAUDE.md 调整关注点",
+   "source": "cc-code-review",
+   "url": "https://code.claude.com/docs/en/code-review",
+   "quote": "Tune what gets flagged with `REVIEW.md` and `CLAUDE.md` files in your repository"
+  }
+ ]
+}

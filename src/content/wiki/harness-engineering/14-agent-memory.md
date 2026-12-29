@@ -184,7 +184,7 @@ def safe_path(requested: str) -> Path:
 
 打开你正在用的智能体的记忆目录或项目说明，找出三条你现在已经不认同的内容，删掉或改对。多数人第一次打开都会有点意外。
 
-想接着往下学，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-14-agent-memory)匠人账号，保存学习进度，继续看免费的 AI 工程师内容。想先看全貌，也可以翻翻 [AI 工程师学习路线](/learn/ai-engineer)。
+想接着往下学，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F14-agent-memory)匠人账号，保存学习进度，继续看免费的 AI 工程师内容。想先看全貌，也可以翻翻 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

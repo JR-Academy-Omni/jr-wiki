@@ -154,7 +154,7 @@ git clone https://github.com/langchain-ai/deepagents
 
 打开 mini-swe-agent 的 `default.py`，只找一件事：有哪几种情况会让它停下。抄到卡片上，再对照你自己的智能体，缺哪条补哪条。
 
-读源码容易半途放下。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-28-open-source-agent-harness)后能把进度存住，下个周末接着来，也能继续学免费的 AI 工程师内容。想知道这些知识在整条路上的位置，看 [AI 工程师学习路线](/learn/ai-engineer)。
+读源码容易半途放下。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F28-open-source-agent-harness)后能把进度存住，下个周末接着来，也能继续学免费的 AI 工程师内容。想知道这些知识在整条路上的位置，看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

@@ -1,0 +1,96 @@
+{
+ "chapter": "43-workflow-vs-agent",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "先找最简单方案，可能根本不做智能体",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "we recommend finding the simplest solution possible, and only increasing complexity when needed. This might mean not building agentic systems at all."
+  },
+  {
+   "claim": "工作流是预定代码路径编排",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "Workflows are systems where LLMs and tools are orchestrated through predefined code paths."
+  },
+  {
+   "claim": "智能体由模型决定过程和工具",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage"
+  },
+  {
+   "claim": "LangGraph 的定义",
+   "source": "lg-workflows",
+   "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+   "quote": "Workflows have predetermined code paths and are designed to operate in a certain order."
+  },
+  {
+   "claim": "单次调用加检索和例子常常足够",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "For many applications, however, optimizing single LLM calls with retrieval and in-context examples is usually enough."
+  },
+  {
+   "claim": "路由需要类别分明且分类准确",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "Routing works well for complex tasks where there are distinct categories that are better handled separately, and where classification can be handled accurately"
+  },
+  {
+   "claim": "智能体约 4 倍、多智能体约 15 倍 token",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "In our data, agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats."
+  },
+  {
+   "claim": "成本更高、错误累积、需沙箱和护栏",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "The autonomous nature of agents means higher costs, and the potential for compounding errors. We recommend extensive testing in sandboxed environments, along with the appropriate guardrails."
+  },
+  {
+   "claim": "max_turns 默认 10",
+   "source": "oai-agents-running",
+   "url": "https://openai.github.io/openai-agents-python/running_agents/",
+   "quote": "Each turn counts toward max_turns (10 by default)"
+  },
+  {
+   "claim": "超过 max_turns 默认抛异常",
+   "source": "oai-agents-running",
+   "url": "https://openai.github.io/openai-agents-python/running_agents/",
+   "quote": "If another turn would exceed max_turns, the runner raises MaxTurnsExceeded by default."
+  },
+  {
+   "claim": "Stripe blueprint 节点可以是代码或智能体循环",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "a given node can run either deterministic code or an agent loop focused on a task"
+  },
+  {
+   "claim": "确定性节点不调模型",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "those particular nodes don’t invoke an LLM at all—they just run code."
+  },
+  {
+   "claim": "写成代码省 token、少出错",
+   "source": "stripe2",
+   "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+   "quote": "saves tokens (and CI costs) at scale and gives the agent a little less opportunity to get things wrong"
+  },
+  {
+   "claim": "复杂度只在确实改善结果时加",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "you should consider adding complexity only when it demonstrably improves outcomes."
+  },
+  {
+   "claim": "框架可能遮住提示词和响应",
+   "source": "an-agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "quote": "they often create extra layers of abstraction that can obscure the underlying prompts"
+  }
+ ]
+}

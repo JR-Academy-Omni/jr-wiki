@@ -1,0 +1,90 @@
+{
+ "chapter": "50-spec-driven-development",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "SDD 定义仍在变化",
+   "source": "fowler-sdd",
+   "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+   "quote": "is still in flux"
+  },
+  {
+   "claim": "三个档位",
+   "source": "fowler-sdd",
+   "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+   "quote": "Spec-as-source: The spec is the main source file over time, and only the spec is edited by the human"
+  },
+  {
+   "claim": "Anthropic 规划停在高层",
+   "source": "an-harnessdesign",
+   "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+   "quote": "the errors in the spec would cascade into the downstream implementation"
+  },
+  {
+   "claim": "环境要求",
+   "source": "speckit",
+   "url": "https://github.com/github/spec-kit",
+   "quote": "You need Python 3.11+"
+  },
+  {
+   "claim": "安装命令",
+   "source": "speckit",
+   "url": "https://github.com/github/spec-kit",
+   "quote": "uv tool install specify-cli specify init my-project --integration copilot"
+  },
+  {
+   "claim": "对话框里逐条运行",
+   "source": "speckit",
+   "url": "https://github.com/github/spec-kit",
+   "quote": "chat, not your terminal, one at a time, reviewing each result before continuing."
+  },
+  {
+   "claim": "反复实现和 converge",
+   "source": "speckit",
+   "url": "https://github.com/github/spec-kit",
+   "quote": "Repeat implement and converge until convergence reports `Converged`."
+  },
+  {
+   "claim": "采访写 SPEC.md 再开新会话",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "start a fresh session to build from it"
+  },
+  {
+   "claim": "子智能体对照规格审查",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "report gaps that affect correctness and skip style"
+  },
+  {
+   "claim": "小 bug 拆出 4 故事 16 标准",
+   "source": "fowler-sdd",
+   "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+   "quote": "into 4 “user stories” with a total of 16 acceptance criteria"
+  },
+  {
+   "claim": "宁可审代码",
+   "source": "fowler-sdd",
+   "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+   "quote": "I’d rather review code than all these markdown files."
+  },
+  {
+   "claim": "把现有类笔记当新需求",
+   "source": "fowler-sdd",
+   "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+   "quote": "it just took them as a new specification and generated them all over again"
+  },
+  {
+   "claim": "肯定规格先行",
+   "source": "fowler-sdd",
+   "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+   "quote": "So the general principle of spec-first is definitely valuable in many situations"
+  },
+  {
+   "claim": "读不到等于不存在",
+   "source": "oai-harness",
+   "url": "https://openai.com/index/harness-engineering/",
+   "quote": "anything it can’t access in-context while running effectively doesn’t exist"
+  }
+ ]
+}

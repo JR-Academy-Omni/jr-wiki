@@ -248,7 +248,7 @@ Stripe 在介绍内部编码智能体的[文章](https://stripe.dev/blog/minions
 
 从 `protect.sh` 开始。装上之后，故意让智能体改一下 `.env`，亲眼看它被拦住。见过它生效，你才敢依赖它。之后每次发现智能体又犯了同一个能用脚本判断的错，就补一条检查；哪条很久没拦过东西，先手动触发一次，确认它是真的没事做，还是早就坏了。
 
-匠人账号可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-17-agent-hooks)，登录后学习进度会保存下来，也能继续学免费的 AI 工程师内容。顺着 [AI 工程师学习路线](/learn/ai-engineer)往下走也行。
+匠人账号可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F17-agent-hooks)，登录后学习进度会保存下来，也能继续学免费的 AI 工程师内容。顺着 [AI 工程师学习路线](/learn/ai-engineer)往下走也行。
 
 ## 参考资料
 

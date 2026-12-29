@@ -1,0 +1,102 @@
+{
+ "chapter": "38-codex-setup",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "项目 .codex 层只在信任后加载",
+   "source": "cx-config-advanced",
+   "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+   "quote": "For security, Codex loads project-scoped config files only when the project is trusted."
+  },
+  {
+   "claim": "projects.<path>.trust_level 取值",
+   "source": "cx-config-ref",
+   "url": "https://learn.chatgpt.com/docs/config-file/config-reference",
+   "quote": "Mark a project or worktree as trusted or untrusted (`\"trusted\"` | `\"untrusted\"`)."
+  },
+  {
+   "claim": "/init 起草 AGENTS.md",
+   "source": "cx-learn-best-practices",
+   "url": "https://learn.chatgpt.com/guides/best-practices",
+   "quote": "The /init slash command in the CLI is the quick-start command to scaffold a starter AGENTS.md in the current directory."
+  },
+  {
+   "claim": "沙箱允许的命令可不经审批运行",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "With on-request, commands allowed by the sandbox can run without approval"
+  },
+  {
+   "claim": "工作区外编辑和联网要审批",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "Codex asks for approval to edit files outside the workspace or to run commands that require network access."
+  },
+  {
+   "claim": ".codex 只读",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "<writable_root>/.codex is protected as read-only when it exists as a directory."
+  },
+  {
+   "claim": "untrusted 审批策略停用，可能导致无法启动",
+   "source": "cx-agent-approvals-security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "quote": "The retired setting can prevent either client from starting."
+  },
+  {
+   "claim": "规则管沙箱外命令，实验功能",
+   "source": "cx-rules",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/rules",
+   "quote": "Use rules to control which commands Codex can run outside the sandbox."
+  },
+  {
+   "claim": "decision 默认 allow，取最严",
+   "source": "cx-rules",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/rules",
+   "quote": "Codex applies the most restrictive decision when more than one rule matches"
+  },
+  {
+   "claim": "钩子按哈希记录信任",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": "Codex records trust against the hook’s current hash, so new or"
+  },
+  {
+   "claim": "timeout 缺省 600 秒",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": "If timeout is omitted, Codex uses 600 seconds for most hooks."
+  },
+  {
+   "claim": "Stop 可用退出码 2 让 Codex 继续",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": "You can also use exit code 2 and write the continuation reason to stderr."
+  },
+  {
+   "claim": "PreToolUse 出错时工具可能照样运行",
+   "source": "cx-hooks",
+   "url": "https://learn.chatgpt.com/docs/hooks",
+   "quote": "A PreToolUse error, timeout, or malformed response can let the tool run."
+  },
+  {
+   "claim": "0.176.0 起初始技能列表只含名字和位置",
+   "source": "cx-skills",
+   "url": "https://learn.chatgpt.com/docs/build-skills",
+   "quote": "Starting in 0.176.0, the default list"
+  },
+  {
+   "claim": "项目配置离当前目录最近者优先",
+   "source": "cx-config-basic",
+   "url": "https://learn.chatgpt.com/docs/config-file/config-basic",
+   "quote": "Project config files: .codex/config.toml, ordered from the project root down to your current working directory (closest wins; trusted projects only)"
+  },
+  {
+   "claim": "部分键项目配置无法覆盖",
+   "source": "cx-config-advanced",
+   "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+   "quote": "Project config files can’t override settings that redirect credentials, alter"
+  }
+ ]
+}

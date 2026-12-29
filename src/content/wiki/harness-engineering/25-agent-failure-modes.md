@@ -180,7 +180,7 @@ Hashimoto 给 harness engineering 的说法是：发现智能体犯错，就花�
 
 回想这一周智能体让你叹气超过一次的那件事，按上面的模板填七行，然后只改一处。明天用同一个任务试一遍。
 
-这本手册会随着你的项目变厚，也该时不时撕掉几页。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-25-agent-failure-modes)后能记住你读到哪里，免费的 AI 工程师内容也可以继续学。打算系统走一遍的话，从 [AI 工程师学习路线](/learn/ai-engineer)开始。
+这本手册会随着你的项目变厚，也该时不时撕掉几页。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F25-agent-failure-modes)后能记住你读到哪里，免费的 AI 工程师内容也可以继续学。打算系统走一遍的话，从 [AI 工程师学习路线](/learn/ai-engineer)开始。
 
 ## 参考资料
 

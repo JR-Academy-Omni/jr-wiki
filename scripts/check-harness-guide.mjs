@@ -4,7 +4,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 const book = new URL('../src/content/wiki/harness-engineering/', import.meta.url);
 const code = new URL('../examples/harness-engineering/', import.meta.url);
-const pairs = { 29: 'mini_harness.py', 30: 'guarded_harness.py', 31: 'resumable_harness.py', 32: 'eval_harness.py' };
+const pairs = { 29: 'mini_harness.py', 30: 'guarded_harness.py', 31: 'resumable_harness.py', 32: 'eval_harness.py',
+	52: 'retry_harness.py', 53: 'compact_harness.py', 54: 'mcp_server.py', 55: 'trace_report.py', 56: 'subagent_harness.py' };
 // 只忽略空行，块与块之间的空行没法从文章里还原
 const lines = (text) => text.split('\n').filter((line) => line.trim());
 

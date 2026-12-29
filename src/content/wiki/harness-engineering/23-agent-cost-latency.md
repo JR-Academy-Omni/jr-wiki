@@ -135,7 +135,7 @@ npm test 2>&1 | tail -n 100
 
 打开你的系统提示，找找开头有没有日期、时间、会话号这类每次都变的东西。有就挪到末尾，然后对比一下接口返回的缓存命中用量。改一行，当场能看到效果。
 
-算账这种手艺，跑过几次就熟了。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-23-agent-cost-latency)能把学习进度存下来，下次接着看，免费的 AI 工程师内容也一起打开了。想先看全局，翻翻 [AI 工程师学习路线](/learn/ai-engineer)。
+算账这种手艺，跑过几次就熟了。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F23-agent-cost-latency)能把学习进度存下来，下次接着看，免费的 AI 工程师内容也一起打开了。想先看全局，翻翻 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

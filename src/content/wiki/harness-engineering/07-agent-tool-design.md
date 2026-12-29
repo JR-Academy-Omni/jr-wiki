@@ -185,7 +185,7 @@ Narrow the search with order_number or a date range.
 
 挑你手上被调错最多的那个工具，只改两处：把描述重写成“什么时候用、返回什么、会不会改数据”，把报错改成带下一步建议的句子。然后用同样的五个问题前后各跑一遍，对比调用次数和出错次数。
 
-做完想继续补智能体的其他部分，[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-07-agent-tool-design)后可以把学习进度记下来，接着学免费的 AI 工程师内容，下回打开不用从头找。还不确定学习顺序的话，翻一下 [AI 工程师学习路线](/learn/ai-engineer)。
+做完想继续补智能体的其他部分，[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F07-agent-tool-design)后可以把学习进度记下来，接着学免费的 AI 工程师内容，下回打开不用从头找。还不确定学习顺序的话，翻一下 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

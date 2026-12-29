@@ -1,0 +1,108 @@
+{
+ "chapter": "41-git-worktree-agents",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "worktree 有独立文件和分支，共享历史",
+   "source": "cc-worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "quote": "is a separate working directory with its own files and branch, sharing the same repository history and remote as your main checkout"
+  },
+  {
+   "claim": "--worktree 默认目录和分支名",
+   "source": "cc-worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "quote": "on a new branch named `worktree-<name>`"
+  },
+  {
+   "claim": "Codex 托管目录位置",
+   "source": "cx-worktrees",
+   "url": "https://learn.chatgpt.com/docs/environments/git-worktrees",
+   "quote": "Codex creates worktrees in `$CODEX_HOME/worktrees`."
+  },
+  {
+   "claim": "Codex 默认 detached HEAD",
+   "source": "cx-worktrees",
+   "url": "https://learn.chatgpt.com/docs/environments/git-worktrees",
+   "quote": "By default, Codex works in a [detached HEAD](https://git-scm.com/docs/git-checkout#_detached_head) state."
+  },
+  {
+   "claim": "Codex 默认保留 15 个",
+   "source": "cx-worktrees",
+   "url": "https://learn.chatgpt.com/docs/environments/git-worktrees",
+   "quote": "By default, Codex keeps your most recent 15 Codex-managed worktrees."
+  },
+  {
+   "claim": "Codex 不为手工建的 worktree 复制忽略文件",
+   "source": "cx-worktrees",
+   "url": "https://learn.chatgpt.com/docs/environments/git-worktrees",
+   "quote": "not remote worktrees or Git worktrees you create yourself from the command line"
+  },
+  {
+   "claim": "Grok Build 清理不看 git 状态",
+   "source": "cu-worktrees",
+   "url": "https://docs.grok.com/build/agents-window/configuration/worktrees",
+   "quote": "Cleanup does not read git status"
+  },
+  {
+   "claim": "默认上限每台机器 25 个",
+   "source": "cu-worktrees",
+   "url": "https://docs.grok.com/build/agents-window/configuration/worktrees",
+   "quote": "The default cap is 25 worktrees per machine"
+  },
+  {
+   "claim": "手工建的也可能被清",
+   "source": "cu-worktrees",
+   "url": "https://docs.grok.com/build/agents-window/configuration/worktrees",
+   "quote": "worktrees created by `/worktree` skills or `git worktree add`) are eligible for deletion"
+  },
+  {
+   "claim": "不建议软链依赖",
+   "source": "cu-worktrees",
+   "url": "https://docs.grok.com/build/agents-window/configuration/worktrees",
+   "quote": "Grok Build does not recommend symlinking dependencies into the worktree."
+  },
+  {
+   "claim": "授权记录存到主仓库",
+   "source": "cc-worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "quote": "saves the rule to the main checkout's `.claude/settings.local.json`"
+  },
+  {
+   "claim": "C 编译器案例用容器内克隆",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "Each agent clones a local copy to /workspace"
+  },
+  {
+   "claim": "内核阶段互相覆盖",
+   "source": "an-ccompiler",
+   "url": "https://www.anthropic.com/engineering/building-c-compiler",
+   "quote": "Every agent would hit the same bug, fix that bug, and then overwrite each other's changes."
+  },
+  {
+   "claim": "团队协调开销随人数增加",
+   "source": "cc-agent-teams",
+   "url": "https://code.claude.com/docs/en/agent-teams",
+   "quote": "more teammates means more communication, task coordination, and potential for conflicts"
+  },
+  {
+   "claim": "隔离会话拦截对主目录的文件编辑",
+   "source": "cc-worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "quote": "Claude Code blocks an `Edit`, `Write`, or `NotebookEdit` that targets a path in the main checkout."
+  },
+  {
+   "claim": "退出时忽略文件不算改动",
+   "source": "cc-worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "quote": "Your gitignored files, such as `.env`, don't count, so you can lose them at exit."
+  },
+  {
+   "claim": "worktrees.json 做初始化",
+   "source": "cu-worktrees",
+   "url": "https://docs.grok.com/build/agents-window/configuration/worktrees",
+   "quote": "You can customize worktree setup with `.cursor/worktrees.json`."
+  }
+ ]
+}

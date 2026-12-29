@@ -1,0 +1,90 @@
+{
+ "chapter": "44-agent-system-prompt",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "最少信息且最少不等于短",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "you should be striving for the minimal set of information that fully outlines your expected behavior. (Note that minimal does not necessarily mean short"
+  },
+  {
+   "claim": "一句角色就能聚焦行为和语气",
+   "source": "cl-prompt",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "quote": "Setting a role in the system prompt focuses Claude’s behavior and tone for your use case."
+  },
+  {
+   "claim": "解释原因有帮助，省略号与语音合成的例子",
+   "source": "cl-prompt",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "quote": "Your response will be read aloud by a text-to-speech engine, so never use ellipses since the text-to-speech engine will not know how to pronounce them."
+  },
+  {
+   "claim": "人类说不清用哪个工具，模型也做不到",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "If a human engineer can’t definitively say which tool should be used in a given situation, an AI agent can’t be expected to do better."
+  },
+  {
+   "claim": "说要做什么而不是不做什么",
+   "source": "cl-prompt",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "quote": "Tell Claude what to do instead of what not to do"
+  },
+  {
+   "claim": "过硬的 if-else 提示词脆弱",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "engineers hardcoding complex, brittle logic in their prompts to elicit exact agentic behavior."
+  },
+  {
+   "claim": "不推荐罗列边角情况",
+   "source": "an-ctx",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "quote": "teams will often stuff a laundry list of edge cases into a prompt"
+  },
+  {
+   "claim": "Opus 4.5/4.6 更敏感，激烈措辞会过度触发",
+   "source": "cl-prompt",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "quote": "Where you might have said “CRITICAL: You MUST use this tool when...,” you can use more normal prompting such as “Use this tool when...” instead."
+  },
+  {
+   "claim": "缓存顺序 tools、system、messages",
+   "source": "cl-cache",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+   "quote": "Cache prefixes are created in the following order: `tools`, `system`, then `messages`."
+  },
+  {
+   "claim": "开头放秒级时间戳会毁掉缓存",
+   "source": "manus-ctx",
+   "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+   "quote": "A common mistake is including a timestamp—especially one precise to the second—at the beginning of the system prompt."
+  },
+  {
+   "claim": "Cursor 随模型变强拆掉护栏",
+   "source": "cursor-harness",
+   "url": "https://cursor.com/blog/continually-improving-agent-harness",
+   "quote": "we’ve adapted to increasing model capability by knocking down guardrails"
+  },
+  {
+   "claim": "给同事看提示词的测试",
+   "source": "cl-prompt",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "quote": "Show your prompt to a colleague with minimal context on the task and ask them to follow it."
+  },
+  {
+   "claim": "研究系统从约 20 个问题开始评测",
+   "source": "an-multi",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "quote": "We started with a set of about 20 queries representing real usage patterns."
+  },
+  {
+   "claim": "短提示常常够用",
+   "source": "cx-prompting",
+   "url": "https://learn.chatgpt.com/docs/prompting",
+   "quote": "A short prompt is often enough. For larger or more important tasks, include the"
+  }
+ ]
+}

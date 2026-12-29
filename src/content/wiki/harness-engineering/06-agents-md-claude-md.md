@@ -182,7 +182,7 @@ Claude Code 文档给的建议是每个 CLAUDE.md 尽量控制在 200 行以内�
 
 翻一下最近几次和智能体的对话，找出你纠正过两次以上的那句话，把它写成一行可检查的指令，放进项目根目录的 `AGENTS.md` 或 `CLAUDE.md`。然后开个新会话，让它做同类任务，看它还犯不犯。
 
-想接着往下学，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-06-agents-md-claude-md)一个匠人账号，保存看到哪一篇，再继续学免费的 AI 工程师学习内容。想先看全貌的话，[AI 工程师学习路线](/learn/ai-engineer)里列得很清楚。
+想接着往下学，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F06-agents-md-claude-md)一个匠人账号，保存看到哪一篇，再继续学免费的 AI 工程师学习内容。想先看全貌的话，[AI 工程师学习路线](/learn/ai-engineer)里列得很清楚。
 
 ## 参考资料
 

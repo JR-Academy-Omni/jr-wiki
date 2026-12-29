@@ -143,7 +143,7 @@ description: "按循环、模型接入、工具、记忆与上下文、安全权
 
 拿上面的清单，对着你手头的智能体（或者你常用的那个编码工具）过一遍，只挑一个“没有”的项补上。没想法的话，先补“超长输出截断”，通常几行代码的事。
 
-想接着往下学，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-03-agent-harness-components)一个账号，学到哪一节会帮你记着，免费的 AI 工程师学习内容也能接着看。还没定方向的话，[AI 工程师学习路线](/learn/ai-engineer)可以当地图用。
+想接着往下学，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F03-agent-harness-components)一个账号，学到哪一节会帮你记着，免费的 AI 工程师学习内容也能接着看。还没定方向的话，[AI 工程师学习路线](/learn/ai-engineer)可以当地图用。
 
 ## 参考资料
 

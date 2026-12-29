@@ -183,7 +183,7 @@ Anthropic 的做法里，编码智能体每次都会先确认基本功能能用�
 
 现在手上那个做到一半的任务，让智能体按上面的七栏写一份交接，然后开个新会话只给它这份文件。它问出来的第一个问题，就是你模板里缺的那一行。
 
-这套写法值得练熟。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-13-agent-handoff)后可以记录自己学到哪一节，也能继续看免费的 AI 工程师课程内容，相当于给自己也留了份进度文件。整体顺序可参考 [AI 工程师学习路线](/learn/ai-engineer)。
+这套写法值得练熟。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F13-agent-handoff)后可以记录自己学到哪一节，也能继续看免费的 AI 工程师课程内容，相当于给自己也留了份进度文件。整体顺序可参考 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

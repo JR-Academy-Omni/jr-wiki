@@ -1,0 +1,66 @@
+{
+  "chapter": "53-context-compaction-tutorial",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "窗口里 token 越多，准确回忆信息的能力下降",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "as the number of tokens in the context window increases, the model’s ability to accurately recall information from that context decreases."
+    },
+    {
+      "claim": "清理旧工具结果是最安全、最轻的压缩之一",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "One of the safest lightest touch forms of compaction is tool result clearing"
+    },
+    {
+      "claim": "压得太狠会丢掉后来才显得重要的信息",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "overly aggressive compaction can result in the loss of subtle but critical context whose importance only becomes apparent later."
+    },
+    {
+      "claim": "先保证记全，再删多余内容",
+      "source": "an-ctx",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "quote": "Start by maximizing recall to ensure your compaction prompt captures every relevant piece of information from the trace, then iterate to improve precision"
+    },
+    {
+      "claim": "Claude API 有服务端压缩",
+      "source": "cl-compact",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+      "quote": "Compaction replaces the older turns of a conversation with a summary that Claude writes on the server, so you need no summarization code of your own."
+    },
+    {
+      "claim": "服务端压缩处于测试版",
+      "source": "cl-compact",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+      "quote": "are in beta, Compaction on demand covers more common use cases."
+    },
+    {
+      "claim": "上下文编辑是测试版，需要 context-management-2025-06-27 请求头",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "To enable it, use the beta header `context-management-2025-06-27` in your API requests."
+    },
+    {
+      "claim": "清理工具结果的字段 trigger、keep、clear_at_least",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "\"keep\": {\"type\": \"tool_uses\", \"value\": 3},"
+    },
+    {
+      "claim": "清理工具结果会让缓存前缀失效",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "Invalidates cached prompt prefixes when content is cleared."
+    },
+    {
+      "claim": "clear_at_least 保证清够才执行",
+      "source": "cl-ctxedit",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "quote": "If the API can’t clear at least the specified amount, the strategy isn’t applied."
+    }
+  ]
+}

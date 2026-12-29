@@ -1,0 +1,138 @@
+{
+ "chapter": "54-mcp-server-tutorial",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "走 stdio 时客户端把服务器当子进程启动",
+   "source": "mcp-stdio26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+   "quote": "the client launches the MCP server as a subprocess."
+  },
+  {
+   "claim": "消息用 JSON-RPC 2.0",
+   "source": "mcp-over26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+   "quote": "All messages between MCP clients and servers **MUST** follow the"
+  },
+  {
+   "claim": "通知不带 id，收到不许回",
+   "source": "mcp-over26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+   "quote": "The receiver **MUST NOT** send a response."
+  },
+  {
+   "claim": "2026-07-28 版去掉 initialize 握手，每个请求在 _meta 带版本和客户端能力",
+   "source": "mcp-changelog",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "quote": "Make MCP stateless: remove the `initialize`/`notifications/initialized` handshake. Every request now carries its protocol version and client capabilities in `_meta`"
+  },
+  {
+   "claim": "服务器必须实现 server/discover，客户端可先调用",
+   "source": "mcp-changelog",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "quote": "Add `server/discover`: servers MUST implement this RPC to advertise their supported protocol versions, capabilities, and identity. Clients MAY call it before any other request"
+  },
+  {
+   "claim": "服务器不能依赖同一连接上的先前请求",
+   "source": "mcp-over26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+   "quote": "Servers **MUST NOT** rely on prior requests over the same connection to"
+  },
+  {
+   "claim": "缺必填 _meta 字段要回 -32602",
+   "source": "mcp-over26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+   "quote": "A request missing any required field is malformed; the server **MUST** reject it with\nJSON-RPC error code `-32602` (Invalid params)."
+  },
+  {
+   "claim": "版本不匹配返回 UnsupportedProtocolVersion，错误码 -32022",
+   "source": "mcp-changelog",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "quote": "`UnsupportedProtocolVersion` `-32004` → `-32022`"
+  },
+  {
+   "claim": "现代错误里带 supported 列表",
+   "source": "mcp-stdio26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+   "quote": "Use one of the versions\n  in its advertised `supported` list."
+  },
+  {
+   "claim": "ping 在新版被删除",
+   "source": "mcp-changelog",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "quote": "Remove `ping`, `logging/setLevel`, and `notifications/roots/list_changed`."
+  },
+  {
+   "claim": "结果必须带 resultType",
+   "source": "mcp-over26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+   "quote": "The `result` **MUST** include a `resultType` field to indicate the type of the result."
+  },
+  {
+   "claim": "serverInfo 建议放在结果的 _meta，且是自报的",
+   "source": "mcp-over26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+   "quote": "are self-reported by the sender and are not verified by the protocol. They are"
+  },
+  {
+   "claim": "discover 和 tools/list 结果要求 ttlMs 和 cacheScope",
+   "source": "mcp-changelog",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "quote": "Require `ttlMs` and `cacheScope` fields on results returned by `server/discover`, `tools/list`"
+  },
+  {
+   "claim": "客户端须把工具 annotations 视为不可信，除非来自可信服务器",
+   "source": "mcp-tools26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "clients **MUST** consider tool annotations to\n> be untrusted unless they come from trusted servers."
+  },
+  {
+   "claim": "执行错误用 isError，客户端应交给模型自我修正",
+   "source": "mcp-tools26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Clients **SHOULD** provide tool execution errors to language models to enable self-correction."
+  },
+  {
+   "claim": "未知工具属于协议错误",
+   "source": "mcp-tools26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "**Protocol Errors** indicate issues with the request structure itself that models are less likely to be able to fix:"
+  },
+  {
+   "claim": "标准输出只能写合法 MCP 消息",
+   "source": "mcp-stdio26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+   "quote": "The server **MUST NOT** write anything to its `stdout` that is not a valid MCP\n  message."
+  },
+  {
+   "claim": "日志可写 stderr",
+   "source": "mcp-stdio26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+   "quote": "The server **MAY** write UTF-8 strings to `stderr` for any logging purposes"
+  },
+  {
+   "claim": "消息按行分隔且内部不能换行",
+   "source": "mcp-stdio26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+   "quote": "Messages are delimited by newlines, and **MUST NOT** contain embedded newlines."
+  },
+  {
+   "claim": "输入关闭后服务器应尽快退出",
+   "source": "mcp-stdio26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+   "quote": "Servers **SHOULD** exit promptly when their standard input is closed or reads\nreturn end-of-file."
+  },
+  {
+   "claim": "服务器必须校验输入、访问控制、限流、清理输出",
+   "source": "mcp-tools26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **MUST**:\n   * Validate all tool inputs\n   * Implement proper access controls\n   * Rate limit tool invocations\n   * Sanitize tool outputs"
+  },
+  {
+   "claim": "答复丢失时工具可能已经执行过",
+   "source": "mcp-tools26",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "If the response to a `tools/call` request is lost, the tool may already have run, and calling it again can repeat its effects."
+  }
+ ]
+}

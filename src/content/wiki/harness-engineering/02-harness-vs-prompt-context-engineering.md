@@ -145,7 +145,7 @@ Thoughtworks 的 Birgitta Böckeler 写的是[编码智能体用户自己搭的�
 
 找一次智能体最近让你返工的经历，写三行：它看到了什么、它做了什么、本来该由谁拦住它。对照上面那张表，只改一层，再让它做一次同样的任务。一次改一处，你才知道是哪一招起了作用。
 
-想边学边记进度的话，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-02-harness-vs-prompt-context-engineering)，注册后能保存学到哪里，继续看免费的 AI 工程师学习内容。想先看整条路线，翻一下 [AI 工程师学习路线](/learn/ai-engineer) 也行。
+想边学边记进度的话，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F02-harness-vs-prompt-context-engineering)，注册后能保存学到哪里，继续看免费的 AI 工程师学习内容。想先看整条路线，翻一下 [AI 工程师学习路线](/learn/ai-engineer) 也行。
 
 ## 参考资料
 

@@ -160,7 +160,7 @@ console.log(pending.slice(0, 5));
 
 打开你常用的智能体，查一下现在挂了几个服务器、多少个工具、占了多少上下文。挑出两个本周没用过的关掉，再跑一个日常任务，对比一下。
 
-这类省上下文的手艺，学到一半容易忘记自己看到哪了。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-08-mcp-tool-overload)一个账号就能存进度，顺着往下学免费的 AI 工程师内容。整体路线在 [AI 工程师学习路线](/learn/ai-engineer)。
+这类省上下文的手艺，学到一半容易忘记自己看到哪了。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F08-mcp-tool-overload)一个账号就能存进度，顺着往下学免费的 AI 工程师内容。整体路线在 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

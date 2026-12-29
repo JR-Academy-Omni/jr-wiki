@@ -135,7 +135,7 @@ return stop("max_steps")
 
 打开你的循环代码（或常用工具的配置），找出它现在有几种停法。如果只有“模型不调工具了”这一种，先加一个步数上限，停下时打印最后三步做了什么。
 
-跟着专题学的话，[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-04-agent-loop)之后进度会保存下来，下次从断掉的地方接着看，免费的 AI 工程师学习内容也在里面。整体路线在 [AI 工程师学习路线](/learn/ai-engineer)。
+跟着专题学的话，[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F04-agent-loop)之后进度会保存下来，下次从断掉的地方接着看，免费的 AI 工程师学习内容也在里面。整体路线在 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

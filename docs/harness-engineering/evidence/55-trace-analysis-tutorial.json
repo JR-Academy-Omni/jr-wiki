@@ -1,0 +1,48 @@
+{
+  "chapter": "55-trace-analysis-tutorial",
+  "checkedAt": "2026-12-29",
+  "claims": [
+    {
+      "claim": "轨迹是一次运行的完整记录，包括输出、工具调用和中间结果",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "A transcript (also called a trace or trajectory) is the complete record of a trial, including outputs, tool calls, reasoning, intermediate results, and any other interactions."
+    },
+    {
+      "claim": "智能体常能自己纠正，但错误留在上下文里，费 token 并影响后续判断",
+      "source": "cursor-harness",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "quote": "While the agent can often self-correct, errors remain in context, wasting tokens and causing “context rot,” where accumulated mistakes degrade the quality of the model's subsequent decisions."
+    },
+    {
+      "claim": "从真实失败里挑 20 到 50 个简单任务起步",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "In reality, 20-50 simple tasks drawn from real failures is a great start."
+    },
+    {
+      "claim": "LangChain 靠读轨迹改进编码智能体",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "At LangChain, we use Traces to understand agent failure modes at scale."
+    },
+    {
+      "claim": "只针对单题的改动可能让其他任务退步",
+      "source": "lc-improve",
+      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+      "quote": "Changes that overfit to a task are bad for generalization and can lead to regressions in other Tasks."
+    },
+    {
+      "claim": "需要读轨迹才知道评分和智能体行为是否正常",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "You won't know if your graders are working well unless you read the transcripts and grades from many trials."
+    },
+    {
+      "claim": "每周抽样读轨迹",
+      "source": "an-evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "quote": "triage feedback constantly, sample transcripts to read weekly, and dig deeper as needed."
+    }
+  ]
+}

@@ -191,7 +191,7 @@ A 能过、B 反而没过的试次： 没有
 
 回想最近两次智能体把事情办砸的经过，各写成一个任务：初始文件、要求、一条能自动判对错的检查。这就是你评测集的头两题。
 
-评测题攒起来了，学习记录也别丢。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-32-harness-eval-tutorial)后能保存进度，继续学免费的 AI 工程师内容。想看下一站学什么，翻 [AI 工程师学习路线](/learn/ai-engineer)。
+评测题攒起来了，学习记录也别丢。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F32-harness-eval-tutorial)后能保存进度，继续学免费的 AI 工程师内容。想看下一站学什么，翻 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

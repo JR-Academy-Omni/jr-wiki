@@ -149,7 +149,7 @@ description: "三个逐级加难的作品题目、README 该写什么、根据�
 
 新建一个仓库，先写 README 里的“怎么跑”和“我做过的取舍”两个标题，再把作品一的循环跑起来。空标题摆在那儿，会催着你往里填。
 
-做的过程中想记录进度，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-35-harness-engineer-portfolio-interview)，学到哪存到哪，免费的 AI 工程师内容也能接着看。整体该补什么，对一下 [AI 工程师学习路线](/learn/ai-engineer)。
+做的过程中想记录进度，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F35-harness-engineer-portfolio-interview)，学到哪存到哪，免费的 AI 工程师内容也能接着看。整体该补什么，对一下 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

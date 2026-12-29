@@ -137,7 +137,7 @@ description: "逐份读了九份带 harness 字样或在做同类系统的招聘
 
 找一份你心动的招聘，把它的职责逐条贴到上面的自查表旁边，圈出一项“没碰过但最常被提到”的。这周就做它。下一步怎么变成作品和面试回答，看[作品集和面试准备](/wiki/harness-engineering/35-harness-engineer-portfolio-interview)。
 
-想边学边留记录的话，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-34-harness-engineer-job)，保存学习进度，接着学免费的 AI 工程师内容。想先看看整条路有多长，翻一翻 [AI 工程师学习路线](/learn/ai-engineer)。
+想边学边留记录的话，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F34-harness-engineer-job)，保存学习进度，接着学免费的 AI 工程师内容。想先看看整条路有多长，翻一翻 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

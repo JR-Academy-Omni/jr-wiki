@@ -161,7 +161,7 @@ Anthropic 在[长任务 harness 的文章](https://www.anthropic.com/engineering
 
 找一个跑得长的会话看看谁最占地方。用 Claude Code 的话，运行 `/context` 就能看到分类占用。挑最大的那一项，决定它该少放、清掉还是挪到文件里。
 
-想把这些招式按顺序学下来，可以[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-05-context-management-compaction)，学习进度会替你存着，回来接着看免费的 AI 工程师学习内容就行。想知道后面还要补什么，看看 [AI 工程师学习路线](/learn/ai-engineer)。
+想把这些招式按顺序学下来，可以[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F05-context-management-compaction)，学习进度会替你存着，回来接着看免费的 AI 工程师学习内容就行。想知道后面还要补什么，看看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

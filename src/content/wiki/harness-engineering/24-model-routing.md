@@ -163,7 +163,7 @@ Anthropic 在[讲智能体模式的文章](https://www.anthropic.com/engineering
 
 翻一下最近十次智能体任务，在每一条后面标两个字：“能查”或“难查”。能自动检查又反复出现的那一类，就是第一个可以交给轻量子智能体的活。
 
-模型换得快，分活的思路耐用得多。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-24-model-routing)可以保存你的学习进度，免费的 AI 工程师内容里能接着往下学。想看这项技能放在哪个阶段，参考 [AI 工程师学习路线](/learn/ai-engineer)。
+模型换得快，分活的思路耐用得多。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F24-model-routing)可以保存你的学习进度，免费的 AI 工程师内容里能接着往下学。想看这项技能放在哪个阶段，参考 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

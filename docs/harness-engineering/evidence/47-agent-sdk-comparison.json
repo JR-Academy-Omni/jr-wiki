@@ -1,0 +1,120 @@
+{
+ "chapter": "47-agent-sdk-comparison",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "Claude Agent SDK 提供 Claude Code 的工具、循环和上下文管理，支持 Python 和 TypeScript",
+   "source": "cc-agent-sdk",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "quote": "The Agent SDK gives you the same tools, [agent loop](https://code.claude.com/docs/en/agent-sdk/agent-loop.md), and context management that power Claude Code, programmable in Python and TypeScript."
+  },
+  {
+   "claim": "自带读写编辑文件、跑命令、搜网页",
+   "source": "cc-agent-sdk",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "quote": "Read, write, edit files, run commands, and search the web"
+  },
+  {
+   "claim": "OpenAI SDK 零件很少，有交接",
+   "source": "oai-agents-sdk",
+   "url": "https://openai.github.io/openai-agents-python/",
+   "quote": "Agents as tools / Handoffs, which allow agents to delegate to other agents for specific tasks"
+  },
+  {
+   "claim": "护栏检查输入输出",
+   "source": "oai-agents-sdk",
+   "url": "https://openai.github.io/openai-agents-python/",
+   "quote": "Guardrails, which enable validation of agent inputs and outputs"
+  },
+  {
+   "claim": "默认用 Responses API",
+   "source": "oai-agents-sdk",
+   "url": "https://openai.github.io/openai-agents-python/",
+   "quote": "The SDK uses the Responses API by default for OpenAI models"
+  },
+  {
+   "claim": "LangGraph 用图定义工作流，可混合固定与模型步骤",
+   "source": "lg-overview",
+   "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+   "quote": "You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph."
+  },
+  {
+   "claim": "LangGraph 不规定提示词和架构",
+   "source": "lg-overview",
+   "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+   "quote": "It does not prescribe prompts or agent architecture."
+  },
+  {
+   "claim": "harness 带默认提示词、规划、文件系统",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "It adds in default prompts, opinionated handling for tool calls, tools for planning, has access to a filesystem, and more."
+  },
+  {
+   "claim": "OpenAI Agents SDK 被归为框架",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "Other examples of what I would consider agent frameworks are Vercel’s AI SDK, CrewAI, OpenAI Agents SDK"
+  },
+  {
+   "claim": "Claude Agent SDK 是朝 harness 走的一步",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "they’ve released things like Claude Agent SDK as a step in that direction."
+  },
+  {
+   "claim": "作者承认边界模糊",
+   "source": "lc-fw",
+   "url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
+   "quote": "I will readily admit that the lines are blurry."
+  },
+  {
+   "claim": "Deep Agents 加了规划、虚拟文件系统、子智能体和长期记忆",
+   "source": "deepagents-docs",
+   "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+   "quote": "It adds planning, a virtual filesystem for context, subagent spawning, and long-term memory on top of LangChain and LangGraph."
+  },
+  {
+   "claim": "轮数和预算默认不限",
+   "source": "cc-agent-sdk-loop",
+   "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop",
+   "quote": "Without limits, the loop runs until Claude finishes on its own"
+  },
+  {
+   "claim": "超过 max_turns 默认抛异常",
+   "source": "oai-agents-running",
+   "url": "https://openai.github.io/openai-agents-python/running_agents/",
+   "quote": "If another turn would exceed max_turns, the runner raises MaxTurnsExceeded by default."
+  },
+  {
+   "claim": "第三方产品不得提供 claude.ai 登录或额度",
+   "source": "cc-agent-sdk",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "quote": "Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products"
+  },
+  {
+   "claim": "想自己掌握循环时直接用 Responses API",
+   "source": "oai-agents-sdk",
+   "url": "https://openai.github.io/openai-agents-python/",
+   "quote": "you want to own the loop, tool dispatch, and state handling yourself"
+  },
+  {
+   "claim": "Client SDK 自己写工具循环或用测试版运行器",
+   "source": "cc-agent-sdk",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "quote": "You write the tool loop yourself, or let the client SDK's beta"
+  },
+  {
+   "claim": "allowed_tools 只是免确认，未列出的仍可用；disallowed_tools 才是阻止",
+   "source": "cc-agent-sdk-loop",
+   "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop",
+   "quote": "Tools not listed are still available, and calls to them that need approval fall through to the permission mode"
+  },
+  {
+   "claim": "disallowed_tools 无视其他设置直接阻止",
+   "source": "cc-agent-sdk-loop",
+   "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop",
+   "quote": "blocks listed tools, regardless of other settings."
+  }
+ ]
+}

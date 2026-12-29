@@ -1,0 +1,96 @@
+{
+ "chapter": "39-cursor-rules-hooks",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "博客页面写 Cursor is now Grok Build",
+   "source": "cursor-harness",
+   "url": "https://cursor.com/blog/continually-improving-agent-harness",
+   "quote": "Cursor is now Grok Build"
+  },
+  {
+   "claim": ".cursor/rules 里的 .md 在智能体窗口被忽略",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "So a `.md` file you put in `.cursor/rules` is ignored in the Agents Window and loaded in the Terminal UI."
+  },
+  {
+   "claim": "博客写在该目录建 markdown 文件",
+   "source": "cu-agentbp",
+   "url": "https://cursor.com/blog/agent-best-practices",
+   "quote": "Create rules as markdown files in .cursor/rules/"
+  },
+  {
+   "claim": "alwaysApply 为 true 时忽略另两项",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "Always included. Globs and description are ignored."
+  },
+  {
+   "claim": "三项组合中手动规则只在 @ 时带上",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "Included only when you `@`-mention the rule in chat."
+  },
+  {
+   "claim": "@ 引用的文件内容不内联",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "The file's contents are not inlined into the prompt"
+  },
+  {
+   "claim": "规则优先级 Team、Project、User",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "Rules are applied in this order: **Team Rules → Project Rules → User Rules**."
+  },
+  {
+   "claim": "单个规则控制在 500 行内",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "Keep rules under 500 lines"
+  },
+  {
+   "claim": "AI 指引不应是唯一安全控制",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "AI guidance should not be your only security control."
+  },
+  {
+   "claim": "退出码 2 拒绝",
+   "source": "cu-hooks",
+   "url": "https://docs.grok.com/build/agents-window/hooks",
+   "quote": "Exit code `2` - Block the action (equivalent to returning `permission: \"deny\"`)"
+  },
+  {
+   "claim": "其他退出码默认放行",
+   "source": "cu-hooks",
+   "url": "https://docs.grok.com/build/agents-window/hooks",
+   "quote": "Other exit codes - Hook failed, action proceeds (fail-open by default)"
+  },
+  {
+   "claim": "failClosed 让崩溃超时时拦住",
+   "source": "cu-hooks",
+   "url": "https://docs.grok.com/build/agents-window/hooks",
+   "quote": "When `true`, hook failures (crash, timeout, non-zero exit code, no output) block the action instead of allowing it through."
+  },
+  {
+   "claim": "受信任工作区自动加载项目钩子",
+   "source": "cu-hooks",
+   "url": "https://docs.grok.com/build/agents-window/hooks",
+   "quote": "When team members open the project in a trusted workspace, Grok Build automatically loads and runs the project hooks."
+  },
+  {
+   "claim": "规则内容放在上下文开头",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "When applied, rule contents are included at the start of the model context."
+  },
+  {
+   "claim": "规则不影响 Tab",
+   "source": "cu-rules",
+   "url": "https://docs.grok.com/build/agents-window/rules",
+   "quote": "No. Rules do not impact Tab or other AI features."
+  }
+ ]
+}

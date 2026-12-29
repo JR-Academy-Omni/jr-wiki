@@ -2,7 +2,7 @@
 title: "Harness Engineering 是什么？智能体外围工程入门与学习路线"
 wiki: "harness-engineering"
 order: 1
-description: "一句话讲清 harness engineering，理一遍这个叫法怎么来的、各家定义差在哪，再按四种读者给出全部 36 篇的阅读路线。"
+description: "一句话讲清 harness engineering，理一遍这个叫法怎么来的、各家定义差在哪，再按四种读者给出全部 56 篇的阅读路线。"
 ---
 
 同一个模型，在别人手里能把一个功能从头做完，到你这儿改两行就跑偏。你换了几版提示词，时好时坏，心里没底。差距常常在模型外面那一层。
@@ -92,7 +92,7 @@ OpenAI 那篇则说，工程师的主要工作从写代码变成了设计环境�
 
 常见误区也有三个。以为它是某个框架的名字；以为规则写得越多越好；以为模型变强就不需要了。模型进步会让一些旧机制过时，该删就删，但权限、项目约定和验收标准跟着你的业务走，总得有人负责。
 
-## 全部 36 篇怎么读
+## 全部 56 篇怎么读
 
 先花半分钟对号入座：
 
@@ -115,6 +115,12 @@ OpenAI 那篇则说，工程师的主要工作从写代码变成了设计环境�
 - [常见失败模式](/wiki/harness-engineering/25-agent-failure-modes)：翻车时按症状查原因。
 - [让代码库好干活](/wiki/harness-engineering/20-agent-friendly-codebase)：一条命令能装能测，边界交给工具。
 - [Claude Code 和 Codex 对比](/wiki/harness-engineering/27-claude-code-vs-codex-harness)：两家在说明、权限、钩子上做法有何不同。
+- [Claude Code 从零配置](/wiki/harness-engineering/37-claude-code-setup)：五步配好，每步都有验证办法。
+- [Codex 从零配置](/wiki/harness-engineering/38-codex-setup)：说明、沙箱、规则、钩子，还有项目信任。
+- [Cursor 规则和钩子](/wiki/harness-engineering/39-cursor-rules-hooks)：四种规则各在什么时候进上下文。
+- [多个智能体并行改代码](/wiki/harness-engineering/41-git-worktree-agents)：用 git worktree 分开目录，再逐个合并。
+- [AI 代码审查](/wiki/harness-engineering/42-ai-code-review-agent)：怎么少误报，只留值得看的。
+- [规格驱动开发](/wiki/harness-engineering/50-spec-driven-development)：先写清要什么、怎么算对，再动手。
 
 ### 路线二：自己写智能体的人
 
@@ -130,6 +136,16 @@ OpenAI 那篇则说，工程师的主要工作从写代码变成了设计环境�
 - [权限和收工检查动手](/wiki/harness-engineering/30-harness-permissions-hooks-tutorial)：拦危险操作，测试没过不放行。
 - [断点续跑动手](/wiki/harness-engineering/31-resumable-agent-tutorial)：进程崩了接着干。
 - [开源 harness 拆解](/wiki/harness-engineering/28-open-source-agent-harness)：读别人的源码，从小的读起。
+- [工作流还是智能体](/wiki/harness-engineering/43-workflow-vs-agent)：步骤写得出来，就先用固定流程。
+- [系统提示词怎么写](/wiki/harness-engineering/44-agent-system-prompt)：五块结构和一份模板。
+- [结构化输出和校验](/wiki/harness-engineering/45-structured-output)：格式对了，内容还得再查一道。
+- [怎么找代码](/wiki/harness-engineering/46-code-search-grep-vs-vector)：搜文字、按意思搜、顺着代码走。
+- [三个 SDK 怎么选](/wiki/harness-engineering/47-agent-sdk-comparison)：各给什么，哪些还要自己补。
+- [浏览器智能体](/wiki/harness-engineering/49-browser-agent)：看页面、点按钮，再确认真的成了。
+- [接口重试和幂等动手](/wiki/harness-engineering/52-agent-retry-idempotency)：没回音时怎么不把钱退两次。
+- [上下文压缩动手](/wiki/harness-engineering/53-context-compaction-tutorial)：清旧输出、写摘要，要紧的话不丢。
+- [MCP 服务器动手](/wiki/harness-engineering/54-mcp-server-tutorial)：不装 SDK，看懂每条消息。
+- [子智能体动手](/wiki/harness-engineering/56-subagent-tutorial)：并行派活，核对证据再收结论。
 
 ### 路线三：负责上线的人
 
@@ -144,6 +160,10 @@ OpenAI 那篇则说，工程师的主要工作从写代码变成了设计环境�
 - [成本和延迟](/wiki/harness-engineering/23-agent-cost-latency)：账单和等待时间花在哪。
 - [多模型路由](/wiki/harness-engineering/24-model-routing)：什么活给什么模型。
 - [真实案例](/wiki/harness-engineering/33-harness-engineering-case-studies)：看 OpenAI、Stripe、Anthropic 各改了哪里。
+- [在 CI 里跑智能体](/wiki/harness-engineering/40-headless-agent-ci)：读写分开，密钥收好，花费封顶。
+- [榜单怎么看](/wiki/harness-engineering/48-agent-benchmarks)：三个常见榜单各测什么、不告诉你什么。
+- [日志分析动手](/wiki/harness-engineering/55-trace-analysis-tutorial)：找出每次运行第一个走歪的地方。
+- [团队规则怎么统一](/wiki/harness-engineering/51-team-agent-governance)：公司、仓库、个人三层各放什么。
 
 ### 路线四：求职的人
 
@@ -156,7 +176,7 @@ OpenAI 那篇则说，工程师的主要工作从写代码变成了设计环境�
 
 回想智能体最近犯的一个错，写成一行：它做错了什么、什么机制能在下次拦住它。能补一条项目说明就补说明，能写一个检查脚本就写脚本。这就是你的第一次 harness engineering。
 
-专题篇数不少，不用一口气读完。[免费注册](/user/sign-up?redirectTo=%2Fblog%2Fharness-engineering-01-what-is-harness-engineering)后可以保存学习进度，下次接着读，也能继续学免费的 AI 工程师内容。还在纠结整体学什么，先看 [AI 工程师学习路线](/learn/ai-engineer)。
+专题篇数不少，不用一口气读完。[免费注册](/user/sign-up?redirectTo=%2Fwiki%2Fharness-engineering%2F01-what-is-harness-engineering)后可以保存学习进度，下次接着读，也能继续学免费的 AI 工程师内容。还在纠结整体学什么，先看 [AI 工程师学习路线](/learn/ai-engineer)。
 
 ## 参考资料
 

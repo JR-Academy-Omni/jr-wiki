@@ -1,0 +1,114 @@
+{
+ "chapter": "37-claude-code-setup",
+ "checkedAt": "2026-12-29",
+ "claims": [
+  {
+   "claim": "有 CLAUDE.md 时默认不再读 AGENTS.md",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "By default, Claude reads `AGENTS.md` only when you have no `CLAUDE.md` in your working directory or above it."
+  },
+  {
+   "claim": "用 /context all 在 Memory files 里确认",
+   "source": "cc-memory",
+   "url": "https://code.claude.com/docs/en/memory",
+   "quote": "in a new session and check the list under **Memory files**."
+  },
+  {
+   "claim": "deny、ask、allow 顺序判断，细的 allow 盖不过",
+   "source": "cc-permissions",
+   "url": "https://code.claude.com/docs/en/permissions",
+   "quote": "Rules are evaluated in order: deny, then ask, then allow. The first match in that order determines the outcome, and rule specificity doesn't change the order."
+  },
+  {
+   "claim": "/permissions 列出规则和来源文件",
+   "source": "cc-permissions",
+   "url": "https://code.claude.com/docs/en/permissions",
+   "quote": "The dialog lists all permission rules and the `settings.json` file each rule comes from."
+  },
+  {
+   "claim": "VS Code 会话不从项目设置读起始模式",
+   "source": "cc-permission-modes",
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "quote": "sessions the VS Code extension starts don't read project settings for the starting permission mode"
+  },
+  {
+   "claim": "列表类键跨文件合并",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "When you set the same list key, such as `permissions.allow`, in more than one file, Claude Code combines the lists instead of picking one"
+  },
+  {
+   "claim": "/status 的 Setting sources",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "The **Status** tab includes a `Setting sources` line that lists the sources in use"
+  },
+  {
+   "claim": "提交的 allow 要信任后生效，deny 和 ask 立即生效",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "Until then they still see prompts and don't get plugins from a marketplace the file declares. `deny` and `ask` rules apply right away."
+  },
+  {
+   "claim": "deny 规则管不到脚本打开文件",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "The rule doesn't apply to a script that opens the file."
+  },
+  {
+   "claim": "Stop 钩子退出码 2 拦住，stderr 反馈给 Claude",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "Exit code 2 is what blocks the stop. Whatever the command prints to stderr goes back to Claude as the reason it can't finish yet"
+  },
+  {
+   "claim": "连续拦八次后放行",
+   "source": "cc-best-practices",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "quote": "with no tool call between them, Claude Code overrides the next block and ends the turn."
+  },
+  {
+   "claim": "技能有副作用时设 disable-model-invocation",
+   "source": "cc-skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "quote": "Set to `true` to prevent Claude from automatically loading this skill. Use for workflows you want to trigger manually with `/name`."
+  },
+  {
+   "claim": "子智能体只有 name 和 description 必填",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Only `name` and `description` are required."
+  },
+  {
+   "claim": "不认识的字段被忽略且不报错",
+   "source": "cc-sub-agents",
+   "url": "https://code.claude.com/docs/en/sub-agents",
+   "quote": "Claude Code ignores a field it doesn't recognize without reporting an error."
+  },
+  {
+   "claim": "改设置一般不用重启",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "so it applies most edits to the running session without a restart, including edits to `permissions`, `hooks`"
+  },
+  {
+   "claim": "claude doctor 列出被拒条目",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "To list settings entries Claude Code rejected, run"
+  },
+  {
+   "claim": "-p 模式跳过坏文件继续跑",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "Claude Code skips a broken user, project, or local file or its broken values and continues with the rest."
+  },
+  {
+   "claim": "项目设置从主工作目录读",
+   "source": "cc-settings",
+   "url": "https://code.claude.com/docs/en/settings",
+   "quote": "so to use a file committed at the repository root, start Claude Code there."
+  }
+ ]
+}
