@@ -3051,6 +3051,14 @@
       "slug": "open-models-guide"
     },
     {
+      "type": "book",
+      "slug": "ai-rules-for-developers"
+    },
+    {
+      "type": "book",
+      "slug": "ai-search-guide"
+    },
+    {
       "type": "chapter",
       "book": "n8n-guide",
       "slug": "00-research-notes"
@@ -4214,6 +4222,56 @@
       "type": "chapter",
       "book": "open-models-guide",
       "slug": "06-decision-models"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "01-eu-ai-act"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "02-china-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "03-australia-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "04-us-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "05-copyright-and-training-data"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "06-ai-content-labels"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "01-how-ai-search-cites-websites"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "02-search-console-ai-data"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "03-llms-txt"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "04-ai-crawler-control"
     },
     {
       "type": "story",

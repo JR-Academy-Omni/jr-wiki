@@ -1,0 +1,13 @@
+{
+ "answer-pipeline": {"type":"flow","title":"先进得了索引，才轮得到被引用","caption":"按 Google 官方对 AI 功能的描述整理成的简化流程","steps":[
+  {"title":"收录","text":"页面被抓取并进入索引"},
+  {"title":"检索","text":"按问题和相关小查询找网页"},
+  {"title":"挑内容","text":"查看网页里的具体信息"},
+  {"title":"附链接","text":"生成回答，链接到支撑它的网页"}]},
+ "self-check": {"type":"checklist","title":"改文风之前，先确认门槛过了","caption":"逐项打勾，前几项没过就先别改内容","items":["页面已被 Google 收录","搜索结果里可以显示摘要","Search Console 里网站处于纳入 AI 功能的状态","搜索类爬虫没有被 robots.txt 拦住","防火墙没有挡掉要放行的机器人","页面里有别处找不到的信息"]},
+ "engines": {"type":"tabs","title":"每家有自己的搜索爬虫","caption":"点不同产品，看官方页面怎么说","tabs":[
+  {"tab":"Google","title":"靠搜索索引","text":"AI 功能建立在核心排名和质量系统上。","points":["页面要被收录","要能带摘要显示"]},
+  {"tab":"ChatGPT","title":"OAI-SearchBot","text":"屏蔽它就不会出现在 ChatGPT 搜索回答里。","points":["仍可能以导航链接出现","训练另由 GPTBot 控制"]},
+  {"tab":"Perplexity","title":"PerplexityBot","text":"用来在搜索结果里呈现并链接网站。","points":["官方建议放行","用了防火墙要检查"]},
+  {"tab":"Claude","title":"Claude-SearchBot","text":"用来改善搜索结果质量。","points":["屏蔽后可能降低可见度","训练另由 ClaudeBot 控制"]}]}
+}

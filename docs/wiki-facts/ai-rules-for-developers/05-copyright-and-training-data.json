@@ -1,0 +1,224 @@
+[
+ {
+  "claim": "2025 年 5 月放出第三部分预发布版",
+  "quote": "On May 9, 2025, the Office released a pre-publication version of Part 3",
+  "src": "us-uscopy",
+  "url": "https://www.copyright.gov/ai/"
+ },
+ {
+  "claim": "训练中有些环节涉及专有权利，关键看合理使用",
+  "quote": "several stages in the development of \ngenerative AI involve using copyrighted works in ways that implicate the owners’ exclusive \nrights.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "有些用途算合理使用，有些不算",
+  "quote": "The Office expects that some uses of copyrighted works for generative AI \ntraining will qualify as fair use, and some will not.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "非商业研究且不复现原作的偏向算",
+  "quote": "uses for \npurposes of noncommercial research or analysis that do not enable portions of the works to be \nreproduced in the outputs are likely to be fair.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "盗版来源、竞争性内容、可获许可的偏向不算",
+  "quote": "the copying of expressive \nworks from pirate sources in order to generate unrestricted content that competes in the \nmarketplace, when licensing is reasonably available, is unlikely to qualify as fair use.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "要看作品、来源、用途和输出控制",
+  "quote": "will depend on what works were used, from what \nsource, for what purpose, and with what controls on the outputs",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "第一和第四因素权重较大",
+  "quote": "the first and fourth factors can be expected to assume \nconsiderable weight in the analysis.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "2026 年 7 月 20 日最终批准",
+  "quote": "On July 20, 2026, the Court granted final approval.",
+  "src": "anth-settle",
+  "url": "https://www.anthropiccopyrightsettlement.com/"
+ },
+ {
+  "claim": "11 月和 12 月发出两轮款项",
+  "quote": "The first round of payments was issued the week of November 23, 2026, and the second round of payments was issued the week of December 14, 2026.",
+  "src": "anth-settle",
+  "url": "https://www.anthropiccopyrightsettlement.com/"
+ },
+ {
+  "claim": "2026 年 12 月 4 日判决",
+  "quote": "Decided: December 4, 2026",
+  "src": "ca2-openai",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63.61.1.pdf"
+ },
+ {
+  "claim": "撤销原判发回重审",
+  "quote": "We VACATE the judgment of the district court and REMAND.",
+  "src": "ca2-openai",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63.61.1.pdf"
+ },
+ {
+  "claim": "原告指控 OpenAI 故意删除版权管理信息",
+  "quote": "intentionally removed the “copyright management information” (“CMI”) from \nAppellants’ copyrighted news articles",
+  "src": "ca2-openai",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63.61.1.pdf"
+ },
+ {
+  "claim": "上诉法院认为原告有资格继续主张",
+  "quote": "conclude \nthat they plausibly allege they have Article III standing to bring their claim",
+  "src": "ca2-openai",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63/gov.uscourts.ca2.6b011934-1168-4010-84ce-00a670e37b63.61.1.pdf"
+ },
+ {
+  "claim": "2026 年 12 月 8 日报道纽约时报起诉",
+  "quote": "[date] 2026-12-08\nThe New York Times filed a lawsuit against Elon Musk’s SpaceXAI",
+  "src": "nyt-spacex",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+ },
+ {
+  "claim": "当时对方尚未回应",
+  "quote": "SpaceXAI has not yet addressed the lawsuit.",
+  "src": "nyt-spacex",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+ },
+ {
+  "claim": "据 TechCrunch：法官认定训练属合理使用",
+  "quote": "the judge ruled that Anthropic’s training was fair use",
+  "src": "nyt-spacex",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+ },
+ {
+  "claim": "据 TechCrunch：15 亿美元和解因盗版",
+  "quote": "the company had to pay $1.5 billion in a copyright settlement, but that was only because of its piracy.",
+  "src": "nyt-spacex",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+ },
+ {
+  "claim": "2019 年版权指令，第 4 条适用任何主体，须合法访问并尊重退出",
+  "quote": "conditions the availability of the exception on lawful access428 and \nrespecting opt-outs by copyright owners.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "2019 年版权指令要求设 TDM 例外",
+  "quote": "In the EU, the 2019 Directive on Copyright in the Digital Single Market (DSM Directive) \ndirects member states to provide exceptions",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "公开网上内容可用机器可读方式声明保留",
+  "quote": "has not been expressly reserved by their rightholders in an \nappropriate manner, such as machine-readable means in the case of content made publicly available online.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "AI 法案要求提供方制定版权合规政策并遵守退出",
+  "quote": "Article 53 obligates AI model providers to establish policies for complying with \nUnion law and to identify and comply with copyright owner opt-outs",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "义务 2025 年 8 月 2 日起适用",
+  "quote": "From 2 August 2025, the obligations for providers of GPAI models entered into application.",
+  "src": "eu-gpai",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+ },
+ {
+  "claim": "执法权 2026 年 8 月 2 日起适用",
+  "quote": "From 2 August 2026, the Commission’s enforcement powers enter into application.",
+  "src": "eu-gpai",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+ },
+ {
+  "claim": "老模型 2027 年 8 月 2 日前合规",
+  "quote": "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply.",
+  "src": "eu-gpai",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+ },
+ {
+  "claim": "自愿行为准则含版权章节",
+  "quote": "The Copyright chapter (PDF) offers providers practical solutions to meet the AI Act's obligation to put in place a policy to comply with EU copyright law.",
+  "src": "eu-tdm",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+ },
+ {
+  "claim": "退出机制落地仍有争议",
+  "quote": "There continues to be controversy, however, over how the TDM exceptions apply to \nuses involving generative AI and whether and how the opt-out provision will work.",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "2025 年 10 月澳洲表示不引入 TDM 例外",
+  "quote": "[date] 2025-10-27\nAlbanese Government to ensure Australia is prepared",
+  "src": "au-tdm",
+  "url": "https://ministers.ag.gov.au/media-centre/albanese-government-ensure-australia-prepared-future-copyright-challenges-emerging-ai-26-10-2025"
+ },
+ {
+  "claim": "不设文本与数据挖掘例外",
+  "quote": "reiterating that this will not include a Text and Data Mining Exception.",
+  "src": "au-tdm",
+  "url": "https://ministers.ag.gov.au/media-centre/albanese-government-ensure-australia-prepared-future-copyright-challenges-emerging-ai-26-10-2025"
+ },
+ {
+  "claim": "政府称该例外会让开发者免费无许可训练",
+  "quote": "would be able to use the works of Australian creators for free and without permission to train AI systems.",
+  "src": "au-tdm",
+  "url": "https://ministers.ag.gov.au/media-centre/albanese-government-ensure-australia-prepared-future-copyright-challenges-emerging-ai-26-10-2025"
+ },
+ {
+  "claim": "参考小组讨论许可、版权适用和小额维权三事",
+  "quote": "we confirmed that a consultation paper would be circulated to CAIRG participants soon after the meeting seeking written feedback on these 3 priority areas.",
+  "src": "au-cair",
+  "url": "https://www.ag.gov.au/rights-and-protections/copyright/copyright-and-artificial-intelligence-reference-group-cairg"
+ },
+ {
+  "claim": "三事内容",
+  "quote": "Make it easier to enforce existing rights through a potential new small claims forum",
+  "src": "au-tdm",
+  "url": "https://ministers.ag.gov.au/media-centre/albanese-government-ensure-australia-prepared-future-copyright-challenges-emerging-ai-26-10-2025"
+ },
+ {
+  "claim": "2025 年 1 月 29 日发布第二部分",
+  "quote": "Part 2 was published on January 29, 2025, and addresses the copyrightability of outputs",
+  "src": "us-uscopy",
+  "url": "https://www.copyright.gov/ai/"
+ },
+ {
+  "claim": "人类作者决定足够表达要素才受保护",
+  "quote": "the outputs of generative AI can be protected by copyright only where a human author has determined sufficient expressive elements.",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "可感知的原作或创造性编排修改可受保护，只给提示词不行",
+  "quote": "or a human makes creative arrangements or modifications of the output, but not the mere provision of prompts.",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "AI 辅助不妨碍受保护",
+  "quote": "the use of AI to assist in the process of creation or the inclusion of AI-generated material in a larger human-generated work does not bar copyrightability.",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "robots.txt 靠爬虫遵守",
+  "quote": "because it is only effective to the extent it is recognized and respected",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ },
+ {
+  "claim": "不控制平台的权利人用不上",
+  "quote": "the inability \nof copyright owners to use a platform-level flag, like robots.txt, if they do not control the \nplatform",
+  "src": "usco-part3",
+  "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf"
+ }
+]

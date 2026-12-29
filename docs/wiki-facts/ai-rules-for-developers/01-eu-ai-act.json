@@ -1,0 +1,266 @@
+[
+ {
+  "claim": "法规编号 Regulation (EU) 2024/1689",
+  "quote": "The AI Act (Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence)",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "2024 年 8 月 1 日生效",
+  "quote": "The AI Act entered into force on 1 August 2024 and became applicable on 2 August 2026, with some exceptions",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "分四档风险",
+  "quote": "The AI Act defines 4 levels of risk for AI systems",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "极低风险不加新规则；欧盟现用系统绝大多数属于这一档；例子游戏与垃圾邮件过滤",
+  "quote": "The AI Act does not introduce rules for AI that is deemed minimal or no risk. The vast majority of AI systems currently used in the EU fall into this category.",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "游戏 AI、垃圾邮件过滤",
+  "quote": "This includes applications such as AI-enabled video games or spam filters.",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "欧盟内外主体投放市场、投入使用或在欧盟使用都适用",
+  "quote": "both public and private actors inside and outside the EU, who place an AI system or general-purpose AI model on the EU market, or put an AI system into service or use it in the EU.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "发布前的研发和原型不受约束",
+  "quote": "Research, development and prototyping activities that take place before an AI system or model is released on the market are not subject to this regulation.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "军事国防国安专用系统排除",
+  "quote": "AI systems that are exclusively designed for military, defence or national security purposes are also exempt",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "提供者例子是简历筛选工具开发者，部署者例子是使用它的银行",
+  "quote": "providers (e.g. a developer of a CV-screening tool) and deployers of AI systems (e.g. a bank using this screening tool)",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "部署者定义，个人非职业用途不算",
+  "quote": "deployermeans a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity",
+  "src": "eu-ai-art50",
+  "url": "https://artificialintelligenceact.eu/article/50/"
+ },
+ {
+  "claim": "对模型做重大修改才需按通用模型提供者履行义务",
+  "quote": "only those making significant modifications to AI models need to comply with the obligations for providers of GPAI models, not those making minor changes.",
+  "src": "eu-gpai",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+ },
+ {
+  "claim": "Digital Omnibus 于 2026 年 7 月 27 日生效",
+  "quote": "a political agreement was reached on 7 May 2026 and entered into force on 27 July 2026",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "原有 8 项禁令 2025 年 2 月起适用",
+  "quote": "Prohibitions 1-8 became effective in February 2025.",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "第 9 项 2026 年 12 月 2 日起适用",
+  "quote": "Prohibition 9 was introduced as a part of the AI Omnibus and it is applicable from 02 December 2026.",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "AI 素养和禁令 2025 年 2 月 2 日起",
+  "quote": "prohibited AI practices and AI literacy obligations entered into application from 2 February 2025",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "通用模型义务 2025 年 8 月 2 日起",
+  "quote": "the governance rules and the obligations for GPAI models became applicable on 2 August 2025",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "透明度规则 2026 年 8 月 2 日起",
+  "quote": "02 Aug 2026The majority of rules of the AI Act come into force and enforcement starts for applicable rules\n  - Transparency rules (Article 50) start to apply.",
+  "src": "eu-timeline",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+ },
+ {
+  "claim": "高风险规则 2027 年 12 月 2 日（Annex III）和 2028 年 8 月 2 日（产品内嵌）",
+  "quote": "have an extended transition period until 2 August 2028 and the rules for high-risk use cases in certain sensitive areas (Annex III) have been extended to 2 December 2027",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "第三方第 113 条页面夹有 2027 年 8 月 2 日的旧日期",
+  "quote": "Article 6(1) and the corresponding obligations in this Regulation shall apply from 2 August 2027.",
+  "src": "eu-ai-art113",
+  "url": "https://artificialintelligenceact.eu/article/113/"
+ },
+ {
+  "claim": "官方时间表：Annex I 为 2028 年 8 月 2 日",
+  "quote": "02 Aug 2028Rules for high-risk AI embedded in regulated products covered by Annex I apply",
+  "src": "eu-timeline",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+ },
+ {
+  "claim": "违反禁令最高 3500 万欧元或 7%",
+  "quote": "Up to €35m or 7% of the total worldwide annual turnover of the preceding financial year (whichever is higher) for infringements on prohibited practices",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "其他义务最高 1500 万欧元或 3%",
+  "quote": "Up to €15m or 3% of the total worldwide annual turnover of the preceding financial year for non-compliance with any of the other requirements",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "中小企业取较低者，其他公司取较高者",
+  "quote": "the threshold would be the lower of the 2 amounts for SMEs and the higher for other companies.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "工作场所和学校情绪识别禁止，医疗安全除外",
+  "quote": "Emotion recognition in the workplace and education institutions, unless for medical or safety reasons",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "禁止脱衣类应用及儿童性虐待内容",
+  "quote": "Nudification apps, or AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse material",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "禁止无差别抓取人脸",
+  "quote": "Untargeted scraping of internet or CCTV for facial images to build-up or expand databases",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "对话系统要让人知道是 AI，明显的除外",
+  "quote": "informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person",
+  "src": "eu-svc",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "claim": "最晚首次接触时清楚告知",
+  "quote": "provided to the natural persons concerned in a clear and distinguishable manner at the latest at the time of the first interaction or exposure.",
+  "src": "eu-svc",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "claim": "生成内容要机器可读标记",
+  "quote": "shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated.",
+  "src": "eu-svc",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "claim": "常规编辑辅助等例外",
+  "quote": "shall not apply to the extent the AI systems perform an assistive function for standard editing or do not substantially alter the input data",
+  "src": "eu-svc",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "claim": "2026 年 8 月 2 日前上市系统的过渡期到 2026 年 12 月 2 日",
+  "quote": "Transitional deadline for certain providers of AI systems, including GPAI systems, generating synthetic content, that were already placed on the market before 02 Aug 2026",
+  "src": "eu-timeline",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+ },
+ {
+  "claim": "深度伪造要说明",
+  "quote": "generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+  "src": "eu-svc",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "claim": "人工审核且有编辑责任的文字例外",
+  "quote": "has undergone a process of human review or editorial control and where a natural or legal person holds editorial responsibility",
+  "src": "eu-svc",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "claim": "招聘例子：定向广告、筛选申请、评估候选人",
+  "quote": "to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "提供者高风险要求：风险评估、数据质量、日志、文档等",
+  "quote": "adequate risk assessment and mitigation systems\n- high-quality of the datasets feeding the system to minimise risks of discriminatory outcomes\n- logging of activity",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "上市前合格评定",
+  "quote": "providers must subject it to a conformity assessment.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "在欧盟数据库登记",
+  "quote": "providers of high-risk AI systems have to register the system in a public EU database.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "部署者按说明使用并指定监督人",
+  "quote": "Deployers need to assign human oversight to a person in their organisation.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "工作场所部署要事先告知员工和代表",
+  "quote": "deployers must beforehand inform affected employees and workers’ representatives.",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "高风险分类指南准备中",
+  "quote": "The Commission is preparing guidelines for the high-risk classification",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "通用模型版权政策与训练内容摘要",
+  "quote": "Providers also need to publish a summary of the content used to train the model",
+  "src": "eu-faq",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+ },
+ {
+  "claim": "开源模型有条件豁免部分义务",
+  "quote": "under what conditions providers of open-source AI models are exempt from certain obligations",
+  "src": "eu-gpai",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+ },
+ {
+  "claim": "实践守则自愿，第 50 条义务是法律义务",
+  "quote": "Even though adherence to the code is voluntary, the transparency requirements under article 50 of the AI Act are legal obligations.",
+  "src": "eu-label",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+ },
+ {
+  "claim": "2026 年欧洲议会与理事会通过 Omnibus，7 月刊公报",
+  "quote": "The final act was signed on 8 July 2026 and published in the Official Journal of the EU on 24 July 2026.",
+  "src": "eu-omni-ep",
+  "url": "https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-omnibus-on-ai"
+ }
+]
