@@ -1,0 +1,14 @@
+{
+ "stack-layers": {"type":"layers","title":"换芯片，换的是一整层层软件","caption":"从上往下看：越靠下，越跟具体芯片绑在一起。","layers":[
+  {"title":"你的代码","text":"模型定义和训练循环","tag":"多数可保留"},
+  {"title":"PyTorch","text":"张量、算子和分布式接口","tag":"共同语言"},
+  {"title":"后端","text":"CUDA、TorchTPU 或 TorchNeuron","tag":"要换"},
+  {"title":"算子与工具","text":"自定义内核、性能分析、调试","tag":"最费工"},
+  {"title":"芯片","text":"GPU、TPU 或 Trainium","tag":"硬件"}
+ ]},
+ "two-backends": {"type":"tabs","title":"两条路写法相似，状态和限制不同","caption":"状态依据官方博客和文档。","tabs":[
+  {"tab":"TPU","title":"TorchTPU","text":"Google 与 Meta 合作的开源后端。","points":["设备名 tpu","分布式后端 tpu_dist","自定义内核用 Pallas 或 Helion"],"note":"仍在积极开发中"},
+  {"tab":"Trainium","title":"TorchNeuron","text":"面向 Trainium2、Trainium3 的原生后端。","points":["设备名 neuron","用 pip 安装 torch-neuronx","自定义内核用 NKI"],"note":"AWS 文档标注 Beta"}
+ ]},
+ "migration-checklist": {"type":"checklist","title":"迁移前先过这六关","caption":"用自己的脚本做一个小规模试验，逐项打勾。","items":["列出所有自定义 CUDA 算子","确认输入形状是否经常变化","同一批输入对比输出和 loss","检查用到的功能在目标后端是否支持","记录编译时间、每步耗时和内存","按完成同一任务计算总花费"]}
+}

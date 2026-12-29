@@ -1,0 +1,15 @@
+{
+ "methods": {"type":"tabs","tone":"sunshine","title":"同样叫幻觉测试，考的题完全不同","caption":"点标签切换。依据各评测的公开说明。","tabs":[
+  {"tab":"知识问答","title":"AA-Omniscience","text":"不会的时候，会不会硬答？","points":["分子是答错的题","分母是答错加没作答"],"note":"按最初发布时的定义"},
+  {"tab":"短问答","title":"SimpleQA","text":"短事实题答对、答错还是没作答？","points":["三类分别统计","不联网也能测"]},
+  {"tab":"摘要","title":"Vectara 榜","text":"摘要有没有超出原文？","points":["给一篇文档写摘要","用 HHEM 检查是否一致"],"note":"不评摘要写得好不好"},
+  {"tab":"综合","title":"FACTS 套件","text":"不同场景下事实对不对？","points":["记忆、搜索、看图、按材料","总分取平均准确率"]}]},
+ "denominator": {"type":"bars","tone":"coral","max":100,"title":"同一张答卷，两种算法差出一大截","caption":"假设 100 题：答对 60、答错 10、没答 30。","bars":[
+  {"label":"除以没答对的题","value":25,"display":"25%"},
+  {"label":"除以全部题目","value":10,"display":"10%"}]},
+ "my-test": {"type":"flow","tone":"mint","title":"自测的关键是混进没有答案的题","caption":"按顺序做，换模型时复用同一套题。","steps":[
+  {"title":"备资料","text":"用你真实会问的文档"},
+  {"title":"出 20 题","text":"有答案、没答案、错前提"},
+  {"title":"三类判分","text":"答对、答错、没答"},
+  {"title":"算两个比例","text":"分母分别记清楚"}]}
+}

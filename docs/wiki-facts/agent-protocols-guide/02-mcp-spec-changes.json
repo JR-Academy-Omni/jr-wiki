@@ -1,0 +1,266 @@
+[
+ {
+  "claim": "对比基准是 2025-11-25 版",
+  "quote": "since the previous revision, 2025-11-25.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "移除会话和 Mcp-Session-Id 头",
+  "quote": "Remove protocol-level sessions and the Mcp-Session-Id header from the Streamable HTTP transport.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "移除握手，每个请求在 _meta 带版本和能力",
+  "quote": "Every request now carries its protocol version and client capabilities in _meta",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "版本不匹配返回 UnsupportedProtocolVersionError",
+  "quote": "Version mismatches return UnsupportedProtocolVersionError (SEP-2575).",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "服务器必须实现 server/discover",
+  "quote": "Add server/discover: servers MUST implement this RPC to advertise their supported protocol versions, capabilities, and identity.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "请求可落到任意实例，普通轮询负载均衡即可",
+  "quote": "Any request can now land on any server instance behind a plain round-robin load balancer without needing shared storage.",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "跨调用状态用显式句柄当参数传",
+  "quote": "mint an explicit handle from a tool and have the model pass it back as an argument.",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "模型看得见句柄",
+  "quote": "the model can see the handle and thread it between tools.",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "MRTR 替代需要长连接流的服务器请求",
+  "quote": "MRTR replaces the server-initiated elicitation/create, sampling/createMessage, and roots/list requests that previously required a held-open stream.",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "返回 input_required，客户端带 inputResponses 重试",
+  "quote": "Clients respond with inputResponses on a retry of the original request providing the requested information.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "所有结果必须带 resultType，老服务器省略时按 complete",
+  "quote": "Clients MUST treat results from earlier-protocol servers that omit the field as \"complete\"",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "扩展默认关闭",
+  "quote": "Extensions are always disabled by default and require explicit opt-in from the developer, at every stage.",
+  "src": "mcp-ext",
+  "url": "https://modelcontextprotocol.io/extensions/overview"
+ },
+ {
+  "claim": "SDK 可选择不实现扩展",
+  "quote": "SDKs can choose to implement extensions, but it’s not required for protocol conformance.",
+  "src": "mcp-ext",
+  "url": "https://modelcontextprotocol.io/extensions/overview"
+ },
+ {
+  "claim": "扩展分 Experimental、Beta、Stable，可并入核心",
+  "quote": "Every extension is at one of three stages, and may later be promoted into the core specification.",
+  "src": "mcp-ext",
+  "url": "https://modelcontextprotocol.io/extensions/overview"
+ },
+ {
+  "claim": "Tasks 移到 io.modelcontextprotocol/tasks 扩展",
+  "quote": "Move experimental tasks out of the core protocol and into an official extension (io.modelcontextprotocol/tasks).",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "tasks/result 换成 tasks/get，新增 tasks/update，删除 tasks/list",
+  "quote": "replaces the blocking tasks/result method with polling via tasks/get and a new tasks/update for client-to-server input, removes tasks/list",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "不能给没声明支持的客户端返回任务",
+  "quote": "Never return a task to a client that\ndid not declare support.",
+  "src": "mcp-tasks",
+  "url": "https://modelcontextprotocol.io/extensions/tasks/overview"
+ },
+ {
+  "claim": "各宿主支持情况不同",
+  "quote": "MCP Tasks is an extension to the core MCP specification. Host\nsupport varies by client.",
+  "src": "mcp-tasks",
+  "url": "https://modelcontextprotocol.io/extensions/tasks/overview"
+ },
+ {
+  "claim": "POST 必须带 Mcp-Method、Mcp-Name 头",
+  "quote": "Require standard MCP request headers (Mcp-Method, Mcp-Name) on Streamable HTTP POST requests",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "GET 端点和订阅换成 subscriptions/listen",
+  "quote": "Replace the HTTP GET endpoint and resources/subscribe/resources/unsubscribe with subscriptions/listen",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "移除 SSE 续传和 Last-Event-ID，用新请求 ID 重发",
+  "quote": "A broken response stream loses the in-flight request; to retry, clients send a new request with a new request ID",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "关掉响应流等于取消",
+  "quote": "closing the SSE response stream now cancels the request.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "移除 ping、logging/setLevel",
+  "quote": "Remove ping, logging/setLevel, and notifications/roots/list_changed.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "结果带 ttlMs 和 cacheScope",
+  "quote": "Require ttlMs and cacheScope fields on results returned by server/discover, tools/list",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "工具列表建议固定顺序",
+  "quote": "Servers SHOULD return tools from tools/list in a deterministic order to enable client-side caching and improve LLM prompt cache hit rates.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "客户端必须校验 iss",
+  "quote": "clients must validate it before redeeming a code (SEP-2468).",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "凭证和授权服务器绑定，更换要重新注册",
+  "quote": "MUST NOT reuse them with a different authorization server, and MUST re-register when the authorization server changes",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "DCR 弃用，改用 Client ID Metadata Documents",
+  "quote": "Deprecate the OAuth 2.0 Dynamic Client Registration Protocol (RFC7591) as a client registration mechanism in favor of Client ID Metadata Documents",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "资源找不到错误码从 -32002 改为 -32602",
+  "quote": "Change resource not found error code from -32002 to -32602 (Invalid Params)",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "四个一级 SDK 发布当天支持",
+  "quote": "All four Tier 1 SDKs speak 2026-07-28 as of today:",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "SDK 名单 TypeScript、Python、Go、C#",
+  "quote": "The TypeScript, Python, Go, and C# SDKs are updated to match",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "Rust SDK 为 beta",
+  "quote": "the Rust SDK supports the new spec in beta.",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "互通旧版本时先识别对方时代再回退",
+  "quote": "Clients and servers that interoperate with those revisions detect the\ncounterpart’s era and fall back",
+  "src": "mcp-transports",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports"
+ },
+ {
+  "claim": "stdio 上 server/discover 可作探测",
+  "quote": "use it as a backward-compatibility probe on STDIO",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "弃用窗口最短十二个月",
+  "quote": "a minimum twelve-month deprecation window",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "Roots、Sampling、Logging 弃用但窗口内功能完整",
+  "quote": "These features remain fully functional during the deprecation window but new\nimplementations should not add support for them.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "替代办法：参数传目录、直接调厂商接口、stderr 或 OpenTelemetry",
+  "quote": "integrate directly with LLM provider APIs\ninstead of Sampling; log to stderr (stdio) or use OpenTelemetry instead of\nLogging.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "HTTP+SSE 迁到 Streamable HTTP",
+  "quote": "Migrate to Streamable HTTP.",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "依赖会话 ID 的开发者有迁移成本",
+  "quote": "there will be some migration cost, especially for developers that did depend on session identifiers",
+  "src": "mcp-blog-0728",
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+ },
+ {
+  "claim": "规范首页：JSON-RPC、无状态自带信息、逐请求能力协商",
+  "quote": "- JSON-RPC message format\n- Stateless, self-contained requests\n- Per-request capability negotiation",
+  "src": "mcp-spec",
+  "url": "https://modelcontextprotocol.io/specification/latest"
+ },
+ {
+  "claim": "授权是可选的",
+  "quote": "Authorization is OPTIONAL for MCP implementations.",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "stdio 从环境里取凭证",
+  "quote": "Implementations using an STDIO transport SHOULD NOT follow this specification, and instead retrieve credentials from the environment.",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "未实现的方法 404，缺 _meta 字段 400",
+  "quote": "Servers MUST return\n404 Not Found for a method they do not implement, and 400 Bad Request for a request that\nlacks a required _meta field",
+  "src": "mcp-changelog",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+ },
+ {
+  "claim": "服务器要校验令牌是发给自己的",
+  "quote": "MCP servers MUST validate that access tokens were issued specifically for them as the intended audience",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ }
+]

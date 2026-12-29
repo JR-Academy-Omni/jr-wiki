@@ -1,0 +1,15 @@
+{
+ "chip-compare": {"type":"tabs","title":"三种芯片取舍不同：灵活、简单、专心计算","caption":"点开看每种芯片的结构思路和适合的场景。","tabs":[
+  {"tab":"GPU","title":"很多小灶台","text":"许多较独立的计算单元，各自带矩阵单元。","points":["H100 有 132 个 SM","通用，新任务更容易直接跑起来"],"note":"想榨出峰值性能时，内部行为较难看清"},
+  {"tab":"TPU","title":"少数大灶台","text":"1 到 2 个大 Tensor Core，控制简单。","points":["适合以矩阵计算为主的大模型","代码经 XLA 编译器"],"note":"分支多、高精度的任务不适合"},
+  {"tab":"Trainium","title":"传菜和做菜分开","text":"AWS 自研，让核心专心计算。","points":["单独的引擎搬数据","软件用 Neuron SDK"],"note":"结构思路来自 AWS 自己的介绍"}
+ ]},
+ "bandwidth": {"type":"bars","title":"算力接近的芯片，内存带宽可以差一倍","caption":"单颗芯片内存带宽约值（TB/s）。Trainium2 来自 AWS 官方页面，其余来自 How to Scale Your Model；价格不同，不代表性价比。","max":8,"bars":[
+  {"label":"TPU v6e","value":1.6,"display":"1.6"},
+  {"label":"Trainium2","value":2.9,"display":"2.9"},
+  {"label":"H100","value":3.35,"display":"3.35"},
+  {"label":"TPU7x","value":7,"display":"约 7"},
+  {"label":"B200","value":8,"display":"8"}
+ ]},
+ "pick-checklist": {"type":"checklist","title":"选芯片前先过一遍这张单子","caption":"答不上来的项目，先做小规模试跑。","items":["现成的模型接口能不能满足需求","模型装得进目标芯片的内存吗","框架和推理引擎支持这颗芯片吗","代码里有没有自定义算子","用自己的任务测过速度吗","算过跑一个月的账单吗"]}
+}

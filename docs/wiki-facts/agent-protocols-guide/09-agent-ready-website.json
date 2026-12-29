@@ -1,0 +1,242 @@
+[
+ {
+  "claim": "三种看页面方式",
+  "quote": "Agents can view your website in 3 primary ways: screenshots, raw HTML, and the [accessibility tree]",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "可访问性树含角色名称状态",
+  "quote": "roles, names, and states of interactive elements",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "截图较慢较费 token",
+  "quote": "analyzing screenshots can be slow and expensive (in terms of used tokens)",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "组合使用",
+  "quote": "use the DOM and accessibility tree to get a clean, structured list of interactive elements, and then cross-reference that with a visual rendering",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "用 button 和 a",
+  "quote": "use `<button>` and `<a>` tags over modified `<div>` and `<span>` elements",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "role 和 tabindex",
+  "quote": "always provide the element the appropriate `role` and `tabindex`. For example, `<div role=\"button\">`.",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "label 的 for",
+  "quote": "Add the `for` attribute on `<label>` tags to link them to inputs.",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "cursor pointer",
+  "quote": "Set `cursor: pointer` in CSS, which is a strong signal for actionability.",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "大于 8 平方像素",
+  "quote": "visible and larger than 8 square pixels, to avoid being filtered out in the model's visual analysis",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "透明浮层",
+  "quote": "Avoid transparent overlays that hide interactive elements.",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "按钮位置一致",
+  "quote": "an **Add to cart** button on product page is in different location for each product category",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "对人也有益",
+  "quote": "Everything we suggest to make a site \"agent-ready\" also makes sites better for humans.",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "Visa 研究失败运行过半买错",
+  "quote": "in more than half of those failed runs, an agent purchased a product \"that did not meet the customer's identified requirements,\"",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "验证码需真人",
+  "quote": "the agents may require human intervention to bypass a Captcha test and continue browsing",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "无意拦截",
+  "quote": "sometimes \"block shopping agents by accident,\"",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "CLS 布局偏移",
+  "quote": "Layout shifts caused by ads, images without dimensions, or injected content can move elements",
+  "src": "chrome-agent-lh",
+  "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/"
+ },
+ {
+  "claim": "Web Bot Auth 签名",
+  "quote": "leverages cryptographic signatures in HTTP messages to verify that a request comes from an automated bot",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "Cloudflare 验证方法",
+  "quote": "Web Bot Auth is used as a verification method for verified bots and agents.",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "依赖 IETF 草案",
+  "quote": "It relies on IETF drafts",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "公钥固定目录",
+  "quote": "Host a key directory at /.well-known/http-message-signatures-directory",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "运营方与最终用户不同",
+  "quote": "the operator and the end user are not the same party",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "WebMCP 是提议中的标准",
+  "quote": "proposed web standard to help you build and expose structured tools for AI",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "两种 API",
+  "quote": "[Declarative API](https://developer.chrome.com/docs/ai/webmcp/declarative-api.md.txt): Add annotations to a standard HTML forms",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "Chrome 149 起 origin trial",
+  "quote": "from Chrome 149",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "开发中可能变化",
+  "quote": "WebMCP is in active development and may change.",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "渐进增强",
+  "quote": "it can be added as a progressive enhancement",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "敏感操作确认",
+  "quote": "Some actions may be sensitive, such as making a purchase. You can include a command to request user interaction with a confirmation dialog.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "面向有人参与的本地浏览器",
+  "quote": "this API is primarily designed for local browser workflows with a human in the loop",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "访问页面才知道工具",
+  "quote": "Clients and browsers must visit a site directly to know if it has callable tools.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "Lighthouse 实验性，Chrome 150",
+  "quote": "are experimental and based on proposed standards. Testing this category requires Chrome 150 or later",
+  "src": "chrome-agent-lh",
+  "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/"
+ },
+ {
+  "claim": "不给 0 到 100 分",
+  "quote": "does not have a weighted average score from 0 to 100",
+  "src": "chrome-agent-lh",
+  "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/"
+ },
+ {
+  "claim": "检查控件名称",
+  "quote": "Ensuring every interactive element has a programmatic name.",
+  "src": "chrome-agent-lh",
+  "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/"
+ },
+ {
+  "claim": "检查隐藏内容",
+  "quote": "Confirming that content is not hidden from the accessibility tree while being interactive.",
+  "src": "chrome-agent-lh",
+  "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/"
+ },
+ {
+  "claim": "检查 llms.txt",
+  "quote": "Checks for the presence of a machine-readable summary at the domain root.",
+  "src": "chrome-agent-lh",
+  "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/"
+ },
+ {
+  "claim": "Google 搜索忽略 llms.txt",
+  "quote": "Doing so will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them.",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "生成式搜索不要求结构化数据",
+  "quote": "Structured data isn't required for generative AI search",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "有余力再研究智能体体验",
+  "quote": "If this is something that's relevant to your business and you have extra time, check out the available agentic experiences",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "AI 回答可含商品和本地商家信息",
+  "quote": "generative AI responses can include product listings, product information, and information about local businesses",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "Merchant Center 与商家资料帮助曝光",
+  "quote": "and [Google Business Profiles](https://business.google.com/) can help your products and services to be visible in both AI responses",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "UCP 协议正在出现",
+  "quote": "(UCP) are emerging that will allow Search agents to do more.",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ }
+]

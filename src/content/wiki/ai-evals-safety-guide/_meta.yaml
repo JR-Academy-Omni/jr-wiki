@@ -1,0 +1,8 @@
+title: "看懂大模型评测与安全报告"
+description: "系统卡、风险评级、METR 时间跨度、幻觉率、可解释性、行为规范：这些词是什么意思，数字该怎么读"
+tags:
+  - ai-safety
+  - evals
+  - system-card
+  - interpretability
+order: 48

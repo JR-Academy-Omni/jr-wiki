@@ -1,0 +1,170 @@
+[
+ {
+  "claim": "像素图内容融在单一画布，编辑难保持一致",
+  "quote": "Recent visual generative models often struggle with consistency during image editing due to the entangled nature of raster images, where all visual content is fused into a single canvas.",
+  "src": "qwen-layer-arx",
+  "url": "https://arxiv.org/abs/2512.15603"
+ },
+ {
+  "claim": "专业设计工具用分层表示",
+  "quote": "professional design tools employ layered representations, allowing isolated edits while preserving consistency",
+  "src": "qwen-layer-arx",
+  "url": "https://arxiv.org/abs/2512.15603"
+ },
+ {
+  "claim": "2026 年 12 月 8 日发布 Nano Banana 3",
+  "quote": "[date] 2026-12-08\nNano Banana 3 brings precise creative control to your images",
+  "src": "nb3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "claim": "提示词拆成背景、物体、文字图层并补上遮挡",
+  "quote": "Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece",
+  "src": "nb3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "claim": "功能随产品而异",
+  "quote": "Availability and specific features will vary by product.",
+  "src": "nb3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "claim": "开发者走 Gemini API 付费层级",
+  "quote": "For builders: Try it in Google Antigravity, build with the Gemini API paid tier",
+  "src": "nb3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "claim": "一次请求返回 3 到 6 张整画布 PNG",
+  "quote": "layer decomposition splits an input image into 3 to 6 full-canvas raster PNG\nlayers in a single request",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "第 0 层是补全过的背景",
+  "quote": "**Layer 0 (first returned image):** The inpainted background with foreground\n  subjects removed and filled in.",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "复杂拆分要几分钟，超时设 300 秒以上",
+  "quote": "Complex multi-layer splits can take several minutes, so set a\n> client timeout of 300 seconds or higher.",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "提示里点名每一层",
+  "quote": "name each layer explicitly, and use `\"high\"` thinking for tight spatial",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "要求不要居中、放大或裁切",
+  "quote": "(do not re-center, enlarge, or crop any layer)",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "分层 SVG 带可编辑文字和 PNG 预览，任务名 svg_layering",
+  "quote": "set `generation_config.image_config.task` to `\"svg_layering\"` to generate a\nself-contained layered SVG (`image/svg+xml`) with editable `<text>` elements",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "生成图带 SynthID 水印",
+  "quote": "All generated images include a [SynthID watermark]",
+  "src": "nb3-api",
+  "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+ },
+ {
+  "claim": "带 C2PA 内容凭证",
+  "quote": "carries our imperceptible SynthID watermark and C2PA Content Credentials",
+  "src": "nb3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "claim": "分解成多个 RGBA 图层",
+  "quote": "a model capable of decomposing an image into multiple RGBA layers",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "许可证 Apache 2.0",
+  "quote": "Qwen-Image-Layered is licensed under Apache 2.0.",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "举例拆 3 层或 8 层",
+  "quote": "we can decompose an image into either 3 or 8 layers as needed",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "某层可继续拆",
+  "quote": "any layer can itself be further decomposed",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "网页工具导出 pptx、zip、psd",
+  "quote": "export the layers into pptx, zip, and psd files",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "文字提示描述整图，不能控制单层",
+  "quote": "It is not designed to control the semantic content of individual layers explicitly.",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "文字生成多层图表现有限",
+  "quote": "its performance on text-to-multi-RGBA generation is limited",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "用 Qwen-Image-Edit 编辑单层",
+  "quote": "The target layer is edited using Qwen-Image-Edit",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "从下到上合并",
+  "quote": "Remember to upload the layers in order—from the bottom layer to the top.",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "示例代码用 cuda",
+  "quote": "pipeline = pipeline.to(\"cuda\", torch.bfloat16)",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "推荐分辨率 640",
+  "quote": "For this version, 640 is recommended",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "2026 年发布 1.5 版论文",
+  "quote": "2026.10.21: We released our research paper [Qwen-Image-Layered 1.5]",
+  "src": "qwen-layered",
+  "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/main/README.md"
+ },
+ {
+  "claim": "GPT Image 遮罩靠提示引导，形状不一定精确",
+  "quote": "Masking with GPT Image is entirely prompt-based. The model uses the mask as\n  guidance, but may not follow its exact shape with complete precision.",
+  "src": "oa-image",
+  "url": "https://developers.openai.com/api/docs/guides/image-generation"
+ },
+ {
+  "claim": "文字摆放和清晰度仍可能出错",
+  "quote": "the model can still struggle with precise text placement and clarity",
+  "src": "oa-image",
+  "url": "https://developers.openai.com/api/docs/guides/image-generation"
+ }
+]

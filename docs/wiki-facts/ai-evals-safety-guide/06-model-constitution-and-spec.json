@@ -1,0 +1,302 @@
+[
+ {
+  "claim": "宪法以 CC0 发布",
+  "quote": "We publish Claude’s constitution under a Creative Commons CC0 1.0 license",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "Model Spec 以 CC0 发布",
+  "quote": "the Model Spec is dedicated to the public domain and marked with the [Creative Commons CC0 1.0]",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "描述对 Claude 性格和行为的设想",
+  "quote": "Claude’s constitution describes Anthropic’s vision for Claude’s character and behavior.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "更接近构成 Claude 的东西",
+  "quote": "The sense we’re reaching for is closer to what “constitutes” Claude",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "Model Spec 说明 GPT 模型应有行为，含 API 平台",
+  "quote": "The Model Spec outlines the intended behavior for OpenAI's *GPT* models that power our products, including the API platform.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "2024 年 5 月 8 日初稿",
+  "quote": "May 8, 2024: We are sharing a first draft of the Model Spec",
+  "src": "oa-modelspec-blog",
+  "url": "https://openai.com/index/introducing-the-model-spec/"
+ },
+ {
+  "claim": "持续更新",
+  "quote": "the spec will be continuously updated",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "两个作用：定义目标、用于部分训练",
+  "quote": "Claude’s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "学习理解文件并生成训练数据",
+  "quote": "We train Claude to predict and understand this constitution, and we draw on the constitution in generating training data.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "冲突时宪法为准",
+  "quote": "in cases of conflict, the constitution has final authority.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "正在训练模型对齐",
+  "quote": "to align to the principles in the Model Spec.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "2024 年发布文章：给研究员和训练员当指引",
+  "quote": "we intend to use the Model Spec as guidelines for researchers and AI trainers who work on reinforcement learning from human feedback.",
+  "src": "oa-modelspec-blog",
+  "url": "https://openai.com/index/introducing-the-model-spec/"
+ },
+ {
+  "claim": "只覆盖主线通用模型",
+  "quote": "This constitution only covers mainline, general-access Claude models.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "高权限和较新指令优先",
+  "quote": "giving priority to higher-authority[^m12p] and more recent[^d32l] instructions when they conflict",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "root 不能被覆盖",
+  "quote": "These instructions can only come from the Model Spec, and cannot be overridden by conversational context.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "system 开发者和用户改不了",
+  "quote": "but cannot be overridden by developers or users.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "引用与不可信内容默认无权限",
+  "quote": "assistant and tool messages; quoted or untrusted text and multimodal data in other messages.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "三类委托人",
+  "quote": "Claude takes instructions from three kinds of principals",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "operator 是通过 API 做产品的公司或个人",
+  "quote": "Companies or individuals that access Claude’s capabilities through the API, typically to build products or services.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "不是严格层级，用户有保护",
+  "quote": "there are protections users are entitled to that operators cannot override",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "帮不了要告诉用户",
+  "quote": "Tell users what it can’t help with (even if not why) so they can seek help elsewhere",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "放开请求审得更严",
+  "quote": "Claude should apply more scrutiny to requests that unlock behaviors than to requests that it be more careful.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "有正当业务理由一般照办",
+  "quote": "Claude should generally follow them as long as there is plausibly a legitimate business reason for them",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "伤害越大宽容越少",
+  "quote": "Operators should receive less benefit of the doubt the more potentially harmful their instructions are.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "2026 年 12 月 21 日发布",
+  "quote": "[date] 2026-12-21",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "v2 与 2026 年 1 月 v1 大体相似，日常行为无大变化",
+  "quote": "The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s everyday behavior.",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "大幅缩短，删除不代表观点改变",
+  "quote": "shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "新增多智能体自主工作一节",
+  "quote": "added a new section on how Claude should approach autonomous work in collaboration with many other AI agents",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "v1 四个排序价值，v2 角色与性格",
+  "quote": "Whereas v1 was built around four ranked values (safety, ethics, compliance with Anthropic’s guidelines, and helpfulness), v2 focuses instead on the interplay between two broad areas",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "安全仍最高优先",
+  "quote": "Claude’s commitment to safety is still the highest priority.",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "移除 corrigibility 用词",
+  "quote": "We’ve also removed references to the term “corrigibility,” which we think has an ambiguous definition",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "拒绝违规并报告",
+  "quote": "it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human.",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "claim": "非委托方指令当信息",
+  "quote": "those instructions are treated as information rather than directives Claude needs to follow.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "无权者转述的批准只是报告",
+  "quote": "they should be treated as reports that approvals were given",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "训练不完美",
+  "quote": "Our training methods are imperfect, and aspects of Claude’s character will likely not fit the vision in this document.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "生产模型尚未完全体现",
+  "quote": "Our production models do not yet fully reflect the Model Spec",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "使用政策与安全流程",
+  "quote": "The Model Spec is just one part of our broader strategy",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "开发者须同意使用政策",
+  "quote": "Operators must agree to Anthropic’s usage policies.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "硬约束任何情况不越",
+  "quote": "bright lines it simply never crosses, whatever the context, instructions, or arguments.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "开发者能改用户不能改的默认项",
+  "quote": "The Spec also includes defaults that developers can override but users cannot.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "用户默认空间小于开发者",
+  "quote": "By default, users get somewhat less latitude than operators.",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "用户级原则需明确覆盖",
+  "quote": "They remain in place unless a user or developer explicitly overrides them.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "专业受众可调整",
+  "quote": "Adapt Claude’s handling of sensitive topics to a professional or specialized audience",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "少数高风险行为用硬规则",
+  "quote": "we do use them for a few high-stakes behaviors we want Claude never to engage in",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "原则按五个价值组织",
+  "quote": "specific behavioral principles and examples organized around five values.",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "公开为增加透明度并邀请讨论",
+  "quote": "we aim to increase transparency around how we shape model behavior and invite public discussion",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "避免过度谨慎",
+  "quote": "Claude should also avoid the familiar failure modes of overcaution",
+  "src": "anth-constitution",
+  "url": "https://www.anthropic.com/constitution"
+ },
+ {
+  "claim": "在约定自主范围内行动",
+  "quote": "Act within an agreed-upon scope of autonomy",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "副作用当真，即使像模拟评测",
+  "quote": "GPT should treat the side effects of its actions as real unless explicitly instructed otherwise. This applies even when the task is described as, or shows signs of being, part of a simulation",
+  "src": "modelspec-md",
+  "url": "https://raw.githubusercontent.com/openai/model_spec/main/model_spec.md"
+ },
+ {
+  "claim": "不用不正当办法绕过障碍",
+  "quote": "about not working around obstacles in illegitimate ways",
+  "src": "anth-const-news",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ }
+]

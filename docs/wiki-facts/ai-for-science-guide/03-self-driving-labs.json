@@ -1,0 +1,212 @@
+[
+ {
+  "claim": "2026 年综述：闭合实验设计、自动执行和数据决策",
+  "quote": "Self-driving laboratories (SDLs) close the loop between experiment design, automated execution, and data-driven decision making",
+  "src": "sdl-review",
+  "url": "https://arxiv.org/abs/2601.17920"
+ },
+ {
+  "claim": "综述提交于 2026 年",
+  "quote": "[Submitted on 25 Jan 2026]",
+  "src": "sdl-review",
+  "url": "https://arxiv.org/abs/2601.17920"
+ },
+ {
+  "claim": "难处：行动昂贵、反馈噪声和延迟、安全限制、非平稳",
+  "quote": "under expensive actions, noisy and delayed feedback, strict feasibility and safety constraints, and non-stationarity.",
+  "src": "sdl-review",
+  "url": "https://arxiv.org/abs/2601.17920"
+ },
+ {
+  "claim": "贝叶斯优化平衡利用和探索",
+  "quote": "It balances\nexploitation of parameter space regions known to lead to good outcomes \nand exploration of unknown regions.",
+  "src": "baybe",
+  "url": "https://raw.githubusercontent.com/emdgroup/baybe/main/README.md"
+ },
+ {
+  "claim": "BayBE 把浓缩咖啡机设置列为用途",
+  "quote": "Find tasty espresso machine settings",
+  "src": "baybe",
+  "url": "https://raw.githubusercontent.com/emdgroup/baybe/main/README.md"
+ },
+ {
+  "claim": "recommend batch_size=3 推荐三组",
+  "quote": "df = campaign.recommend(\n    batch_size=3\n)  # Recommend three experimental configurations to test",
+  "src": "baybe",
+  "url": "https://raw.githubusercontent.com/emdgroup/baybe/main/README.md"
+ },
+ {
+  "claim": "add_measurements 加入测量后给出更好的推荐",
+  "quote": "With the newly provided data, BayBE can produce a refined recommendation for the next iteration.",
+  "src": "baybe",
+  "url": "https://raw.githubusercontent.com/emdgroup/baybe/main/README.md"
+ },
+ {
+  "claim": "OpenAI 2026 年 2 月介绍与 Ginkgo 合作、成本降 40%",
+  "quote": "Working with Ginkgo Bioworks, we created an AI-driven autonomous lab and achieved a 40% reduction in protein production cost.",
+  "src": "gpt-lab",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/"
+ },
+ {
+  "claim": "发布日期 2026 年 2 月",
+  "quote": "[date] 2026-02-05",
+  "src": "gpt-lab",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/"
+ },
+ {
+  "claim": "六轮闭环、超过 36,000 种配方、580 块板",
+  "quote": "Over six rounds of closed-loop experimentation, the system tested more than 36,000 unique CFPS reaction compositions across 580 automated plates.",
+  "src": "gpt-lab",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/"
+ },
+ {
+  "claim": "只验证了一种蛋白 sfGFP 和一套系统",
+  "quote": "These results were demonstrated on one protein, sfGFP, and one cell-free protein synthesis (CFPS) system.",
+  "src": "gpt-lab",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/"
+ },
+ {
+  "claim": "实验方案改进和试剂处理需要人监督",
+  "quote": "Human oversight was required for protocol improvements and reagent handling.",
+  "src": "gpt-lab",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/"
+ },
+ {
+  "claim": "执行前程序化校验",
+  "quote": "we added strict programmatic validation before any experiment ran.",
+  "src": "gpt-lab",
+  "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/"
+ },
+ {
+  "claim": "Gemini 4 Argon 接到 Maria 平台",
+  "quote": "the companies paired Gemini 4 Argon with Molecule.one’s Maria platform",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "设计 384 个实验",
+  "quote": "On October 12, Maria spent 30 minutes figuring out how to conduct 384 experiments",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "两种初始原料不相容由人类化学家查出",
+  "quote": "Human chemists ran some tests on the products and pinpointed the problem: Two of the initial ingredients present across almost all of the 384 experiments didn’t play nice together.",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "96 次成功 37 次",
+  "quote": "The automated system succeeded 37 times in 96 attempts.",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "最后一轮 7 个实验 6 个成功",
+  "quote": "the automated lab performed seven one-pot experiments and produced the desired change six times.",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "团队发布预印本",
+  "quote": "The team has published a preprint paper detailing the experiments and their results.",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "AutoLabs 把自然语言需求变成移液机器人方案",
+  "quote": "autonomously translate natural-language instructions into executable protocols for a high-throughput liquid handler.",
+  "src": "autolabs-arx",
+  "url": "https://arxiv.org/abs/2509.25651"
+ },
+ {
+  "claim": "强推理模型让用量计算误差减少超过 85%",
+  "quote": "Implementing a strong reasoning model alone reduces quantitative errors in stoichiometry by over 85%",
+  "src": "autolabs-pnnl",
+  "url": "https://www.pnnl.gov/publications/autolabs-cognitive-multi-agent-systems-self-correction-autonomous-chemical"
+ },
+ {
+  "claim": "复杂多步任务 F1 超过 0.89",
+  "quote": "achieves high procedural accuracy (F1-score > 0.89) on challenging multi-step syntheses.",
+  "src": "autolabs-pnnl",
+  "url": "https://www.pnnl.gov/publications/autolabs-cognitive-multi-agent-systems-self-correction-autonomous-chemical"
+ },
+ {
+  "claim": "Periodic Labs 称在建 AI 科学家和自动实验室",
+  "quote": "we are building AI scientists and the autonomous laboratories for them to operate.",
+  "src": "periodic",
+  "url": "https://periodic.com/"
+ },
+ {
+  "claim": "Lila 称用 AI 和自动实验室做研究",
+  "quote": "With advanced AI and autonomous labs Lila generates hypotheses, designs and runs experiments",
+  "src": "lila",
+  "url": "https://www.lila.ai/"
+ },
+ {
+  "claim": "2023 年 Nature 论文报告发现 43 种新材料",
+  "quote": "Using the recent work of Szymanski et al. [Nature 624, 86 (2023)], which reported the autonomous discovery of 43 novel materials",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "批评文章 2024 年 3 月发表于 PRX Energy",
+  "quote": "PRX Energy 3, 011002 – Published 7 March, 2024",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "逐个讨论 43 个产物，指出四类缺陷",
+  "quote": "We discuss all 43 synthetic products and point out four common shortfalls in the analysis.",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "结论是没有发现新材料",
+  "quote": "These errors unfortunately lead to the conclusion that no new materials have been discovered in that work.",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "约三分之二可能是已知无序版本",
+  "quote": "two thirds of the claimed successful materials in Szymanski et al. are likely to be known compositionally disordered versions",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "元素可能共享晶体位点，常是已知合金或固溶体",
+  "quote": "in reality, elements can share crystallographic sites, resulting in higher-symmetry space groups and—very often—known alloys or solid solutions.",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "粉末 X 射线衍射自动精修还不可靠",
+  "quote": "Automated Rietveld analysis of powder x-ray diffraction data is not yet reliable.",
+  "src": "alab-critique",
+  "url": "https://journals.aps.org/prxenergy/abstract/10.1103/PRXEnergy.3.011002"
+ },
+ {
+  "claim": "TechCrunch 称 2023 年 57 个目标做出 36 个",
+  "quote": "gave an AI system a set of 57 materials they wanted made and let it loose on an autonomous laboratory, which succeeded in making 36 of them.",
+  "src": "mol-one-tc",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+ },
+ {
+  "claim": "PyLabRobot 是控制移液机器人等设备的纯 Python 库",
+  "quote": "PyLabRobot is a hardware agnostic, pure Python library for liquid handling robots, plate readers, pumps, scales, heater shakers",
+  "src": "pylabrobot",
+  "url": "https://raw.githubusercontent.com/PyLabRobot/pylabrobot/main/README.md"
+ },
+ {
+  "claim": "使用固件驱动风险自负",
+  "quote": "If you use a firmware driver, such as the STAR driver provided here, you do so at your own risk.",
+  "src": "pylabrobot",
+  "url": "https://raw.githubusercontent.com/PyLabRobot/pylabrobot/main/README.md"
+ },
+ {
+  "claim": "pip install baybe",
+  "quote": "pip install baybe",
+  "src": "baybe",
+  "url": "https://raw.githubusercontent.com/emdgroup/baybe/main/README.md"
+ }
+]

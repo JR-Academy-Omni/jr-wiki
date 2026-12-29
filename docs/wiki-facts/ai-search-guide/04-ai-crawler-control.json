@@ -1,0 +1,326 @@
+[
+ {
+  "claim": "GPTBot 用于可能用作训练的内容",
+  "quote": "It is used to crawl content that may be used in training our generative AI foundation models.",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "OAI-SearchBot 用于搜索",
+  "quote": "`OAI-SearchBot` is used to surface websites in search results in ChatGPT's search features.",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "屏蔽 OAI-SearchBot 不出现在 ChatGPT 搜索回答里",
+  "quote": "Sites that are opted out of `OAI-SearchBot` will not be shown in ChatGPT search answers",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "ChatGPT-User 由用户发起，robots.txt 可能不适用",
+  "quote": "Because these actions are initiated by a user, `robots.txt` rules may not apply.",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "ChatGPT-User 不决定能否出现在搜索",
+  "quote": "`ChatGPT-User` is not used to determine whether content may appear in Search.",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "OAI-AdsBot 只访问提交做广告的页面",
+  "quote": "`OAI-AdsBot` only visits pages submitted as ads",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "ClaudeBot 收集可能用于训练的内容",
+  "quote": "collecting web content that could potentially contribute to their training",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "Claude-SearchBot 改善搜索结果",
+  "quote": "Claude-SearchBot navigates the web to improve search result quality for users.",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "Claude-User 可控制用户发起的访问",
+  "quote": "Claude-User allows site owners to control which sites can be accessed through these user-initiated requests.",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "屏蔽 Claude-User 可能降低可见度",
+  "quote": "which may reduce your site's visibility for user-directed web search",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "每个子域名分别设置",
+  "quote": "Please do this for every subdomain that you wish to opt out from.",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "PerplexityBot 不用于基础模型训练",
+  "quote": "It is not used to crawl content for AI foundation models.",
+  "src": "pplx-bots",
+  "url": "https://docs.perplexity.ai/guides/bots"
+ },
+ {
+  "claim": "Perplexity-User 不用于训练",
+  "quote": "It is not used for web crawling or to collect content for training AI foundation models.",
+  "src": "pplx-bots",
+  "url": "https://docs.perplexity.ai/guides/bots"
+ },
+ {
+  "claim": "Perplexity-User 一般忽略 robots.txt",
+  "quote": "Since a user requested the fetch, this fetcher generally ignores robots.txt rules.",
+  "src": "pplx-bots",
+  "url": "https://docs.perplexity.ai/guides/bots"
+ },
+ {
+  "claim": "Perplexity-User 可能访问网页并附链接",
+  "quote": "it might visit a web page to help provide an accurate answer and include a link to the page",
+  "src": "pplx-bots",
+  "url": "https://docs.perplexity.ai/guides/bots"
+ },
+ {
+  "claim": "没匹配到点名分组才看星号组",
+  "quote": "If no matching group exists, crawlers MUST obey the group with a user-agent line with the \"*\" value, if present.",
+  "src": "rfc9309",
+  "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+ },
+ {
+  "claim": "最长最具体的匹配生效",
+  "quote": "The most specific match found MUST be used. The most specific match is the match that has the most octets.",
+  "src": "rfc9309",
+  "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+ },
+ {
+  "claim": "OpenAI 约 24 小时",
+  "quote": "it can take ~24 hours from a site’s `robots.txt` update for our systems to adjust",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ },
+ {
+  "claim": "Perplexity 最多 24 小时",
+  "quote": "it may take up to 24 hours for our systems to reflect changes",
+  "src": "pplx-bots",
+  "url": "https://docs.perplexity.ai/guides/bots"
+ },
+ {
+  "claim": "RFC 9309：服务器错误拿不到 robots.txt 时当全站禁止",
+  "quote": "the robots.txt file is undefined and the crawler MUST assume complete disallow",
+  "src": "rfc9309",
+  "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+ },
+ {
+  "claim": "Google-Extended 没有单独 User-Agent，只作控制",
+  "quote": "Google-Extended doesn't have a separate HTTP request user agent string. Crawling is done with existing Google user agent strings",
+  "src": "g-crawlers",
+  "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+ },
+ {
+  "claim": "2023 年 9 月发布",
+  "quote": "[date] 2023-09-28 An update on web publisher controls",
+  "src": "g-gext",
+  "url": "https://blog.google/technology/ai/an-update-on-web-publisher-controls/"
+ },
+ {
+  "claim": "用来决定是否帮助改进 Bard 和 Vertex AI 生成式接口",
+  "quote": "manage whether their sites help improve Bard and Vertex AI generative APIs",
+  "src": "g-gext",
+  "url": "https://blog.google/technology/ai/an-update-on-web-publisher-controls/"
+ },
+ {
+  "claim": "Googlebot 规则影响搜索及所有搜索功能",
+  "quote": "Crawling preferences addressed to the `Googlebot` user agent affect Google Search (including Discover and all Google Search features)",
+  "src": "g-crawlers",
+  "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+ },
+ {
+  "claim": "Search Console 开关管搜索 AI 功能",
+  "quote": "With this new toggle in Search Console, website owners can decide if they want their site to appear in and help ground responses",
+  "src": "g-controls",
+  "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
+ },
+ {
+  "claim": "退出不带来流量和展示",
+  "quote": "Sites that opt out will not receive traffic or impressions from our generative AI features.",
+  "src": "g-controls",
+  "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
+ },
+ {
+  "claim": "规则不是访问授权",
+  "quote": "These rules are not a form of access authorization.",
+  "src": "rfc9309",
+  "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+ },
+ {
+  "claim": "不能代替内容安全措施",
+  "quote": "The Robots Exclusion Protocol is not a substitute for valid content security measures.",
+  "src": "rfc9309",
+  "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+ },
+ {
+  "claim": "写进去的路径会公开",
+  "quote": "Listing paths in the robots.txt file exposes them publicly and thus makes the paths discoverable.",
+  "src": "rfc9309",
+  "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+ },
+ {
+  "claim": "User-Agent 可以伪造",
+  "quote": "The HTTP user agent string can be spoofed.",
+  "src": "g-crawlers",
+  "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+ },
+ {
+  "claim": "Google 公布 IP 段和反向 DNS 格式",
+  "quote": "The common crawlers generally crawl from the IP ranges published in the",
+  "src": "g-crawlers",
+  "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+ },
+ {
+  "claim": "Perplexity 建议 UA 和 IP 段一起匹配",
+  "quote": "combine both User-Agent string matching and IP address verification",
+  "src": "pplx-bots",
+  "url": "https://docs.perplexity.ai/guides/bots"
+ },
+ {
+  "claim": "封 IP 会让它读不到 robots.txt",
+  "quote": "may not work correctly or persistently guarantee an opt-out, as doing so impedes our ability to read your robots.txt file",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "Web Bot Auth 用签名验证身份",
+  "quote": "allow automated HTTP clients to cryptographically sign outbound requests, allowing HTTP servers to verify their identity",
+  "src": "webbotauth",
+  "url": "https://datatracker.ietf.org/doc/html/draft-meunier-web-bot-auth-architecture"
+ },
+ {
+  "claim": "05 版",
+  "quote": "draft-meunier-web-bot-auth-architecture-05",
+  "src": "webbotauth",
+  "url": "https://datatracker.ietf.org/doc/html/draft-meunier-web-bot-auth-architecture"
+ },
+ {
+  "claim": "有效期到 2026 年 9 月 3 日",
+  "quote": "This Internet-Draft will expire on 3 September 2026.",
+  "src": "webbotauth",
+  "url": "https://datatracker.ietf.org/doc/html/draft-meunier-web-bot-auth-architecture"
+ },
+ {
+  "claim": "Cloudflare 可选放行、收费、拦截",
+  "quote": "you can take one of three actions: allow, charge, or block",
+  "src": "cf-aicrawl",
+  "url": "https://developers.cloudflare.com/ai-crawl-control/features/manage-ai-crawlers/"
+ },
+ {
+  "claim": "可查看违反 robots.txt 的爬虫",
+  "quote": "The number of times the AI crawler has violated your robots.txt file.",
+  "src": "cf-aicrawl",
+  "url": "https://developers.cloudflare.com/ai-crawl-control/features/manage-ai-crawlers/"
+ },
+ {
+  "claim": "pay per crawl 是内测",
+  "quote": "Set up pay per crawl pricing for content access (private beta)",
+  "src": "cf-pay",
+  "url": "https://developers.cloudflare.com/ai-crawl-control/"
+ },
+ {
+  "claim": "可返回 402 表示要付费",
+  "quote": "402 Payment Required: Use this option if you wish to indicate that the AI crawler must pay to access your content.",
+  "src": "cf-aicrawl",
+  "url": "https://developers.cloudflare.com/ai-crawl-control/features/manage-ai-crawlers/"
+ },
+ {
+  "claim": "aipref 标签 train-ai 和 search",
+  "quote": "| AI Training | train-ai | Section 4.1 |",
+  "src": "aipref",
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/"
+ },
+ {
+  "claim": "search 是搜索类别标签",
+  "quote": "| Search | search | Section 4.3 |",
+  "src": "aipref",
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/"
+ },
+ {
+  "claim": "2026 年 12 月 14 日的 09 版",
+  "quote": "14 December 2026 A Vocabulary For Expressing AI Usage Preferences draft-ietf-aipref-vocab-09",
+  "src": "aipref",
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/"
+ },
+ {
+  "claim": "草案内容不代表工作组共识",
+  "quote": "its contents DO NOT REFLECT CONSENSUS of the Working Group",
+  "src": "aipref",
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/"
+ },
+ {
+  "claim": "Anthropic 自 2026 年 10 月 30 日起识别信号",
+  "quote": "As of October 30, 2026, Anthropic has begun recognizing a machine-readable signal",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "点名 ClaudeBot 的规则优先",
+  "quote": "If your robots.txt file names ClaudeBot, we follow that rule, even if your general setting says something different.",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "Google 计划 2027 年初支持",
+  "quote": "Google intends to support the [shared machine-readable training preference signal]",
+  "src": "g-crawlers",
+  "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+ },
+ {
+  "claim": "计划时间是 2027 年初",
+  "quote": "in early 2027",
+  "src": "g-crawlers",
+  "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+ },
+ {
+  "claim": "ClaudeBot 限制针对今后的内容",
+  "quote": "the site's future materials should be excluded from our AI model training datasets",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "Anthropic 支持非标准的 Crawl-delay",
+  "quote": "we support the non-standard Crawl-delay extension to robots.txt",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "示例 ClaudeBot 设 Crawl-delay: 1",
+  "quote": "User-agent: ClaudeBot Crawl-delay: 1",
+  "src": "anth-bots",
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+ },
+ {
+  "claim": "Google 一般缓存 robots.txt 最多 24 小时",
+  "quote": "Google generally caches the contents of a robots.txt file for up to 24 hours, but may cache it",
+  "src": "g-robots",
+  "url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec"
+ },
+ {
+  "claim": "Google 的 robots.txt 大小上限 500 KiB",
+  "quote": "Google enforces a robots.txt file size limit of 500",
+  "src": "g-robots",
+  "url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec"
+ },
+ {
+  "claim": "OpenAI 公布 IP 地址列表",
+  "quote": "Published IP addresses: https://openai.com/gptbot.json",
+  "src": "oa-bots",
+  "url": "https://developers.openai.com/api/docs/bots"
+ }
+]

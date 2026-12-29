@@ -1,0 +1,9 @@
+title: "AI 芯片与数据中心入门"
+description: "GPU、TPU 和 Trainium 有什么区别，HBM 怎么影响推理，PyTorch 怎样迁移到其他芯片"
+tags:
+  - gpu
+  - tpu
+  - hbm
+  - inference
+  - data-center
+order: 50

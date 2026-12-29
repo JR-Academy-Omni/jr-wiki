@@ -1,0 +1,284 @@
+[
+ {
+  "claim": "报告展示网站在 Google 搜索生成式 AI 功能里的表现",
+  "quote": "shows data about how your propery performs in generative AI features on Google Search",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "Discover 另有单独报告",
+  "quote": "For Google Discover, see the generative AI performance report for Discover.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "看不到报告通常是展示量不够",
+  "quote": "This usually happens when your property hasn't received enough impressions in generative AI features on Google Search.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "2026 年 5 月 18 日是历史数据起点（接口）",
+  "quote": "with historical data going back to May 18, 2026",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "Analytics 报告数据从 2026 年 5 月 18 日起",
+  "quote": "Data in the Generative AI report begins on May 18, 2026.",
+  "src": "g-ga-gen",
+  "url": "https://support.google.com/analytics/answer/19061024?hl=en"
+ },
+ {
+  "claim": "2026-06-03 发布报告",
+  "quote": "Wednesday, June 3, 2026",
+  "src": "g-sc-gen",
+  "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+ },
+ {
+  "claim": "先给部分网站",
+  "quote": "We are rolling these reports out to a subset of websites",
+  "src": "g-sc-gen",
+  "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+ },
+ {
+  "claim": "2026-08-31 扩大到全球所有网站",
+  "quote": "As of August 31, 2026, we've rolled out these insights to all websites worldwide.",
+  "src": "g-sc-gen",
+  "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+ },
+ {
+  "claim": "2026 年 12 月 1 日宣布全球可看点击和点击率",
+  "quote": "[date] 2026-12-01 Build your audience and measure performance with new Search updates",
+  "src": "g-sc",
+  "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+ },
+ {
+  "claim": "全球网站可看点击和点击率",
+  "quote": "Starting today, sites globally can see clicks and click-through rates from Search AI features",
+  "src": "g-sc",
+  "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+ },
+ {
+  "claim": "2026 年 12 月 9 日接口支持生成式 AI 数据",
+  "quote": "Wednesday, December 9, 2026",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "展示的定义",
+  "quote": "Impressions: How many times links to your site were shown to a user in a generative AI feature on Google Search.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "点击的定义",
+  "quote": "Clicks: The number of times a user clicked to your site from a generative AI feature in Google Search.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "点击率是点击除以展示",
+  "quote": "CTR (click-through rate): The click count divided by the impression count.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "日期按太平洋时间",
+  "quote": "All dates are in Pacific Time Zone (PT).",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "设备分电脑、平板、手机",
+  "quote": "Groups data by the type of device on which the user is searching: desktop, tablet, or mobile.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "页面维度记最终网址",
+  "quote": "Groups data by the final URL linked by a generative AI feature after any redirects.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "多数数据归到规范网址",
+  "quote": "most performance data in this report is assigned to the page's canonical URL, not to a duplicate URL",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "可按文字或多模态过滤",
+  "quote": "Includes search traffic when users search using images (such as with a smartphone camera).",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "不含平均排名和查询级拆分",
+  "quote": "As in Search Console, average position and query-level breakdowns aren't included",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "总效果报告有平均排名",
+  "quote": "Average position: The average position of the topmost result from your site.",
+  "src": "g-sc-help",
+  "url": "https://support.google.com/webmasters/answer/7576553"
+ },
+ {
+  "claim": "查询分组陆续上线",
+  "quote": "Query groups organize searches into digestible topics ... This report is rolling out over the coming weeks.",
+  "src": "g-sc",
+  "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+ },
+ {
+  "claim": "AI 展示份额",
+  "quote": "Sites will also be able to see how often they’re showing up in Search AI features for these query groups.",
+  "src": "g-sc",
+  "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+ },
+ {
+  "claim": "展示份额是带链接的比例",
+  "quote": "Impression share shows how often generative AI responses for a query group included a link to your site.",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "AI 数据计入总效果报告",
+  "quote": "This data is included in the overall performance report, where it will continue to be tracked",
+  "src": "g-sc-gen",
+  "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+ },
+ {
+  "claim": "图表与表格总数可能不同是汇总方式不同",
+  "quote": "This is usually due to differences in aggregation (property vs. page).",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "同一回答两个链接图表记一次展示",
+  "quote": "if two results from the same site appeared in a generative AI search results feature, they count as a single impression in the chart total",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "Analytics 指标定义一致",
+  "quote": "Metric definitions match those in the Search Console Generative AI performance report.",
+  "src": "g-ga-gen",
+  "url": "https://support.google.com/analytics/answer/19061024?hl=en"
+ },
+ {
+  "claim": "Analytics 里不和用户数会话合并",
+  "quote": "AI Search metrics are displayed separately and aren’t combined with Google Analytics metrics such as active users, sessions, or key events.",
+  "src": "g-ga-gen",
+  "url": "https://support.google.com/analytics/answer/19061024?hl=en"
+ },
+ {
+  "claim": "scope 设为 generativeAi 返回点击展示点击率",
+  "quote": "Setting `scope` to `generativeAi` returns clicks, impressions, and CTR from generative AI features",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "请求示例 2026-11-01 到 2026-11-30，rowLimit 10",
+  "quote": "\"startDate\": \"2026-11-01\", \"endDate\": \"2026-11-30\", \"type\": \"web\", \"scope\": \"generativeAi\", \"dimensions\": [\"page\"], \"rowLimit\": 10",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "示例 ctr 0.0336 即 3.36%（0.0336×100）",
+  "quote": "\"clicks\": 420, \"impressions\": 12500, \"ctr\": 0.0336",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "没有展示就没有数据行",
+  "quote": "if a property has no generative AI impressions for the requested period, the response won't include any rows",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "原有接口调用不用改",
+  "quote": "Your existing API integrations will keep working without any changes.",
+  "src": "g-sc-api",
+  "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+ },
+ {
+  "claim": "高点击率页面值得分析",
+  "quote": "If a page gets a relatively high click-through rate (CTR), look to understand its content and context",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "用对比模式比较时段",
+  "quote": "Use Compare mode to compare a recent period to a previous one",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "虚线是初步数据",
+  "quote": "Preliminary data is indicated by a dotted line on the graph.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "Bing 2026 年 2 月发布 AI Performance",
+  "quote": "[date] 2026-02-10 We are happy to introduce AI Performance in Bing Webmaster Tools",
+  "src": "bing-aiperf",
+  "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+ },
+ {
+  "claim": "覆盖 Copilot、Bing AI 摘要和部分合作方",
+  "quote": "how publisher content appears across Microsoft Copilot, AI-generated summaries in Bing, and select partner integrations",
+  "src": "bing-aiperf",
+  "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+ },
+ {
+  "claim": "日均被引用页面数",
+  "quote": "Shows the average number of unique pages from your site that are displayed as sources in AI-generated answers per day",
+  "src": "bing-aiperf",
+  "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+ },
+ {
+  "claim": "grounding queries 是抽样",
+  "quote": "The data shown represents a sample of overall citation activity.",
+  "src": "bing-aiperf",
+  "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+ },
+ {
+  "claim": "导出时 ~ 或 - 变成 0",
+  "quote": "Values shown as either ~ or - in the report (not available/not a number) will be zeros in the downloaded data.",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "退出开关不带来流量和展示",
+  "quote": "Sites that opt out will not receive traffic or impressions from our generative AI features.",
+  "src": "g-controls",
+  "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
+ },
+ {
+  "claim": "退出不作为其他搜索结果的排名信号",
+  "quote": "This control will not be used as a ranking signal for search results outside of these generative AI Search features.",
+  "src": "g-controls",
+  "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
+ },
+ {
+  "claim": "50% 的网站在 AI 功能点击率更高（Google 统计）",
+  "quote": "50% see a higher click-through rate from those features than from Search overall",
+  "src": "g-sc",
+  "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+ },
+ {
+  "claim": "表格沿用 1000 行上限等数据限制",
+  "quote": "the usual data limitations (1,000 row limitation, time period, etc) for the Search performance report also apply to this report",
+  "src": "g-sc-genai",
+  "url": "https://support.google.com/webmasters/answer/16984139"
+ },
+ {
+  "claim": "页面要被收录且能带摘要显示",
+  "quote": "a page must be indexed and eligible to be shown in Google Search with a snippet",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ }
+]

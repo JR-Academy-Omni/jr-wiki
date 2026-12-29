@@ -1,0 +1,218 @@
+[
+ {
+  "claim": "测评机构不建议 5 岁及以下使用，6 到 12 岁谨慎",
+  "quote": "we do not recommend the use of AI toys for children age 5 and under, and urge caution for children age 6 to 12",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "Common Sense Media 是做测评的机构；AI 玩具是带语音聊天机器人、联网回应孩子的实体产品",
+  "quote": "AI toys are physical products with voice-based chatbots that connect to the internet and use AI to respond to kids.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "形态有毛绒动物、机器人、娃娃，能回答问题讲故事",
+  "quote": "AI toys are stuffed animals, robots, dolls, and voice-activated devices that use artificial intelligence. They connect to the internet to simulate conversation with kids, answer questions, and tell stories.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "收集录音、对话文字和行为数据",
+  "quote": "These devices collect voice recordings, transcripts, and behavioral data in children's bedrooms and play spaces.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "有些一直在听，录到家常话",
+  "quote": "Some of these toys are always listening, recording voice data that captures not just intended interactions but background conversations",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "分享给第三方用于转写、分析、广告、训练",
+  "quote": "Some AI toys share collected data with third parties for transcription, analytics, advertising, AI model training, or other purposes.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "隐私政策常不清楚",
+  "quote": "Privacy policies are often opaque about exactly who receives children's data and how it is used.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "孩子无法做出有意义的同意",
+  "quote": "Children cannot meaningfully consent to data collection, and parents often don't fully understand the extent of what's being collected.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "2026 年 1 月发布（页面日期 2026-01-22）",
+  "quote": "[date] 2026-01-22",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "测了 Grem、Bondu、Miko 3，测试账号 6 到 13 岁",
+  "quote": "Our testing looked at Grem, Bondu, and Miko 3, three AI companion toys popular at the time of this evaluation, using test accounts set to ages 6 to 13.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "对幼儿风险不可接受",
+  "quote": "Our testing found that AI toys pose unacceptable risks for young children.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "27% 的回答不适合孩子",
+  "quote": "our testing found that 27% of AI toy outputs were not appropriate for kids—including content involving self-harm, drugs, mature topics",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "语音识别问题、误触发、答错",
+  "quote": "Our testing revealed significant technical problems with voice recognition, inappropriate activations, and inaccurate responses.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "问科学历史时答错但很自信",
+  "quote": "Our testing found factually incorrect responses when toys were asked about science, history, and other subjects.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "提醒延迟、记录缺词",
+  "quote": "\"real-time\" notifications for risky content were significantly delayed, words were omitted from parent-facing transcripts without explanation",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "监督组织抽测 3 到 12 岁聊天玩具发现的问题",
+  "quote": "tested a sample of chatbot toys marketed to children ages 3-12, some talked in depth about sexually explicit topics",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "聊得越久限制越弱",
+  "quote": "the safety limits weakened the longer the conversation continued",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "5 岁及以下分不清 AI 和真人",
+  "quote": "Children age 5 and under cannot reliably distinguish AI from real people.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "记住对话、常叫名字、表达关心是刻意设计",
+  "quote": "remembering previous conversations, using the child's name frequently, expressing concern or excitement about the child's activities",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "永远有空永远顺着的朋友",
+  "quote": "AI toys never have bad days, never get tired or frustrated, never need to focus on their own needs, and never say \"not now, I'm busy.\"",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "有的限每月 30 小时免费用量",
+  "quote": "Others promote themselves as always-available companions but limit free usage to 30 hours per month.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "2026 年 11 月 24 日签署",
+  "quote": "[date] 2026-11-24",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "五年暂停制造、分销、销售，含毛绒动物、娃娃、机器人",
+  "quote": "will place a five-year moratorium on the manufacturing, distribution and sale of toys in New York with embedded or integrated AI chatbots, such as talking stuffed animals, dolls and robots",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "签署 90 天后生效；2026-11-24 加 90 天为 2027-02-22",
+  "quote": "Since the new law takes effect 90 days after signing",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "每项违规每天最高 15,000 美元，总检察长执法",
+  "quote": "Violators face civil penalties up to $15,000 per day for each violation that will be enforced by the Attorney General.",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "节日季禁令尚未生效",
+  "quote": "Although the moratorium will not be in effect this holiday season",
+  "src": "ny-toy",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ {
+  "claim": "标 13+ 但广告面向 3 到 8 岁",
+  "quote": "Some toys labeled 13+ are cuddly, colorful, and feature kids age 3 to 8 in their advertising.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "监督使用、检查隐私设置、关掉持续监听、限时",
+  "quote": "Review privacy settings, and opt out of data collection where possible. - Disable always-listening features when the toy isn't being used.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "警示信号：当真朋友、拿开难受、退缩",
+  "quote": "Distress when separated from the toy.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "eSafety 建议用家长控制设限",
+  "quote": "Use parental controls on devices, in app stores and in search engines (as well as in the companion apps, if they are available)",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "有防护仍出现不当回答",
+  "quote": "While all products tested had guardrails around sensitive topics",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "6 到 12 岁：评估 AI 功能是否真有价值",
+  "quote": "For age 6 to 12, assess whether AI features add genuine value or just create new ways to collect data and monetize childhood.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "正常运转时能勾起提问兴趣",
+  "quote": "When working properly, AI toys can spark children's interest in asking questions and exploring topics.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "能把名字和喜好编进故事",
+  "quote": "Some AI toys create stories based on child input, incorporating the child's name, interests, or choices into narratives.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "书、博物馆、聊天；画材、积木、装扮服；玩伴和家庭游戏是替代",
+  "quote": "Want to encourage questions and learning? Books, museum visits, and conversations with parents have proven benefits.",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ },
+ {
+  "claim": "不联网的好玩具很多，没有持续费用",
+  "quote": "Many excellent toys exist without connectivity. The toy market is full of excellent products",
+  "src": "csm-toys",
+  "url": "https://www.commonsensemedia.org/ai-ratings/ai-toys"
+ }
+]

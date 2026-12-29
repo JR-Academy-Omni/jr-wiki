@@ -1,0 +1,23 @@
+{
+ "how-used": {"type":"sequence","title":"智能体先看导览，再按需取页面","caption":"按 llms.txt 提案描述的预期用法画的","messages":[
+  {"from":"用户","to":"智能体","text":"帮我查这个库怎么用"},
+  {"from":"智能体","to":"网站","text":"读取 llms.txt"},
+  {"from":"网站","to":"智能体","text":"简介和链接清单"},
+  {"from":"智能体","to":"网站","text":"取相关的那一页"},
+  {"from":"智能体","to":"用户","text":"根据页面内容作答"}]},
+ "ahrefs-bots": {"type":"bars","title":"取 llms.txt 的请求里，AI 检索爬虫很少","caption":"Ahrefs 2026 年 5 月数据，占请求总数的份额，仅列部分类别","max":25,"bars":[
+  {"label":"SEO 审计工具","value":21.7,"display":"21.7%"},
+  {"label":"AI 智能体","value":10.5,"display":"10.5%"},
+  {"label":"AI 训练爬虫","value":5.3,"display":"5.3%"},
+  {"label":"AI 助手","value":2.5,"display":"2.5%"},
+  {"label":"AI 检索爬虫","value":1.1,"display":"1.1%"}]},
+ "three-files": {"type":"compare","title":"三个文件各管一件事","caption":"从左到右：能不能进、有哪些页、该先看什么","cards":[
+  {"title":"robots.txt","text":"告诉爬虫哪些访问可以接受","points":["管放行和拦截","靠爬虫自觉遵守"]},
+  {"title":"sitemap.xml","text":"列出站内可收录的页面","points":["面向搜索引擎","通常是全量清单"]},
+  {"title":"llms.txt","text":"给智能体的精选导览","points":["按需读取","不控制访问"]}]},
+ "should-you": {"type":"tabs","title":"先看你是哪类网站","caption":"点开和你最接近的一类","tabs":[
+  {"tab":"开发文档","title":"值得做","text":"编程智能体是最接近目标读者的一群。","points":["链接接口说明和教程","配 Markdown 版页面"]},
+  {"tab":"机构网站","title":"可以试","text":"提案举过企业结构与政策、学校课程信息这类用法。","points":["先确认有智能体在访问"]},
+  {"tab":"个人博客","title":"不用急","text":"为搜索流量做它，看不到依据。","points":["先把内容和收录做好"]},
+  {"tab":"建站平台","title":"先查一下","text":"有些平台和插件会自动生成。","points":["打开看看内容对不对"]}]}
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "claim": "Google 2025 年 2 月介绍基于 Gemini 2.0 的多智能体 AI co-scientist",
+  "quote": "We introduce AI co-scientist, a multi-agent AI system built with Gemini 2.0 as a virtual scientific collaborator",
+  "src": "coscientist",
+  "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+ },
+ {
+  "claim": "该博客日期为 2025 年 2 月",
+  "quote": "February 19, 2025",
+  "src": "coscientist",
+  "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+ },
+ {
+  "claim": "自然语言给出目标，生成假设和实验方案",
+  "quote": "the AI co-scientist is designed to generate novel research hypotheses, a detailed research overview, and experimental protocols.",
+  "src": "coscientist",
+  "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+ },
+ {
+  "claim": "AML 老药新用候选在多个细胞系显示抑制效果",
+  "quote": "confirming that the suggested drugs inhibit tumor viability at clinically relevant concentrations in multiple AML cell lines.",
+  "src": "coscientist",
+  "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+ },
+ {
+  "claim": "独立提出的解释与此前实验室结果一致",
+  "quote": "had been experimentally validated in the original novel laboratory experiments performed prior to use of the AI co-scientist system",
+  "src": "coscientist",
+  "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+ },
+ {
+  "claim": "Sakana 系统能自己找文献、编程做实验并写完整论文",
+  "quote": "searches for and reads the relevant literature, designs, programs, and conducts experiments via parallelized agentic tree search, and writes the entire paper",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "目前限于计算类实验",
+  "quote": "Currently, The AI Scientist is limited to computational experiments.",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "Kosmos 最长跑 12 小时",
+  "quote": "Kosmos runs for up to 12 hours performing cycles of parallel data analysis, literature search, and hypothesis generation",
+  "src": "kosmos",
+  "url": "https://arxiv.org/abs/2511.02824"
+ },
+ {
+  "claim": "平均每次执行 42,000 行代码、读 1,500 篇论文",
+  "quote": "collectively executing an average of 42,000 lines of code and reading 1,500 papers per run.",
+  "src": "kosmos",
+  "url": "https://arxiv.org/abs/2511.02824"
+ },
+ {
+  "claim": "独立科学家认为 79.4% 的陈述准确；约五句有一句没通过是由 100%-79.4%=20.6% 算得",
+  "quote": "Independent scientists found 79.4% of statements in Kosmos reports to be accurate",
+  "src": "kosmos",
+  "url": "https://arxiv.org/abs/2511.02824"
+ },
+ {
+  "claim": "每条陈述标了代码或原始文献",
+  "quote": "Kosmos cites all statements in its reports with code or primary literature, ensuring its reasoning is traceable.",
+  "src": "kosmos",
+  "url": "https://arxiv.org/abs/2511.02824"
+ },
+ {
+  "claim": "2025 年 4 月 PaperBench 复现 20 篇 ICML 2024 论文",
+  "quote": "Agents must replicate 20 ICML 2024 Spotlight and Oral papers from scratch",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "PaperBench 提交于 2025 年 4 月",
+  "quote": "[Submitted on 2 Apr 2025 (v1), last revised 7 Apr 2025 (this version, v3)]",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "当时最好成绩平均 21.0%",
+  "quote": "achieves an average replication score of 21.0%.",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "没超过人类博士基线",
+  "quote": "finding that models do not yet outperform the human baseline.",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "AI 和人都漏掉两种原料不相容",
+  "quote": "Neither humans nor Gemini-Maria picked up on that incompatibility prior to the experiment",
+  "src": "ai-sci-tc",
+  "url": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/"
+ },
+ {
+  "claim": "研究者发现 AI 解读引用文献有幻觉",
+  "quote": "They reported hallucinations in the AI’s interpretation of the scientific papers it had cited",
+  "src": "ai-sci-tc",
+  "url": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/"
+ },
+ {
+  "claim": "Kevin Bond 是 OpenAI 工程师，用 Codex 搜索约 100,000 颗恒星",
+  "quote": "Kevin Bond, an engineer at OpenAI, came to astronomy through his love of photographing the night sky. He used Codex to search observations of about 100,000 stars",
+  "src": "oa-planets",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+ },
+ {
+  "claim": "标出 200 多个信号，含 10 个已确认行星",
+  "quote": "The search flagged more than 200 signals, including 10 from previously confirmed planets.",
+  "src": "oa-planets",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+ },
+ {
+  "claim": "SETI 研究所天文学家独立找到两个相同信号",
+  "quote": "Bond contacted an astronomer at the SETI Institute, who ran an independent search and found two of the same signals in the Kepler data.",
+  "src": "oa-planets",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+ },
+ {
+  "claim": "变暗也可能是恒星互遮",
+  "quote": "Two stars passing in front of one another can produce a similar dip.",
+  "src": "oa-planets",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+ },
+ {
+  "claim": "确认可能要几个月到几年",
+  "quote": "Confirming what caused them could take months or years.",
+  "src": "oa-planets",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+ },
+ {
+  "claim": "向 ICLR 2025 研讨会投全自动稿件",
+  "quote": "We submitted unedited, fully AI-generated papers to the rigorous, blind, human peer-review process of the ICLR 2025 I Can’t Believe It’s Not Better (ICBINB) workshop.",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "一篇平均 6.33 分超过人类平均录用线",
+  "quote": "One manuscript achieved an average score of 6.33 (individual scores: 6, 7, 6), surpassing the average human acceptance threshold!",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "事先约定录用后撤稿并撤了",
+  "quote": "We had predetermined that we would withdraw the paper prior to publication if accepted, which we did.",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "三篇投稿中一篇过线",
+  "quote": "by submitting three fully autonomous manuscripts to a peer-reviewed ICLR workshop.",
+  "src": "aisci-v2",
+  "url": "https://arxiv.org/abs/2504.08066"
+ },
+ {
+  "claim": "相关工作发表在 Nature",
+  "quote": "a paper describing all of this work and that includes new insights has been published in Nature.",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "局限含错误引用和重复图表",
+  "quote": "It is susceptible to hallucinations or obvious mistakes, such as generating inaccurate citations or duplicating figures in the appendix.",
+  "src": "aisci-nature",
+  "url": "https://sakana.ai/ai-scientist-nature/"
+ },
+ {
+  "claim": "独立评测首次提交于 2025 年 2 月",
+  "quote": "[Submitted on 20 Feb 2025 (v1), last revised 15 Oct 2025 (this version, v3)]",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ },
+ {
+  "claim": "v2 论文提交于 2025 年 4 月",
+  "quote": "[Submitted on 10 Apr 2025]",
+  "src": "aisci-v2",
+  "url": "https://arxiv.org/abs/2504.08066"
+ },
+ {
+  "claim": "42% 实验因代码错误失败",
+  "quote": "42% of experiments failed due to coding errors",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ },
+ {
+  "claim": "引用中位数 5 条且多半陈旧",
+  "quote": "with a median of five citations, most outdated",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ },
+ {
+  "claim": "查新把成熟概念当新东西",
+  "quote": "often misclassifying established concepts (e.g., micro-batching for stochastic gradient descent) as novel.",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ },
+ {
+  "claim": "有编造的数值结果",
+  "quote": "Some papers contained hallucinated numerical results.",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ },
+ {
+  "claim": "一篇论文 6 到 15 美元、人工 3.5 小时，质量像赶工的本科论文",
+  "quote": "its quality resembles a rushed undergraduate paper, its speed and cost efficiency are unprecedented, producing a full paper for USD 6 to 15 with 3.5 hours of human involvement",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ }
+]

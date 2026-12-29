@@ -1,0 +1,248 @@
+[
+ {
+  "claim": "Anthropic 称 RSP 是自愿框架",
+  "quote": "A voluntary framework for addressing catastrophic risks from advanced AI systems.",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "OpenAI 三个重点跟踪类别",
+  "quote": "They are Biological and Chemical capabilities, Cybersecurity capabilities, and AI Self-improvement capabilities.",
+  "src": "oa-prep",
+  "url": "https://openai.com/index/updating-our-preparedness-framework/"
+ },
+ {
+  "claim": "研究类别包括长时间自主、sandbagging",
+  "quote": "Current focus areas include Long-range Autonomy, Sandbagging (intentionally underperforming)",
+  "src": "oa-prep",
+  "url": "https://openai.com/index/updating-our-preparedness-framework/"
+ },
+ {
+  "claim": "第 2 版，2025 年 4 月 15 日更新",
+  "quote": "Version 2. Last updated: 15th April, 2025",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "High 放大已有途径，Critical 带来新途径",
+  "quote": "High capability, which could amplify existing pathways to severe harm, and Critical capability, which could introduce unprecedented new pathways to severe harm.",
+  "src": "oa-prep",
+  "url": "https://openai.com/index/updating-our-preparedness-framework/"
+ },
+ {
+  "claim": "High 部署前要防护，Critical 开发中也要",
+  "quote": "Covered systems that reach High capability must have safeguards that sufficiently minimize the associated risk of severe harm before they are deployed.",
+  "src": "oa-prep",
+  "url": "https://openai.com/index/updating-our-preparedness-framework/"
+ },
+ {
+  "claim": "High 开发阶段要有相应安全控制",
+  "quote": "appropriate security controls as they are developed.",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "Critical 不管是否部署都要在开发中防护",
+  "quote": "Critical capabilities require safeguards even during the development of the covered system, irrespective \nof deployment plans.",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "达标措施没定出来前暂停开发",
+  "quote": "Until we have specified \nsafeguards and security \ncontrols that would meet \na Critical standard, halt \nfurther development",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "SAG 建议，领导层决定",
+  "quote": "All of SAG’s recommendations will go to OpenAI Leadership \nfor final decision-making",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "董事会安全委员会监督",
+  "quote": "our Board’s Safety and Security Committee provides oversight of these \ndecisions.",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "第 2 版写作时没有模型达到 Critical",
+  "quote": "We do not currently possess any models that have \nCritical levels of capability",
+  "src": "oa-prep-pdf",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+ },
+ {
+  "claim": "GPT-6 Cyber 卡日期 2026-11-05",
+  "quote": "[date] 2026-11-05",
+  "src": "oa-g6cyber",
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+ },
+ {
+  "claim": "面向授权安全工作的专门版本",
+  "quote": "GPT-6 Cyber is a cyber-specialized variant of GPT-6 Astra designed\nfor authorized security work",
+  "src": "oa-g6cyber",
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+ },
+ {
+  "claim": "评级 Critical / High / 低于 High",
+  "quote": "Critical in Cybersecurity, High\nin the Biological and Chemical domain, and below High in AI\nSelf-Improvement.",
+  "src": "oa-g6cyber",
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+ },
+ {
+  "claim": "Daybreak Red 限制访问与组织安全要求",
+  "quote": "Access to GPT-6 Cyber is restricted through Daybreak\nRed, with identity verification, use restrictions, and\norganizational security requirements including single sign-on,\nmulti-factor authentication, and API IP allowlisting.",
+  "src": "oa-g6cyber",
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+ },
+ {
+  "claim": "新防护拦针对关键系统的高风险行为",
+  "quote": "New safeguards are\ndesigned to block high-risk activity against critical systems",
+  "src": "oa-g6cyber",
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+ },
+ {
+  "claim": "专门减少授权安全任务的拒绝",
+  "quote": "reduce refusals on\nauthorized cybersecurity requests.",
+  "src": "oa-g6cyber",
+  "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+ },
+ {
+  "claim": "ASL-3 安全标准与部署标准",
+  "quote": "requires us to upgrade our safeguards to the ASL-3 Security Standard or the ASL-3 Deployment Standard.",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "Claude Opus 4.5 系统卡 2025 年 11 月",
+  "quote": "Claude Opus 4.5 \n \nNovember 2025",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "按 ASL-3 发布",
+  "quote": "we have decided to release Claude Opus 4.5 under the ASL-3 \nStandard.",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "未跨过 AI R&D-4 和 CBRN-4",
+  "quote": "does not cross either the AI R&D-4 or CBRN-4 \ncapability threshold.",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "3.0 版 2026 年 2 月 24 日生效",
+  "quote": "Version 3.0 (effective February 24, 2026)",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "全面重写，加入路线图和风险报告",
+  "quote": "Version 3.0 is a comprehensive rewrite of the RSP.",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "路线图与风险报告",
+  "quote": "This new version of the RSP involves the publication of Frontier Safety Roadmaps with detailed safety goals, and Risk Reports",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "最新版本 3.4，2026 年 7 月 8 日生效",
+  "quote": "Version 3.4 and redline (effective July 8, 2026)",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "2026 年 12 月 10 日更新两项评估",
+  "quote": "[date] 2026-12-10",
+  "src": "anth-riskupd",
+  "url": "https://www.anthropic.com/news/risk-report-updates"
+ },
+ {
+  "claim": "8 月的报告",
+  "quote": "In August 2026, we published our most recent Risk Report",
+  "src": "anth-riskupd",
+  "url": "https://www.anthropic.com/news/risk-report-updates"
+ },
+ {
+  "claim": "研发风险 low 改 uncertain",
+  "quote": "We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low",
+  "src": "anth-riskupd",
+  "url": "https://www.anthropic.com/news/risk-report-updates"
+ },
+ {
+  "claim": "medium 或 high 过头",
+  "quote": "we think calling it “medium” or “high” would be an overstatement.",
+  "src": "anth-riskupd",
+  "url": "https://www.anthropic.com/news/risk-report-updates"
+ },
+ {
+  "claim": "安全是核心原因，失窃后果随能力增大",
+  "quote": "A central reason for the new rating is security, since the consequences of theft grow as our models become more capable.",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "对齐风险仍 low 但上升、把握变小",
+  "quote": "catastrophic risk from misalignment has increased since August, and we are less confident in our assessment, though we still rate it “low.”",
+  "src": "anth-rsp",
+  "url": "https://www.anthropic.com/responsible-scaling-policy"
+ },
+ {
+  "claim": "CCL 定义",
+  "quote": "capability levels at which, absent mitigation measures, frontier AI models or systems may pose \nheightened risk of severe harm.",
+  "src": "gdm-model",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf"
+ },
+ {
+  "claim": "Gemini 3 Pro 报告 2025 年 11 月",
+  "quote": "Published: November 2025",
+  "src": "gdm-model",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf"
+ },
+ {
+  "claim": "未达到任何 CCL",
+  "quote": "Gemini 3 Pro did not reach any of our FSF CCLs",
+  "src": "gdm-model",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf"
+ },
+ {
+  "claim": "网络预警线触发并继续缓解",
+  "quote": "an early warning alert threshold continues to be met by Gemini 3 Pro. We will continue to deploy \nmitigations in this domain.",
+  "src": "gdm-model",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf"
+ },
+ {
+  "claim": "相关 CCL 达到时发布前做安全论证审查",
+  "quote": "we conduct safety case reviews prior to external launches when relevant CCLs are reached.",
+  "src": "gdm-fsf",
+  "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
+ },
+ {
+  "claim": "2026 年 4 月 17 日加 TCL",
+  "quote": "As of April 17, 2026, we are adding Tracked Capability Levels (TCLs)",
+  "src": "gdm-fsf",
+  "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
+ },
+ {
+  "claim": "CCL 之前也缓解",
+  "quote": "We continue to apply safety and security mitigations before specific CCL thresholds are reached",
+  "src": "gdm-fsf",
+  "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
+ },
+ {
+  "claim": "OpenAI 改版时把说服类风险放到框架之外",
+  "quote": "Persuasion risks will be handled outside the Preparedness Framework",
+  "src": "oa-prep",
+  "url": "https://openai.com/index/updating-our-preparedness-framework/"
+ },
+ {
+  "claim": "GPT-6.3 Astra 内部使用也要加防护",
+  "quote": "our Preparedness Framework\nrequires that we apply safeguards to internal use as well.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ }
+]

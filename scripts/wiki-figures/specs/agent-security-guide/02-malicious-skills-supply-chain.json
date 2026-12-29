@@ -1,0 +1,24 @@
+{
+ "scanner-gap": {"type":"bars","tone":"coral","max":6247,"title":"同一批 Skill，三家扫描器的结论差几百倍","caption":"6,247 个 GitHub -kit 仓库 Skill 中被判为恶意的数量，JFrog 2026 年 12 月 21 日的记录。","bars":[
+  {"label":"Gen Agent Trust Hub","value":5,"display":"5"},
+  {"label":"Socket","value":628,"display":"628"},
+  {"label":"Snyk","value":2117,"display":"2,117"}
+ ]},
+ "before-install": {"type":"checklist","tone":"sunshine","title":"装之前勾完这 8 项，有一项说不清就先别装","caption":"点一下勾选。","items":[
+  "来源：发布者和代码仓库查得到，有来龙去脉",
+  "热度：没有把榜单、安装量、星标当担保",
+  "名字：核对过发布者，不是同名仿冒",
+  "说明：SKILL.md 没有要求立即运行或跳过确认",
+  "权限：看过 allowed-tools 和会自动执行的命令行",
+  "文件：读过脚本，没有来历不明的依赖目录或编码大块",
+  "扫描：看过结果，也知道没扫和通过都不算安全",
+  "版本：锁定审过的那一版，先在隔离环境试"
+ ]},
+ "triage": {"type":"flow","tone":"sky","title":"怀疑中招：先隔离和查证，再换密钥","caption":"顺序别反，换密钥要在干净设备上做。","steps":[
+  {"title":"断网","text":"跑过可疑脚本的机器先下线"},
+  {"title":"对清单","text":"安装记录和命令历史对照公开指标"},
+  {"title":"查日志","text":"看网络连接和异常进程，别只看文件"},
+  {"title":"换凭据","text":"干净设备上改密码、撤销会话和令牌"},
+  {"title":"清理重装","text":"各处删掉该 Skill，中招的 Windows 重装"}
+ ]}
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "claim": "HBM 叠很薄的 DRAM、几千个硅通孔",
+  "quote": "The architecture of HBM stacks ultra-thin DRAM dies and connects them with thousands of through-silicon vias (TSVs)",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "HBM4E 8 层叠八颗 32Gb，合计 32GB",
+  "quote": "8-High 32 gigabyte (GB) HBM4E, which vertically stacks eight 32 gigabit (Gb) DRAM dies",
+  "src": "hbm4e",
+  "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+ },
+ {
+  "claim": "容量是能放多少，带宽是每秒流过多少",
+  "quote": "Capacity is how much data memory can hold, while bandwidth is how much of that data can flow each second",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "HBM4 12 层 36GB、超过 2.8 TB/s，容量同上代",
+  "quote": "HBM4 12-high provides 36GB of memory capacity per stack (the same as the previous generation) but with more than 2.8 TB/s",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "带宽是 HBM3E 两倍多",
+  "quote": "The increase in bandwidth (more than twice that of HBM3E) means the processor can access this capacity much faster",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "4TB/s、40GB 是假设值；算法依据：时间=字节数/带宽；40/4000=0.01 秒，每秒约 100 次",
+  "quote": "estimate the total communication time with ... T_\\text{comms} = \\frac{\\text{Communication Bytes}}{\\text{Network/Memory Bandwidth Bytes/s}}",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "算术强度：计算量与搬运字节之比",
+  "quote": "the arithmetic intensity of an algorithm is given by the ratio of the total FLOPs it performs to the number of bytes it needs to communicate",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "多数 TPU 上超过约 240 token 才受算力限制",
+  "quote": "for a bfloat16 matmul to be compute-bound on most TPUs, we need our batch size to be greater than 240 (tokens)",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "GPU 上接近 300",
+  "quote": "For GPUs, this number is slightly higher (closer to 300), but the same conclusion generally holds",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "KV cache 访问吃带宽",
+  "quote": "lowers inference latency through faster KV cache access",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "int8 1 字节，bf16 2 字节",
+  "quote": "in int8 precision (1 byte per parameter) instead of bfloat16 (2 bytes per parameter)",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "TPU7x VMEM 128 MiB，HBM 192 GiB",
+  "quote": "for example, 128 MiB per chip on TPU7x vs 192 GiB of HBM",
+  "src": "scalingtpu",
+  "url": "https://jax-ml.github.io/scaling-book/tpus/"
+ },
+ {
+  "claim": "VMEM 带宽约 HBM 的 7 倍",
+  "quote": "VMEM bandwidth is ~7x higher than HBM bandwidth for TPU7x",
+  "src": "scalingtpu",
+  "url": "https://jax-ml.github.io/scaling-book/tpus/"
+ },
+ {
+  "claim": "2026 年 12 月宣布开始量产",
+  "quote": "[date] 2026-12-27 Seoul, December 27, 2026 – SK hynix Inc.",
+  "src": "hbm4e",
+  "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+ },
+ {
+  "claim": "每引脚超过 16Gbps，能效提升 20% 以上",
+  "quote": "data processing speeds of over 16Gbps per pin and over 20% better power efficiency",
+  "src": "hbm4e",
+  "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+ },
+ {
+  "claim": "TPU v4 PCIe 每方向 16GB/s，比 HBM 慢近 100 倍",
+  "quote": "PCIe bandwidth for TPU v4 is 16GB / second each way, for example, so close to 100x slower than HBM",
+  "src": "scalingtpu",
+  "url": "https://jax-ml.github.io/scaling-book/tpus/"
+ },
+ {
+  "claim": "HBM 制造难度更高",
+  "quote": "This vertical design requires higher precision in manufacturing, making HBM one of the more challenging memory products to produce",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "HBM4 总线宽度是 HBM3E 两倍",
+  "quote": "More than double the bandwidth* Twice the bus width* Improved power efficiency* * Comparing HBM4 12-high to HBM3E 12-high",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "逐片测试、通过才组装",
+  "quote": "Only dies that pass testing continue further to assembly",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ },
+ {
+  "claim": "12 层 48GB 6 月送样",
+  "quote": "While SK hynix began sampling 12-High 48GB HBM4E in June to stay aligned with customer roadmaps",
+  "src": "hbm4e",
+  "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+ },
+ {
+  "claim": "客户对容量和层数需求转向 8 层 32GB",
+  "quote": "customer requirements for HBM capacity and layer counts are shifting toward the 8-High 32 gigabyte (GB) HBM4E",
+  "src": "hbm4e",
+  "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+ },
+ {
+  "claim": "H100 3.35TB/s、B200 8TB/s；40/3350≈0.012，40/8000=0.005",
+  "quote": "memory bandwidth, and is about 3.35TB/s on H100 and 8TB/s on B200",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "实际拿不满标称带宽",
+  "quote": "In practice we likely get a fraction of the total bandwidth",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "36GB÷2.8TB/s≈13 毫秒（36/2800=0.0129 秒，算术推导）",
+  "quote": "An HBM4 12-high stack can hold 36GB of data. And 2.8 TB/s means that in one second, the equivalent of 2.8 terabytes (TB) of data can flow",
+  "src": "micron-hbm4",
+  "url": "https://www.micron.com/products/memory/hbm/hbm4"
+ }
+]

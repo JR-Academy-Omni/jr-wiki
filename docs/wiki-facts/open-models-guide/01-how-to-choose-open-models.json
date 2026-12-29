@@ -1,0 +1,140 @@
+[
+ {
+  "claim": "Open Source AI Definition 1.0 要求可为任何目的使用系统",
+  "quote": "Use the system for any purpose and without having to ask for permission.",
+  "src": "osaid",
+  "url": "https://opensource.org/ai/open-source-ai-definition"
+ },
+ {
+  "claim": "开源要给出训练数据信息",
+  "quote": "Data Information: Sufficiently detailed information about the data used to train the system so that a skilled person can build a substantially equivalent system.",
+  "src": "osaid",
+  "url": "https://opensource.org/ai/open-source-ai-definition"
+ },
+ {
+  "claim": "开源要给出完整代码",
+  "quote": "Code: The complete source code used to train and run the system.",
+  "src": "osaid",
+  "url": "https://opensource.org/ai/open-source-ai-definition"
+ },
+ {
+  "claim": "OSI 提醒有些公司把带限制条款的系统叫开源",
+  "quote": "Companies are calling AI systems “Open Source” even though their licenses contain restrictions",
+  "src": "osi-ai",
+  "url": "https://opensource.org/ai"
+ },
+ {
+  "claim": "Qwen4-35B-A3B 官方推荐通过 API 使用",
+  "quote": "For streamlined integration, we recommend using Qwen4-35B-A3B via APIs.",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "生产部署推荐 SGLang、vLLM 等专门引擎",
+  "quote": "For production workloads or high-throughput scenarios, dedicated serving engines such as SGLang, vLLM, and TokenSpeed are strongly recommended.",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-20b：21B 总参数、3.6B 激活",
+  "quote": "`gpt-oss-20b` — for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-120b：117B／5.1B，单张 80GB GPU",
+  "quote": "fit into a single 80GB GPU (like NVIDIA H100 or AMD MI300X) (117B parameters with 5.1B active parameters)",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-20b 16GB 内存内可跑",
+  "quote": "the `gpt-oss-20b` model run within 16GB of memory",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "Inkling 2 Mini：26.4B 总参数、3.4B 激活",
+  "quote": "Inkling 2 Mini is a Mixture-of-Experts model with 26.4B total parameters, 3.4B active",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "Inkling 2 Mini 支持至少 32GB 内存的 Mac",
+  "quote": "At launch we support Inkling 2 Mini running on any Mac system (MacBook, Mac Mini) with at least 32GB RAM via Ollama.",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "总内存占用约 20GB",
+  "quote": "The total memory footprint of Inkling 2 Mini is ~20GB",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "Mistral 5 Nano：95B／7B，单张 NVIDIA Hopper GPU",
+  "quote": "at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU",
+  "src": "mistral5",
+  "url": "https://mistral.ai/news/mistral-5/"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 总参数 2.8T",
+  "quote": "Total Parameters</strong></td> <td align=\"center\" style=\"vertical-align: middle; text-align: center\">2.8T",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "Ergo 总参数 1.1 万亿，每 token 用 550 亿",
+  "quote": "the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token",
+  "src": "ergo",
+  "url": "https://www.aboutamazon.com/amazon-ergo"
+ },
+ {
+  "claim": "gpt-oss 采用 Apache 2.0，适合定制和商用部署",
+  "quote": "ideal for experimentation, customization, and commercial deployment",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "DeepSeek-V4.1-Flash-1214 仓库和权重用 MIT",
+  "quote": "This repository and the model weights are licensed under the [MIT License](LICENSE).",
+  "src": "ds41",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+ },
+ {
+  "claim": "Ergo 许可免费，可运行、微调、修改、再分发、做进商业产品，须遵守可接受使用政策",
+  "quote": "The license is free of charge. You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products, as long as you follow the acceptable use policy.",
+  "src": "ergo",
+  "url": "https://www.aboutamazon.com/amazon-ergo"
+ },
+ {
+  "claim": "Mistral 5 使用修改版 MIT，基本免费除非赚很多钱",
+  "quote": "Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them",
+  "src": "mistral5",
+  "url": "https://mistral.ai/news/mistral-5/"
+ },
+ {
+  "claim": "发布页称在总参数低于 100B 的开放权重模型里 DeepSWE v1.1 等领先",
+  "quote": "Inkling 2 Mini leads every open-weights model with less than 100B total parameters on benchmarks such as DeepSWE v1.1 (48.2%)",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "多轮对话和多约束指令落后于 Qwen3.8-27B",
+  "quote": "Inkling 2 Mini is not the strongest small model for multi-turn chat or for instructions with many constraints",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "Muse Glimmer 1.5 面向单张消费级显卡的 Mac 或 PC",
+  "quote": "achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "gpt-oss 可微调",
+  "quote": "Fully customize models to your specific use case through parameter fine-tuning.",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ }
+]

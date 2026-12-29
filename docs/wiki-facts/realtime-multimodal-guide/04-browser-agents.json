@@ -1,0 +1,254 @@
+[
+ {
+  "claim": "Playwright MCP 用结构化可访问性快照操作网页，不需要视觉模型",
+  "quote": "This server enables LLMs to interact with web pages through structured accessibility snapshots, bypassing the need for screenshots or visually-tuned models.",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "文档认为能避开截图方案的含糊",
+  "quote": "Avoids ambiguity common with screenshot-based approaches.",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "打开 --caps=vision 后可按坐标点快照里没有的元素",
+  "quote": "With the vision capability enabled, use screenshot coordinates with the coordinate-based mouse tools for elements not exposed in the accessibility snapshot.",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "通用配置用 npx 启动 @playwright/mcp@latest",
+  "quote": "\"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\"",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "CLI 配 Skill 更省 token",
+  "quote": "CLI invocations are more token-efficient: they avoid loading large tool schemas and verbose accessibility trees into the model context",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "MCP 适合保持状态的长流程",
+  "quote": "such as exploratory automation, self-healing tests, or long-running autonomous workflows where maintaining continuous browser context outweighs token cost concerns",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "--isolated 模式登录信息不落盘",
+  "quote": "keep the browser profile in memory, do not save it to disk.",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "来源限制不构成安全边界",
+  "quote": "*does not* serve as a security boundary and *does not* affect redirects.",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "整个服务也不是安全边界",
+  "quote": "Playwright MCP is **not** a security boundary.",
+  "src": "playwright-mcp",
+  "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md"
+ },
+ {
+  "claim": "WebMCP 用 JavaScript 和表单标注暴露工具",
+  "quote": "WebMCP provides JavaScript and\nannotates HTML form elements so that agents know exactly how to interact with\npage features",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "比模拟点击可靠",
+  "quote": "This is more reliable than actuation, which may have numerous steps and leaves\neach step open to interpretation by the agent.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "工具在页面上可见地执行",
+  "quote": "Tools execute on your webpage visibly, so users gain trust\nthat tasks are completed as expected.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "提议中的网页标准",
+  "quote": "is a\nproposed web standard to help you build and expose structured tools",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "Chrome 149 起 origin trial",
+  "quote": "from Chrome 149. Learn more about how to",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "还在讨论、可能变化",
+  "quote": "WebMCP is under active discussion and subject to change in the future.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "要先打开网站才知道有没有工具",
+  "quote": "Clients and browsers must visit a site directly to know if it has callable tools.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "Visa 研究：12 家实验室 22 个模型做购物任务",
+  "quote": "A Visa study published earlier this month instructed 22 models from 12 AI labs to carry out a range of shopping tasks",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "约 43% 测试失败，失败中超过一半买了不合要求的商品",
+  "quote": "The agents failed about 43% of test runs, and in more than half of those failed runs, an agent purchased a product \"that did not meet the customer's identified requirements,\"",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "browser-use 开源、MIT 许可、任意模型、本地或云端",
+  "quote": "Runs on any LLM, locally or on [Browser Use Cloud](https://cloud.browser-use.com). MIT licensed.",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "模型写 Python，经 CDP 控制真实浏览器",
+  "quote": "Give the agent a task and the model does it in a real browser by writing Python",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "库默认用云端浏览器和自家模型",
+  "quote": "Defaults: model `bu-4.0` (BU 4.0) on the Browser Use gateway, browser = a Browser Use Cloud browser",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "模型和托管浏览器另外收费",
+  "quote": "Model inference and hosted browsers are separate: API providers, including `ChatBrowserUse`, and Browser Use Cloud charge for usage.",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "建议锁死版本号",
+  "quote": "**Pin the exact version** (`==`, never `>=`). browser-use moves fast and releases can break things.",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "域名限制不是沙箱",
+  "quote": "A guard for an aligned model, not a sandbox",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "云浏览器自动过验证码",
+  "quote": "Cloud browsers also solve CAPTCHAs automatically",
+  "src": "browser-use",
+  "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md"
+ },
+ {
+  "claim": "插件能读页面、点击、打字、填表",
+  "quote": "Claude sees what's on the page and can act on it, reading, clicking, typing, navigating, and filling forms",
+  "src": "claude-chrome",
+  "url": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome"
+ },
+ {
+  "claim": "面向付费套餐",
+  "quote": "Claude in Chrome is available on paid plans (Pro, Max, Ultra, Team, and Enterprise)",
+  "src": "claude-chrome",
+  "url": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome"
+ },
+ {
+  "claim": "不支持其他 Chromium 浏览器和手机",
+  "quote": "Claude in Chrome is not supported on other Chromium-based web browsers or mobile devices.",
+  "src": "claude-chrome",
+  "url": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome"
+ },
+ {
+  "claim": "侧边栏默认自动批准模式",
+  "quote": "The side panel starts in \"Automatically approve\" mode: Claude works continuously, reviews each action for safety, and pauses to ask you when something needs your approval.",
+  "src": "claude-chrome",
+  "url": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome"
+ },
+ {
+  "claim": "经 1Password 登录时 Claude 看不到密码",
+  "quote": "1Password fills the credential directly so Claude never sees your password or one-time code.",
+  "src": "claude-chrome",
+  "url": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome"
+ },
+ {
+  "claim": "间接提示词注入来源包括恶意网站、第三方框架、用户评论",
+  "quote": "It can appear in malicious sites, third-party content in iframes, or from user-generated content like user reviews",
+  "src": "chrome-agent-sec",
+  "url": "https://security.googleblog.com/2025/12/architecting-security-for-agentic.html"
+ },
+ {
+  "claim": "审查模型不读网页原文",
+  "quote": "This component is architected to see only metadata about the proposed action and not any unfiltered untrustworthy web content",
+  "src": "chrome-agent-sec",
+  "url": "https://security.googleblog.com/2025/12/architecting-security-for-agentic.html"
+ },
+ {
+  "claim": "限定任务相关来源",
+  "quote": "Our design architecturally limits the agent to only access data from origins that are related to the task at hand",
+  "src": "chrome-agent-sec",
+  "url": "https://security.googleblog.com/2025/12/architecting-security-for-agentic.html"
+ },
+ {
+  "claim": "来源限制最初是简化版",
+  "quote": "We’ve initially implemented a simpler version of origin gating that just tracks the read-writeable set.",
+  "src": "chrome-agent-sec",
+  "url": "https://security.googleblog.com/2025/12/architecting-security-for-agentic.html"
+ },
+ {
+  "claim": "付款发消息前请求许可",
+  "quote": "before any sensitive web actions like completing a purchase or payment, sending messages, or other consequential actions, the agent will try to pause",
+  "src": "chrome-agent-sec",
+  "url": "https://security.googleblog.com/2025/12/architecting-security-for-agentic.html"
+ },
+ {
+  "claim": "检测器拦不住所有",
+  "quote": "While it cannot flag everything that might influence the model with malicious intent",
+  "src": "chrome-agent-sec",
+  "url": "https://security.googleblog.com/2025/12/architecting-security-for-agentic.html"
+ },
+ {
+  "claim": "CNBC 2026 年 11 月：Walmart、Sephora 开放；Amazon、eBay、United、Kohl's 限制或拦截",
+  "quote": "some major retailers, such as Walmart and Sephora, have opened up their sites to agents, companies including Amazon, eBay, United Airlines and Kohl's limit what actions agents can take",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "Coach、Gap 让看不让结账",
+  "quote": "Retailers such as Coach and Gap allow AI bots to browse but not check out",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "9 月拦下 Muse",
+  "quote": "In September, the company also blocked Meta's Muse from shopping on its platform",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "起诉 Perplexity，指控隐瞒 Comet",
+  "quote": "Amazon sued Perplexity, accusing the startup of concealing its Comet agent",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "结账登录和验证码卡住",
+  "quote": "They often fumble through webpages and get stumped by login requirements at checkout.",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "Best Buy 视同本人操作",
+  "quote": "Best Buy says it views those transactions \"as if you performed them yourself.\"",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ }
+]

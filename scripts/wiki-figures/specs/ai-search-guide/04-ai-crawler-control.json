@@ -1,0 +1,14 @@
+{
+ "three-kinds": {"type":"compare","title":"先看用途，再决定放不放","caption":"三类访问分开设置","cards":[
+  {"title":"训练","text":"收集内容，可能用于训练模型","points":["如 GPTBot、ClaudeBot","可单独拒绝"]},
+  {"title":"搜索索引","text":"让网页能出现在搜索答案里","points":["如 OAI-SearchBot","拦了会少露出"]},
+  {"title":"用户临时访问","text":"有人提问时现场打开网页","points":["如 Claude-User","部分可能不按 robots.txt"]}]},
+ "user-fetch": {"type":"tabs","title":"用户触发的访问，各家说法不同","caption":"点开看官方怎么写","tabs":[
+  {"tab":"OpenAI","title":"ChatGPT-User","text":"由用户动作发起。","points":["robots.txt 规则可能不适用","不决定能否出现在搜索"]},
+  {"tab":"Claude","title":"Claude-User","text":"用户向 Claude 提问时访问网站。","points":["可以用 robots.txt 控制","屏蔽后可能降低可见度"]},
+  {"tab":"Perplexity","title":"Perplexity-User","text":"回答提问时可能访问并附链接。","points":["一般忽略 robots.txt","要强制拦需在防火墙做"]}]},
+ "layers": {"type":"layers","title":"三层防线，强度不一样","caption":"从表达意愿到真正强制","layers":[
+  {"title":"robots.txt","text":"声明哪些可以抓，靠对方遵守","tag":"约定"},
+  {"title":"CDN 或 WAF","text":"按身份和 IP 段放行或拦截","tag":"强制"},
+  {"title":"登录验证","text":"私密内容不公开给任何匿名访问","tag":"最稳"}]}
+}

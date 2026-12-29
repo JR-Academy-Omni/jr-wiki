@@ -1,0 +1,224 @@
+[
+ {
+  "claim": "许可证写明软件及输出按现状提供、不做保证",
+  "quote": "THE SOFTWARE AND ANY OUTPUT AND RESULTS THEREFROM ARE PROVIDED ON AN \"AS IS\" BASIS, WITHOUT WARRANTY OF ANY KIND",
+  "src": "glm54-lic",
+  "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE"
+ },
+ {
+  "claim": "OSI 定义要求可为任何目的使用、不用另行申请",
+  "quote": "Use the system for any purpose and without having to ask for permission.",
+  "src": "osaid",
+  "url": "https://opensource.org/ai/open-source-ai-definition"
+ },
+ {
+  "claim": "Apache 2.0 版权许可永久、全球、免版税、不可撤销",
+  "quote": "perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license",
+  "src": "gemma-apache",
+  "url": "https://ai.google.dev/gemma/apache_2"
+ },
+ {
+  "claim": "Apache 2.0 含专利许可",
+  "quote": "Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You",
+  "src": "qwen4-lic",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/LICENSE"
+ },
+ {
+  "claim": "Apache 2.0 再分发须附许可证并标记改动",
+  "quote": "You must give any other recipients of the Work or Derivative Works a copy of this License; and",
+  "src": "gemma-apache",
+  "url": "https://ai.google.dev/gemma/apache_2"
+ },
+ {
+  "claim": "Apache 2.0：发起专利诉讼主张作品侵权，专利许可终止",
+  "quote": "shall terminate as of the date such litigation is filed",
+  "src": "gemma-apache",
+  "url": "https://ai.google.dev/gemma/apache_2"
+ },
+ {
+  "claim": "Qwen Community License 版本号 1.0",
+  "quote": "Qwen Community License 1.0",
+  "src": "qwen38-lic",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/LICENSE"
+ },
+ {
+  "claim": "收入门槛按被许可方及关联方合计",
+  "quote": "the aggregate revenue of the Licensee and its affiliates exceeds 1 billion US dollars",
+  "src": "glm54-lic",
+  "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE"
+ },
+ {
+  "claim": "DeepSeek-V4.1-Flash-1214 仓库和权重用 MIT",
+  "quote": "This repository and the model weights are licensed under the [MIT License](LICENSE).",
+  "src": "ds41",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss 用 Apache 2.0",
+  "quote": "Permissive Apache 2.0 license",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen4-35B-A3B 用 Apache 2.0",
+  "quote": "license: apache-2.0",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "GLM-5.4：MaaS 且连续 12 个月总收入超 10 亿美元须通过安全审查",
+  "quote": "exceeds 1 billion US dollars (or the equivalent in other currencies) in total over any consecutive 12 months, the Licensee must pass Z.AI's security review",
+  "src": "glm54-lic",
+  "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE"
+ },
+ {
+  "claim": "GLM 定义里嵌入功能的终端产品不算 MaaS",
+  "quote": "This does not include (a) end-user products with model capabilities solely embedded within specific features or harnesses",
+  "src": "glm54-lic",
+  "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE"
+ },
+ {
+  "claim": "Kimi：MaaS 且 12 个月收入超 2000 万美元须另签协议",
+  "quote": "exceeds 20 million US dollars (or the equivalent in other currencies) in total over any consecutive 12 months, the Licensee must enter into a separate agreement with Moonshot AI",
+  "src": "kimi31-lic",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE"
+ },
+ {
+  "claim": "月活超 1 亿或月收入超 2000 万美元须标 Kimi K3.1-Pro",
+  "quote": "more than 100 million monthly active users, or more than 20 million US dollars (or equivalent in other currencies) in monthly revenue, \"Kimi K3.1-Pro\" must be prominently displayed",
+  "src": "kimi31-lic",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE"
+ },
+ {
+  "claim": "内部使用和官方或认证伙伴渠道豁免",
+  "quote": "do not apply to: (a) internal use of the Software",
+  "src": "kimi31-lic",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE"
+ },
+ {
+  "claim": "Qwen Community License：MaaS 或 AI Work Assistant 业务商用前另取许可",
+  "quote": "conducts a Model as a Service or AI Work Assistant business, the licensee shall obtain a separate license from Qwen",
+  "src": "qwen38-lic",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/LICENSE"
+ },
+ {
+  "claim": "月活超 1 亿或月收入超 2000 万美元须标模型名",
+  "quote": "more than 100,000,000 monthly active users or US$ 20,000,000 (or equivalent in other currencies) monthly revenue, respective model name must be prominently displayed",
+  "src": "qwen38-lic",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/LICENSE"
+ },
+ {
+  "claim": "AI Work Assistant 指主打编程或办公效率的独立 AI 产品",
+  "quote": "means an independent AI-powered product primarily designed for AI-assisted coding or office productivity",
+  "src": "qwen38-lic",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/LICENSE"
+ },
+ {
+  "claim": "Tencent Hy License 从 Apache 2.0 改来但不是 Apache",
+  "quote": "This License is not the Apache License, Version 2.0",
+  "src": "hy41-lic",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+ },
+ {
+  "claim": "Hy：12 个月收入超 5000 万美元",
+  "quote": "US$50 million (or the equivalent in other currencies) in any consecutive 12-month period",
+  "src": "hy41-lic",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+ },
+ {
+  "claim": "Hy：产品月活超 1 亿须另取许可",
+  "quote": "product or service provided by You that has more than 100 million monthly active users",
+  "src": "hy41-lic",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+ },
+ {
+  "claim": "Hy：纯内部使用不适用",
+  "quote": "Section 10.2 does not apply to Your use of the Work or any Derivative Works solely for internal purposes",
+  "src": "hy41-lic",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+ },
+ {
+  "claim": "Hy：蒸馏版本算衍生作品",
+  "quote": "Derivative Works include any fine-tuned, quantized, distilled, merged, pruned, or otherwise modified versions of the model weights.",
+  "src": "hy41-lic",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+ },
+ {
+  "claim": "MNPL 只限非生产环境的测试、研究、个人或评估",
+  "quote": "for testing, research, Personal, or evaluation purposes in Non-Production Environments",
+  "src": "mistral-lic",
+  "url": "https://mistral.ai/static/licenses/MNPL-0.1.md"
+ },
+ {
+  "claim": "商业活动中提供模型收不收费都不行",
+  "quote": "you shall not supply the Mistral Models or Derivatives in the course of a commercial activity, whether in return for payment or free of charge",
+  "src": "mistral-lic",
+  "url": "https://mistral.ai/static/licenses/MNPL-0.1.md"
+ },
+ {
+  "claim": "公司员工日常工作使用不算个人使用",
+  "quote": "Personal use of a Model or a Derivative does not include any usage by individuals employed in companies in the context of their daily tasks",
+  "src": "mistral-lic",
+  "url": "https://mistral.ai/static/licenses/MNPL-0.1.md"
+ },
+ {
+  "claim": "MNPL 输出不算衍生品",
+  "quote": "For the avoidance of doubt, Outputs are not considered as Derivatives under this Agreement.",
+  "src": "mistral-lic",
+  "url": "https://mistral.ai/static/licenses/MNPL-0.1.md"
+ },
+ {
+  "claim": "MNPL 适用法国法",
+  "quote": "This Agreement will be governed by the laws of France",
+  "src": "mistral-lic",
+  "url": "https://mistral.ai/static/licenses/MNPL-0.1.md"
+ },
+ {
+  "claim": "Mistral 5 Nano Preview：修改版 MIT，MaaS 或年收入超 10 亿美元组织须另签",
+  "quote": "a modified version of the MIT license for commercial and non-commercial use. Operating a Model-as-a-Service business or use by organizations with annual revenue above $1B",
+  "src": "nemochonk",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen3.8-27B 标 Apache 2.0",
+  "quote": "license: apache-2.0",
+  "src": "qwen38-27",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 另看 Gemma 4 许可；Gemma Terms 适用于附录所列模型",
+  "quote": "The terms below apply to Gemma models listed in the Appendix at bottom of this page. For Gemma 4 terms, see the Gemma 4 license.",
+  "src": "gemma-terms",
+  "url": "https://ai.google.dev/gemma/terms"
+ },
+ {
+  "claim": "Gemma 4 用 Apache 2.0",
+  "quote": "<b>License</b>: <a href=\"https://ai.google.dev/gemma/docs/gemma_4_license\" target=\"_blank\">Apache 2.0</a>",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma Terms 带禁止用途政策",
+  "quote": "for the restricted uses set forth in the Gemma Prohibited Use Policy",
+  "src": "gemma-terms",
+  "url": "https://ai.google.dev/gemma/terms"
+ },
+ {
+  "claim": "违约时 Google 可终止，须删除模型和衍生品",
+  "quote": "Upon termination of this Agreement, you must delete and cease use and Distribution of all copies of Gemma and Model Derivatives",
+  "src": "gemma-terms",
+  "url": "https://ai.google.dev/gemma/terms"
+ },
+ {
+  "claim": "用 Gemma 合成数据训练别的模型算模型衍生品",
+  "quote": "methods based on the generation of synthetic data Outputs by Gemma for training that model",
+  "src": "gemma-terms",
+  "url": "https://ai.google.dev/gemma/terms"
+ },
+ {
+  "claim": "Gemma Terms 适用加州法律",
+  "quote": "This Agreement will be governed by the laws of the State of California",
+  "src": "gemma-terms",
+  "url": "https://ai.google.dev/gemma/terms"
+ }
+]

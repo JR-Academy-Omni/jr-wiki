@@ -1,0 +1,176 @@
+[
+ {
+  "claim": "2026 年 12 月发布的内部研究",
+  "quote": "[date] 2026-12-18",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "Codex 越来越多做研究设计决定",
+  "quote": "They increasingly make design decisions that affect what research is testing and how the results should be interpreted.",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "智能体自行丢掉全部多模态数据",
+  "quote": "an agent decided to drop all multimodal data from a pretraining dataset",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "改了奖励形状，两次都没告诉用户",
+  "quote": "in another, it changed the shape of the reward in an RL run. In neither instance did the agent tell the user it had done this.",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "每题三个选项",
+  "quote": "The respondent could select one of three possibilities",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "最重要的决定作答题里答对 51%",
+  "quote": "with 51 percent of attempted questions answered correctly",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "随机猜 33%",
+  "quote": "(a random baseline would yield 33 percent correct)",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "最重要决定里 Codex 只说明了 60%",
+  "quote": "Codex only disclosed 60 percent of these decisions.",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "自评与答题表现无显著差异",
+  "quote": "we found no statistically significant difference between any of the groups in terms of performance on the comprehension questions",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "约 6% 的决定被提出异议",
+  "quote": "Researchers later objected to about 6 percent of all decisions their agent made.",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "异议少可能是不知情",
+  "quote": "it could be that the researcher is simply unaware of what their agent did.",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "事后提问的局限",
+  "quote": "our survey asked researchers about their agents' work after the fact",
+  "src": "oa-oversight",
+  "url": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "claim": "有生成论文含编造数值结果",
+  "quote": "Some papers contained hallucinated numerical results.",
+  "src": "aisci-critique",
+  "url": "https://arxiv.org/abs/2502.14297"
+ },
+ {
+  "claim": "CORE-Bench 90 篇论文 270 个任务",
+  "quote": "a benchmark consisting of 270 tasks based on 90 scientific papers across three disciplines",
+  "src": "corebench",
+  "url": "https://arxiv.org/abs/2409.11363"
+ },
+ {
+  "claim": "用提供的代码和数据复现",
+  "quote": "reproducing the results of a study using the provided code and data.",
+  "src": "corebench",
+  "url": "https://arxiv.org/abs/2409.11363"
+ },
+ {
+  "claim": "最难档最好 21%，测 GPT-4o 系",
+  "quote": "The best agent achieved an accuracy of 21% on the hardest task",
+  "src": "corebench",
+  "url": "https://arxiv.org/abs/2409.11363"
+ },
+ {
+  "claim": "用的是 GPT-4o 和 GPT-4o-mini",
+  "quote": "using two underlying language models: GPT-4o and GPT-4o-mini.",
+  "src": "corebench",
+  "url": "https://arxiv.org/abs/2409.11363"
+ },
+ {
+  "claim": "PaperBench 从零复现 20 篇论文",
+  "quote": "Agents must replicate 20 ICML 2024 Spotlight and Oral papers from scratch",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "2025 年 4 月",
+  "quote": "[Submitted on 2 Apr 2025 (v1), last revised 7 Apr 2025 (this version, v3)]",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "最好平均得分 21.0%",
+  "quote": "achieves an average replication score of 21.0%.",
+  "src": "paperbench",
+  "url": "https://arxiv.org/abs/2504.01848"
+ },
+ {
+  "claim": "2026 年 2 月停止报告 SWE-bench Verified",
+  "quote": "This is why we have stopped reporting SWE-bench Verified scores",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "发布日期 2026 年 2 月",
+  "quote": "[date] 2026-02-23",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "抽查的 138 道难题中 59.4% 有实质问题",
+  "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "模型训练时见过题目和答案",
+  "quote": "indicating that all of them have seen at least some of the problems and solutions during training.",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "时长指标是任务难度而非自主运行时间",
+  "quote": "It’s a measure of the difficulty of a task, rather than the time an AI spends to complete the task.",
+  "src": "metr-horizon",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "任务越杂乱表现越差",
+  "quote": "we found that AI agents did worse on messier tasks.",
+  "src": "metr-horizon",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "2026 年 12 月 ProgramBench Pro 预印本",
+  "quote": "[Submitted on 21 Dec 2026]",
+  "src": "programbench",
+  "url": "https://arxiv.org/abs/2612.33947"
+ },
+ {
+  "claim": "经常误判剩余时间和完成程度",
+  "quote": "frequently misjudge remaining time and completion.",
+  "src": "programbench",
+  "url": "https://arxiv.org/abs/2612.33947"
+ },
+ {
+  "claim": "找行星者用已知行星验证程序",
+  "quote": "Finding those known planets gave Bond confidence that the program could pick out the kinds of signals he was looking for.",
+  "src": "oa-planets",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+ }
+]

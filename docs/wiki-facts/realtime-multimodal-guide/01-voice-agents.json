@@ -1,0 +1,164 @@
+[
+ {
+  "claim": "实时语音模型在一个会话里处理语音、推理和工具",
+  "quote": "Speech, reasoning, and tool use in one session",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "实时模型直接处理声音，维持对话状态，能调工具",
+  "quote": "The model works directly with audio, maintains conversation state, and can call tools.",
+  "src": "oa-realtime",
+  "url": "https://developers.openai.com/api/docs/guides/realtime"
+ },
+ {
+  "claim": "Gemini Live API 提供低延迟实时语音",
+  "quote": "The Gemini Live API powers low-latency, real-time voice and video applications",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "串联管线分三段：语音转文字、智能体、文字转语音",
+  "quote": "Your application manages three stages:\n\n1. Speech-to-text\n2. The agent workflow itself\n3. Text-to-speech",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "中间文字可以存、查规则，确认后再念",
+  "quote": "you might store the transcript, run policy checks before the text agent responds, call internal systems, then generate speech only after the workflow reaches an approved answer.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "GPT-Live 全双工，能同时听和说",
+  "quote": "GPT-Live can listen and speak at the same time, a capability called **full duplex**.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "GPT-Live 把推理和工具交给单独后台，用户可继续讲",
+  "quote": "delegates reasoning and tool use to a separate backend. Users can keep talking while backend work runs.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "需要打断、首段声音快、轮流自然的场景用 Realtime API",
+  "quote": "This is the best starting point for voice agents that need barge-in, low first-audio latency, natural turn taking, and realtime tool use.",
+  "src": "oa-realtime",
+  "url": "https://developers.openai.com/api/docs/guides/realtime"
+ },
+ {
+  "claim": "GPT-Live 可沿用现有文字流程",
+  "quote": "You can keep your existing text workflow, including its business logic and tools, and add GPT-Live as the voice interface.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "短期密钥、WebRTC 或 WebSocket",
+  "quote": "The session connects over WebRTC in the browser or WebSocket on the server.",
+  "src": "oa-realtime",
+  "url": "https://developers.openai.com/api/docs/guides/realtime"
+ },
+ {
+  "claim": "服务器对服务器适合电话网关和服务端工具执行",
+  "quote": "suitable for telephony gateways, server-side tool execution, and audio replay pipelines.",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "要核对口头确认和实际完成的动作",
+  "quote": "Verify that spoken confirmations match completed actions.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "权限和业务记录由应用控制，说话行为和业务规则分开写",
+  "quote": "your application controls permissions and business records. Keep speaking behavior in the live model's prompt and business rules in the backend prompt.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "Gemini Live 1 支持自动或手动 VAD",
+  "quote": "Turn-based dialogue, barge-in, auto or manual VAD, Proactive Video",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "GPT-Live-1.2 有 speech_eagerness 参数控制接话快慢",
+  "quote": "Turn it up for faster back-and-forth exchanges, or down to give users more time to pause and think.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "应答语和真正的回答分开计时",
+  "quote": "Measure acknowledgments such as “I'm checking” separately\nfrom the answer the caller needs.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "Gemini Live 1 按 token 计费，Gemini Live Duplex 1 按会话分钟加思考 token",
+  "quote": "Per token\n\n</td>\n<td>\n\nPer minute of session time + thinking tokens",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "延迟看中位数和第 95 百分位",
+  "quote": "compare the median and 95th percentile across\nsimilar calls.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "快了之后检查任务成功率和工具正确性",
+  "quote": "Check whether faster\nresponses also affect task success, tool correctness, or interruptions.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "使用者负责合规：同意、拒接名单、时段、退订、披露",
+  "quote": "including obtaining required consent, honoring applicable do-not-call, time-of-day, and opt-out requirements, and providing required disclosures.",
+  "src": "oa-realtime",
+  "url": "https://developers.openai.com/api/docs/guides/realtime"
+ },
+ {
+  "claim": "Gemini Live Duplex 1 主要针对英文优化",
+  "quote": "Optimized for English with preset voices; performance, consistency, and voice quality in other languages may vary.",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "评测时对话和任务分开看",
+  "quote": "Test both the conversation and the completed task.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "场景要写明预期结果、工具调用和权限",
+  "quote": "Choose representative scenarios with expected outcomes, tool calls, and permissions.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "三步：合成语音单句、真人录音、模拟来电连续多轮",
+  "quote": "Use synthetic speech for controlled, single-turn requests.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "连续多轮测试包括澄清、改需求、打断",
+  "quote": "Test clarification, changing requirements, interruptions, and recovery while conversation and backend work overlap.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "自动分数之外要人听",
+  "quote": "Complement automated scores with human listening to assess pronunciation, naturalness, and whether the conversation feels appropriately paced.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ },
+ {
+  "claim": "保存音频、事件、工具结果和应用状态",
+  "quote": "Save the audio, events, tool results, and application state needed to verify each outcome.",
+  "src": "oa-voice",
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents"
+ }
+]

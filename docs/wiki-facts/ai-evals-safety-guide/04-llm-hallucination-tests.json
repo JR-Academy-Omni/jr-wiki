@@ -1,0 +1,164 @@
+[
+ {
+  "claim": "幻觉指模型自信地生成不真实回答",
+  "quote": "By this we mean instances where a model confidently generates an answer that isn’t true.",
+  "src": "oa-halluc",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "claim": "问生日会给出错误日期",
+  "quote": "When we asked for his birthday, it gave three different dates, likewise all wrong.",
+  "src": "oa-halluc",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "claim": "SimpleQA 判为答对、答错、没作答三类",
+  "quote": "grades the predicted answer as either “correct”, “incorrect”, or “not attempted”.",
+  "src": "simpleqa",
+  "url": "https://openai.com/index/introducing-simpleqa/"
+ },
+ {
+  "claim": "SimpleQA 题目多数要能让 GPT-4o 或 GPT-3.5 产生幻觉",
+  "quote": "most questions had to induce hallucinations from either GPT‑4o or GPT‑3.5.",
+  "src": "simpleqa",
+  "url": "https://openai.com/index/introducing-simpleqa/"
+ },
+ {
+  "claim": "SimpleQA 可不联网测",
+  "quote": "measure the performance of several OpenAI models without browsing",
+  "src": "simpleqa",
+  "url": "https://openai.com/index/introducing-simpleqa/"
+ },
+ {
+  "claim": "Vectara 让模型只用文档信息写摘要",
+  "quote": "asked them to summarize each document, using only the facts presented in the document.",
+  "src": "vectara",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "claim": "用 HHEM 评测摘要中的幻觉",
+  "quote": "Public LLM leaderboard computed using Vectara's Hallucination Evaluation Model, also known as HHEM. This evaluates how often an LLM introduces hallucinations when summarizing a document.",
+  "src": "vectara",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "claim": "照抄原文能拿到零幻觉，Vectara 承认",
+  "quote": "Absolutely as by definition such a model would have no hallucinations and provide a faithful summary. We do not claim to be evaluating summarization quality",
+  "src": "vectara",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "claim": "Vectara 不建议单独使用该指标",
+  "quote": "But we do not recommend using this as a standalone metric.",
+  "src": "vectara",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "claim": "FACTS 四项基准，总分为平均准确率",
+  "quote": "The FACTS Benchmark Suite Score (or FACTS Score) is calculated as the average accuracy of both public and private sets across the four benchmarks.",
+  "src": "facts-gdm",
+  "url": "https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models/"
+ },
+ {
+  "claim": "AA 幻觉率是答错占答错加弃答；100 题例子答对 60、答错 10、没答 30：10/40=25%，全部题目 10%；20 题例子 2/8=25%、2/20=10%",
+  "quote": "Hallucination rate (% incorrect of incorrect/abstentions)",
+  "src": "halluc-aa",
+  "url": "https://artificialanalysis.ai/articles/aa-omniscience-knowledge-hallucination-benchmark"
+ },
+ {
+  "claim": "AA 指数对 +1、错 -1、不答 0",
+  "quote": "+1 for correct, -1 for incorrect where answered, 0 for abstentions where the model did not try to answer",
+  "src": "halluc-aa",
+  "url": "https://artificialanalysis.ai/articles/aa-omniscience-knowledge-hallucination-benchmark"
+ },
+ {
+  "claim": "Muse Glimmer 1.5 拒答 5% 升到 51%，幻觉率 84% 降到 34%",
+  "quote": "It declines to answer 51% of questions, up from 5% for Muse Glimmer, which cuts its hallucination rate from 84% to 34%",
+  "src": "aa-glimmer",
+  "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
+ },
+ {
+  "claim": "Muse Glimmer 1.5 准确率 28% 降到 21%",
+  "quote": "Its AA-Omniscience accuracy falls from 28% to 21%",
+  "src": "aa-glimmer",
+  "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
+ },
+ {
+  "claim": "Gemini Helium 于 2026 年 12 月发布",
+  "quote": "December 18, 2026 Google's new Gemini Helium matches Claude Opus 5.5",
+  "src": "aa-helium",
+  "url": "https://artificialanalysis.ai/articles/gemini-helium"
+ },
+ {
+  "claim": "Google 内部评测：比 Hydrogen 编造声明减少将近一半",
+  "quote": "Compared to Hydrogen in our internal evaluations, it cuts unrequested actions by more than half and fabricated claims nearly in half — flagging unverified details and risky assumptions before editing.",
+  "src": "helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ },
+ {
+  "claim": "AA：xhigh 幻觉率 Hydrogen 8% 升到 18%",
+  "quote": "Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. Helium (xhigh) more than doubles that to 18%",
+  "src": "aa-helium",
+  "url": "https://artificialanalysis.ai/articles/gemini-helium"
+ },
+ {
+  "claim": "准确率 50% 升到 56%",
+  "quote": "in exchange for a 6 point gain in accuracy (56% vs 50%)",
+  "src": "aa-helium",
+  "url": "https://artificialanalysis.ai/articles/gemini-helium"
+ },
+ {
+  "claim": "推算答错占全部题目约 4% 到 8%：8%×(100%-50%)=4%，18%×(100%-56%)≈8%",
+  "quote": "Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%)",
+  "src": "aa-helium",
+  "url": "https://artificialanalysis.ai/articles/gemini-helium"
+ },
+ {
+  "claim": "low 档 30%，minimal 档 59%",
+  "quote": "Helium's hallucination rate rises further at lower effort levels, to 30% at low and 59% at minimal.",
+  "src": "aa-helium",
+  "url": "https://artificialanalysis.ai/articles/gemini-helium"
+ },
+ {
+  "claim": "2025 年 9 月论文：训练和评测奖励猜测",
+  "quote": "language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty",
+  "src": "oa-halluc-arx",
+  "url": "https://arxiv.org/abs/2509.04664"
+ },
+ {
+  "claim": "论文提交于 2025 年 9 月",
+  "quote": "[Submitted on 4 Sep 2025]",
+  "src": "oa-halluc-arx",
+  "url": "https://arxiv.org/abs/2509.04664"
+ },
+ {
+  "claim": "选择题类比：蒙可能得分，空着零分",
+  "quote": "If you do not know the answer but take a wild guess, you might get lucky and be right. Leaving it blank guarantees a zero.",
+  "src": "oa-halluc",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "claim": "建议自信错误罚更重，表达不确定给部分分",
+  "quote": "Penalize confident errors more than you penalize uncertainty, and give partial credit for appropriate expressions of uncertainty.",
+  "src": "oa-halluc",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "claim": "幻觉并非不可避免，模型可以弃答",
+  "quote": "They are not, because language models can abstain when uncertain.",
+  "src": "oa-halluc",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "claim": "仍是根本难题",
+  "quote": "Hallucinations remain a fundamental challenge for all large language models",
+  "src": "oa-halluc",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "claim": "AA-Omniscience 页面标注 v1.1",
+  "quote": "AA-Omniscience v1.1: Knowledge and Hallucination Benchmark",
+  "src": "aa-omni",
+  "url": "https://artificialanalysis.ai/evaluations/omniscience"
+ }
+]

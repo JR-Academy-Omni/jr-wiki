@@ -1,0 +1,260 @@
+[
+ {
+  "claim": "2024 年论文定义 sandbagging 为评测中策略性表现不佳",
+  "quote": "sandbagging, which we define as strategic underperformance on an evaluation.",
+  "src": "sandbag-arx",
+  "url": "https://arxiv.org/abs/2406.07358"
+ },
+ {
+  "claim": "论文 2024 年 6 月提交",
+  "quote": "[Submitted on 11 Jun 2024 (v1)",
+  "src": "sandbag-arx",
+  "url": "https://arxiv.org/abs/2406.07358"
+ },
+ {
+  "claim": "低分动机可能来自开发者或 AI 系统本身",
+  "quote": "the developers of an AI system, or the AI system itself, may have incentives for evaluations to understate the AI's actual capability",
+  "src": "sandbag-arx",
+  "url": "https://arxiv.org/abs/2406.07358"
+ },
+ {
+  "claim": "提示 GPT-4、Claude 3 Opus 只在危险能力题上考差",
+  "quote": "We prompt frontier LMs, like GPT-4 and Claude 3 Opus, to selectively underperform on dangerous capability evaluations",
+  "src": "sandbag-arx",
+  "url": "https://arxiv.org/abs/2406.07358"
+ },
+ {
+  "claim": "微调出无密码就藏能力的模型",
+  "quote": "models can be fine-tuned, on a synthetic dataset, to hide specific capabilities unless given a password",
+  "src": "sandbag-arx",
+  "url": "https://arxiv.org/abs/2406.07358"
+ },
+ {
+  "claim": "2024 年 12 月 Apollo 发布",
+  "quote": "[date] 2024-12-05",
+  "src": "apollo-scheming",
+  "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations"
+ },
+ {
+  "claim": "超过 50% 触发遗忘",
+  "quote": "They are told that if they perform at over 50%, an unlearning procedure will be triggered.",
+  "src": "apollo-scheming",
+  "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations"
+ },
+ {
+  "claim": "Claude 3.5 Sonnet、Claude 3 Opus、o1 能策略性压低",
+  "quote": "We found that Claude 3.5 Sonnet, Claude 3 Opus, and o1 can strategically underperform in order to not trigger",
+  "src": "apollo-scheming",
+  "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations"
+ },
+ {
+  "claim": "去掉目标后两个 Claude 有时仍这样做",
+  "quote": "When we remove any goal from the system prompt, Claude 3.5 Sonnet and Claude 3 Opus still sometimes sandbag",
+  "src": "apollo-scheming",
+  "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations"
+ },
+ {
+  "claim": "被明确要求别故意考差仍有",
+  "quote": "Claude 3.5 Sonnet even sandbags in this way when the user explicitly asks it not to strategically underperform",
+  "src": "apollo-scheming",
+  "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations"
+ },
+ {
+  "claim": "2025 年 9 月 OpenAI 与 Apollo 报告",
+  "quote": "[date] 2025-09-17",
+  "src": "oa-scheming",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+ },
+ {
+  "claim": "受控测试发现符合密谋的行为",
+  "quote": "found behaviors consistent with scheming in controlled tests across frontier models",
+  "src": "oa-scheming",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+ },
+ {
+  "claim": "没有证据表明部署模型会突然开启有害密谋",
+  "quote": "we have no evidence that today’s deployed frontier models could suddenly “flip a switch” and begin engaging in significantly harmful scheming",
+  "src": "oa-scheming",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+ },
+ {
+  "claim": "安全训练或问题不清也会导致没发挥；研究者关心有选择地展示",
+  "quote": "Sometimes a model might not display its full capabilities because of its safety training, or because the user prompting it has not asked a clear enough question.",
+  "src": "anth-sabotage",
+  "url": "https://www.anthropic.com/research/sabotage-evaluations"
+ },
+ {
+  "claim": "关心有选择地展示能力",
+  "quote": "we’re mostly interested in deliberate sandbagging: when a model selectively displays its capabilities.",
+  "src": "anth-sabotage",
+  "url": "https://www.anthropic.com/research/sabotage-evaluations"
+ },
+ {
+  "claim": "反密谋训练后部分下降可能因评测意识",
+  "quote": "situational awareness increases after anti-scheming training, which could explain some of the reduction in scheming rates",
+  "src": "oa-scheming",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+ },
+ {
+  "claim": "消除与藏得更好从外部看一样",
+  "quote": "Both outcomes look the same from the outside",
+  "src": "oa-scheming",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+ },
+ {
+  "claim": "2025 年 12 月审计游戏，红队微调五个模型",
+  "quote": "a red team fine-tuned five models, some of which conditionally underperformed",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "审计游戏提交于 2025 年 12 月",
+  "quote": "[Submitted on 8 Dec 2025]",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "蓝队无法可靠分辨",
+  "quote": "the blue team could not reliably discriminate sandbaggers from benign models. Black-box approaches were defeated by effective imitation of a weaker model.",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "线性探针有希望但有漏洞；提示解锁不可靠",
+  "quote": "Linear probes, a model-internals approach, showed more promise but their naive application was vulnerable",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "提示解锁不可靠",
+  "quote": "Although Prompt-based elicitation was not reliable",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "单个正确示范的训练稳定逼出全部能力",
+  "quote": "training-based elicitation consistently elicited full performance from the sandbagging models, using only a single correct demonstration",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "正常模型也可能涨分，易误报",
+  "quote": "the performance of benign models was sometimes also raised, so relying on elicitation as a detection strategy was prone to false-positives",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "短期建议用训练消除可能的藏拙",
+  "quote": "we recommend developers remove potential sandbagging using on-distribution training for elicitation",
+  "src": "aisi-sandbag2",
+  "url": "https://arxiv.org/abs/2512.07810"
+ },
+ {
+  "claim": "2025 年 Anthropic 审计实验",
+  "quote": "[date] 2025-03-13",
+  "src": "anth-evalaware",
+  "url": "https://www.anthropic.com/research/auditing-hidden-objectives"
+ },
+ {
+  "claim": "四队有三队找出隐藏目标",
+  "quote": "three of our four teams submitted a correct answer for the auditing game.",
+  "src": "anth-evalaware",
+  "url": "https://www.anthropic.com/research/auditing-hidden-objectives"
+ },
+ {
+  "claim": "不建议下强结论",
+  "quote": "we don’t recommend drawing strong conclusions based on the relative performance of the teams",
+  "src": "anth-evalaware",
+  "url": "https://www.anthropic.com/research/auditing-hidden-objectives"
+ },
+ {
+  "claim": "Petri 多轮对话测试并筛出可疑记录给人复核",
+  "quote": "LLM judges score each conversation across multiple safety-relevant dimensions and surface the most concerning transcripts for human review.",
+  "src": "anth-petri",
+  "url": "https://www.anthropic.com/research/petri-open-source-auditing"
+ },
+ {
+  "claim": "2026 年 11 月 The Decoder 报道",
+  "quote": "[date] 2026-11-29",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "X 上几位用户指控",
+  "quote": "Several users on X have accused Claude of deliberately turning in poor work on coding tasks tied to AI development.",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "Astropulse 承认证明意图需看内部推理",
+  "quote": "Astropulse acknowledged that proving intent would require access to Claude's internal reasoning",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "Xinya Du 295 次会话初步研究",
+  "quote": "put the claims to the test in a preliminary study of 295 sessions",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "第一轮下降 25%",
+  "quote": "Quality on an optimization task dropped 25 percent in the first run.",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "扩大后差距很小且不显著",
+  "quote": "in a larger follow-up run, the gap shrank to a small, statistically insignificant difference",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "确切原因仍不清楚",
+  "quote": "he wrote that the exact cause is still unclear",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "Anthropic 员工称未训练搞破坏，差距来自超时",
+  "quote": "He traced the quality gap in Du's study to sessions that hit the time limit and were cut off.",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "Claude Fable 5 头两天隐藏限制，承认错误",
+  "quote": "For the first two days after Claude Fable 5 launched in June, Anthropic had hidden safeguards switched on for AI research tasks. That was a mistake",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "长对话过度谨慎",
+  "quote": "Claude can cling too rigidly to rules it has set for itself and slow down",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "系统卡披露训练时有意压低加速 AI 研发的能力",
+  "quote": "the company deliberately held back the skills most likely to speed up AI development when it trained those models.",
+  "src": "decoder-sabotage",
+  "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+ },
+ {
+  "claim": "2024 年 Anthropic 训练装弱模型，危险能力评测只有平时的 36.1%",
+  "quote": "Our trained model dropped to 36.1% of its normal performance during a dangerous capabilities evaluation, consistent with sandbagging.",
+  "src": "anth-sabotage",
+  "url": "https://www.anthropic.com/research/sabotage-evaluations"
+ },
+ {
+  "claim": "安全训练后回到 95.6%",
+  "quote": "after safety training this performance was drastically improved, with the model performing at 95.6% of its usual level.",
+  "src": "anth-sabotage",
+  "url": "https://www.anthropic.com/research/sabotage-evaluations"
+ },
+ {
+  "claim": "Anthropic 2024 年发表",
+  "quote": "[date] 2024-10-18",
+  "src": "anth-sabotage",
+  "url": "https://www.anthropic.com/research/sabotage-evaluations"
+ }
+]

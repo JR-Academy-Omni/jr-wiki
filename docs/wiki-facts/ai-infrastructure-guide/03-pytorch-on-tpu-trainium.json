@@ -1,0 +1,224 @@
+[
+ {
+  "claim": "CUDA 包含库、调试工具、编译器、运行时",
+  "quote": "The toolkit includes GPU-accelerated libraries, debugging and optimization tools, a C++ compiler, and a runtime library",
+  "src": "cuda",
+  "url": "https://developer.nvidia.com/cuda"
+ },
+ {
+  "claim": "ROCm 是开放软件栈，含运行时、编译器、数学库",
+  "quote": "ROCm is the AMD open software stack for GPU‑accelerated computing. It provides the tools needed to program AMD GPUs",
+  "src": "rocm",
+  "url": "https://rocm.docs.amd.com/en/latest/what-is-rocm.html"
+ },
+ {
+  "claim": "ROCm 生态有 PyTorch",
+  "quote": "The wider ROCm ecosystem includes ROCm‑enabled HPC applications and deep learning frameworks such as PyTorch",
+  "src": "rocm",
+  "url": "https://rocm.docs.amd.com/en/latest/what-is-rocm.html"
+ },
+ {
+  "claim": "TorchTPU 是 Google 与 Meta 合作的开源后端",
+  "quote": "TorchTPU is an open source collaboration between Google and Meta that introduces a native and principled PyTorch backend for Google TPUs",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "2026 年 10 月宣布开源",
+  "quote": "[date] 2026-10-21",
+  "src": "torchtpu-g",
+  "url": "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus"
+ },
+ {
+  "claim": "积极开发中，已用于部分大客户生产",
+  "quote": "TorchTPU is in active development, it is used in production for both inference and training workloads for some of the largest Google Cloud customers",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "导入 PyTorch 时自动加载，改动很小",
+  "quote": "When the user imports PyTorch on a TPU machine where TorchTPU wheel is installed, running the PyTorch code on TPU involves only trivial changes",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "设备 tpu、进程组后端 tpu_dist",
+  "quote": "device = torch.device(\"tpu\") dist.init_process_group(backend=\"tpu_dist\")",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "torch.compile backend=tpu",
+  "quote": "compiled_model = torch.compile(model, backend=\"tpu\")",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "eager 和 torch.compile",
+  "quote": "TorchTPU lets you debug your models with eager mode, then transition to production-level performance via torch.compile",
+  "src": "torchtpu-g",
+  "url": "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus"
+ },
+ {
+  "claim": "PyTorch/XLA 2020 年推出",
+  "quote": "In 2020, Google introduced the first compiled version of PyTorch for TPU, PyTorch/XLA, based on Lazy Tensors",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "PyTorch/XLA 的痛点",
+  "quote": "PyTorch/XLA required intrusive source-code modifications to explicitly define compilable regions, suffered from severe compile-time latency, lacked support for PyTorch’s native imperative",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "改一行能跑但拿不到最好性能",
+  "quote": "One cannot achieve peak TPU performance with that simple change, since a model’s shapes, sharding and ops may be skewed toward a GPU architecture",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "TorchNeuron 2026 年 10 月 20 日起公开测试，pip install torch-neuronx",
+  "quote": "Starting Oct. 20, 2026, TorchNeuron will be available as a public beta. Researchers and developers will be able to install with pip install torch-neuronx",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "AWS 文档标注 Beta",
+  "quote": "TorchNeuron is currently in Beta",
+  "src": "neuron-docs",
+  "url": "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/"
+ },
+ {
+  "claim": "支持 Trn2、Trn3",
+  "quote": "Neuron now supports native PyTorch on Trn2 and Trn3 platforms with TorchNeuron",
+  "src": "neuron-docs",
+  "url": "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/"
+ },
+ {
+  "claim": "neuron 设备与默认编译后端",
+  "quote": "torch.compiler.set_default_backend(\"neuron\") # call once, before any compile model = MyModel().to('neuron')",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "走官方扩展接口，标准 API 可用",
+  "quote": "TorchNeuron registers Trainium through PrivateUse1, PyTorch’s official extension point for custom hardware, so the standard APIs work as written",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "NKI 用于自定义算子",
+  "quote": "lets researchers and developers develop, optimize, and execute custom operators for both eager and torch.compile",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "TPU 自定义内核用 JAX/Pallas 和 Helion",
+  "quote": "Added ability to author custom kernels via JAX/Pallas and via Helion DSL",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "TPU 可用现成算子库 Tokamax",
+  "quote": "a library of high-performance TPU kernels, now available for seamless interoperability with PyTorch",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "XLA 传统上要静态形状；常见做法是补齐",
+  "quote": "XLA traditionally operates on static shapes to generate optimized hardware layouts and fused kernels",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "动态形状支持开发中",
+  "quote": "active development is ongoing to natively support dynamic shapes via XLA Bounded Dynamism in TorchTPU",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "TorchNeuron 首版不支持稀疏张量、动态与符号形状",
+  "quote": "Features TorchNeuron explicitly chose not to support in the first release as customers didn’t request them: composite-operator compliance, sparse tensors and sparse ops",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "首版不支持动态和符号形状",
+  "quote": "bilinear/bicubic up sample, and dynamic and symbolic shapes",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "默认精度：GPU 对照纯 FP32，TorchTPU medium",
+  "quote": "| Default Precision Mode | highest (pure FP32) | medium (Precision.DEFAULT) |",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "medium 模式 bf16 乘、fp32 累加",
+  "quote": "Uses lower precision for multiplication (converting inputs to native BF16 for the MXU), while accumulation is performed in FP32",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "部分算子没有原生实现",
+  "quote": "Operators without a native Neuron lowering at this point",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "DeferAndFuse 可比逐个执行快 50% 或更多并降内存峰值",
+  "quote": "can be 50% or more faster than Strict Eager while reducing peak HBM memory",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "Transformers v5 传 device_map=tpu",
+  "quote": "In Transformers v5, deploying models to TPUs is now as simple as passing device_map=\"tpu\"",
+  "src": "torchtpu-g",
+  "url": "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus"
+ },
+ {
+  "claim": "TorchTPU 支持 vLLM、SGLang 等",
+  "quote": "You can now train, serve, and deploy models on TPUs using the tools you already rely on, including vLLM, SGLang",
+  "src": "torchtpu-g",
+  "url": "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus"
+ },
+ {
+  "claim": "eager 下控制流、打印、断点可用",
+  "quote": "Eager runs operations immediately, so Python control flow, prints, and breakpoints all work with no compile or trace step",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "adaptive eager 实验性",
+  "quote": "We are also introducing adaptive eager mode (experimental)",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "编译缓存",
+  "quote": "TorchTPU employs a Compilation Cache to avoid unnecessary XLA compilations",
+  "src": "torchtpu",
+  "url": "https://pytorch.org/blog/introducing-torchtpu/"
+ },
+ {
+  "claim": "torch.profiler 与 Neuron Explorer 跳到源码行",
+  "quote": "users can trace execution across framework, runtime, and device, jump from any event to the exact source line",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "错误在下一个同步点才抛出",
+  "quote": "An error surfaces at the next synchronization point rather than at the operation that caused it",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ },
+ {
+  "claim": "算子可能退回 CPU",
+  "quote": "which operators executed on the device versus fell back to CPU",
+  "src": "torchneuron",
+  "url": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+ }
+]

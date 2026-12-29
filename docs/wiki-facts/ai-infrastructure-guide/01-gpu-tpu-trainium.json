@@ -1,0 +1,182 @@
+[
+ {
+  "claim": "AI 模型计算大头是矩阵乘法",
+  "quote": "A deep learning model is effectively a bunch of matrix multiplications, each composed of floating-point multiplication and addition",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "计算耗时受算得快和搬得快限制",
+  "quote": "how fast our computer can do math (OPs/second), the bandwidth available for moving data around (bytes/second)",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "快速原型、要灵活性时用 CPU",
+  "quote": "Quick prototyping that requires maximum flexibility - Simple models that don't take long to train",
+  "src": "tpu-docs",
+  "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+ },
+ {
+  "claim": "GPU 起源于游戏渲染，越来越像矩阵乘法机器",
+  "quote": "GPUs started out rendering video games, but since deep learning took off in the 2010s, they’ve started acting more and more like dedicated matrix multiplication machines",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "H100 有 132 个 SM",
+  "quote": "a modern GPU has more than 100 SMs (132 on an H100)",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "H100 Tensor Core 约 990 TFLOP/s，CUDA 核心约 66",
+  "quote": "on an H100, we have 990 bf16 TC TFLOP/s compared to just 66 TFLOPs/s from the CUDA cores",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "TPU 有 1 到 2 个大 Tensor Core",
+  "quote": "TPUs have 1-2 big Tensor Cores, while GPUs have hundreds of small SMs",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "TPU 便宜简单但更依赖编译器",
+  "quote": "makes TPUs much cheaper to build and simpler to understand, but it also puts more burden on the compiler",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "TPU 代码经过 XLA 编译",
+  "quote": "Code that runs on TPUs must be compiled by the accelerated linear algebra (XLA) compiler",
+  "src": "tpu-docs",
+  "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+ },
+ {
+  "claim": "GPU 更常直接能跑",
+  "quote": "GPUs much more often “just work” when applied to new tasks and lean far less on a good compiler than TPUs do",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "Trainium 第四代，训练和推理",
+  "quote": "AWS Trainium is a family of purpose-built AI chips designed to deliver high performance and the best economics for AI workloads. Now in its fourth generation",
+  "src": "trainium",
+  "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
+ },
+ {
+  "claim": "核心专心计算，专门引擎搬数据",
+  "quote": "Its memory hierarchy keeps data ready for every core, and dedicated engines handle data movement",
+  "src": "trainium",
+  "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
+ },
+ {
+  "claim": "Neuron 支持 PyTorch、JAX、vLLM",
+  "quote": "enables developers to build, deploy and explore natively with PyTorch and JAX frameworks and with ML libraries such as HuggingFace, vLLM",
+  "src": "neuron",
+  "url": "https://aws.amazon.com/ai/machine-learning/neuron/"
+ },
+ {
+  "claim": "H100 约 9.89e14，TPU v6e 约 9.18e14",
+  "quote": "an NVIDIA H100 can perform about 9.89e14 bfloat16",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "TPU v6e 9.18e14",
+  "quote": "FLOPs/s while a TPU v6e can perform 9.18e14 FLOPs/s",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "H100 带宽 3.35TB/s，TPU v6e 1.6TB/s",
+  "quote": "On an H100, this is about 3.35TB/s and on TPU v6e this is about 1.6TB/s",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "B200 带宽 8TB/s",
+  "quote": "memory bandwidth, and is about 3.35TB/s on H100 and 8TB/s on B200",
+  "src": "scalinggpu",
+  "url": "https://jax-ml.github.io/scaling-book/gpus/"
+ },
+ {
+  "claim": "TPU7x 带宽约 7TB/s",
+  "quote": "is known as “HBM bandwidth” (around 7TB/sec for TPU7x)",
+  "src": "scalingtpu",
+  "url": "https://jax-ml.github.io/scaling-book/tpus/"
+ },
+ {
+  "claim": "Trainium2 带宽 2.9 TB/s",
+  "quote": "667 FP16 TFLOPs and 96GB of HBM with 2.9 TB/s of bandwidth",
+  "src": "trainium",
+  "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
+ },
+ {
+  "claim": "TPU7x 内存 7.4e12 字节/秒",
+  "quote": "7.4e12 bytes/s (7380 GB/s) of HBM bandwidth per chip",
+  "src": "scalingtpu",
+  "url": "https://jax-ml.github.io/scaling-book/tpus/"
+ },
+ {
+  "claim": "芯片间 5.4e11，差十几倍（7.4e12/5.4e11≈14）",
+  "quote": "or 5.4e11 bytes/s (540 GB/s) per chip across all 3 axes",
+  "src": "scalingtpu",
+  "url": "https://jax-ml.github.io/scaling-book/tpus/"
+ },
+ {
+  "claim": "2026 年 4 月发布第八代 TPU",
+  "quote": "[date] 2026-04-22",
+  "src": "tpu8",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+ },
+ {
+  "claim": "Google 称 TPU 8i 每美元性能好 80%",
+  "quote": "These innovations deliver 80% better performance-per-dollar compared to the previous generation",
+  "src": "tpu8",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+ },
+ {
+  "claim": "NVIDIA 称 Rubin 推理 token 成本最多降到十分之一",
+  "quote": "up to 10x reduction in inference token cost and 4x reduction in number of GPUs to train MoE models, compared with the NVIDIA Blackwell platform",
+  "src": "nv-rubin",
+  "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer"
+ },
+ {
+  "claim": "AMD 称 MI455X 432GB、23.3 TB/s",
+  "quote": "with 432 GB HBM4 of memory and up to 23.3 TB/s bandwidth",
+  "src": "amd-mi",
+  "url": "https://www.amd.com/en/products/accelerators/instinct/mi400.html"
+ },
+ {
+  "claim": "TPU 适合矩阵为主、训练几周几个月、大批量",
+  "quote": "Models that train for weeks or months - Large models with large effective batch sizes",
+  "src": "tpu-docs",
+  "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+ },
+ {
+  "claim": "TPU 不适合自定义操作、高精度、分支多",
+  "quote": "Linear algebra programs that require frequent branching or contain many element-wise algebra operations - Workloads that require high-precision arithmetic",
+  "src": "tpu-docs",
+  "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+ },
+ {
+  "claim": "自定义操作多时用 GPU",
+  "quote": "Models with a significant number of custom PyTorch/JAX operations that must run at least partially on CPUs",
+  "src": "tpu-docs",
+  "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+ },
+ {
+  "claim": "H100、B200 通常达到峰值 80% 到 85%，TPU 接近 95%",
+  "quote": "H100s and B200s can usually only achieve around 80-85% of the claimed peak FLOPs, while TPUs can get closer to 95% in normal use",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ },
+ {
+  "claim": "等计算叫算力受限，等数据叫带宽受限",
+  "quote": "we see full utilization from our hardware. We call this being “compute-bound”",
+  "src": "rooflines",
+  "url": "https://jax-ml.github.io/scaling-book/roofline/"
+ }
+]

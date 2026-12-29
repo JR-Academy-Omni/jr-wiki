@@ -1,0 +1,81 @@
+{
+ "before-after": {
+  "type": "compare",
+  "title": "最大的变化：请求不再依赖会话",
+  "caption": "左边是 2025-11-25 版的做法，右边是 2026-07-28 版。",
+  "cards": [
+   {
+    "title": "上一版",
+    "text": "先握手，再干活",
+    "points": [
+     "initialize 握手",
+     "用 Mcp-Session-Id 认会话",
+     "服务器可主动发请求"
+    ]
+   },
+   {
+    "title": "新版",
+    "text": "每个请求自带信息",
+    "points": [
+     "版本和能力写在 _meta",
+     "可选用 server/discover 先问",
+     "缺信息就返回 input_required"
+    ]
+   }
+  ]
+ },
+ "mrtr": {
+  "type": "sequence",
+  "title": "服务器缺信息时，让客户端带着答案重试",
+  "caption": "从上往下看：一次工具调用分两趟完成。",
+  "messages": [
+   {
+    "from": "客户端",
+    "to": "服务器",
+    "text": "tools/call"
+   },
+   {
+    "from": "服务器",
+    "to": "客户端",
+    "text": "input_required，附 inputRequests"
+   },
+   {
+    "from": "客户端",
+    "to": "用户",
+    "text": "请确认或补充信息"
+   },
+   {
+    "from": "用户",
+    "to": "客户端",
+    "text": "给出答案"
+   },
+   {
+    "from": "客户端",
+    "to": "服务器",
+    "text": "重试原请求，带 inputResponses"
+   },
+   {
+    "from": "服务器",
+    "to": "客户端",
+    "text": "complete，返回结果"
+   }
+  ]
+ },
+ "upgrade-check": {
+  "type": "checklist",
+  "title": "升级前把这几项过一遍",
+  "caption": "逐项点选，没打勾的就是待办。",
+  "items": [
+   "代码里有没有依赖 Mcp-Session-Id 或会话状态",
+   "服务器是否实现了 server/discover",
+   "结果是否都带 resultType",
+   "HTTP 请求是否带 Mcp-Method 和 Mcp-Name",
+   "是否还靠 Last-Event-ID 续传或靠 GET 端点收通知",
+   "列表和读取结果是否带 ttlMs 和 cacheScope",
+   "客户端是否校验 iss，并按签发方保存凭证",
+   "是否用了旧错误码 -32002",
+   "是否在新代码里用 Roots、Sampling、Logging",
+   "用了 Tasks 的话，是否改成扩展版的接口"
+  ]
+ }
+}

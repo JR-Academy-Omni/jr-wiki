@@ -1,0 +1,114 @@
+{
+ "two-docs": {
+  "type": "compare",
+  "title": "两份文件都在回答：模型该怎么做",
+  "caption": "据两家现行公开文本。",
+  "cards": [
+   {
+    "title": "Claude 宪法",
+    "text": "Anthropic 对 Claude 性格和行为的设想",
+    "points": [
+     "管主线通用 Claude 模型",
+     "两大块：角色与性格",
+     "重判断力，少数硬约束"
+    ]
+   },
+   {
+    "title": "Model Spec",
+    "text": "OpenAI 对 GPT 模型应有行为的说明",
+    "points": [
+     "管 OpenAI 产品和 API 背后的模型",
+     "用指挥链分权限",
+     "大量默认项可以被覆盖"
+    ]
+   }
+  ]
+ },
+ "authority-layers": {
+  "type": "layers",
+  "title": "Model Spec：越靠上，话越算数",
+  "caption": "据 Model Spec 的权限层级；网页和工具结果默认没有指挥权。",
+  "layers": [
+   {
+    "title": "Root",
+    "text": "只来自 Model Spec，对话里改不了",
+    "tag": "最高"
+   },
+   {
+    "title": "System",
+    "text": "OpenAI 的系统消息和相应章节，开发者和用户改不了"
+   },
+   {
+    "title": "Developer",
+    "text": "开发者消息"
+   },
+   {
+    "title": "User",
+    "text": "用户消息"
+   },
+   {
+    "title": "Guideline",
+    "text": "默认习惯，语境明显需要时可隐含调整",
+    "tag": "最易改"
+   }
+  ]
+ },
+ "can-change": {
+  "type": "tabs",
+  "title": "能调的是默认行为，调不了的是底线",
+  "caption": "点标签切换，注意每条属于哪一家。",
+  "tabs": [
+   {
+    "tab": "能收窄",
+    "title": "限定范围",
+    "text": "让模型只做某类任务。",
+    "points": [
+     "Claude：开发者可让它专注特定任务",
+     "限制有合理业务理由时一般照办"
+    ]
+   },
+   {
+    "tab": "能放宽",
+    "title": "有条件地放开",
+    "text": "按受众调整默认做法。",
+    "points": [
+     "Claude：面向专业受众可调整敏感话题处理",
+     "Claude：可授予用户更多信任，但不超过开发者自己"
+    ]
+   },
+   {
+    "tab": "要明说",
+    "title": "Model Spec 的用户级原则",
+    "text": "诚实、客观、不讨好等会一直生效。",
+    "points": [
+     "用户或开发者明确要求才能覆盖",
+     "不能靠模型猜你想听什么"
+    ]
+   },
+   {
+    "tab": "改不了",
+    "title": "底线",
+    "text": "写什么提示词都不行。",
+    "points": [
+     "Claude：硬约束",
+     "Claude：不能让它反过来损害用户",
+     "GPT：root 和 system 层级"
+    ]
+   }
+  ]
+ },
+ "debug-check": {
+  "type": "checklist",
+  "title": "行为不符时的排查清单",
+  "caption": "从自己能改的地方查起。",
+  "items": [
+   "系统提示词里有没有前后矛盾的指令",
+   "这条要求属于默认行为，还是改不了的底线",
+   "放开限制时有没有写清业务背景",
+   "网页或文件里的内容有没有被当成指令",
+   "对照规范原文里的相关章节和例子",
+   "查使用政策有没有另外的限制",
+   "用固定样例重测，换模型版本后再测一遍"
+  ]
+ }
+}

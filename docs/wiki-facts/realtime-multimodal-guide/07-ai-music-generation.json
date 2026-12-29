@@ -1,0 +1,242 @@
+[
+ {
+  "claim": "Lyria 4 约 45 秒到 5 分钟，48kHz 立体声",
+  "quote": "generate 48 kHz stereo songs (roughly 45 seconds to 5 minutes) with distinct sections and a labeled song plan",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "先做带时间戳的歌曲规划",
+  "quote": "Before generating audio, Lyria 4 maps out a structured, timestamped song plan",
+  "src": "lyria4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+ },
+ {
+  "claim": "点名乐器、BPM、调式、情绪、结构",
+  "quote": "**Be specific:** Name instruments, BPM, key, mood, and structure.",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "歌词用段落标签",
+  "quote": "Structure lyrics with `[Verse]`, `[Chorus]`, and `[Bridge]` tags",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "模仿艺人或现成歌曲可能被拦",
+  "quote": "Requests to imitate a specific artist, their voice, or an existing song may be blocked.",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "发布文章介绍哼唱和人声起步",
+  "quote": "You can also use a hummed melody",
+  "src": "lyria4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+ },
+ {
+  "claim": "API 只收纯器乐，唱、说、哼会被拦",
+  "quote": "Audio references must be purely instrumental. Uploads with detected foreground singing, speech, or humming are blocked",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "API 人声上传是后续功能",
+  "quote": "including instrumental uploads (vocal uploads coming soon), via the Gemini API",
+  "src": "lyria4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+ },
+ {
+  "claim": "一次一段 WAV 或 MP3，最短 3 秒",
+  "quote": "One instrumental WAV or MP3 clip per call (3-second minimum",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "参考音频约 30 秒以内",
+  "quote": "You can upload a reference track of up to approximately 30 seconds",
+  "src": "elev-music",
+  "url": "https://elevenlabs.io/docs/overview/capabilities/music"
+ },
+ {
+  "claim": "不复制不混音，是新作品",
+  "quote": "It does not copy or remix the uploaded audio, and the result remains a newly generated composition.",
+  "src": "elev-music",
+  "url": "https://elevenlabs.io/docs/overview/capabilities/music"
+ },
+ {
+  "claim": "付费套餐可用",
+  "quote": "Audio Reference is available with Music v2 and v2.5 on all paid plans.",
+  "src": "elev-music",
+  "url": "https://elevenlabs.io/docs/overview/capabilities/music"
+ },
+ {
+  "claim": "music_v1 弃用，2027 年 1 月 31 日移除",
+  "quote": "The music_v1 model is deprecated and will be removed on January 31, 2027.",
+  "src": "elev-music",
+  "url": "https://elevenlabs.io/docs/overview/capabilities/music"
+ },
+ {
+  "claim": "ChatGPT/Codex 只做器乐，不做歌曲和演唱",
+  "quote": "You can generate instrumental music for creative projects. Standalone songs, lyrics, and singing aren't supported.",
+  "src": "oa-sound",
+  "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+ },
+ {
+  "claim": "不接受音频输入",
+  "quote": "Sound generation creates new audio from text prompts and doesn’t support audio inputs.",
+  "src": "oa-sound",
+  "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+ },
+ {
+  "claim": "可改指定时间窗口",
+  "quote": "you can rework a specific window",
+  "src": "lyria4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+ },
+ {
+  "claim": "每次一条分轨",
+  "quote": "Prompt `lyria-4` to **isolate, remove, add, or swap one stem per call**",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "每次返回一条立体声",
+  "quote": "Each call returns one stereo track; chain turns to apply multiple stem changes.",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "可续写、前插、插入段落",
+  "quote": "Extend, prepend, and insert sections",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ },
+ {
+  "claim": "细微调整、混音、拍号、发音仍在改进",
+  "quote": "very short local tweaks inside a dense mix, fine-grained mixing adjustments, complex time-signature shifts, and lyric pronunciation across certain languages are still improving",
+  "src": "lyria4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+ },
+ {
+  "claim": "Suno 条款 2026 年 9 月 3 日生效",
+  "quote": "Effective Date: September 3, 2026",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "免费或基础档仅个人非商业",
+  "quote": "If you are a user of the free or basic tier of the Service then you covenant and agree that you will only use such Outputs for your lawful, personal and non-commercial purposes.",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "Pro/Premier 转让 Suno 拥有的权利",
+  "quote": "Suno hereby assigns to you all of its right, title and interest in and to any Output owned by Suno",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "不保证产生版权",
+  "quote": "Suno makes no representation or warranty to you that any copyright will vest in any Output.",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "未经认可下载不得商用",
+  "quote": "You may not commercially exploit Output that has not been downloaded by you through an approved channel",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "录屏抓流禁止",
+  "quote": "recording or stream ripping are prohibited",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "退订不影响已下载内容的商用权",
+  "quote": "are not affected by your exhaustion of your Download allotment, by any later change to allotments or pricing, or by the expiry, cancellation",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "你给 Suno 永久不可撤销的许可",
+  "quote": "royalty-free, perpetual, irrevocable right and license to use, reproduce, store, modify, distribute",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "Remix 共有且只限个人非商业",
+  "quote": "regardless of whether you are a free Service tier user or a subscriber to a paid Service tier, you additionally covenant and agree that the Remix may only be used",
+  "src": "suno-terms",
+  "url": "https://suno.com/terms"
+ },
+ {
+  "claim": "称适用几乎所有商业用途",
+  "quote": "Eleven Music is cleared for nearly all commercial uses",
+  "src": "elev-music",
+  "url": "https://elevenlabs.io/docs/overview/capabilities/music"
+ },
+ {
+  "claim": "商用权不保证版权",
+  "quote": "granting commercial use rights does not guarantee copyright protection!",
+  "src": "suno-help",
+  "url": "https://help.suno.com/en/articles/9601665"
+ },
+ {
+  "claim": "2025 年 1 月发布；人类决定足够表达性内容才受保护",
+  "quote": "Issue No. 1060 - January 29, 2025\nToday, the U.S. Copyright Office is releasing Part 2",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "只给提示词不够",
+  "quote": "but not the mere provision of prompts",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "人类作品可感知、创意编排修改可算",
+  "quote": "a human-authored work is perceptible in an AI output, or a human makes creative arrangements or modifications of the output",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "AI 辅助不排除版权",
+  "quote": "the use of AI to assist in the process of creation or the inclusion of AI-generated material in a larger human-generated work does not bar copyrightability",
+  "src": "usco-part2",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ {
+  "claim": "YouTube 2026 年 12 月 4 日公告",
+  "quote": "[date] 2026-12-04\nHow we're protecting and rewarding artists as AI changes music",
+  "src": "yt-music",
+  "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+ },
+ {
+  "claim": "完全 AI 曲目排除出订阅分成",
+  "quote": "currently rolling out changes to exclude tracks that are fully AI from subscription payouts",
+  "src": "yt-music",
+  "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+ },
+ {
+  "claim": "AI 作用重要的歌打标签",
+  "quote": "we now label songs on YouTube and YouTube Music when AI plays a significant part in making them",
+  "src": "yt-music",
+  "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+ },
+ {
+  "claim": "歌声检测，艺人可申请移除",
+  "quote": "When it finds a match, the artist chooses whether to request removal or leave it up.",
+  "src": "yt-music",
+  "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+ },
+ {
+  "claim": "SynthID 和 C2PA，保留元数据并告知听众",
+  "quote": "Keep the C2PA metadata when you distribute songs, and tell your users when content is AI-generated.",
+  "src": "lyria-api",
+  "url": "https://ai.google.dev/gemini-api/docs/music-generation"
+ }
+]

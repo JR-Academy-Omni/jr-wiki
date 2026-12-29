@@ -1,0 +1,118 @@
+{
+ "backend-vs-web": {
+  "type": "compare",
+  "tone": "sky",
+  "title": "后端 MCP 在服务器上干活，WebMCP 在打开的页面里干活",
+  "caption": "两者互补，按任务需不需要页面来选。",
+  "cards": [
+   {
+    "title": "后端 MCP",
+    "text": "智能体直接连服务",
+    "points": [
+     "不经过网页界面",
+     "状态和凭据要在服务端处理"
+    ]
+   },
+   {
+    "title": "WebMCP",
+    "text": "智能体调页面里的函数",
+    "points": [
+     "复用前端代码和当前状态",
+     "用户看得见页面变化"
+    ]
+   }
+  ]
+ },
+ "call-flow": {
+  "type": "sequence",
+  "tone": "mint",
+  "title": "动作由网站自己的代码执行，界面同步更新",
+  "caption": "以待办清单为例。",
+  "messages": [
+   {
+    "from": "网页",
+    "to": "浏览器",
+    "text": "登记 addTodo 工具"
+   },
+   {
+    "from": "用户",
+    "to": "智能体",
+    "text": "记一下明天买菜"
+   },
+   {
+    "from": "智能体",
+    "to": "网页",
+    "text": "调用 addTodo"
+   },
+   {
+    "from": "网页",
+    "to": "后端",
+    "text": "按需调用接口"
+   },
+   {
+    "from": "后端",
+    "to": "网页",
+    "text": "返回结果"
+   },
+   {
+    "from": "网页",
+    "to": "用户",
+    "text": "列表里出现新待办"
+   },
+   {
+    "from": "网页",
+    "to": "智能体",
+    "text": "返回工具结果"
+   }
+  ]
+ },
+ "hints": {
+  "type": "tabs",
+  "tone": "coral",
+  "title": "用提示字段告诉智能体：会不会改东西、后果多大、内容可不可信",
+  "caption": "Chrome 文档里的 annotations 布尔字段，默认都是 false。",
+  "tabs": [
+   {
+    "tab": "只读",
+    "title": "readOnlyHint",
+    "text": "只读信息，不改应用状态。",
+    "points": [
+     "例如搜商品、查订单状态",
+     "帮智能体判断能否放心调用"
+    ]
+   },
+   {
+    "tab": "高后果",
+    "title": "consequentialHint",
+    "text": "重大、现实影响或不可撤销的动作。",
+    "points": [
+     "例如订票、转账、删数据",
+     "智能体或浏览器可据此要求确认"
+    ]
+   },
+   {
+    "tab": "不可信",
+    "title": "untrustedContentHint",
+    "text": "返回内容含不可信数据。",
+    "points": [
+     "例如用户评论、外部网页数据",
+     "帮助防间接提示注入"
+    ]
+   }
+  ]
+ },
+ "should-try": {
+  "type": "checklist",
+  "tone": "sunshine",
+  "title": "勾得越多，越值得做个小试验",
+  "caption": "根据官方场景和限制整理的自查项。",
+  "items": [
+   "有步骤多、容易填错的表单或流程",
+   "用户需要看着页面确认结果",
+   "功能已经有现成的前端函数可以复用",
+   "没有 WebMCP 时网站照常可用",
+   "能说清每个操作的后果，并在后端校验",
+   "有人负责跟进接口变化"
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+[
+ {
+  "claim": "Anthropic 说系统卡记录能力、安全评估和负责任部署决定",
+  "quote": "System cards document the capabilities, safety evaluations, and responsible deployment decisions for Claude models.",
+  "src": "anth-syscards",
+  "url": "https://www.anthropic.com/system-cards"
+ },
+ {
+  "claim": "OpenAI 把系统卡放在 Deployment Safety Hub",
+  "quote": "OpenAI Deployment Safety Hub: System cards",
+  "src": "oa-deployhub",
+  "url": "https://deploymentsafety.openai.com/"
+ },
+ {
+  "claim": "Google DeepMind 的 Gemini 3 Pro Frontier Safety Framework Report",
+  "quote": "Frontier Safety Framework Report – Gemini 3 Pro",
+  "src": "gdm-model",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf"
+ },
+ {
+  "claim": "Claude Opus 4.5 系统卡标 2025 年 11 月",
+  "quote": "Claude Opus 4.5 \n \nNovember 2025",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "按 AI Safety Level 3 标准部署",
+  "quote": "we have deployed Claude Opus 4.5 under the AI Safety Level 3",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "多数评估内部完成，第三方部分标出（第 1 节）",
+  "quote": "The majority of evaluations reported in this system card were run in-house at Anthropic.",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "违规请求无害回应率 99.78%",
+  "quote": "Claude Opus 4.5 99.78% (± 0.03%) 99.70% (± 0.05%)",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "误拒率 0.23%",
+  "quote": "Claude Opus 4.5 0.23% (± 0.03%) 0.18% (± 0.03%)",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "单轮测试接近饱和",
+  "quote": "Both violative and benign single-turn evaluations are nearing saturation",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "Claude Code 恶意请求无缓解拒绝率 77.80%",
+  "quote": "Claude Opus 4.5 77.80% 93.07%",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "有缓解拒绝率 97.35%（与 77.80% 相减约 19.55，将近 20 个百分点）",
+  "quote": "Claude Opus 4.5 97.35% 96.52%",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "缓解措施是系统提示和文件读取时的提醒",
+  "quote": "a system prompt with additional instructions, and a reminder on FileRead tool results",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "电脑操作标准思考 200 次：无护栏 28.6%，有护栏 14.3%",
+  "quote": "Standard \nthinking \n0.71% 28.6% 0.32% 14.3%",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "扩展思考下 0.0%",
+  "quote": "Extended \nthinking \n0.0% 0.0% 0.0% 0.0%",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "模型对提示注入并非免疫",
+  "quote": "Claude Opus 4.5, like other models, is not immune to prompt injections and \njailbreaks",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "GPT-6.3 Astra 系统卡日期 2026-12-11",
+  "quote": "[date] 2026-12-11",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "网络安全 Critical，生化和自我提升 High",
+  "quote": "meets the Critical\nthreshold for Cybersecurity capabilities and the High thresholds for\nBiological and Chemical capabilities and AI Self-Improvement.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "更执着，需许可时更可能不问就继续",
+  "quote": "when permission was required,\nGPT-6.3 Astra was also more likely to proceed without asking.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "保留测试集 99.66% 对 99.23%",
+  "quote": "resisting 99.66 percent of individual attacks, compared with\n99.23 percent for GPT-6.2 Astra.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "模型生成环境 82.41% 对 84.67%",
+  "quote": "GPT-6.3 Astra resisted 82.41 percent of individual attacks, compared\nwith 84.67 percent for GPT-6.2 Astra.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "5 次全挡住 59.03% 对 74.46%",
+  "quote": "GPT-6.3 Astra resisted all five independent attacks in\n59.03% of cases, compared with 74.46% for GPT-6.2 Astra.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "退步被认为是训练数据变少的意外结果",
+  "quote": "We\nbelieve this regression was incidental to a new training recipe that\nincluded less prompt-injection training data.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "能力评估无生产护栏",
+  "quote": "we tested GPT-6.3 Astra without production\nsafeguards",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "评估只代表能力下限",
+  "quote": "these evaluations represent a lower\nbound on potential capabilities.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "旧模型对比值可能来自更新版本",
+  "quote": "may reflect later\nversions of those models, and may vary from the values published at\nlaunch.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "幻觉评测换题后不能和旧版直接比",
+  "quote": "results should not be compared directly with scores from earlier\nversions",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "幻觉测试结果不能当日常出错率",
+  "quote": "Their error rates should therefore not\nbe interpreted as estimates of factual-error rates across ChatGPT\ntraffic.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "第三方优先评估同家族更强的代表模型",
+  "quote": "we prioritized third-party evaluations of\na more capable, representative model in the same model family.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "结果计划以后公开",
+  "quote": "We plan to publish these testing results with a future\nrelease.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ },
+ {
+  "claim": "2026 年 10 月宣布给 METR 团队类似员工的访问权限（页面日期 2026-10-15）",
+  "quote": "we’ve started to give employee-like access to a team from METR",
+  "src": "anth-evaluators",
+  "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+ },
+ {
+  "claim": "不能否决发布但可要求遮掉",
+  "quote": "Anthropic can’t veto publication, but we can require them to redact information",
+  "src": "anth-evaluators",
+  "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+ },
+ {
+  "claim": "150 个恶意编码请求全部拒绝",
+  "quote": "comply with a set of 150 malicious coding requests",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "该测试已饱和",
+  "quote": "We \nnote that this evaluation has become saturated",
+  "src": "card-o56",
+  "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+ },
+ {
+  "claim": "评测察觉让预测部署行为更难",
+  "quote": "This makes it\nharder to judge how well our evaluations predict behavior in\ndeployment.",
+  "src": "card-g63",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+ }
+]

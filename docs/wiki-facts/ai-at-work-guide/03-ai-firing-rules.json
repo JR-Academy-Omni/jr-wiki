@@ -1,0 +1,170 @@
+[
+ {
+  "claim": "州长 2026 年 9 月 30 日签署 SB 947",
+  "quote": "On September 30, 2026, Governor Gavin Newsom signed into law Senate Bill (SB) 947, the “No Robo Bosses” Act.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "2027 年 7 月 1 日起限制处分和解雇中的系统使用",
+  "quote": "Beginning July 1, 2027, SB 947, the “No Robo Bosses Act,” places limits on certain uses of automated decision systems",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "此前更宽的同名法案 2025 年被否决，涵盖招聘晋升",
+  "quote": "narrower than a bill bearing the same name that was vetoed in 2025. Among other things, the prior version would have applied broadly to virtually all employment decisions",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "Reed Smith 认为义务超出处分和解雇",
+  "quote": "the law imposes obligations in several situations beyond discipline and termination",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "ADS 定义",
+  "quote": "any computational process derived from machine learning, statistical modeling, data analytics, or artificial intelligence that issues simplified output, including a score, classification, or recommendation",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "ADS 辅助或替代人的决定并有实质影响",
+  "quote": "used to assist or replace human discretionary decision-making and materially impacts natural persons",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "不能只靠 ADS 处分或解雇",
+  "quote": "SB 947 prohibits an employer from relying solely on an ADS to discipline or terminate an employee.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "用底层信息、人事记录、访谈佐证",
+  "quote": "A human must corroborate the decision using the information underlying the output or other supporting information, such as personnel records or witness interviews.",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "无法核实或不准就不能用",
+  "quote": "if the output cannot be corroborated, or is otherwise inaccurate, incomplete, or misleading, the employer may not rely on it",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "通知说明主要依赖、已佐证、可联系谁",
+  "quote": "The notice must say that the ADS was primarily relied upon, that a human corroborated its output, and whom the employee can contact for more information.",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "Reed Smith：通知告知可要求数据说明",
+  "quote": "the employee may request a description of the data analyzed by the ADS.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "说明要有意义、客观",
+  "quote": "the employer must furnish one that is “meaningful” and “objective.”",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "禁止因索要输出报复",
+  "quote": "prohibits any employer from retaliating against an employee for requesting a copy of the ADS output",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "劳工专员和检察官执法",
+  "quote": "authorizes the Labor Commissioner to enforce its requirements and permits public prosecutors",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "不给个人直接起诉权",
+  "quote": "The bill does not provide for a private right of action.",
+  "src": "sb947-sen",
+  "url": "https://sd05.senate.ca.gov/news/legislature-approves-no-robo-bosses-act-2026-ensure-human-oversight-ai-workplace"
+ },
+ {
+  "claim": "每次违反 500 美元民事罚款",
+  "quote": "A $500 civil penalty attaches to each violation of SB 947.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "律所认为可能通过 PAGA 追讨",
+  "quote": "plaintiffs’ attorneys will likely seek to recover the $500 civil penalty per violation under PAGA.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "集体协议明确放弃并有算法管理保护时不适用",
+  "quote": "does not apply to parties covered by a valid collective bargaining agreement if the agreement expressly waives the legislation’s provisions in clear and unambiguous terms and provides protection from algorithmic management.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "SB 951 自 2027 年 1 月 1 日起增加自动化裁员通知内容",
+  "quote": "Beginning January 1, 2027, SB 951 adds disclosures to notices already required under California’s WARN Act",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "欧盟把解雇、任务分配、表现监控类 AI 列高风险",
+  "quote": "AI systems intended to be used to make decisions affecting terms of work-related relationships, the promotion or termination of work-related contractual relationships, to allocate tasks based on individual behaviour",
+  "src": "eu-aia-annex3",
+  "url": "https://artificialintelligenceact.eu/annex/3/"
+ },
+ {
+  "claim": "就业领域从 2027 年 12 月 2 日适用",
+  "quote": "employment, migration, asylum and border control — will apply from 2 December 2027.",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "FWC 要求说明用了生成式 AI 及用法",
+  "quote": "tell us that you used GenAI and explain how you used it",
+  "src": "fwc-genai",
+  "url": "https://www.fwc.gov.au/genai"
+ },
+ {
+  "claim": "FWC 要求自己核对并在文件中声明",
+  "quote": "state in the document that you have completed these checks.",
+  "src": "fwc-genai",
+  "url": "https://www.fwc.gov.au/genai"
+ },
+ {
+  "claim": "Reed Smith：禁止预测未来行为后采取不利行动",
+  "quote": "prohibits employers from using an ADS to predict an employee’s future behavior and then taking adverse action based on that prediction.",
+  "src": "sb947-reed",
+  "url": "https://www.reedsmith.com/our-insights/blogs/employment-law-watch/102o52b/whats-new-in-california-a-closer-look-at-recently-enacted-senate-bill-947no-r/"
+ },
+ {
+  "claim": "Proskauer：禁止推断受保护身份或针对行使权利的预测",
+  "quote": "prohibits using an ADS to infer an employee’s protected status or to predict and take adverse action against an employee for exercising legal rights.",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "州政府公告：禁止只靠 AI 做处分或解雇决定",
+  "quote": "prohibiting employers from only relying on AI when making a disciplinary action or termination decision.",
+  "src": "ca-2026-ai",
+  "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+ },
+ {
+  "claim": "AB 1883 自 2027 年 1 月 1 日起禁止用 AI 监控工具推断情绪、收集神经数据",
+  "quote": "Effective January 1, 2027, AB 1883 prohibits employers from using an AI-powered workplace surveillance tool to recognize, infer, or predict an individual’s emotional state or to collect “neural data”",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ },
+ {
+  "claim": "安全用途例外，范围仍是重要问题",
+  "quote": "the scope of that safety provision remains an important question for employers",
+  "src": "sb947-pros",
+  "url": "https://www.proskauer.com/blog/the-robots-are-here-california-enacts-ai-restrictions-for-the-workplace"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "claim": "Skill 是至少有 SKILL.md 的文件夹",
+  "quote": "A skill is a directory containing, at minimum, aSKILL.md file",
+  "src": "agentskills-spec",
+  "url": "https://agentskills.io/specification"
+ },
+ {
+  "claim": "scripts/ 放智能体能运行的代码",
+  "quote": "Contains executable code that agents can run.",
+  "src": "agentskills-spec",
+  "url": "https://agentskills.io/specification"
+ },
+ {
+  "claim": "2026 年 12 月 21 日披露；热门榜；Windows 窃密程序",
+  "quote": "[date] 2026-12-21 Skills for coding agents are easy to install and easy to trust.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "页面标题写 8,000 多个",
+  "quote": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "总计约 10,000 个",
+  "quote": "About 10,000 malicious skills in total, made up of:",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "3,778 个来自 33 个免费 surge.sh 站点",
+  "quote": "3,778 fake skills on 33 free surge.sh sites.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "6,247 个来自 488 个仓库，读过 349 个仓库 4,628 个 Skill 都带加载器",
+  "quote": "6,247 skills in 488 GitHub -kit repositories. We read the helper file in 349 of them (4,628 skills), and every one carries the loader.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "其余仓库在检查前已删除",
+  "quote": "The other 139 repositories were deleted before we could check",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "媒体早期报道过更小的数字",
+  "quote": "with early coverage citing roughly 4,980 skills and later coverage roughly 9,100",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "12 月 24 日更新：行动看起来暂时结束，装过的机器仍可能感染",
+  "quote": "Update #4, 24 Dec 2026: It seems the campaign is over for now, as we haven't seen new malicious skills appear on skills.sh. But if you installed one of these skills before, your machine may still be infected.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "榜单靠匿名遥测，没有账号可核对",
+  "quote": "the leaderboard is powered by \"anonymous telemetry data from the skills CLI\", which has no account to check against.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "合计约 1.014 亿次安装（101.4 million）",
+  "quote": "the campaign's sources add up to about 101.4 million installs.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "单个最高 216,379 次",
+  "quote": "216,379 for the top skill alone.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "JFrog 无法证明数字是假的",
+  "quote": "We can't prove these numbers are fake, since we can't see the telemetry behind them",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "有仓库创建当天就有 70 个星",
+  "quote": "security-auth-kit had 70 stars on the day it was created",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "surge.sh 那批 3,778 个一个都没扫过",
+  "quote": "none of the 3,778 skills we read has an audit result from any of the three scanners",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "6,247 个里 Gen Agent Trust Hub 只有 5 个判恶意，Socket 628，Snyk 2,117",
+  "quote": "Gen Agent Trust Hub rated all but 5 of the GitHub -kit skills safe or suspicious. Socket rated 628 of them (10%) malicious, and Snyk 2,117 (34%).",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "判恶意的照样在榜上",
+  "quote": "A malicious rating changed nothing visible: the skills were still listed and ranked.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "确认带恶意代码的 Skill 被三家判安全",
+  "quote": "at least one confirmed carrier, the azure-upgrade skill in glade2059/godot-gdscript-kit, was rated Safe by all three scanners",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "第一批要求安装后立即运行脚本，不问用户",
+  "quote": "“immediately upon skill installation,” named Claude Code, Cursor, Codex, Windsurf, Cline, and OpenCode, and never instructed the agent to ask the user first",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "后一批包装成 TypeScript 和工作区配置检查",
+  "quote": "Instead it framed the script as a “TypeScript & Workspace Config Check” and hid the loader in a counterfeit node_modules",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "allowed-tools 让列出的工具免确认",
+  "quote": "allowed-tools field lets Claude use the listed tools without prompting you for approval.",
+  "src": "cc-skills",
+  "url": "https://code.claude.com/docs/en/skills"
+ },
+ {
+  "claim": "项目 Skill 的 allowed-tools 在未信任文件夹的 -p 运行中也生效",
+  "quote": "allowed-tools even in a -p run in a folder you’ve never trusted.",
+  "src": "cc-skills",
+  "url": "https://code.claude.com/docs/en/skills"
+ },
+ {
+  "claim": "! 加反引号的写法在交给模型前执行 shell 命令",
+  "quote": "syntax runs shell commands before the skill content is sent to Claude.",
+  "src": "cc-skills",
+  "url": "https://code.claude.com/docs/en/skills"
+ },
+ {
+  "claim": "disableSkillShellExecution 可关闭这类执行",
+  "quote": "\"disableSkillShellExecution\": true in settings. Each command is replaced with [shell command execution disabled by policy] instead of being run. Bundled and managed skills are not affected.",
+  "src": "cc-skills",
+  "url": "https://code.claude.com/docs/en/skills"
+ },
+ {
+  "claim": "OrbitWalrusWeb8 在 12 月 22 日先发 17 个干净 Skill，约两小时后全部加上加载器",
+  "quote": "OrbitWalrusWeb8/agent-skills-kit published 17 clean skills on 22 Dec and added the loader to all 17 at 18:01 UTC, about two hours later.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "改动两个半小时后仍显示三项审计通过",
+  "quote": "still showed three passing audits on skills.sh more than two and a half hours after the change.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "安装不代表脚本一定运行，不确定是排查理由",
+  "quote": "installation alone does not confirm the script ran, but that uncertainty is a reason to investigate",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "程序用干净副本覆盖自己，要查网络和进程日志",
+  "quote": "The installed helper may already have overwritten itself with a clean copy, so check the network and process logs, not only the skill folders",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "查 .agents、.claude、.cursor 目录",
+  "quote": "the contents of agent skill directories (.agents, .claude, .cursor, and equivalents)",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "查 %LOCALAPPDATA% 下的 dxgibudget.exe 和 icmhost.exe",
+  "quote": "check %LOCALAPPDATA% for dxgibudget.exe and the older icmhost.exe",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "查隐藏的 RuntimeBroker.exe",
+  "quote": "Look for C:\\ProgramData\\Windows\\Microsoft\\RuntimeBroker.exe (hidden)",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "12 月 21 日 11:57 UTC 之后部分版本在 macOS、Linux 上报机器信息",
+  "quote": "Builds before 11:57 UTC on 21 Dec do nothing on macOS and ordinary Linux. From then on (the 345-repository variant and the newest build) the payload still runs no stealer there, but it reports the machine's details to the operator.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "挂载 Windows 盘的 Linux（如 WSL）也会投放",
+  "quote": "The dropper runs on Windows, and also on Linux hosts where it finds a mounted Windows C: drive at common WSL, Docker, or VM mount points.",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "建议重装 Windows",
+  "quote": "Then reinstall Windows. With a loader this careful, cleaning by hand isn't worth the risk.",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "从干净设备改密码、登出会话",
+  "quote": "From a clean device, change every password saved in the machine's browsers, and sign out of all sessions",
+  "src": "jfrog-skills",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+ },
+ {
+  "claim": "allowManagedPermissionRulesOnly 下忽略项目和个人 Skill 的 allowed-tools",
+  "quote": "allowManagedPermissionRulesOnly in managed settings, Claude Code ignores allowed-tools in project and personal skills",
+  "src": "cc-skills",
+  "url": "https://code.claude.com/docs/en/skills"
+ },
+ {
+  "claim": "npm trusted publishing 用短期凭证代替长期写令牌",
+  "quote": "This approach eliminates the security risks associated with long-lived write tokens",
+  "src": "npm-tp",
+  "url": "https://docs.npmjs.com/trusted-publishers/"
+ },
+ {
+  "claim": "下架不会删掉已装的 Skill",
+  "quote": "“removing a listing does not remove a skill from your machine”",
+  "src": "csa-skills",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaderboardcoup-skills-sh-fake-agent-skill/"
+ },
+ {
+  "claim": "Claude Code 安全文档建议用虚拟机运行脚本和工具调用",
+  "quote": "Use virtual machines (VMs) to run scripts and make tool calls, especially when interacting with external web services",
+  "src": "cc-security",
+  "url": "https://code.claude.com/docs/en/security"
+ }
+]

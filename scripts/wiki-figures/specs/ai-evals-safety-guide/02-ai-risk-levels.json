@@ -1,0 +1,106 @@
+{
+ "three-frameworks": {
+  "type": "tabs",
+  "title": "三家各用各的尺子，不能换算",
+  "caption": "点标签看各家的叫法、盯的领域和越线后的动作。",
+  "tabs": [
+   {
+    "tab": "OpenAI",
+    "title": "Preparedness Framework",
+    "text": "两道门槛：High 和 Critical。",
+    "points": [
+     "生物与化学",
+     "网络安全",
+     "AI 自我提升"
+    ],
+    "note": "越线要有足够的防护"
+   },
+   {
+    "tab": "Anthropic",
+    "title": "Responsible Scaling Policy",
+    "text": "能力门槛配保护措施，ASL 指保护标准档位；风险报告给 low、uncertain 等评级。",
+    "points": [
+     "新型化学与生物武器",
+     "自动化 AI 研发",
+     "对齐风险（风险报告）"
+    ],
+    "note": "类别按本章引用的页面内容列出，不是完整清单"
+   },
+   {
+    "tab": "DeepMind",
+    "title": "Frontier Safety Framework",
+    "text": "关键能力等级 CCL，另有预警线。",
+    "points": [
+     "CBRN",
+     "网络安全",
+     "机器学习研发",
+     "有害操纵",
+     "对齐风险（探索性）"
+    ],
+    "note": "以 Gemini 3 Pro 报告列出的领域为准"
+   }
+  ]
+ },
+ "high-critical": {
+  "type": "compare",
+  "title": "OpenAI 两档的关键差别：防护要多早到位",
+  "caption": "据 Preparedness Framework 第 2 版。",
+  "cards": [
+   {
+    "title": "High",
+    "text": "放大已有的严重伤害途径",
+    "points": [
+     "部署前要有足够防护",
+     "开发阶段配相应安全控制"
+    ]
+   },
+   {
+    "title": "Critical",
+    "text": "可能带来全新的严重伤害途径",
+    "points": [
+     "开发阶段就要有防护",
+     "不管打不打算发布",
+     "达标措施没定出来前暂停开发"
+    ]
+   }
+  ]
+ },
+ "anthropic-ratings": {
+  "type": "timeline",
+  "title": "Anthropic 2026 年 12 月下调了把握度",
+  "caption": "据 Anthropic 风险报告更新与政策页。",
+  "events": [
+   {
+    "date": "8 月",
+    "text": "风险报告：自动化研发风险 low；对齐风险 low"
+   },
+   {
+    "date": "12 月 10 日",
+    "text": "自动化研发改为 uncertain"
+   },
+   {
+    "date": "12 月 10 日",
+    "text": "对齐仍是 low，但认为风险上升、把握变小"
+   }
+  ]
+ },
+ "rating-quiz": {
+  "type": "reveal",
+  "title": "三道题：评级读对了吗",
+  "caption": "先自己答，再点开。",
+  "questions": [
+   {
+    "q": "网络安全评了 Critical，是不是就不能发布？",
+    "a": "不一定。GPT-6 Cyber 就是带访问限制和防护发布的。"
+   },
+   {
+    "q": "uncertain 是不是等于 medium？",
+    "a": "不是。Anthropic 说没法再有把握地称风险低，但称 medium 或 high 会过头。"
+   },
+   {
+    "q": "ASL-3 是不是说模型的危险分是 3？",
+    "a": "不是这个意思。它指一档保护标准。"
+   }
+  ]
+ }
+}

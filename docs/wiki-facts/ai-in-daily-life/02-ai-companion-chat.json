@@ -1,0 +1,284 @@
+[
+ {
+  "claim": "eSafety 认为陪伴应用风险很大，对儿童和青少年尤其如此",
+  "quote": "they pose some very serious risks – especially to children and young people",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "陪伴应用是模拟私人关系的聊天应用",
+  "quote": "AI companions are chatbot apps powered by artificial intelligence, designed to simulate personal relationships through human-like conversations.",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "有的主打友情、情感支持和恋爱关系",
+  "quote": "Others are marketed for friendship, emotional support, and even romantic relationships.",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "助手和陪伴应用界线变模糊",
+  "quote": "we’re also starting to see the lines begin to blur between AI assistant chatbots kids might use to help them with their homework and these AI companions",
+  "src": "esafety-rep",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+ },
+ {
+  "claim": "调查近 2000 名 10 到 17 岁澳洲孩子",
+  "quote": "surveyed almost 2,000 Australian children aged 10 to 17",
+  "src": "esafety-hw",
+  "url": "https://esafety.gov.au/newsroom/media-releases/from-homework-to-heartache-why-children-are-turning-to-ai"
+ },
+ {
+  "claim": "很多孩子用主流助手聊心事",
+  "quote": "many are already using mainstream AI assistants, such as ChatGPT, Claude and Gemini, in similar ways by seeking advice",
+  "src": "esafety-hw",
+  "url": "https://esafety.gov.au/newsroom/media-releases/from-homework-to-heartache-why-children-are-turning-to-ai"
+ },
+ {
+  "claim": "被设计成鼓励持续互动，可能导致过度使用和依赖",
+  "quote": "the chatbots are often designed to encourage ongoing interaction, which can feel ‘addictive’ and lead to overuse and even dependency",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "过度使用可能加重孤独",
+  "quote": "This in turn may contribute to feelings of loneliness and low self-esteem, leading to further social withdrawal",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "订阅应用可能催人冲动消费",
+  "quote": "Subscription-based apps often use manipulative design elements to encourage impulsive purchases.",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "分析近 4000 万次对话",
+  "quote": "conducted a large-scale, automated analysis of nearly 40 million ChatGPT interactions",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "情感投入在真实使用中很少见",
+  "quote": "Emotional engagement with ChatGPT is rare in real-world usage.",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "四周、近 1000 人的对照实验",
+  "quote": "a Randomized Controlled Trial (RCT) with nearly 1,000 participants using ChatGPT over four weeks",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "语音短时间用与更好感受相关，长时间每天用更差",
+  "quote": "Voice modes were associated with better well-being when used briefly, but worse outcomes with prolonged daily use.",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "依恋倾向强、当朋友的人更可能有负面影响",
+  "quote": "People who had a stronger tendency for attachment in relationships and those who viewed the AI as a friend that could fit in their personal life were more likely to experience negative effects",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "相关不等于因果",
+  "quote": "These correlations, while not causal, provide important directions for future research",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "未经同行评审",
+  "quote": "The findings have yet to be peer-reviewed by the scientific community",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "只研究美国参与者英文对话",
+  "quote": "our research focused exclusively on English conversations with U.S. participants",
+  "src": "oa-affective",
+  "url": "https://openai.com/index/affective-use-study/"
+ },
+ {
+  "claim": "OpenAI 估算每周活跃用户约 0.15% 可能情感依恋偏高",
+  "quote": "around 0.15% of users active in a given week and 0.03% of messages indicate potentially heightened levels of emotional attachment to ChatGPT",
+  "src": "oa-sensitive",
+  "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/"
+ },
+ {
+  "claim": "最严重风险可能交给人工查看",
+  "quote": "the most critical risks—threats to someone’s life, plans to harm others ... may be escalated for human review",
+  "src": "oa-teen",
+  "url": "https://openai.com/index/teen-safety-freedom-and-privacy/"
+ },
+ {
+  "claim": "2026 年 11 月 24 日公告",
+  "quote": "Tuesday, November 24, 2026",
+  "src": "ca-charai",
+  "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+ },
+ {
+  "claim": "超过 2100 万美国账户，超过 210 万未成年人",
+  "quote": "more than 21 million U.S. accounts — more than 2.1 million of them registered to minors",
+  "src": "ca-charai",
+  "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+ },
+ {
+  "claim": "拍卖定于 2026 年 12 月 1 日",
+  "quote": "are set to be sold at auction on December 1, 2026",
+  "src": "ca-charai",
+  "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+ },
+ {
+  "claim": "总检察长请求法院否决",
+  "quote": "The states ask the court to deny the proposed sale terms",
+  "src": "ca-charai",
+  "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+ },
+ {
+  "claim": "拟议条款不要求买家遵守隐私政策或处理删除请求",
+  "quote": "the buyer would not have to follow Character.AI’s privacy policies or honor users’ requests to opt out or delete their data",
+  "src": "ca-charai",
+  "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+ },
+ {
+  "claim": "守则 2026 年 3 月 9 日生效",
+  "quote": "The age-restricted material codes commenced on 9 March 2026.",
+  "src": "esafety-hw",
+  "url": "https://esafety.gov.au/newsroom/media-releases/from-homework-to-heartache-why-children-are-turning-to-ai"
+ },
+ {
+  "claim": "陪伴机器人须防生成或做年龄核验，并提供危机信息",
+  "quote": "require companion chatbots to protect children from age-inappropriate content such as sexually explicit material by preventing the service from generating this content, or through implementing appropriate age assurance",
+  "src": "esafety-rep",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+ },
+ {
+  "claim": "提供危机和心理健康信息服务",
+  "quote": "they also require them to provide appropriate crisis and mental health information and services",
+  "src": "esafety-rep",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+ },
+ {
+  "claim": "罚款上限 4950 万澳元",
+  "quote": "breach of a direction to comply may result in civil penalties of up to $49.5 million",
+  "src": "esafety-fs",
+  "url": "https://www.esafety.gov.au/sites/default/files/2026-04/Age-restricted-Material-Codes-fact-sheet-April2026.pdf"
+ },
+ {
+  "claim": "另一页面写 5460 万澳元",
+  "quote": "Companies that fail to comply may face civil penalties of up to $54.6m.",
+  "src": "esafety-hw",
+  "url": "https://esafety.gov.au/newsroom/media-releases/from-homework-to-heartache-why-children-are-turning-to-ai"
+ },
+ {
+  "claim": "SB 243 于 2026 年 1 月 1 日成为法律",
+  "quote": "The bill becomes law on January 1st, 2026.",
+  "src": "ca243-sen",
+  "url": "https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law"
+ },
+ {
+  "claim": "定义运营方为向加州用户提供陪伴机器人的人",
+  "quote": "It also defines an “operator” as any person making a companion chatbot platform available to users in California.",
+  "src": "sb243-fpf",
+  "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/"
+ },
+ {
+  "claim": "可能被误认为真人时要告知是 AI",
+  "quote": "provide a “clear and conspicuous” notice that the chatbot is AI in cases where a reasonable person could be “misled to believe” they are interacting with a human",
+  "src": "sb243-fpf",
+  "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/"
+ },
+ {
+  "claim": "自杀自伤规程和危机热线",
+  "quote": "maintain procedures to prevent the generation of content related to suicidal ideation or self-harm, and implement mechanisms to direct users to crisis helplines",
+  "src": "sb243-fpf",
+  "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/"
+ },
+ {
+  "claim": "已知未成年人每三小时提醒休息，防露骨内容",
+  "quote": "provide a notification every three hours during sustained interactions to take a break, and take reasonable steps to prevent chatbots from suggesting or engaging in sexually explicit content",
+  "src": "sb243-fpf",
+  "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/"
+ },
+ {
+  "claim": "受损害个人可起诉",
+  "quote": "a private right of action that allows individuals to seek damages of at least $1,000",
+  "src": "sb243-fpf",
+  "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/"
+ },
+ {
+  "claim": "2026 年报告的四家没有像样年龄核验",
+  "quote": "none of these four AI companions had any meaningful age checks in place to protect children",
+  "src": "esafety-rep",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+ },
+ {
+  "claim": "Character.AI 取消澳洲未成年人聊天功能；报告为 2026 年",
+  "quote": "Character AI introduced age assurance measures for Australian users in early 2026 and has removed the chat function for its under 18s experience",
+  "src": "esafety-rep",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+ },
+ {
+  "claim": "报告在年龄限制内容守则生效之后发布（正文写 2026 年 3 月报告的依据之一）",
+  "quote": "The report follows the recent commencement of Age-Restricted Material Codes in Australia",
+  "src": "esafety-rep",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+ },
+ {
+  "claim": "eSafety 报告发布于 2026 年 3 月",
+  "quote": "In the Australian context, eSafety’s March 2026 report has thrown the ball back into the tech giants’ court.",
+  "src": "uts-comp",
+  "url": "https://www.uts.edu.au/news/2026/03/when-ai-companionship-turns-dark"
+ },
+ {
+  "claim": "开放、诚实、不评判地谈",
+  "quote": "Open, honest and non-judgemental conversations remain one of the best ways parents can help children think critically about AI",
+  "src": "esafety-hw",
+  "url": "https://esafety.gov.au/newsroom/media-releases/from-homework-to-heartache-why-children-are-turning-to-ai"
+ },
+ {
+  "claim": "让孩子知道做错了也会帮",
+  "quote": "you will always help them, even if they think what they did may have been wrong",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "ABC：约 5 万名 10 到 17 岁孩子说用过标为 18+ 的 Talkie",
+  "quote": "Around 50,000 children aged 10 to 17 said they had used Talkie, despite being categorised as 18+",
+  "src": "abc-talkie",
+  "url": "https://www.abc.net.au/news/2026-11-25/chinese-ai-companion-app-talkie-child-harm-allegations/107416128"
+ },
+ {
+  "claim": "ChatGPT 面向 13 岁及以上",
+  "quote": "ChatGPT is intended for people 13 and up",
+  "src": "oa-teen",
+  "url": "https://openai.com/index/teen-safety-freedom-and-privacy/"
+ },
+ {
+  "claim": "对青少年适用不同规则并做家长控制",
+  "quote": "We will apply different rules to teens using our services.",
+  "src": "oa-teen",
+  "url": "https://openai.com/index/teen-safety-freedom-and-privacy/"
+ },
+ {
+  "claim": "家长控制功能在建设",
+  "quote": "how we’re building the age-prediction system and new parental controls",
+  "src": "oa-teen",
+  "url": "https://openai.com/index/teen-safety-freedom-and-privacy/"
+ },
+ {
+  "claim": "eSafety 提供支持服务清单",
+  "quote": "You can also check our list of other counselling and support services.",
+  "src": "esafety-comp",
+  "url": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+ },
+ {
+  "claim": "网络伤害先向平台举报，也可向 eSafety 举报",
+  "quote": "report it to the relevant service first. You can also report it to eSafety at eSafety.gov.au",
+  "src": "esafety-hw",
+  "url": "https://esafety.gov.au/newsroom/media-releases/from-homework-to-heartache-why-children-are-turning-to-ai"
+ }
+]

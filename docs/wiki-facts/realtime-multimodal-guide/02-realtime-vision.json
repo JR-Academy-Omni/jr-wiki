@@ -1,0 +1,170 @@
+[
+ {
+  "claim": "模型持续处理语音和画面帧，并决定何时说话或委派",
+  "quote": "the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "2026 年 12 月发布 GPT-Live-1.2",
+  "quote": "[date] 2026-12-18\nWe’re introducing GPT‑Live‑1.2",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "GPT-Live-1.2 支持听、说、看同时进行",
+  "quote": "extends this architecture to live video — enabling the model to listen, speak, and see all at once.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "Live Interactions 画面输入：WebRTC 轨道或 1 FPS JPEG",
+  "quote": "video (WebRTC track or 1 FPS JPEG)",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "BidiGenerateContent 的 JPEG 不超过 1 FPS",
+  "quote": "images/video (JPEG <= 1 FPS), text",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "Gemini Live Duplex 1 持续 1 FPS 视觉",
+  "quote": "Full-duplex AV stream, backchannels, continuous 1 FPS vision",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "Inkling 试玩页 1 FPS，模型和 API 支持更高",
+  "quote": "The playground strikes that balance at 1 FPS, so the model sees only one frame per second and can miss anything that happens in between (the model and API support higher rates).",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "帧率高能抓快动作但更贵",
+  "quote": "a higher frame rate lets the model catch fast motion, such as sign language or a toy car zipping across the screen, but costs more to process.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "组装家具、路牌翻译等场景",
+  "quote": "you can point your camera at furniture you’re assembling and get live updates during each step of the process",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "换轮胎、洗碗机、菜谱",
+  "quote": "troubleshooting a broken dishwasher, replacing a flat tire, or learning a new recipe.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "共享屏幕带着搭第一个仪表盘",
+  "quote": "follow a user’s shared screen and walk them through creating their first dashboard.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "菜单、路牌、博物馆说明",
+  "quote": "translating restaurant menus, navigating street signage, or explaining museum signs.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "Be My Eyes 在测试 GPT-Live-1.2 的实时指引",
+  "quote": "They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "可能漏快动作、读错小字、把跳过的步骤说成完成",
+  "quote": "the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "文字半清不楚时可能编造",
+  "quote": "when words are only roughly legible, it may hallucinate them rather than say it can’t read them",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "Inkling Interaction 不符合 HIPAA，不应用于受保护健康信息",
+  "quote": "Inkling Interaction is not HIPAA-compliant and should not be used with protected health information.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "Inkling 试玩会话会录制保存，可能被审查，不用于训练",
+  "quote": "Sessions are recorded and stored for trust and safety purposes, and may be reviewed by us and our service providers. We don’t use playground sessions to train our models.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "摄像头只在打开实时视频时启用",
+  "quote": "the camera is only active when you turn on live video to ask questions about the world around you.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "GPT-Live-1.2 在 OpenAI API 可用，含实时视频",
+  "quote": "GPT‑Live‑1.2 with live video is available in the OpenAI API",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "Interaction API 目前小范围预览",
+  "quote": "The Interaction API is already available as a preview to a small group of design partners.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "Duplex 1 主要针对英文优化",
+  "quote": "Optimized for English with preset voices; performance, consistency, and voice quality in other languages may vary.",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "Duplex 1 不用于常开型应用",
+  "quote": "not intended for always-on applications.",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "浏览器和手机端用后端签发的短期令牌",
+  "quote": "short-lived ephemeral tokens minted by your backend",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ },
+ {
+  "claim": "辅导场景：学生出错时及时介入",
+  "quote": "When the student makes a mistake, Koji reacts with a timely intervention that helps him self-correct.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "诊室场景：就诊前简报，交谈时安静记录，被叫到才说",
+  "quote": "briefs the clinician before a visit, then stays quiet while the clinician and patient talk, taking notes as they go. It speaks only when the clinician calls on it.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "speech_eagerness 调接话快慢",
+  "quote": "developers can also adjust how quickly the model responds with the new speech_eagerness parameter.",
+  "src": "gptlive",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "claim": "长会话时另一个模型压缩历史，会话继续",
+  "quote": "its history is sent to a separate model for compaction while the session continues.",
+  "src": "inkling-int",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "claim": "Duplex 1 按会话分钟加思考 token 计费",
+  "quote": "Per minute of session time + thinking tokens",
+  "src": "gem-live",
+  "url": "https://ai.google.dev/gemini-api/docs/live"
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "claim": "提案是用 llms.txt 帮智能体使用网站",
+  "quote": "A proposal to standardise on using an /llms.txt file to provide information to help agents use a website.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "网页为人设计，转成干净文本困难",
+  "quote": "converting it back into clean text is difficult and imprecise",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "文件提供简介、指引和链接",
+  "quote": "This file offers brief background information, guidance, and links to detailed markdown files.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "由 Jeremy Howard 在 2024 年提出",
+  "quote": "Proposed by Jeremy Howard, co-founder of Answer.AI and fast.ai, in 2024",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "现在是 v2.1",
+  "quote": "This is v2.1 of the proposal",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "文件小到能放进上下文，细节在链接后",
+  "quote": "The file itself stays small enough to fit in context. The detail lives behind the links",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "唯一必需的是一级标题",
+  "quote": "An H1 with the name of the project or site. This is the only required section",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "链接后可用冒号加说明",
+  "quote": "then optionally a : and notes about the file",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "可放根路径或子路径",
+  "quote": "at the root path /llms.txt of a website or at any subpath (e.g. /docs/llms.txt)",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "建议提供 Markdown 版页面",
+  "quote": "We also propose providing a clean markdown version of each page that agents might need.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "Google 搜索不使用这些文件",
+  "quote": "to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "维护它对 Google 搜索无害无益",
+  "quote": "Doing so will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them.",
+  "src": "g-aiguide",
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+ },
+ {
+  "claim": "Lighthouse 有实验性的 llms.txt 检查",
+  "quote": "the Chrome team shipped an llms.txt check inside Lighthouse's experimental Agentic Browsing audits",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "Mueller：不是为搜索做的，是给编程工具省 token 的权宜办法",
+  "quote": "\"not done for search.\" It's a \"temporary crutch, perhaps to save some tokens\"",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "2026 年 6 月发布研究",
+  "quote": "[date] 2026-06-15 We Analyzed 137K Sites",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "样本是 2026 年 5 月有流量的 137,210 个域名",
+  "quote": "all 137,210 domains in Ahrefs Web Analytics that received traffic in May 2026",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "28% 域名发布 llms.txt",
+  "quote": "28% of the 137K domains using Ahrefs Web Analytics publish an llms.txt file.",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "28% 应看作上限",
+  "quote": "so treat the 28% adoption figure as an upper bound",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "97% 在 2026 年 5 月零请求",
+  "quote": "97% of those files received zero traffic in May 2026.",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "请求中 96% 来自机器人",
+  "quote": "96% of the requests that did reach llms.txt files came from bots.",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "有请求的约 1.1K 域名",
+  "quote": "That equates to roughly 1.1K domains and 22K requests in total",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "SEO 审计工具 21.7%",
+  "quote": "SEO audit toolsCrawl sites for traditional SEO health checks, with no specific interest in llms.txte.g. SiteAuditBot, WebPageTest | Auditing | 4,776 | 21.7%",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "AI 智能体占 10.5%，是最大的 AI 类",
+  "quote": "AI agents, and the infrastructure built to serve them, drive 10.5% of llms.txt requests",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "AI 训练爬虫 5.3%",
+  "quote": "Training crawlers are the second-largest AI category at 5.3%",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "AI 助手 2.5%",
+  "quote": "e.g. ChatGPT-User, Claude-User | AI | 559 | 2.5%",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "AI 检索爬虫 1.1%",
+  "quote": "e.g. OAI-SearchBot, PerplexityBot | AI | 233 | 1.1%",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "没有 AI 机器人来找不存在的文件",
+  "quote": "Zero requests came from AI bots for llms.txt files that don't exist.",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "抓走不等于读了",
+  "quote": "Also, \"fetched\" doesn't mean \"read\".",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "Common Crawl 分析 2026 年 7 月抓取",
+  "quote": "In the July 2026 crawl (CC-MAIN-2026-30), Common Crawl ran an experiment",
+  "src": "cc-llms",
+  "url": "https://commoncrawl.org/blog/a-content-analysis-of-llms-txt-files-from-the-july-2026-crawl-archive"
+ },
+ {
+  "claim": "11.72% 返回文本内容",
+  "quote": "For /llms.txt, 11.72% of sampled URLs returned a text body.",
+  "src": "cc-llms",
+  "url": "https://commoncrawl.org/blog/a-content-analysis-of-llms-txt-files-from-the-july-2026-crawl-archive"
+ },
+ {
+  "claim": "68.27% 是模板生成",
+  "quote": "68.27% of the corpus is templated.",
+  "src": "cc-llms",
+  "url": "https://commoncrawl.org/blog/a-content-analysis-of-llms-txt-files-from-the-july-2026-crawl-archive"
+ },
+ {
+  "claim": "附说明的链接文件 32.94%",
+  "quote": "The spec asks for each link to carry a “: note” explaining what it is; 32.94% do.",
+  "src": "cc-llms",
+  "url": "https://commoncrawl.org/blog/a-content-analysis-of-llms-txt-files-from-the-july-2026-crawl-archive"
+ },
+ {
+  "claim": "22.56% 没有任何链接",
+  "quote": "22.56% of these files contain no links whatsoever",
+  "src": "cc-llms",
+  "url": "https://commoncrawl.org/blog/a-content-analysis-of-llms-txt-files-from-the-july-2026-crawl-archive"
+ },
+ {
+  "claim": "robots.txt 管访问是否可接受",
+  "quote": "robots.txt lets automated tools know what access to a site is considered acceptable",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "llms.txt 按需读取",
+  "quote": "llms.txt information is instead used on demand",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "sitemap 是全量清单",
+  "quote": "sitemap.xml is a list of all the indexable human-readable information available on a site.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "写在 llms.txt 里的拒绝不生效",
+  "quote": "Publishers writing opt-outs there have not opted out.",
+  "src": "cc-llms",
+  "url": "https://commoncrawl.org/blog/a-content-analysis-of-llms-txt-files-from-the-july-2026-crawl-archive"
+ },
+ {
+  "claim": "软件文档用得最多",
+  "quote": "llms.txt files are used most heavily for software documentation",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "企业结构政策、学校课程信息等用法",
+  "quote": "a business outlining its structure and policies, a personal site answering questions about someone's CV, or a school providing access to course information",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "部分平台和插件自动生成",
+  "quote": "Many documentation platforms and CMSs can generate an llms.txt file automatically",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "智能体被指引时才读",
+  "quote": "Agents fetch llms.txt when directed, not speculatively.",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "像代码一样管理",
+  "quote": "Version-control it, restrict who can edit it, set an alert for unauthorized changes",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "只链接自己控制的资源",
+  "quote": "keep the content to plain links and descriptions (nothing instruction-shaped), only link to resources you control",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "过期或被改会误导智能体",
+  "quote": "A stale or compromised file misleads every agent that reads it.",
+  "src": "ahrefs-llms",
+  "url": "https://ahrefs.com/blog/llmstxt-study/"
+ },
+ {
+  "claim": "用只给 llms.txt 的方式测试",
+  "quote": "Test your file by asking an agent questions about your content, giving it only your llms.txt as a starting point.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "Markdown 版页面：/docs/page.html 可换成 /docs/page.md",
+  "quote": "For /docs/page.html, either append .md (/docs/page.html.md) or replace the extension (/docs/page.md).",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "OpenAI、Anthropic、Gemini 给开发者文档放了 llms.txt",
+  "quote": "The AI labs themselves publish llms.txt files for their own developer docs: OpenAI, Anthropic, and Gemini.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ },
+ {
+  "claim": "写作建议：简洁清楚、简短说明、避免黑话",
+  "quote": "Use concise, clear language. - When linking to resources, include brief, informative descriptions. - Avoid ambiguous terms or unexplained jargon.",
+  "src": "llmstxt",
+  "url": "https://llmstxt.org/"
+ }
+]

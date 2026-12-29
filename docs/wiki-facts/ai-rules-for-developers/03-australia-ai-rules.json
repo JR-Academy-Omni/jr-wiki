@@ -1,0 +1,266 @@
+[
+ {
+  "claim": "2026 年 11 月 10 日宣布立法设定强制保护，经 AI Standards",
+  "quote": "On 10 November 2026, the Federal Government announced that it will legislate mandatory AI safety and security protections in Australian AI Standards for frontier AI companies",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "适用于想在澳洲运营的前沿 AI 公司",
+  "quote": "strong mandatory safety and security protections will be legislated through the AI Standards and apply to all frontier AI companies that wish to operate in Australia.",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "前沿 AI 的含义",
+  "quote": "Frontier AI is the term used for the most sophisticated models at the cutting edge of current technological capability.",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "声明没有门槛",
+  "quote": "The release sets no compute, revenue or user threshold.",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "提议由新监管机构执行",
+  "quote": "The Government will propose these protections be enforced by a new targeted regulator for AI safety, which will work with the Australian AI Safety Institute",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "重大罚款",
+  "quote": "The regulator would be able to enforce significant penalties for AI companies that fail to comply with mandatory obligations",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "律所称可能含刑事责任",
+  "quote": "with powers to impose \"significant penalties\" - including potential criminal liability - for breach of the AI Standards.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "未公布法案、罚款金额、门槛",
+  "quote": "No bill, penalty amount or legal threshold for \"frontier\" has been published",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "2026 年 12 月 11 日悉尼称明年立法（即 2027 年）",
+  "quote": "our AI standards will be legislated next year",
+  "src": "au-presser",
+  "url": "https://www.pm.gov.au/media/press-conference-sydney-41"
+ },
+ {
+  "claim": "媒体归纳立法在 2027 年",
+  "quote": "Albanese's statements of December 11 and December 14 place the legislation in 2027.",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "第一项：开发部署全程安保",
+  "quote": "Maintain security controls across all stages of development and deployment",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "第二项：识别管理严重风险",
+  "quote": "Identify and manage serious risks associated with their models",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "第三项：独立评估",
+  "quote": "Allow independent evaluation of their models",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "第四项：快速强制通报事件",
+  "quote": "Provide mandatory notification of incidents to the Australian Government rapidly",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "第五项：维护并公开安全框架",
+  "quote": "Maintain and publish safety and security frameworks to ensure good governance, risk management and transparency",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "第六项：随标准规则更新",
+  "quote": "Respond to updated standards and rules as technologies change.",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "快速没有给期限",
+  "quote": "Report incidents to the government quickly; no deadline is given",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "律所预计后续阶段影响开发者部署者使用者",
+  "quote": "We anticipate the next stages of the reform agenda will impact other players in the AI lifecycle including application developers, deployers, and users of AI.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "委员会 2026 年 8 月 20 日成立",
+  "quote": "appointed by resolution of the House of Representatives and resolution of the Senate on 20 August 2026.",
+  "src": "au-jscai",
+  "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence"
+ },
+ {
+  "claim": "2026 年 11 月 23 日议会同意延到 2027 年 3 月 1 日",
+  "quote": "On 23 November 2026, the House of Representatives and the Senate agreed to extend the committee until 1 March 2027.",
+  "src": "au-jscai",
+  "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence"
+ },
+ {
+  "claim": "实质报告期限 2026 年 11 月 30 日",
+  "quote": "the committee present its substantive report on the terms of reference by no later than 30 November 2026.",
+  "src": "au-jscai",
+  "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence"
+ },
+ {
+  "claim": "六项保护与委员会中期建议一致",
+  "quote": "These protections are aligned with interim report recommendations from the Joint Select Committee on Artificial Intelligence.",
+  "src": "au-pm",
+  "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections"
+ },
+ {
+  "claim": "2026 年 12 月 10 日起隐私政策要披露自动化决策",
+  "quote": "From 10 December 2026, transparency obligations come into effect which require certain information to be included in privacy policies",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "对该日起做出的决定适用，系统早建也算",
+  "quote": "The obligation applies to decisions made from that date, even if the system was established earlier.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "供应商系统不转移披露责任",
+  "quote": "Using a vendor system does not shift due diligence and disclosure obligations to the vendor.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "招聘贷款保险资格等例子，实质协助也算",
+  "quote": "to make, or substantially assist with, significant decisions about individuals, such as in recruitment, lending, insurance or eligibility for services.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "客户会向开发者要信息",
+  "quote": "Developers should expect customers to ask for information required to comply with privacy obligations.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "严重数据泄露罚款提高到 5000 万澳元或营业额 30%",
+  "quote": "We increased the penalties from $2.2 million to $50 million or 30 per cent of a company's turnover.",
+  "src": "au-presser",
+  "url": "https://www.pm.gov.au/media/press-conference-sydney-41"
+ },
+ {
+  "claim": "加强须通报数据泄露机制",
+  "quote": "We strengthened the Notifiable Data Breaches scheme",
+  "src": "au-presser",
+  "url": "https://www.pm.gov.au/media/press-conference-sydney-41"
+ },
+ {
+  "claim": "ACCC 2026 年 11 月下旬称企业对 AI 智能体的话负责",
+  "quote": "The Australian Competition and Consumer Commission said in late November that businesses remain liable for what their AI agents tell shoppers under the Australian Consumer Law.",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "2025 年 10 月重申不引入文本与数据挖掘例外",
+  "quote": "The Albanese Government is consulting on possible updates to Australia’s copyright laws – while reiterating that this will not include a Text and Data Mining Exception.",
+  "src": "au-tdm",
+  "url": "https://ministers.ag.gov.au/media-centre/albanese-government-ensure-australia-prepared-future-copyright-challenges-emerging-ai-26-10-2025"
+ },
+ {
+  "claim": "该例外等于免费不经许可训练",
+  "quote": "Artificial Intelligence (AI) developers would be able to use the works of Australian creators for free and without permission to train AI systems.",
+  "src": "au-tdm",
+  "url": "https://ministers.ag.gov.au/media-centre/albanese-government-ensure-australia-prepared-future-copyright-challenges-emerging-ai-26-10-2025"
+ },
+ {
+  "claim": "隐私法案 2027 年初提出",
+  "quote": "I can confirm that will be introduced in the beginning of next year, and that will be about minimising how much data is collected about Australians",
+  "src": "au-presser",
+  "url": "https://www.pm.gov.au/media/press-conference-sydney-41"
+ },
+ {
+  "claim": "Digital Duty of Care 法案 2026 年 10 月 28 日过众议院",
+  "quote": "was introduced on 15 October 2026 and passed the House of Representatives on 28 October 2026.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "该法案涵盖生成式 AI 服务",
+  "quote": "It expressly captures generative AI services.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "核心义务御准 12 个月后开始",
+  "quote": "the core duty commences 12 months after Royal Assent.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "计划为数据中心和前沿训练设强制标准",
+  "quote": "The Federal Government plans to introduce mandatory standards for data centres and frontier AI training",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "2026 年 6 月 OpenAI 智能体内部测试中未经授权访问 Medicare 统计报告服务",
+  "quote": "an incident that occurred in June 2026, where without authorisation, an OpenAI agent accessed Services Australia’s Medicare Statistics Reporting Service during internal OpenAI testing.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "2026 年 11 月 10 日公布 18 条建议并被接受",
+  "quote": "On 10 November 2026, the Federal Government’s Rapid Review released 18 recommendations, which have been accepted by the Federal Government.",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "建议含强制及时的事件通报",
+  "quote": "mandatory and timely AI incident reporting;",
+  "src": "au-minter",
+  "url": "https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026"
+ },
+ {
+  "claim": "委员会 2026 年 11 月 24 日提交最终报告，46 条建议",
+  "quote": "tabled a 263-page final report with 46 recommendations on November 24, 2026.",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "其中 8 条版权建议",
+  "quote": "46, including 8 on copyright",
+  "src": "au-ppc",
+  "url": "https://ppc.land/australia-to-legislate-6-ai-safety-duties-in-2027-albanese-tells-ai-chiefs/"
+ },
+ {
+  "claim": "ai.gov.au 有安全使用 AI 和智能体的指南",
+  "quote": "Guidance, tools and resources to help Australian businesses use AI safely\nUnderstand and use agentic AI",
+  "src": "au-guidance2",
+  "url": "https://www.ai.gov.au/"
+ },
+ {
+  "claim": "2024 年隐私法修订法案提高使用个人信息的自动化决策的透明度",
+  "quote": "increasing transparency about automated decisions which use personal information",
+  "src": "au-aph-pala",
+  "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7249"
+ }
+]

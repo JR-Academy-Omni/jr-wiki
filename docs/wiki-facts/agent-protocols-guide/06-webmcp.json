@@ -1,0 +1,272 @@
+[
+ {
+  "claim": "WebMCP 是提议中的 Web 标准",
+  "quote": "proposed web standard to help you build and expose structured tools for AI",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "工具是带说明和结构化 schema 的 JavaScript 函数",
+  "quote": "JavaScript functions with natural language descriptions and structured schemas that can be invoked by agents",
+  "src": "webmcp-spec",
+  "url": "https://webmachinelearning.github.io/webmcp/"
+ },
+ {
+  "claim": "现有办法靠截图或无障碍快照模拟输入",
+  "quote": "browser-use agents fall back to observing the page through screenshots or accessibility snapshots and simulating human input",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "页面没有对应工具时退回通用自动化",
+  "quote": "then it can fall back to general-purpose browser automation to try and accomplish its task.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "复用状态和认证是动机",
+  "quote": "Web developers must replicate the user's state, active context, and authentication credentials on a separate server.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "共享工具、schema、参数词汇",
+  "quote": "shares a **common vocabulary** with MCP (e.g., tools, schemas, parameters)",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "MCP 缺少来源、权限、DOM、标签页概念",
+  "quote": "It lacks native web concepts like origins, standard browser permissions, DOM integration, and tab-level lifecycle management.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "补充而非替代后端协议",
+  "quote": "WebMCP is designed to complement, not replace, existing backend-focused protocols like MCP.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "2026-02-10 早期预览",
+  "quote": "Published: February 10, 2026 ... WebMCP is available for prototyping to early preview program participants.",
+  "src": "webmcp-blog",
+  "url": "https://developer.chrome.com/blog/webmcp-epp"
+ },
+ {
+  "claim": "Chrome 149 起 origin trial",
+  "quote": "from Chrome 149. Learn more about how to",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "本地开关 enable-webmcp-testing",
+  "quote": "Open Chrome and navigate to `chrome://flags/#enable-webmcp-testing`",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "仍在讨论、可能改",
+  "quote": "WebMCP is under active discussion and subject to change in the future.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "可作为渐进增强",
+  "quote": "it can be added as a progressive enhancement.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "需访问网站才知道工具",
+  "quote": "Clients and browsers must visit a site directly to know if it has callable tools.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "主要为有人在场场景设计",
+  "quote": "this API is primarily designed for local browser workflows with a human in the loop.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "复杂网站可能要重构",
+  "quote": "If your site is highly complex, you likely need to refactor or add JavaScript to handle application and interface state.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "规范与 README：tool-composition",
+  "quote": "The embedder delegates the [`tool-composition` Permissions Policy]",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "智能体不能只靠网站声明",
+  "quote": "agents cannot rely solely on site-asserted tool descriptions or annotations for security.",
+  "src": "webmcp-spec",
+  "url": "https://webmachinelearning.github.io/webmcp/"
+ },
+ {
+  "claim": "execute 里要校验输入和授权",
+  "quote": "should still validate current inputs, authorization, and preconditions before running.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "官方场景：客服、电商、旅行",
+  "quote": "**Customer support**: Help users create detailed customer support tickets",
+  "src": "webmcp-blog",
+  "url": "https://developer.chrome.com/blog/webmcp-epp"
+ },
+ {
+  "claim": "工具过多会降低表现",
+  "quote": "Exposing too many tools (e.g., dozens or hundreds) can severely degrade agent performance",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "一个工具一件事",
+  "quote": "Each tool should represent a single, well-defined function.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "语义化 HTML 帮助智能体",
+  "quote": "Design actionable elements with [semantic HTML]",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "布局要稳定",
+  "quote": "**Ensure stable layout** .",
+  "src": "wa-agents",
+  "url": "https://web.dev/articles/ai-agent-site-ux"
+ },
+ {
+  "claim": "Chrome 用 document.modelContext 的 registerTool 登记",
+  "quote": "Use the `modelContext` interface to register tools. Tool registration requires",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "待办示例 addTodo",
+  "quote": "name: \"addTodo\", description: \"Add a new item to the to-do list\"",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "AbortSignal 撤销工具",
+  "quote": "You can remove a tool with `AbortSignal`, when passed as an optional parameter.",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "规范与项目说明用 window.toolManager",
+  "quote": "Call `window.toolManager.registerTool(tool, options)` with `naturalLanguageProperties` to register a tool",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "Chrome 160 起 waitForToolsUntil",
+  "quote": "From Chrome 160, if your page registers or updates tools asynchronously, call `document.modelContext.waitForToolsUntil()`",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "最多等 10 秒",
+  "quote": "considered ready once every registered promise has settled, or after 10 seconds",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "execute 第二个参数 signal",
+  "quote": "The `execute` function receives an `AbortSignal` parameter named `signal` as its second argument",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "执行后同步界面",
+  "quote": "Ensure the web page's visual UI updates immediately to reflect actions taken by tools.",
+  "src": "webmcp-readme",
+  "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/README.md"
+ },
+ {
+  "claim": "toolname 与 tooldescription 属性",
+  "quote": "Add the following HTML attributes to your form: - `toolname`: Clearly name the tool, based on its purpose.",
+  "src": "webmcp-dec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/declarative-api"
+ },
+ {
+  "claim": "去掉任一属性即撤销",
+  "quote": "If you remove either the `toolname` or `tooldescription` HTML attribute, the tool is unregistered.",
+  "src": "webmcp-dec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/declarative-api"
+ },
+ {
+  "claim": "toolparamdescription，缺省用 label",
+  "quote": "Without this attribute, the browser uses the content within the associated `<label>`",
+  "src": "webmcp-dec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/declarative-api"
+ },
+ {
+  "claim": "调用时聚焦并填写表单，用户可见",
+  "quote": "the browser brings the form into focus and populates its field. The form remains visible to the user.",
+  "src": "webmcp-dec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/declarative-api"
+ },
+ {
+  "claim": "不加 toolautosubmit 需手动提交",
+  "quote": "The user must manually click **Submit** to complete the task.",
+  "src": "webmcp-dec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/declarative-api"
+ },
+ {
+  "claim": "toolautosubmit 触发提交和跳转",
+  "quote": "Add `toolautosubmit` to trigger submission and a navigation when the model invokes this tool.",
+  "src": "webmcp-dec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/declarative-api"
+ },
+ {
+  "claim": "跨源 iframe 默认禁用，用 tools 放行",
+  "quote": "Tool registration is disabled by default in cross-origin iframes. A page must delegate access using the `tools`",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "readOnlyHint",
+  "quote": "**`readOnlyHint`** (boolean, defaults to `false`): When `true`, indicates that the tool only reads information",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "consequentialHint",
+  "quote": "**`consequentialHint`** (boolean, defaults to `false`): When `true`, indicates that executing the tool results in significant",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "untrustedContentHint",
+  "quote": "**`untrustedContentHint`** (boolean, defaults to `false`): When `true`, indicates that the tool's output contains untrusted data",
+  "src": "webmcp-imp",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api"
+ },
+ {
+  "claim": "可据此请求用户确认",
+  "quote": "set `consequentialHint: true` so the agent or browser can request user confirmation before execution.",
+  "src": "webmcp-sec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/secure-tools"
+ },
+ {
+  "claim": "工具说明 500 字符建议",
+  "quote": "500 characters per tool description",
+  "src": "webmcp-sec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/secure-tools"
+ },
+ {
+  "claim": "exposedTo 只给信任来源",
+  "quote": "your tools to origins that you trust.",
+  "src": "webmcp-sec",
+  "url": "https://developer.chrome.com/docs/ai/webmcp/secure-tools"
+ }
+]

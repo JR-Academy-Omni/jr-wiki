@@ -1,0 +1,248 @@
+[
+ {
+  "claim": "Canaries 用 ADP 数据，覆盖美国数百万劳动者，数据到 2026 年 6 月",
+  "quote": "Using a sample of high-frequency administrative payroll data from ADP covering millions of U.S. workers through June 2026",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "高影响职业里 22 到 25 岁年轻人就业比应有水平低 19%，有经验者没有类似差距",
+  "quote": "employment of young workers (ages 22–25) in AI-exposed occupations now stands 19% below where it would be had it kept pace with that of their less-exposed peers; experienced workers show no comparable gap.",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "差距主要来自招得少",
+  "quote": "It operates primarily through reduced hiring of young workers rather than increased separations.",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "替代型用途的职业下滑集中，辅助型持平或上升",
+  "quote": "Declines are concentrated in occupations where AI usage primarily substitutes for human tasks; where usage primarily complements workers, employment is flat or rising",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "剔除科技公司、控制利率与远程办公后仍存在",
+  "quote": "it persists when excluding technology firms and computer occupations, when controlling for exposure to interest-rate increases and for remote work",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "控制学历后减弱，有些分化早于生成式 AI，ADP 样本更明显",
+  "quote": "These patterns attenuate when controlling for education, show some divergent trends predating generative AI, and are more pronounced in the ADP analysis sample than in national survey benchmarks",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "作者称是描述性早期指标而非因果估计",
+  "quote": "We interpret these facts as early, descriptive indicators—canaries in the coal mine—rather than causal estimates",
+  "src": "canaries",
+  "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+ },
+ {
+  "claim": "利率 2022 年 3 月开始上调，略早于生成式 AI 爆发",
+  "quote": "closely preceded by increases in interest rates in March 2022",
+  "src": "canaries-pdf",
+  "url": "https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf"
+ },
+ {
+  "claim": "IZA 用美国软件开发招聘广告数据",
+  "quote": "Using the near-universe U.S. online vacancy data from Lightcast, we examine how \nthe public release of ChatGPT changed entry-level software hiring standards.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "2022 年 11 月后 12 个月，少于 4 年经验的岗位相对 4 年及以上下降约 15%",
+  "quote": "over the 12 months following November 2022, software developer postings requiring fewer\nthan four years of experience fell by roughly 15 percent relative to postings requiring four\nor more years of experience.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "留下的初级岗位更看重解决问题、沟通和细心，而非 AI 专项技能",
+  "quote": "Remaining \njunior vacancies shifted toward problem solving, communication, and attention to detail, \nnot AI-specific skills.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "合格初级人选门槛抬高",
+  "quote": "raising the bar for what counts as a qualified junior hire.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "没有发现 AI 专项技能让初级者普遍更好就业",
+  "quote": "this evidence does not support the contention that AI-specific skills (like PyTorch, CNNs,\netc.) made junior workers broadly more employable.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "招聘广告不等于实际入职",
+  "quote": "online vacancies measure\nemployer demand and posted hiring standards, not realized hires.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "ChatGPT 发布时软件业正值疫情后招聘热潮退去",
+  "quote": "the public release of ChatGPT occurred during a broader cooling in the software\nlabor market following the post-pandemic hiring surge.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "IZA 保留宏观环境影响招聘水平的可能",
+  "quote": "leaving open the possibility that broader macroeconomic conditions also\nshaped the level of software hiring during this period.",
+  "src": "iza-pdf",
+  "url": "https://docs.iza.org/dp18723.pdf"
+ },
+ {
+  "claim": "Anthropic 研究：高影响职业失业率无系统上升，年轻人招聘有放缓迹象",
+  "quote": "We find no systematic increase in unemployment for highly exposed workers since late 2022, though we find suggestive evidence that hiring of younger workers has slowed in exposed occupations",
+  "src": "anth-econ26",
+  "url": "https://www.anthropic.com/research/labor-market-impacts"
+ },
+ {
+  "claim": "比 2022 年低 14%，勉强统计显著",
+  "quote": "is a 14% drop in the job finding rate compared to that in 2022 in the exposed occupations, although this is just barely statistically significant.",
+  "src": "anth-econ26",
+  "url": "https://www.anthropic.com/research/labor-market-impacts"
+ },
+ {
+  "claim": "Anthropic 技术部门初级员工占比 2025 年初以来从 21% 降到 14%",
+  "quote": "the share of junior-level employees in technical departments at Anthropic slipped from 21% to 14% since early 2025.",
+  "src": "anth-employment",
+  "url": "https://www.anthropic.com/research/employment-at-anthropic"
+ },
+ {
+  "claim": "招聘方更强调自主性和判断力",
+  "quote": "Hiring managers increasingly emphasize applicants’ autonomy and judgment relative to specific technical expertise.",
+  "src": "anth-employment",
+  "url": "https://www.anthropic.com/research/employment-at-anthropic"
+ },
+ {
+  "claim": "耶鲁：发布 33 个月后整体市场无可辨认冲击",
+  "quote": "the broader labor market has not experienced a discernible disruption since ChatGPT’s release 33 months ago",
+  "src": "yale-budget",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs"
+ },
+ {
+  "claim": "职业结构变化略快但早于 AI 普及",
+  "quote": "While the occupational mix is changing more quickly than it has in the past, it is not a large difference and predates the widespread introduction of AI in the workforce.",
+  "src": "yale-budget",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs"
+ },
+ {
+  "claim": "耶鲁分析不能预测未来",
+  "quote": "our analysis is not predictive of the future.",
+  "src": "yale-budget",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs"
+ },
+ {
+  "claim": "需要更好的数据",
+  "quote": "Better data is needed to fully understand the impact of AI on the labor market.",
+  "src": "yale-budget",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs"
+ },
+ {
+  "claim": "丹麦：两年后收入和工时几乎无变化，排除超过 2% 的影响",
+  "quote": "we estimate precise null effects on earnings and recorded hours at both the worker and workplace levels, ruling out effects larger than 2% two years after the launch of ChatGPT.",
+  "src": "denmark",
+  "url": "https://www.nber.org/papers/w33777"
+ },
+ {
+  "claim": "丹麦：出现 AI 监督等新任务",
+  "quote": "new tasks in content generation, AI oversight, and AI integration",
+  "src": "denmark",
+  "url": "https://www.nber.org/papers/w33777"
+ },
+ {
+  "claim": "纽约联储 2025 年 8 月调查纽约和新泽西北部企业",
+  "quote": "our August regional business surveys asked firms about their adoption of AI",
+  "src": "nyfed",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai/"
+ },
+ {
+  "claim": "调查地区是纽约和新泽西北部",
+  "quote": "asked firms in the New York–Northern New Jersey region",
+  "src": "nyfed",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai/"
+ },
+ {
+  "claim": "调查时间为 2025 年",
+  "quote": "[date] 2025-09-04",
+  "src": "nyfed",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai/"
+ },
+ {
+  "claim": "仅 1% 服务业企业过去半年因 AI 裁人",
+  "quote": "Only 1 percent of service firms reported letting go of workers in response to AI over the past six months",
+  "src": "nyfed",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai/"
+ },
+ {
+  "claim": "用 AI 的服务业企业约 12% 因此少招",
+  "quote": "about 12 percent of service firms using AI said they had hired fewer workers due to its use in the past six months",
+  "src": "nyfed",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai/"
+ },
+ {
+  "claim": "11% 服务业企业因 AI 多招",
+  "quote": "11 percent of service firms and 7 percent of manufacturers said they had hired more workers due to AI",
+  "src": "nyfed",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai/"
+ },
+ {
+  "claim": "JSA：没有明确证据显示初级岗位减少",
+  "quote": "No clear evidence yet of declining entry-level roles due to Gen AI.",
+  "src": "jsa-dyn",
+  "url": "https://www.jobsandskills.gov.au/studies/generative-artificial-intelligence-capacity-study/our-gen-ai-transition-labour-market-dynamism"
+ },
+ {
+  "claim": "初级岗位在招聘广告中占比 2022 年以来稳定",
+  "quote": "The overall share of entry-level roles in Australian online job advertisements has remained \nstable since 2022",
+  "src": "jsa-pdf",
+  "url": "https://www.jobsandskills.gov.au/download/19803/our-gen-ai-transition-implications-work-and-skills/3364/our-gen-ai-transition/pdf"
+ },
+ {
+  "claim": "JSA：不代表将来不受影响",
+  "quote": "This analysis to date does not indicate that entry-level positions in Australia won’t be \naffected by Gen AI in the future.",
+  "src": "jsa-pdf",
+  "url": "https://www.jobsandskills.gov.au/download/19803/our-gen-ai-transition-implications-work-and-skills/3364/our-gen-ai-transition/pdf"
+ },
+ {
+  "claim": "内部行政类工作以后可能招得少，初级工作会变",
+  "quote": "such as internal administration. In such cases, while this could lead to a reduction in hiring of \nentry-level workers, it is also likely to result in a shift in what entry-level work looks like.",
+  "src": "jsa-pdf",
+  "url": "https://www.jobsandskills.gov.au/download/19803/our-gen-ai-transition-implications-work-and-skills/3364/our-gen-ai-transition/pdf"
+ },
+ {
+  "claim": "JSA：需要更多判断力监督 AI 产出",
+  "quote": "Workers may need to apply more judgment and expertise in overseeing AI-generated \noutputs.",
+  "src": "jsa-pdf",
+  "url": "https://www.jobsandskills.gov.au/download/19803/our-gen-ai-transition-implications-work-and-skills/3364/our-gen-ai-transition/pdf"
+ },
+ {
+  "claim": "ILO：四分之一劳动者所在职业有一定暴露，3.3% 最高档",
+  "quote": "Globally, one in four workers are in an occupation with some GenAI exposure. 3.3% of global employment falls into the highest exposure category",
+  "src": "ilo-genai",
+  "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+ },
+ {
+  "claim": "ILO：最可能是工作转变",
+  "quote": "As most occupations consist of tasks that require human input, transformation of jobs is the most likely impact of GenAI.",
+  "src": "ilo-genai",
+  "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+ },
+ {
+  "claim": "ILO 工作论文编号 140",
+  "quote": "ILO Working Paper 140",
+  "src": "ilo-genai",
+  "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+ },
+ {
+  "claim": "JSA 称澳洲尚未看到对初级岗位的影响",
+  "quote": "While we haven’t yet seen an impact on entry-level roles in Australia",
+  "src": "jsa-news",
+  "url": "https://www.jobsandskills.gov.au/news/generative-ai-augment-and-advance-way-we-work-australia"
+ }
+]

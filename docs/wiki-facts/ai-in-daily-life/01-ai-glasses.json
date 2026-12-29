@@ -1,0 +1,212 @@
+[
+ {
+  "claim": "Android XR 眼镜带摄像头、麦克风和扬声器，配合手机，显示屏可选",
+  "quote": "Equipped with a camera, microphones and speakers, these glasses work in tandem with your phone, giving you access to your apps without ever having to reach in your pocket. And an optional in-lens display",
+  "src": "android-xr",
+  "url": "https://blog.google/products/android/android-xr-gemini-glasses-headsets/"
+ },
+ {
+  "claim": "Meta 把 AR 眼镜单列为第三类，消费版仍在开发",
+  "quote": "We’re continuing to work on a consumer version of our Orion prototype that we showed at Connect last year",
+  "src": "meta-display",
+  "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+ },
+ {
+  "claim": "眼镜与手机分摊计算（split-computing）",
+  "quote": "utilizes a split-computing system to offload a portion of the processing load to the connected device",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "三星眼镜约 41 克",
+  "quote": "Weighing around 41 grams,2 the eyewear was carefully designed to balance weight, structural strength, and comfort",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "有些功能需要网络、兼容设备或指定应用",
+  "quote": "Feature availability may require a network connection, compatible Galaxy device or supported app.",
+  "src": "xr-sam-int",
+  "url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface"
+ },
+ {
+  "claim": "可以问眼前的东西并追问",
+  "quote": "Users can ask questions about what they see3 — such as identifying an unfamiliar landmark or learning about an object",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "拍白板后让 Gemini 总结并存入 Samsung Notes",
+  "quote": "a user can capture a whiteboard during a meeting, ask Gemini to summarize the key takeaways and save them directly into Samsung Notes",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "翻译菜单、用 Google Maps 逐步导航",
+  "quote": "Users can translate a restaurant menu or find their way around unfamiliar places with turn-by-turn directions from Google Maps",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "朗读重要消息、语音回复",
+  "quote": "read important updates aloud and enable natural voice responses",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "翻译和导航体验因语言、地区、应用、服务商和网络而异",
+  "quote": "Translation and navigation-related experiences may vary by language, region, app, service provider and network environment",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "据 Newsweek，三星这款没做显示屏，靠语音、触控和 Galaxy Watch 手势",
+  "quote": "Samsung opted against including any display or heads-up projection capability, meaning users interact with the glasses entirely through voice, touch, and wrist-based gestures",
+  "src": "xr-newsweek",
+  "url": "https://www.newsweek.com/samsung-enters-smart-glasses-with-gemini-ai-and-skips-a-display-on-purpose-12231148"
+ },
+ {
+  "claim": "Meta 屏幕在一侧，不常亮",
+  "quote": "The display is placed off to the side, so it doesn’t obstruct your view. And it isn’t on all the time",
+  "src": "meta-display",
+  "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+ },
+ {
+  "claim": "能看消息、翻译，不用掏手机",
+  "quote": "you can check messages, preview photos, see translations, get help from Meta AI, and more",
+  "src": "meta-display",
+  "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+ },
+ {
+  "claim": "$799 起含眼镜和腕带",
+  "quote": "Starting at $799 USD, which includes both the glasses and Meta Neural Band",
+  "src": "meta-display",
+  "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+ },
+ {
+  "claim": "Meta 混合使用最长 6 小时，总计最长 30 小时",
+  "quote": "with up to six hours of mixed-use battery life and up to 30 hours of total battery life thanks to the portable",
+  "src": "meta-display",
+  "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+ },
+ {
+  "claim": "三星单次最长 9 小时，配充电盒最长 72 小时",
+  "quote": "Up to 9 hours on a single charge Up to 72 hours with a charged charging case",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "美国 Warby Parker 款 $395 起，Gentle Monster 款 $449 到 $489",
+  "quote": "In the U.S., Warby Parker Intelligent Eyewear will start at $395, while Gentle Monster Intelligent Eyewear will range from $449 to $489",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "录制时外侧 LED 亮，佩戴者有内侧灯和声音提示",
+  "quote": "an LED indicates that the camera is active, while the wearer simultaneously receives a visual notification via an inner light and a sound",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "外侧灯被遮住或故障时停用摄像",
+  "quote": "Built-in safeguards are designed to disable camera capture if the external LED is covered or not functioning properly",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "摘下眼镜自动停止录制",
+  "quote": "Wear detection automatically disables recording when the glasses are removed",
+  "src": "xr-sam-int",
+  "url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface"
+ },
+ {
+  "claim": "Gemini 收集的画面不用于训练或广告定向",
+  "quote": "Visuals collected by Gemini are not used for AI model training or ad targeting",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "音频、视频和屏幕共享数据不用于训练 AI 模型",
+  "quote": "Their audio, video and screen-sharing data are not used to train AI models",
+  "src": "xr-sam-int",
+  "url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface"
+ },
+ {
+  "claim": "回答前自动遮掉旁人的脸",
+  "quote": "the intelligent eyewear is designed to automatically redact bystanders’ faces before responding",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "Gemini Live 对话中过滤环境音和他人声音",
+  "quote": "In conversations with Gemini Live, surrounding sounds, including other people’s voices, are filtered to help protect bystander privacy",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "可在手机上管理隐私设置",
+  "quote": "Users can also manage privacy and personalization settings through connected Galaxy phones",
+  "src": "xr-sam-int",
+  "url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface"
+ },
+ {
+  "claim": "面向 18 岁及以上，激活和下载应用要验证年龄",
+  "quote": "The intelligent eyewear is designed for users aged 18 and over, with age verification required for device activation and app downloads",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "2026 年 12 月 10 日起在部分市场开售",
+  "quote": "will be available in select markets7 beginning Dec. 10, 2026",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "两个系列在美国上市，Gentle Monster 款也在韩国",
+  "quote": "Both collections will launch in the U.S., while Gentle Monster Intelligent Eyewear will also be available in Korea",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "计划 2026 年初扩到加拿大、法国、意大利、英国",
+  "quote": "Expansion to Canada, France, Italy, and the UK is planned for early 2026",
+  "src": "meta-display",
+  "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+ },
+ {
+  "claim": "支持 Pixel 7 及之后、iPhone 13 及之后且 iOS 26.6 或更高",
+  "quote": "Google Pixel 7 series and later running Android 17 Sep. 2026 update or later, and iPhone 13 and later (min. 6GB RAM) running iOS 26.6 or later",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "录制功能受当地法律和同意要求影响",
+  "quote": "Live visual sharing and recording features may vary by app, service, market and applicable laws or consent requirements",
+  "src": "xr-sam-int",
+  "url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface"
+ },
+ {
+  "claim": "三星称目标不是取代手机，而是让人少用手机",
+  "quote": "Our goal is not to replace the mobile phone but to create AI glasses that help people use their phones less",
+  "src": "xr-sam-int",
+  "url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface"
+ },
+ {
+  "claim": "重量含标准镜片，不含度数镜片",
+  "quote": "Weight includes standard lenses; prescription lenses excluded.",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "IPX4，仅针对眼镜本体",
+  "quote": "Water & Dust Resistance | IPX4 *For glasses only",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ },
+ {
+  "claim": "12 月 10 日起部分门店可体验",
+  "quote": "Hands-on demonstrations will also be available at select Samsung retail locations from Dec. 10.",
+  "src": "xr-sam-ann",
+  "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+ }
+]

@@ -1,0 +1,284 @@
+[
+ {
+  "claim": "Kimi 部分跑分是内部测试",
+  "quote": "These are internal benchmarks. K3.1 Pro is evaluated with Claude Code; all other models use their maximum-effort setting.",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "DeepSeek 编程跑分用 Claude Code 框架",
+  "quote": "Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness.",
+  "src": "ds41",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen4-35B-A3B 总参数 35B、激活 3B，另有 20B n-gram embedding 和 2B MTP",
+  "quote": "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen4-35B-A3B 原生上下文 1,048,576",
+  "quote": "Context Length: 1,048,576 natively.",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen4-35B-A3B 带视觉编码器",
+  "quote": "Type: Causal Language Model with Vision Encoder",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen4-35B-A3B 许可证 Apache 2.0",
+  "quote": "license: apache-2.0\npipeline_tag: image-text-to-text",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen3.8-27B 是看得懂图片和视频的稠密模型",
+  "quote": "compact, deployment-friendly dense model: a native vision-language model that understands images and videos",
+  "src": "qwen38-27",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen3.8-27B 参数 27B",
+  "quote": "Number of Parameters: 27B\n    - Hidden Dimension: 5120",
+  "src": "qwen38-27",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen3.8-27B 原生上下文 262,144，可扩展到 1,000,000",
+  "quote": "Context Length: 262,144 natively and extensible up to 1,000,000 tokens.",
+  "src": "qwen38-27",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md"
+ },
+ {
+  "claim": "Qwen3.8-27B 许可证 Apache 2.0",
+  "quote": "license: apache-2.0\npipeline_tag: image-text-to-text",
+  "src": "qwen38-27",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md"
+ },
+ {
+  "claim": "DeepSeek-V4.1-Flash-1214 为 MIT 许可证",
+  "quote": "This repository and the model weights are licensed under the [MIT License](LICENSE).",
+  "src": "ds41",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+ },
+ {
+  "claim": "DeepSeek 推荐参数上下文窗口 1M",
+  "quote": "| `context_window` | 1M tokens |",
+  "src": "ds41",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+ },
+ {
+  "claim": "DeepSeek 模型卡称仍落后于领先闭源模型",
+  "quote": "performance on par with open-source models several times its size, though it still trails leading proprietary models.",
+  "src": "ds41",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+ },
+ {
+  "claim": "GLM-5.3-Flash 总参数 320B、激活 18B，GLM-5 系列首个原生多模态",
+  "quote": "the first natively multimodal model in the GLM-5 series. With 320B total parameters and just 18B active parameters",
+  "src": "glm53f",
+  "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/raw/main/README.md"
+ },
+ {
+  "claim": "GLM-5.3-Flash 为 MIT 许可证",
+  "quote": "license: mit\npipeline_tag: image-text-to-text",
+  "src": "glm53f",
+  "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/raw/main/README.md"
+ },
+ {
+  "claim": "GLM-5.4 是基于 Loop Transformer 的旗舰",
+  "quote": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture",
+  "src": "glm54",
+  "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md"
+ },
+ {
+  "claim": "GLM-5.4 许可证标 other，文字生成",
+  "quote": "license: other\npipeline_tag: text-generation",
+  "src": "glm54",
+  "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 上下文百万级，原生多模态",
+  "quote": "With a 1-million-token context window, Kimi K3.1 Pro delivers substantial improvements in coding, 3D creation, financial research",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 总参数 2.8T",
+  "quote": "<strong>Total Parameters</strong></td>\n<td align=\"center\" style=\"vertical-align: middle; text-align: center\">2.8T",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 激活参数 104B",
+  "quote": "<strong>Activated Parameters</strong></td>\n<td align=\"center\" style=\"vertical-align: middle; text-align: center\">104B",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 上下文 1,048,576",
+  "quote": "<strong>Context Length</strong></td>\n<td align=\"center\" style=\"vertical-align: middle; text-align: center\">1048576",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 使用自己的许可证",
+  "quote": "Kimi K3.1 Pro is released under the [Kimi K3.1 Pro License]",
+  "src": "kimi31",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md"
+ },
+ {
+  "claim": "Mistral 于 2026 年 12 月 17 日发布 Mistral 5 预览版",
+  "quote": "[date] 2026-12-17",
+  "src": "mistral5",
+  "url": "https://mistral.ai/news/mistral-5/"
+ },
+ {
+  "claim": "Mistral 5 Flash 总参数 422B、激活 24B",
+  "quote": "at a significantly smaller size of 422B (24B active)",
+  "src": "mistral5",
+  "url": "https://mistral.ai/news/mistral-5/"
+ },
+ {
+  "claim": "公告称许可证是修改版 MIT，主要限制赚钱多的托管商和大公司",
+  "quote": "(a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies).",
+  "src": "mistral5",
+  "url": "https://mistral.ai/news/mistral-5/"
+ },
+ {
+  "claim": "Mistral 5 Nano 总参数 95.2B、激活 6.7B，单卡可跑",
+  "quote": "95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
+  "src": "nemochonk",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md"
+ },
+ {
+  "claim": "Nano 单张 H100 或 H200，上下文 1M，图文输入",
+  "quote": "Small GPU footprint: runs on one H100 or H200.\n- 1M-token context window for long documents and extended agentic sessions.\n- Multimodal input: text and image in, text out.",
+  "src": "nemochonk",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 五个尺寸",
+  "quote": "The models are available in five distinct sizes: **E2B**, **E4B**, **12B**, **26B A4B**, and **31B**.",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 12B 总参数 11.95B",
+  "quote": "| **Total Parameters** | 2.3B effective <br> (5.1B with embeddings) | 4.5B effective <br> (8B with embeddings) | 11.95B | 30.7B |",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "12B 上下文 256K，31B 无音频",
+  "quote": "| **Supported Modalities** | Text, Image, Audio | Text, Image, Audio | Text, Image, Audio | Text, Image |",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 12B 上下文 256K",
+  "quote": "**Context Length** | 128K tokens | 128K tokens | 256K tokens  | 256K tokens",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 处理视频和音频",
+  "quote": "Video, and Audio (featured natively on the E2B, E4B, and 12B models).",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 12B 为 Apache 2.0",
+  "quote": "license: apache-2.0\nlicense_link: https://ai.google.dev/gemma/docs/gemma_4_license",
+  "src": "gemma4-12",
+  "url": "https://huggingface.co/google/gemma-4-12B-it/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-20b 总参数 21B、激活 3.6B",
+  "quote": "for lower latency, and local or specialized use cases (21B parameters with 3.6B active parameters)",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-20b 可在 16GB 内存内运行",
+  "quote": "the `gpt-oss-20b` model run within 16GB of memory",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-20b 为 Apache 2.0、文字生成",
+  "quote": "license: apache-2.0\npipeline_tag: text-generation",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "Muse Glimmer 1.5 是 30B 稠密多模态，单张消费级显卡",
+  "quote": "a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "Muse Glimmer 1.5 接收图片和视频",
+  "quote": "accepting image and video inputs for richer understanding and interaction",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "Muse Glimmer 1.5 为 Apache 2.0",
+  "quote": "We’re releasing Muse Glimmer 1.5 under Apache 2.0.",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "Inkling 2 Mini 总参数 26.4B、激活 3.4B",
+  "quote": "Inkling 2 Mini is a Mixture-of-Experts model with 26.4B total parameters, 3.4B active",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "Inkling 2 Mini 内存占用约 20GB",
+  "quote": "The total memory footprint of Inkling 2 Mini is ~20GB",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "LongCat-2.5 总参数 1.6 万亿、约 480 亿激活",
+  "quote": "with **1.6 trillion total parameters** and approximately **48 billion activated per token**",
+  "src": "longcat25",
+  "url": "https://huggingface.co/meituan-longcat/LongCat-2.5/raw/main/README.md"
+ },
+ {
+  "claim": "LongCat-2.5 权重 MIT",
+  "quote": "The **model weights** are released under the **MIT License**.",
+  "src": "longcat25",
+  "url": "https://huggingface.co/meituan-longcat/LongCat-2.5/raw/main/README.md"
+ },
+ {
+  "claim": "Hy4.1 flash 220B / 12B，图文输入",
+  "quote": "featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs",
+  "src": "hy41",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md"
+ },
+ {
+  "claim": "Hy4.1 flash 用腾讯许可证",
+  "quote": "license: other\nlicense_name: tencent-hy-license",
+  "src": "hy41",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md"
+ },
+ {
+  "claim": "Ergo 1.1 万亿 / 550 亿",
+  "quote": "the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
+  "src": "ergo",
+  "url": "https://www.aboutamazon.com/amazon-ergo"
+ },
+ {
+  "claim": "Ergo 使用 Amazon Ergo Open-Weights License",
+  "quote": "Ergo’s weights are available under the Amazon Ergo Open-Weights License.",
+  "src": "ergo",
+  "url": "https://www.aboutamazon.com/amazon-ergo"
+ }
+]

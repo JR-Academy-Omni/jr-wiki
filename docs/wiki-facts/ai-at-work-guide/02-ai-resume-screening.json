@@ -1,0 +1,230 @@
+[
+ {
+  "claim": "Sheard 研究聚焦解析、测评、视频面试三类系统",
+  "quote": "My research focused on three AHSs used\nat the screening stage: CV parsing systems, candidate assessment systems",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "许多视频面试系统把音频转成文字后用自然语言处理评估",
+  "quote": "many of these systems78 nowuseNLP\nto assess a transcription of the audio component of a candidate’s video interview.",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "训练数据不具代表性或含歧视会传给系统",
+  "quote": "When\nthetrainingdataarenotrepresentativeofthepopulationunderconsiderationortheyembedreal-\nworlddiscrimination,suchdiscriminationmaybetransmittedtotheAIsystem",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "毕业年份、工作年限是年龄的代理变量",
+  "quote": "‘yearofgraduation’,‘years\nof experience’, and ‘seniority’, all of which are proxies for age.",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "履历空档与育儿有关",
+  "quote": "women who have been out of the workforce raising a family may have a gap\nin their work history",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "关键词过滤会把候选人直接筛掉",
+  "quote": "Thiscanleadtocandidatesbeing ‘screened\nout’withoutfurtherhumanconsideration",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "华盛顿大学 2024 年公布实验",
+  "quote": "[date] 2024-10-31",
+  "src": "uw-bias",
+  "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+ },
+ {
+  "claim": "550 多份真实简历换名字，三个大模型",
+  "quote": "varied names associated with white and Black men and women across over 550 real-world resumes",
+  "src": "uw-bias",
+  "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+ },
+ {
+  "claim": "500 多个岗位",
+  "quote": "to rank the resumes as applicants to over 500 real-world job listings.",
+  "src": "uw-bias",
+  "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+ },
+ {
+  "claim": "超过三百万次比较",
+  "quote": "more than three million comparisons between resumes and job descriptions.",
+  "src": "uw-bias",
+  "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+ },
+ {
+  "claim": "偏向白人名字 85%、女性名字 11%，从未偏向黑人男性名字超过白人男性",
+  "quote": "the LLMs favored white-associated names 85% of the time, female-associated names only 11% of the time, and never favored Black male-associated names over white male-associated names.",
+  "src": "uw-bias",
+  "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+ },
+ {
+  "claim": "访谈 23 人，2022 年 3 月到 2023 年 3 月",
+  "quote": "participants (n = 23) over a one-year period between March 2022 and March 2023.",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "其中 18 位招聘与人力资源从业者",
+  "quote": "humanresources,anddiversityandinclusionprofessionals(collectivelyreferredtointhisarticle\nas‘recruiters’)(n = 18).",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "美国英语使用者词错误率平均低于 10%",
+  "quote": "speakersintheUSoflessthan10percentonaverage.",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "带口音的非母语者为 12% 到 22%",
+  "quote": "thisWERincreasesto\nbetween12and22percentdependingonthecandidate’scountryoforigin.",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "Workday 被指歧视 40 岁及以上求职者",
+  "quote": "alleging that the company’s artificial intelligence-based applicant recommendation system discriminated against workers age 40 and older",
+  "src": "mobley",
+  "url": "https://www.hrdive.com/news/workday-ai-bias-lawsuit-collective-action/748518/"
+ },
+ {
+  "claim": "2025 年 5 月初步批准集体诉讼",
+  "quote": "[date] 2025-05-19",
+  "src": "mobley",
+  "url": "https://www.hrdive.com/news/workday-ai-bias-lawsuit-collective-action/748518/"
+ },
+ {
+  "claim": "初步认证年龄歧视集体诉讼",
+  "quote": "granted the applicant’s request for preliminary certification of a collective action on the age discrimination claim",
+  "src": "mobley",
+  "url": "https://www.hrdive.com/news/workday-ai-bias-lawsuit-collective-action/748518/"
+ },
+ {
+  "claim": "Workday 称案件无依据，是早期初步裁定",
+  "quote": "This is a preliminary ruling at an early stage of this case, and before the facts have been established.",
+  "src": "mobley",
+  "url": "https://www.hrdive.com/news/workday-ai-bias-lawsuit-collective-action/748518/"
+ },
+ {
+  "claim": "EEOC 与司法部 2022 年提醒",
+  "quote": "[date] 2022-12-05",
+  "src": "eeoc-ai",
+  "url": "https://www.eeoc.gov/newsroom/us-eeoc-and-us-department-justice-warn-against-disability-discrimination"
+ },
+ {
+  "claim": "AI 工具可能违反残障人士保护法",
+  "quote": "These tools may result in unlawful discrimination against people with disabilities in violation of the Americans with Disabilities Act (ADA).",
+  "src": "eeoc-ai",
+  "url": "https://www.eeoc.gov/newsroom/us-eeoc-and-us-department-justice-warn-against-disability-discrimination"
+ },
+ {
+  "claim": "纽约 Local Law 144：一年内偏差审计、信息公开、通知",
+  "quote": "unless the tool has been subject to a bias audit within one year of the use of the tool, information about the bias audit is publicly available, and certain notices have been provided",
+  "src": "nyc-aedt",
+  "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+ },
+ {
+  "claim": "通知须在使用前 10 个工作日发出",
+  "quote": "the Notice must be provided 10 business days prior to use of an AEDT.",
+  "src": "nyc-aedt",
+  "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+ },
+ {
+  "claim": "纽约法律名称 Local Law 144",
+  "quote": "Local Law 144 of 2021 regarding automated employment decision tools",
+  "src": "nyc-aedt",
+  "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+ },
+ {
+  "claim": "加州新规 2025 年 10 月 1 日生效",
+  "quote": "are set to go into effect on October 1, 2025.",
+  "src": "ca-crd-ads",
+  "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/"
+ },
+ {
+  "claim": "基于受保护特征伤害求职者或员工可能违法",
+  "quote": "may violate California law if it harms applicants or employees based on protected characteristics, such as gender, race, or disability.",
+  "src": "ca-crd-ads",
+  "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/"
+ },
+ {
+  "claim": "记录至少保存四年",
+  "quote": "including automated-decision data, for a minimum of four years.",
+  "src": "ca-crd-ads",
+  "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/"
+ },
+ {
+  "claim": "欧盟附件三把招聘筛选列为高风险",
+  "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates;",
+  "src": "eu-aia-annex3",
+  "url": "https://artificialintelligenceact.eu/annex/3/"
+ },
+ {
+  "claim": "就业领域高风险义务从 2027 年 12 月 2 日适用",
+  "quote": "employment, migration, asylum and border control — will apply from 2 December 2027.",
+  "src": "eu-aiact",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "claim": "澳洲现有反歧视法适用但有缺口",
+  "quote": "Existing federal and state anti-discrimination laws apply to discrimination by employers using AI screening systems, but there are gaps.",
+  "src": "sheard-expert",
+  "url": "https://findanexpert.unimelb.edu.au/news/131271-ai-may-be-exposing-jobseekers-to-discrimination.-here%E2%80%99s-how-we-could-better-protect-them"
+ },
+ {
+  "claim": "现在举证责任在求职者",
+  "quote": "Currently, the evidential burden of proving such discrimination falls on job seekers.",
+  "src": "sheard-expert",
+  "url": "https://findanexpert.unimelb.edu.au/news/131271-ai-may-be-exposing-jobseekers-to-discrimination.-here%E2%80%99s-how-we-could-better-protect-them"
+ },
+ {
+  "claim": "建议推定歧视由雇主反证",
+  "quote": "there is a presumption in any legal challenge that an AI system has discriminated against a candidate, putting the burden on employers to prove otherwise.",
+  "src": "sheard-expert",
+  "url": "https://findanexpert.unimelb.edu.au/news/131271-ai-may-be-exposing-jobseekers-to-discrimination.-here%E2%80%99s-how-we-could-better-protect-them"
+ },
+ {
+  "claim": "建议赋予解释权",
+  "quote": "a right to an explanation when AI systems are used in recruitment.",
+  "src": "sheard-expert",
+  "url": "https://findanexpert.unimelb.edu.au/news/131271-ai-may-be-exposing-jobseekers-to-discrimination.-here%E2%80%99s-how-we-could-better-protect-them"
+ },
+ {
+  "claim": "常见便利安排：延时和休息",
+  "quote": "areextendedtimetocompleteanassessmentand/ortheopportunitytotakebreaksduring",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "有候选人改用电话面试",
+  "quote": "somecandidatestodoaphoneinterview,ratherthanonebyvideo",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "可在招聘开始或收到测评时提出",
+  "quote": "they may seek reasonable adjustments\neitheratthecommencementofthehiringprocessoratthepointwhenanassessmentisoffered",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ },
+ {
+  "claim": "不知时限的客户回答到一半被切掉",
+  "quote": "pretty much cut off halfway through their answers.",
+  "src": "sheard-expert",
+  "url": "https://findanexpert.unimelb.edu.au/news/131271-ai-may-be-exposing-jobseekers-to-discrimination.-here%E2%80%99s-how-we-could-better-protect-them"
+ },
+ {
+  "claim": "学校和雇主名称会带出种族或国籍信息",
+  "quote": "suchasthename\noftheuniversitythattheyattendedorthenameofanemployer",
+  "src": "sheard-pdf",
+  "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/af433e51-5880-4eff-9663-ca9c03cf0249/content"
+ }
+]

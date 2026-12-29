@@ -1,0 +1,218 @@
+[
+ {
+  "claim": "50% 时间跨度指预计成功一半的任务长度，长度按人类专家完成时间算",
+  "quote": "The task-completion time horizon is the task duration (measured by human expert completion time) at which an AI agent is predicted to succeed with a given level of reliability.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "它衡量任务难度，不是 AI 花的时间；2 小时指任务长度",
+  "quote": "It’s a measure of the difficulty of a task, rather than the time an AI spends to complete the task.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "METR 是非营利机构",
+  "quote": "METR is a non-profit (funded by donations) interested in understanding how close AI systems are to accelerating the AI R&D process",
+  "src": "metr-uplift",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ {
+  "claim": "做成功的任务上 AI 通常比人快好几倍",
+  "quote": "AI agents are typically several times faster than humans on tasks they complete successfully.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "多数任务请人做，取成功用时的几何平均",
+  "quote": "we estimate the duration it takes a human expert to complete the task by contracting humans to attempt the task and taking the geometric mean of their successful completion times.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "参与者多数读过世界前 100 大学，平均约 5 年经验",
+  "quote": "with the majority having attended world top-100 universities. They have an average of about 5 years of relevant experience",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "每个任务独立跑 6 次",
+  "quote": "We launch 6 independent runs for each task",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "检查钻空子",
+  "quote": "we check for reward hacks and also check whether the model had sufficient token budget",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "拟合逻辑曲线，与 50% 或 80% 相交处为时间跨度",
+  "quote": "To get the 50%-time horizon (or 80%-time horizon), we find the task duration where the fitted curve intersects with 50% (or 80%) success probability.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "GPT-5 时间跨度约 2 小时 17 分，90 分钟到 3 小时任务约各三分之一",
+  "quote": "on tasks that take a human expert 90 minutes to 3 hours, a GPT-5 agent (with time horizon of around 2 hours and 17 minutes) succeeds 100% of the time for around one-third of the tasks",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "不报 99% 是因为需要多得多的任务且更敏感",
+  "quote": "Accurately measuring the 99%-time horizon would require many more tasks.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "任务自成一体、标准明确、可自动评测，以软件、机器学习、网络安全为主",
+  "quote": "These primarily consist of software engineering, machine learning, and cybersecurity tasks. They are designed to be self-contained and well-specified, with clear success criteria that can be automatically evaluated.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "2 小时任务应理解为新人或临时外包能做完的活",
+  "quote": "what someone with low or no prior context (like a new hire or freelance contractor) could complete in 2 hours",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "越杂乱的任务表现越差",
+  "quote": "In our original time horizon paper, we found that AI agents did worse on messier tasks.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "1000 道 1 小时数学题不算 1000 小时任务",
+  "quote": "solving 1000 separate 1-hour math problems isn’t a 1000-hour task; we’d consider it a 1-hour task done 1000 times.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "2026 年 1 月发布 TH1.1",
+  "quote": "We’re releasing a new version of our time horizon estimates (TH1.1), using more tasks and a new eval infrastructure.",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "任务从 170 增到 228",
+  "quote": "We increased our suite from 170 to 228 tasks.",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "8 小时以上任务从 14 增到 31",
+  "quote": "We increased the number of long tasks (estimated to take humans 8 or more hours) from 14 to 31.",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "31 个长任务只有 5 个真人实测",
+  "quote": "we measured human baseline times for only 5 of our 31 long (8h+) tasks. The remainder use estimated times.",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "Claude Opus 4.5：TH1 289 [110,1268]，TH1.1 320 [170,729] 分钟",
+  "quote": "| Claude Opus 4.5 | 289 [110,1268] | 320 [170,729] | +11% |",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "上限从 4.4 倍收窄到 2.3 倍，仍很宽",
+  "quote": "the upper bound on Opus 4.5 was 4.4X larger than the point estimate with TH1, but it is now 2.3X larger with TH1.1. These confidence intervals are still very wide",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "2026 年 5 月提示超过 16 小时的测量不可靠",
+  "quote": "May 8th, 2026: Added Claude Mythos Preview (early) and notice that “Measurements above 16 hrs are unreliable with our current task suite.”",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "2026 年 9 月注明页面不再积极更新",
+  "quote": "September 8th, 2026: Clarified that this page is no longer actively updated.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "没有测遍所有模型",
+  "quote": "You shouldn’t treat our reporting as a complete record of the most capable models.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "2025 年 3 月研究：过去 6 年指数增长，约 7 个月翻倍",
+  "quote": "this metric has been consistently exponentially increasing over the past 6 years, with a doubling time of around 7 months.",
+  "src": "metr-th-blog",
+  "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+ },
+ {
+  "claim": "2023 年后翻倍时间 TH1.1 为 131 天，TH1 为 165 天",
+  "quote": "The post-2023 doubling-time is 131 days under TH1.1, compared to 165 days under TH1",
+  "src": "metr-th11",
+  "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1/"
+ },
+ {
+  "claim": "其他领域有类似指数趋势但绝对值不同",
+  "quote": "We found similar exponential trends in other domains, but with different absolute time horizon measurements.",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ },
+ {
+  "claim": "2025 年实验 16 人 246 个问题",
+  "quote": "we recruited 16 experienced developers from large open-source repositories",
+  "src": "metr-uplift",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ {
+  "claim": "246 个真实问题",
+  "quote": "Developers provide lists of real issues (246 total) that would be valuable to the repository",
+  "src": "metr-uplift",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ {
+  "claim": "用 AI 多花 19% 时间，预期提速 24%，事后仍认为快 20%",
+  "quote": "developers expected AI to speed them up by 24%, and even after experiencing the slowdown, they still believed AI had sped them up by 20%.",
+  "src": "metr-uplift",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ {
+  "claim": "用 AI 多花 19%",
+  "quote": "When developers are allowed to use AI tools, they take 19% longer to complete issues",
+  "src": "metr-uplift",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ {
+  "claim": "2026 更新：原开发者子集 -18%，区间 -38% 到 +9%",
+  "quote": "we now estimate a speedup of -18% with a confidence interval between -38% and +9%.",
+  "src": "metr-uplift2",
+  "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+ },
+ {
+  "claim": "新招募 -4%，区间 -15% 到 +9%",
+  "quote": "Among newly-recruited developers the estimated speedup is -4%, with a confidence interval between -15% and +9%.",
+  "src": "metr-uplift2",
+  "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+ },
+ {
+  "claim": "时薪从 150 美元降到 50 美元",
+  "quote": "we reduced the pay from $150/hr to $50/hr",
+  "src": "metr-uplift2",
+  "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+ },
+ {
+  "claim": "METR 认为 2026 年初提速很可能更大，但幅度证据很弱",
+  "quote": "it is likely that developers are more sped up from AI tools now — in early 2026 — compared to our estimates from early 2025. However, because of the selection effects in our experiment, our data is only very weak evidence",
+  "src": "metr-uplift2",
+  "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+ },
+ {
+  "claim": "人类用时很可能被高估，因参与者背景知识少",
+  "quote": "Our human task duration estimates likely overestimate how long a human expert takes to complete these tasks",
+  "src": "metr-th",
+  "url": "https://metr.org/time-horizons/"
+ }
+]

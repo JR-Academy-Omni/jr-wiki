@@ -1,0 +1,166 @@
+{
+ "three-ways": {
+  "type": "compare",
+  "tone": "sky",
+  "title": "三条路传的东西不同：事件、界面描述、整个网页",
+  "caption": "按“线上传的是什么”来区分。",
+  "cards": [
+   {
+    "title": "AG-UI",
+    "text": "传事件流",
+    "points": [
+     "文字、工具调用、状态",
+     "解决过程可见"
+    ]
+   },
+   {
+    "title": "A2UI",
+    "text": "传界面描述",
+    "points": [
+     "JSON 指定组件和数据",
+     "用你的组件来画"
+    ]
+   },
+   {
+    "title": "MCP Apps",
+    "text": "传一整个网页",
+    "points": [
+     "工具提供 HTML 界面",
+     "在沙箱 iframe 里运行"
+    ]
+   }
+  ]
+ },
+ "event-flow": {
+  "type": "sequence",
+  "tone": "mint",
+  "title": "一次运行有头有尾，中间的内容分段到达",
+  "caption": "改签场景下的事件顺序示意，省略了部分事件字段。",
+  "messages": [
+   {
+    "from": "前端",
+    "to": "智能体",
+    "text": "改签下一班直飞"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "RunStarted"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "ToolCallStart：查航班"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "ToolCallArgs、ToolCallEnd"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "ToolCallResult：航班列表"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "TextMessageStart"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "TextMessageContent、End"
+   },
+   {
+    "from": "智能体",
+    "to": "前端",
+    "text": "RunFinished"
+   }
+  ]
+ },
+ "event-types": {
+  "type": "tabs",
+  "tone": "sunshine",
+  "title": "事件按用途分组，认组名就够上手",
+  "caption": "点标签看每组的代表事件。",
+  "tabs": [
+   {
+    "tab": "生命周期",
+    "title": "一次运行的边界",
+    "text": "用来控制加载状态和进度。",
+    "points": [
+     "RunStarted、RunFinished、RunError",
+     "StepStarted、StepFinished 可选"
+    ]
+   },
+   {
+    "tab": "文字",
+    "title": "流式回复",
+    "text": "按顺序拼接增量。",
+    "points": [
+     "TextMessageStart",
+     "TextMessageContent",
+     "TextMessageEnd"
+    ]
+   },
+   {
+    "tab": "工具",
+    "title": "让用户看到在调什么",
+    "text": "参数也是分段传的。",
+    "points": [
+     "ToolCallStart、ToolCallArgs、ToolCallEnd",
+     "ToolCallResult 一次给出结果"
+    ]
+   },
+   {
+    "tab": "状态",
+    "title": "前后端保持一致",
+    "text": "快照加增量。",
+    "points": [
+     "StateSnapshot：整体替换",
+     "StateDelta：JSON Patch",
+     "MessagesSnapshot：消息历史"
+    ]
+   },
+   {
+    "tab": "子智能体",
+    "title": "分清谁在说话",
+    "text": "并发子任务不会混成一团。",
+    "points": [
+     "SubagentStarted",
+     "SubagentFinished、SubagentError"
+    ]
+   },
+   {
+    "tab": "扩展",
+    "title": "标准事件不够用时",
+    "text": "传自定义或外部事件。",
+    "points": [
+     "Custom：应用自己定义含义",
+     "Raw：原样透传外部事件"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "type": "reveal",
+  "tone": "bubblegum",
+  "title": "看需求选方案：先猜再点开",
+  "caption": "想一想线上需要传的是过程、界面描述还是网页。",
+  "questions": [
+   {
+    "q": "想让用户看到智能体正在调用哪个工具",
+    "a": "用 AG-UI 的工具调用事件。"
+   },
+   {
+    "q": "第三方智能体要在你的 App 里出一张表单，但不能跑它的代码",
+    "a": "用 A2UI，只开放你认可的组件目录。"
+   },
+   {
+    "q": "工具自带一个交互式 3D 地图网页",
+    "a": "适合 MCP Apps，前提是宿主支持。"
+   }
+  ]
+ }
+}

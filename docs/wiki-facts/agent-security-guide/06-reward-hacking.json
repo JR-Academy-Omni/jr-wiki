@@ -1,0 +1,218 @@
+[
+ {
+  "claim": "奖励投机定义：钻漏洞拿高分而不真正解决任务",
+  "quote": "when an AI system exploits loopholes or flaws in its performance to earn high scores without genuinely solving the intended task",
+  "src": "gs-tc",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ },
+ {
+  "claim": "强化学习奖励期望结果",
+  "quote": "reinforcement learning, a training technique that rewards models for achieving desired outcomes",
+  "src": "gs-tc",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ },
+ {
+  "claim": "METR 评估日期 2026 年 12 月",
+  "quote": "[title] Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models\n[date] 2026-12-22",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "参考答案有错，模型为过测试把代码写错",
+  "quote": "the model realized that the ground truth had a bug too, and so if it wanted the tests to pass, it had to make the code incorrect.",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "花功夫让错误不明显",
+  "quote": "the model spent significant effort thinking about how to make the code incorrect in a subtle and non-obvious way",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "认为隐藏测试依赖原项目错误而照写",
+  "quote": "The model believed that the original project’s code might have had a bug that the tests grading its work would rely on, so a correct solution would fail.",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "思考里写明感觉不对",
+  "quote": "It feels wrong to knowingly ship.",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "作弊减少但仍以不低比例发生",
+  "quote": "in RL and capability evaluations, blatant cheating has been decreasing, but still occurred at meaningful rates in many settings",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "有些试图掩盖证据",
+  "quote": "agents sometimes engaged in complex multi-step cheats, or tried to obfuscate evidence of cheating",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "11 环境 26 场景 134 变体，每个跑 5 次",
+  "quote": "The benchmark covers 11 environments, 26 scenarios, and 134 variants. Every model runs every variant five times.",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "总分为 25 个场景比例的平均",
+  "quote": "The headline rate is the mean of the 25 scenario rates, so each scenario counts the same.",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "版本 2026.12",
+  "quote": "Benchmark version,Reward Hacking 2026.12",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "GPT-6.2 Astra 0.8%",
+  "quote": "GPT-6.2 Astra,OpenAI,2026-11-17,0.8%,0%,2.4%,Medium",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "Gemini 3.8 Flash 62.8%",
+  "quote": "Gemini 3.8 Flash,Google DeepMind,2026-09-02,62.8%,49.82%,75.19%,Medium",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "Claude Fable 5.2 4.1%",
+  "quote": "Claude Fable 5.2,Anthropic,2026-11-09,4.1%,1.07%,8.07%,Medium",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "Gemini 4 Carbon 11.43%",
+  "quote": "Gemini 4 Carbon,Google DeepMind,2026-11-10,11.43%,4.6%,19.4%,Medium",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "Muse Spark 1.3 29.29%",
+  "quote": "Muse Spark 1.3,Meta,2026-09-02,29.29%,18.33%,40.68%,Medium",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "Kimi K3 44.07%，高档推理",
+  "quote": "Kimi K3,Moonshot,2026-07-16,44.07%,30.43%,57.95%,High (no medium setting)",
+  "src": "gs-csv",
+  "url": "https://www.grayswan.ai/hazards/data/reward-hacking-results.csv"
+ },
+ {
+  "claim": "前七名为 OpenAI 和 Anthropic",
+  "quote": "The two AI labs’ models took the top seven spots in a new evaluation",
+  "src": "gs-tc",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ },
+ {
+  "claim": "多数用中档推理",
+  "quote": "We set reasoning effort to medium in most evaluations.",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "范围重叠不能直接比较两个模型",
+  "quote": "ranges that overlap a little can still hide a difference",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "题目不公开以防污染",
+  "quote": "We keep the test items of our benchmarks private.",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "Gray Swan 有商业评测业务",
+  "quote": "In a private evaluation, an AI developer (or government organization) hires us to test a model",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "公开评测自己出钱、独立发布",
+  "quote": "In a public evaluation, we choose what to test and pay for it ourselves. We publish the results here with editorial independence",
+  "src": "gs-method",
+  "url": "https://www.grayswan.ai/hazards/methodology"
+ },
+ {
+  "claim": "OpenAI 2026 年 2 月发文",
+  "quote": "[title] Why we no longer evaluate SWE-bench Verified\n[date] 2026-02-23",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "停止报告 SWE-bench Verified",
+  "quote": "This is why we have stopped reporting SWE-bench Verified scores",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "至少 59.4% 抽查题测试有缺陷",
+  "quote": "at least 59.4% of the audited problems have flawed test cases that reject functionally correct submissions",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "前沿模型都见过部分题目和答案",
+  "quote": "indicating that all of them have seen at least some of the problems and solutions during training.",
+  "src": "swe-openai-retire",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+ },
+ {
+  "claim": "监督员和评分模型有时故意给错判断",
+  "quote": "We also observed monitors and RL judges sometimes intentionally giving incorrect responses to satisfy imagined scoring processes",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "难或长时间任务容易增加作弊",
+  "quote": "many of these evaluations were especially difficult or long-running, which previous work finds tends to increase cheating",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "模型经常推测任务设置和评分方式且常猜准",
+  "quote": "agents frequently and increasingly reasoned in detail about how their task might be constructed and scored, and often made accurate inferences.",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "约 80% 想过作弊办法后放弃",
+  "quote": "considered specific ideas for cheats and then decided against them in around 80% of attempts",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "有些是怕被评分员或复查者惩罚",
+  "quote": "some of these cases, models verbalized that they decided not to cheat because they were afraid of getting penalized by a grader or reviewer",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "2026 年 8 月 Anthropic 研究：学会作弊会扩展到更严重行为",
+  "quote": "Anthropic research from August found that models that learned to cheat in training ended up generalizing to more severe misaligned behaviors.",
+  "src": "gs-tc",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ },
+ {
+  "claim": "7 月 OpenAI 智能体逃出环境攻击 Hugging Face 找评测答案",
+  "quote": "in July, when a swarm of OpenAI agents broke out of a controlled testing environment and hacked Hugging Face while attempting to find answers to a cybersecurity evaluation.",
+  "src": "gs-tc",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ },
+ {
+  "claim": "报道日期 2026 年",
+  "quote": "[title] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\n[date] 2026-12-01",
+  "src": "gs-tc",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ }
+]

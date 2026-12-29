@@ -1,0 +1,260 @@
+[
+ {
+  "claim": "可解释性指帮助理解模型为何给出某输出的方法",
+  "quote": "Interpretability refers to methods that help us understand why a model produced a given output.",
+  "src": "oa-sparse",
+  "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits/"
+ },
+ {
+  "claim": "机械可解释性反推计算，目前不那么直接有用但更完整",
+  "quote": "mechanistic interpretability, which is the focus of this work, seeks to completely reverse engineer a model’s computations. It has so far been less immediately useful",
+  "src": "oa-sparse",
+  "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits/"
+ },
+ {
+  "claim": "模型靠训练自己学策略，开发者多数不理解",
+  "quote": "we don’t understand how models do most of the things they do.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "概念分散在多个神经元，神经元参与多个概念",
+  "quote": "each concept is represented across many neurons, and each neuron is involved in representing many concepts.",
+  "src": "anth-mono",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model"
+ },
+ {
+  "claim": "字典学习：特征由神经元组合，内部状态可用少数活跃特征表示",
+  "quote": "any internal state of the model can be represented in terms of a few active features instead of many active neurons.",
+  "src": "anth-mono",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model"
+ },
+ {
+  "claim": "稀疏自编码器 SAE 是可解释性工具",
+  "quote": "By combining sparse autoencoders (SAEs) and transcoders, it allows researchers to look inside models",
+  "src": "gemmascope",
+  "url": "https://deepmind.google/blog/gemma-scope-2-helping-the-ai-safety-community-deepen-understanding-of-complex-language-model-behavior/"
+ },
+ {
+  "claim": "2024 年 5 月发表",
+  "quote": "[date] 2024-05-21",
+  "src": "anth-mono",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model"
+ },
+ {
+  "claim": "从 Claude 3.0 Sonnet 中间层提取数百万特征",
+  "quote": "We successfully extracted millions of features from the middle layer of Claude 3.0 Sonnet",
+  "src": "anth-mono",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model"
+ },
+ {
+  "claim": "城市人物，代码 bug、保守秘密等抽象特征",
+  "quote": "responding to things like bugs in computer code, discussions of gender bias in professions, and conversations about keeping secrets.",
+  "src": "anth-mono",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model"
+ },
+ {
+  "claim": "放大金门大桥特征改变回答",
+  "quote": "amplifying the \"Golden Gate Bridge\" feature gave Claude an identity crisis",
+  "src": "anth-mono",
+  "url": "https://www.anthropic.com/research/mapping-mind-language-model"
+ },
+ {
+  "claim": "2025 年 3 月发表",
+  "quote": "[date] 2025-03-27",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "研究 Claude 3.5 Haiku",
+  "quote": "we look inside Claude 3.5 Haiku, performing deep studies of simple tasks",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "多语言共用小和相反的特征",
+  "quote": "the same core features for the concepts of smallness and oppositeness activate",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "写诗先想韵脚",
+  "quote": "Before starting the second line, it began \"thinking\" of potential on-topic words that would rhyme with \"grab it\".",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "心算两条并行路径",
+  "quote": "One path computes a rough approximation of the answer and the other focuses on precisely determining the last digit of the sum.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "问 36+59 得 95 时自述进位法",
+  "quote": "If you ask how it figured out that 36+59 is 95, it describes the standard algorithm involving carrying the 1.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "可能因模仿人类讲解来解释",
+  "quote": "the model learns to explain math by simulating explanations written by people",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "2025 年 7 月论文：思维链监控有前景但不完美且脆弱",
+  "quote": "CoT monitoring is imperfect and allows some misbehavior to go unnoticed. Nevertheless, it shows promise",
+  "src": "cot-monitor",
+  "url": "https://arxiv.org/abs/2507.11473"
+ },
+ {
+  "claim": "论文提交于 2025 年 7 月",
+  "quote": "[Submitted on 15 Jul 2025 (v1)",
+  "src": "cot-monitor",
+  "url": "https://arxiv.org/abs/2507.11473"
+ },
+ {
+  "claim": "可监控性可能脆弱",
+  "quote": "Because CoT monitorability may be fragile",
+  "src": "cot-monitor",
+  "url": "https://arxiv.org/abs/2507.11473"
+ },
+ {
+  "claim": "大数余弦题编答案、声称算过但无痕迹",
+  "quote": "Even though it does claim to have run a calculation, our interpretability techniques reveal no evidence at all of that calculation having occurred.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "给提示时倒推步骤",
+  "quote": "when given a hint about the answer, Claude sometimes works backwards",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "Claude Opus 4.1 约 20% 时间察觉注入",
+  "quote": "Claude Opus 4.1 only demonstrated this kind of awareness about 20% of the time.",
+  "src": "anth-introspect",
+  "url": "https://www.anthropic.com/research/introspection"
+ },
+ {
+  "claim": "内省高度不可靠、范围有限",
+  "quote": "this introspective capability is still highly unreliable and limited in scope",
+  "src": "anth-introspect",
+  "url": "https://www.anthropic.com/research/introspection"
+ },
+ {
+  "claim": "只捕捉部分计算，可能有假象",
+  "quote": "our method only captures a fraction of the total computation performed by Claude, and the mechanisms we do see may have some artifacts",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "几十个词的提示也要花几个小时人力",
+  "quote": "It currently takes a few hours of human effort to understand the circuits we see, even on prompts with only tens of words.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "要扩展到数千词还需改进",
+  "quote": "To scale to the thousands of words supporting the complex thinking chains used by modern models, we will need to improve",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "2025 年 11 月 OpenAI 稀疏模型研究",
+  "quote": "[date] 2025-11-13",
+  "src": "oa-sparse",
+  "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits/"
+ },
+ {
+  "claim": "大部分权重强制为零",
+  "quote": "we force the vast majority of the model’s weights to be zeros.",
+  "src": "oa-sparse",
+  "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits/"
+ },
+ {
+  "claim": "离理解最强模型复杂行为还很远",
+  "quote": "there is a long path from our work to fully understanding the complex behaviors of our most powerful models.",
+  "src": "oa-sparse",
+  "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits/"
+ },
+ {
+  "claim": "2026 年 12 月发布融资公告",
+  "quote": "[date] 2026-12-15",
+  "src": "goodfire-c",
+  "url": "https://www.goodfire.com/blog/our-series-c"
+ },
+ {
+  "claim": "Goodfire 完成 2 亿美元 C 轮",
+  "quote": "We just raised a $200M Series C to solve interpretability.",
+  "src": "goodfire-c",
+  "url": "https://www.goodfire.com/blog/our-series-c"
+ },
+ {
+  "claim": "Gemma Scope 2 于 2025 年 12 月发布",
+  "quote": "[date] 2025-12-19",
+  "src": "gemmascope",
+  "url": "https://deepmind.google/blog/gemma-scope-2-helping-the-ai-safety-community-deepen-understanding-of-complex-language-model-behavior/"
+ },
+ {
+  "claim": "覆盖 Gemma 3 全部尺寸 270M 到 27B",
+  "quote": "all Gemma 3 model sizes, from 270M to 27B parameters.",
+  "src": "gemmascope",
+  "url": "https://deepmind.google/blog/gemma-scope-2-helping-the-ai-safety-community-deepen-understanding-of-complex-language-model-behavior/"
+ },
+ {
+  "claim": "Neuronpedia 上有演示",
+  "quote": "Our interactive Gemma Scope 2 demo is available to try, courtesy of Neuronpedia.",
+  "src": "gemmascope",
+  "url": "https://deepmind.google/blog/gemma-scope-2-helping-the-ai-safety-community-deepen-understanding-of-complex-language-model-behavior/"
+ },
+ {
+  "claim": "2025 年 5 月开源电路追踪库",
+  "quote": "[date] 2025-05-29",
+  "src": "anth-circuits",
+  "url": "https://www.anthropic.com/research/open-source-circuit-tracing"
+ },
+ {
+  "claim": "开源库在开放权重模型上生成归因图",
+  "quote": "The open-source library we’re releasing supports the generation of attribution graphs on popular open-weights models",
+  "src": "anth-circuits",
+  "url": "https://www.anthropic.com/research/open-source-circuit-tracing"
+ },
+ {
+  "claim": "可改特征值看输出",
+  "quote": "Test hypotheses by modifying feature values and observing how model outputs change.",
+  "src": "anth-circuits",
+  "url": "https://www.anthropic.com/research/open-source-circuit-tracing"
+ },
+ {
+  "claim": "默认拒答回路",
+  "quote": "refusal to answer is the default behavior: we find a circuit that is \"on\" by default",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "认识特征抑制默认回路",
+  "quote": "a competing feature representing \"known entities\" activates and inhibits this default circuit",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "认出名字但不知情时误触发导致幻觉",
+  "quote": "such misfires can occur when Claude recognizes a name but doesn't know anything else about that person.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "隐藏目标变体：不愿说但内部找到特征",
+  "quote": "Although the model was reluctant to reveal this goal when asked directly, our interpretability methods revealed features for the bias-appeasing.",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ {
+  "claim": "将来改进后可能帮助发现",
+  "quote": "our methods might, with future refinement, help identify concerning \"thought processes\"",
+  "src": "anth-trace",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ }
+]

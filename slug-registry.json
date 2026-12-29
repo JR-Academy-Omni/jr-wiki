@@ -3031,6 +3031,38 @@
       "slug": "windsurf-guide"
     },
     {
+      "type": "book",
+      "slug": "agent-protocols-guide"
+    },
+    {
+      "type": "book",
+      "slug": "agent-security-guide"
+    },
+    {
+      "type": "book",
+      "slug": "realtime-multimodal-guide"
+    },
+    {
+      "type": "book",
+      "slug": "embodied-ai-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-for-science-guide"
+    },
+    {
+      "type": "book",
+      "slug": "open-models-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-rules-for-developers"
+    },
+    {
+      "type": "book",
+      "slug": "ai-search-guide"
+    },
+    {
       "type": "chapter",
       "book": "n8n-guide",
       "slug": "00-research-notes"
@@ -4286,12 +4318,348 @@
       "slug": "10-claude-md-practice"
     },
     {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "01-agent-protocols-map"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "02-mcp-spec-changes"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "03-mcp-apps"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "04-a2a-protocol"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "05-ag-ui-and-a2ui"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "06-webmcp"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "07-agent-identity-authorization"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "08-agent-payments"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "09-agent-ready-website"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "01-agent-security-map"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "02-malicious-skills-supply-chain"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "03-coding-agent-config-worms"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "04-sandbox-escape"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "05-agent-monitoring-and-overreach"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "06-reward-hacking"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "07-defend-agentic-attacks"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "08-post-quantum-migration"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "09-private-ai-inference"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "01-voice-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "02-realtime-vision"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "03-computer-use-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "embodied-ai-guide",
+      "slug": "01-robot-foundation-models"
+    },
+    {
+      "type": "chapter",
+      "book": "embodied-ai-guide",
+      "slug": "02-robot-simulation-sim2real"
+    },
+    {
+      "type": "chapter",
+      "book": "embodied-ai-guide",
+      "slug": "03-long-horizon-robot-tasks"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "01-ai-math-proofs-and-lean"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "02-ai-scientist"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "03-self-driving-labs"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "04-ai-coding-for-research"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "04-browser-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "05-layered-image-editing"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "06-video-and-world-generation"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "07-ai-music-generation"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "01-how-to-choose-open-models"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "02-open-model-licenses"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "03-run-models-locally"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "04-open-model-families"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "05-personal-agents-open-source"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "06-decision-models"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "01-eu-ai-act"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "02-china-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "03-australia-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "04-us-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "05-copyright-and-training-data"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "06-ai-content-labels"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "01-how-ai-search-cites-websites"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "02-search-console-ai-data"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "03-llms-txt"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "04-ai-crawler-control"
+    },
+    {
       "type": "story",
       "slug": "alice-accounting-to-frontend"
     },
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
+    },
+    {
+      "type": "book",
+      "slug": "ai-at-work-guide"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-at-work-guide",
+      "slug": "01-ai-and-entry-level-jobs"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-at-work-guide",
+      "slug": "02-ai-resume-screening"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-at-work-guide",
+      "slug": "03-ai-firing-rules"
+    },
+    {
+      "type": "book",
+      "slug": "ai-evals-safety-guide"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "01-how-to-read-system-card"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "02-ai-risk-levels"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "03-metr-time-horizon"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "04-llm-hallucination-tests"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "05-ai-interpretability"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "06-model-constitution-and-spec"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "07-ai-sandbagging"
+    },
+    {
+      "type": "book",
+      "slug": "ai-in-daily-life"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-in-daily-life",
+      "slug": "01-ai-glasses"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-in-daily-life",
+      "slug": "02-ai-companion-chat"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-in-daily-life",
+      "slug": "03-ai-toys"
+    },
+    {
+      "type": "book",
+      "slug": "ai-infrastructure-guide"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-infrastructure-guide",
+      "slug": "01-gpu-tpu-trainium"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-infrastructure-guide",
+      "slug": "02-hbm-memory"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-infrastructure-guide",
+      "slug": "03-pytorch-on-tpu-trainium"
     }
   ]
 }

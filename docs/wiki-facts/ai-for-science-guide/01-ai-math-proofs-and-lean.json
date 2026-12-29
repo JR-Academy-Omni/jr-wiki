@@ -1,0 +1,224 @@
+[
+ {
+  "claim": "Lean 是开源编程语言和证明助手",
+  "quote": "Lean is an open-source programming language and proof assistant that enables correct, maintainable, and formally verified code",
+  "src": "lean",
+  "url": "https://lean-lang.org/"
+ },
+ {
+  "claim": "Lean 能确认命题被证明，但不能确认它是不是想证的命题",
+  "quote": "Lean can establish that a statement has been proven, but not whether it is the intended statement.",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "2024 年发布 AlphaProof",
+  "quote": "Note: This blog was first published on July 25, 2024.",
+  "src": "alphaproof-blog",
+  "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+ },
+ {
+  "claim": "AlphaProof 和 AlphaGeometry 2 解出国际数学奥赛 6 题中的 4 题",
+  "quote": "Together, these systems solved four out of six problems from this year’s International Mathematical Olympiad (IMO)",
+  "src": "alphaproof-blog",
+  "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+ },
+ {
+  "claim": "题目先由人手工翻译成形式语言",
+  "quote": "First, the problems were manually translated into formal mathematical language for our systems to understand.",
+  "src": "alphaproof-blog",
+  "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+ },
+ {
+  "claim": "Beal 命题：底数不为 0、指数大于 2、等式成立则最大公因数大于 1；2^3+2^3=2^4 是算术推导的小例子（8+8=16，公因数 2）",
+  "quote": "A ≠ 0 → B ≠ 0 → C ≠ 0 → 2 < x → 2 < y → 2 < z →\n    A^x + B^y = C^z → 1 < Finset.gcd {A, B, C} id",
+  "src": "beal-drew",
+  "url": "https://math.mit.edu/~drew/beal/"
+ },
+ {
+  "claim": "只应出现三条标准公理",
+  "quote": "check that it reports only the built-in axioms propext, Classical.choice, and Quot.sound.",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "sorryAx 表示证明没写完",
+  "quote": "If sorryAx is reported, then this theorem or one of its dependencies uses sorry or is otherwise incomplete.",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "依赖项里有 sorry 时蓝色双对勾照样出现",
+  "quote": "The blue double check marks appear  even when there are explicit uses of sorry or incomplete proofs in the dependencies of the theorem.",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "未经审查的 AI 生成证明归为恶意一类",
+  "quote": "This includes un-reviewed AI-generated proofs and programs.",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "可能是恶意证明时建议总是用 comparator",
+  "quote": "If there's a chance that a purported proof may be malicious, we recommend always using comparator to check it.",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "高风险时加 --paranoid 用多套独立内核",
+  "quote": "it should always be invoked with the --paranoid flag, which checks the result using several independently-written kernels",
+  "src": "lean-validate",
+  "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+ },
+ {
+  "claim": "2026 年 12 月 14 日记录称四篇稿件证明 Beal 猜想并给出费马大定理新证明",
+  "quote": "They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "Beal 一节日期为 2026 年 12 月 14 日",
+  "quote": "## December 14, 2026",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "Beal 核验涉及 925 个模块、176,218 行 Lean",
+  "quote": "everything they import from the repository come to 925 modules and 176,218 lines of Lean",
+  "src": "beal-drew",
+  "url": "https://math.mit.edu/~drew/beal/"
+ },
+ {
+  "claim": "Beal 与费马两条定理只依赖三条标准公理",
+  "quote": "2 of 2 theorems depend on exactly propext, Classical.choice, Quot.sound.",
+  "src": "beal-drew",
+  "url": "https://math.mit.edu/~drew/beal/"
+ },
+ {
+  "claim": "与 Formal Conjectures 只比较了源码文本，没有互相编译",
+  "quote": "We compared the source text; we did not compile one against the other.",
+  "src": "beal-drew",
+  "url": "https://math.mit.edu/~drew/beal/"
+ },
+ {
+  "claim": "命题是否等于论文所称是另一个问题",
+  "quote": "whether they say what the papers claim is a separate question, not settled by these checks.",
+  "src": "beal-drew",
+  "url": "https://math.mit.edu/~drew/beal/"
+ },
+ {
+  "claim": "Lean 证明与论文证明不同",
+  "quote": "OpenAI’s scope document says that the Lean proof of Beal’s conjecture differs from the proof in the accompanying paper.",
+  "src": "beal-drew",
+  "url": "https://math.mit.edu/~drew/beal/"
+ },
+ {
+  "claim": "黎曼猜想是七个千禧年大奖难题之一",
+  "quote": "The hypothesis is one of the seven Millennium Prize Problems",
+  "src": "erh-drew",
+  "url": "https://math.mit.edu/~drew/erh/"
+ },
+ {
+  "claim": "12 月 12 日一节声称每个数域都成立，有理数域情形即黎曼猜想",
+  "quote": "For every number field, the nontrivial zeros of its Dedekind zeta function lie on the critical line. The case of the rational numbers gives the Riemann hypothesis.",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "扩展黎曼猜想条目在 2026 年 12 月 12 日一节",
+  "quote": "## December 12, 2026",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "扩展黎曼猜想核验涉及 1,081 个模块、199,784 行",
+  "quote": "everything they import from the repository come to 1,081 modules and 199,784 lines of Lean",
+  "src": "erh-drew",
+  "url": "https://math.mit.edu/~drew/erh/"
+ },
+ {
+  "claim": "12 月 24 日重跑，检查机器从未拿到证明源码",
+  "quote": "built the challenges from source and ran the checks, without ever receiving the proof’s sources.",
+  "src": "erh-drew",
+  "url": "https://math.mit.edu/~drew/erh/"
+ },
+ {
+  "claim": "导出文件逐字节相同，16 项检查全部通过",
+  "quote": "came out byte for byte the same as those published here, and all 16 checks passed.",
+  "src": "erh-drew",
+  "url": "https://math.mit.edu/~drew/erh/"
+ },
+ {
+  "claim": "Levent Alpöge 12 月 7 日宣布与同事用 Claude 取得结果",
+  "quote": "on December 7, 2026, Levent Alpöge [announced](https://x.com/__alpoge__/status/2130080183470411888) that he and a colleague had used Claude to obtain results",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "764 篇稿件、382 个家族",
+  "quote": "The current catalogue contains 764 manuscripts organized into 382 families.",
+  "src": "oa-math",
+  "url": "https://github.com/openai/math"
+ },
+ {
+  "claim": "更新记录里家族编号排到 387",
+  "quote": "([family 387](CONTENTS.md#family-387))",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "约 42% 的主要结果有 Lean 形式化",
+  "quote": "The repository has ~42% top-line results formalized.",
+  "src": "oa-math",
+  "url": "https://github.com/openai/math"
+ },
+ {
+  "claim": "没形式化的部分可能有问题",
+  "quote": "Some of the unformalized results could have issues.",
+  "src": "oa-math",
+  "url": "https://github.com/openai/math"
+ },
+ {
+  "claim": "稿件更像研究原始数据",
+  "quote": "these manuscripts are best understood as a form of raw research data, rather than polished academic papers.",
+  "src": "oa-math",
+  "url": "https://github.com/openai/math"
+ },
+ {
+  "claim": "2026 年 10 月 7 日正负号错误导致撤回三篇",
+  "quote": "a sign error invalidates a stabilization-trace cancellation argument ... we have withdrawn the following three manuscripts",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "另有 14 篇修订",
+  "quote": "We have revised 14 other manuscripts with proof repairs",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "撤稿日期 2026 年 10 月 7 日",
+  "quote": "## October 7, 2026",
+  "src": "oa-math-hist",
+  "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+ },
+ {
+  "claim": "2026 年 12 月发布 Claude Conjectures，猜想指有强证据但未经实验确认",
+  "quote": "We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment.",
+  "src": "conjectures",
+  "url": "https://www.anthropic.com/conjectures"
+ },
+ {
+  "claim": "一些猜想会被证伪或早已为人所知",
+  "quote": "Some will undoubtedly prove false; others may already be known to scientists.",
+  "src": "conjectures",
+  "url": "https://www.anthropic.com/conjectures"
+ },
+ {
+  "claim": "Formal Conjectures 提醒形式化可能没抓住原意",
+  "quote": "Subtle inaccuracies can arise where the formal statement might not perfectly",
+  "src": "formal-conj",
+  "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/README.md"
+ }
+]
