@@ -1,0 +1,194 @@
+[
+ {
+  "claim": "RoboCasa365 有 600 多小时人类示范、1600 多小时合成示范",
+  "quote": "with 600+ hours of human demonstration data and 1,600+ hours of synthetically generated demonstrations",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "RoboCasa365 有 365 个日常任务、2500 个厨房环境",
+  "quote": "365 everyday tasks across 2,500 diverse kitchen environments",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "RoboCasa 用自动轨迹生成扩充训练数据",
+  "quote": "leverage automated trajectory generation techniques to significantly expand the amount of training data with little additional cost",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "RoboCasa365 是最新版本",
+  "quote": "We’re excited to announce RoboCasa365, the latest release built on the RoboCasa platform",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "RoboCasa 支持 Diffusion Policy、π₀、GR00T",
+  "quote": "It supports popular policy learning models, such as Diffusion Policy, π₀, and GR00T",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "RoboCasa 用文生图纹理做域随机化",
+  "quote": "These textures can be used as a form of realistic domain randomization to increase the visual diversity of our training datasets substantially",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "reality gap 指仿真与真机实验之间的差距",
+  "quote": "Bridging the 'reality gap' that separates simulated robotics from experiments on hardware",
+  "src": "domainrand",
+  "url": "https://arxiv.org/abs/1703.06907"
+ },
+ {
+  "claim": "论文发布于 2017 年",
+  "quote": "[date] 2017-03-20",
+  "src": "domainrand",
+  "url": "https://arxiv.org/abs/1703.06907"
+ },
+ {
+  "claim": "仿真变化足够多时，现实可能只是又一种变化",
+  "quote": "With enough variability in the simulator, the real world may appear to the model as just another variation",
+  "src": "domainrand",
+  "url": "https://arxiv.org/abs/1703.06907"
+ },
+ {
+  "claim": "只用仿真随机纹理训练出 1.5 厘米精度的真实物体检测器，抗干扰和部分遮挡",
+  "quote": "accurate to $1.5$cm and robust to distractors and partial occlusions using only data from a simulator with non-realistic random textures",
+  "src": "domainrand",
+  "url": "https://arxiv.org/abs/1703.06907"
+ },
+ {
+  "claim": "并用它在杂乱环境中抓取",
+  "quote": "they can be used to perform grasping in a cluttered environment",
+  "src": "domainrand",
+  "url": "https://arxiv.org/abs/1703.06907"
+ },
+ {
+  "claim": "2026 年 11 月社区审查指出 RoboDojo 物理配置不一致和打分捷径，团队修正抓握力、惯量等（随后的更新在 2026 年 12 月）",
+  "quote": "A November community audit flagged physics-config mismatches and scoring shortcuts, and the RoboDojo team followed up with a December verification update that fixed grip-force, inertia, and 16 task checks",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "该综述讨论的是 2026 年的情况",
+  "quote": "An estimate of public datasets released since October 2025",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "Gemini Robotics 2.5：从真实相机画面建数字孪生、生成仿真练习",
+  "quote": "Argon can generate thousands of varied, simulated practice runs from a real-world camera scene and build a realistic digital twin",
+  "src": "grobot25",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ },
+ {
+  "claim": "仿真练习配合真实示范，更快适应新场景和新物品",
+  "quote": "Combined with real training demonstrations, this enables the robot to more quickly generalize to new scenes and objects",
+  "src": "grobot25",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ },
+ {
+  "claim": "GR00T 先开环评测，再进仿真或真机",
+  "quote": "Validate with [open-loop evaluation](#open-loop-evaluation), then test in [simulation benchmarks](#benchmark-examples) or on real hardware",
+  "src": "groot",
+  "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/README.md"
+ },
+ {
+  "claim": "Isaac Lab 是 GPU 加速开源框架，支持强化学习、模仿学习、后训练",
+  "quote": "a GPU-accelerated, open-source framework designed to unify and simplify robotics research workflows,\nsuch as reinforcement learning, imitation learning, and post-training",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "Isaac Lab 支持相机、激光雷达、接触传感器仿真",
+  "quote": "such as RTX-based\ncameras, LIDAR, or contact sensors",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "Isaac Lab 有 30 多个现成环境",
+  "quote": "Ready-to-train implementations of more than 30 environments",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "Isaac Lab 的 notebooks 有训练行走策略示例",
+  "quote": "[Train a walking policy](notebooks/training.ipynb)",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "Isaac Lab 框架是 BSD-3 许可",
+  "quote": "The Isaac Lab framework is released under [BSD-3 License](LICENSE)",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "依赖 Isaac Sim 的部分流程含专有许可组件",
+  "quote": "it includes\ncomponents under proprietary licensing terms",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "未列出的素材适用 Isaac Sim 许可",
+  "quote": "Assets not explicitly listed in the [`docs/licenses`](docs/licenses) directory also fall under the\nterms of the Isaac Sim License",
+  "src": "isaaclab",
+  "url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/README.md"
+ },
+ {
+  "claim": "BEHAVIOR-1K 有 1000 种活动、50 个场景、10000 多件物品",
+  "quote": "1,000 activities, instantiated in 50 fully interactive scenes with 10,000+ objects",
+  "src": "behavior1k",
+  "url": "https://behavior.stanford.edu/"
+ },
+ {
+  "claim": "BEHAVIOR-1K 的活动来自需求调查",
+  "quote": "Based on extensive surveys asking \"what do you want robots to do for you?\"",
+  "src": "behavior1k",
+  "url": "https://behavior.stanford.edu/"
+ },
+ {
+  "claim": "Cosmos-Predict2.5 用视频形式预测世界未来状态",
+  "quote": "specialized for simulating and predicting the future state of the world in the form of video",
+  "src": "cosmos",
+  "url": "https://raw.githubusercontent.com/nvidia-cosmos/cosmos-predict2.5/main/README.md"
+ },
+ {
+  "claim": "有按动作条件生成的机器人版本",
+  "quote": "| Cosmos-Predict2.5-2B/robot/action-cond | robotic, action-conditioned | action |",
+  "src": "cosmos",
+  "url": "https://raw.githubusercontent.com/nvidia-cosmos/cosmos-predict2.5/main/README.md"
+ },
+ {
+  "claim": "官方建议迁移到 Cosmos 3",
+  "quote": "We encourage all users to migrate to Cosmos 3",
+  "src": "cosmos",
+  "url": "https://raw.githubusercontent.com/nvidia-cosmos/cosmos-predict2.5/main/README.md"
+ },
+ {
+  "claim": "Veo 评测系统预测不同策略相对优劣",
+  "quote": "This fidelity enables accurately predicting the relative performance of different policies in both nominal and OOD conditions",
+  "src": "veo-world",
+  "url": "https://arxiv.org/abs/2512.10675"
+ },
+ {
+  "claim": "1600 多次真机实验，8 个策略版本、5 个双臂任务",
+  "quote": "1600+ real-world evaluations of eight Gemini Robotics policy checkpoints and five tasks for a bimanual manipulator",
+  "src": "veo-world",
+  "url": "https://arxiv.org/abs/2512.10675"
+ },
+ {
+  "claim": "综述认为学出的视频仿真器太慢、长推演易幻觉，还换不掉物理引擎",
+  "quote": "learned video simulators are still too slow and hallucinate too often over long rollouts to replace physics engines",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "lerobot-eval 可在 LIBERO、MetaWorld 仿真评测",
+  "quote": "Evaluate your policies in simulation with `lerobot-eval`. LeRobot supports standard benchmarks like **LIBERO**, **MetaWorld**",
+  "src": "lerobot",
+  "url": "https://raw.githubusercontent.com/huggingface/lerobot/main/README.md"
+ }
+]

@@ -3039,6 +3039,14 @@
       "slug": "realtime-multimodal-guide"
     },
     {
+      "type": "book",
+      "slug": "embodied-ai-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-for-science-guide"
+    },
+    {
       "type": "chapter",
       "book": "n8n-guide",
       "slug": "00-research-notes"
@@ -4117,6 +4125,61 @@
       "type": "chapter",
       "book": "realtime-multimodal-guide",
       "slug": "03-computer-use-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "embodied-ai-guide",
+      "slug": "01-robot-foundation-models"
+    },
+    {
+      "type": "chapter",
+      "book": "embodied-ai-guide",
+      "slug": "02-robot-simulation-sim2real"
+    },
+    {
+      "type": "chapter",
+      "book": "embodied-ai-guide",
+      "slug": "03-long-horizon-robot-tasks"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "01-ai-math-proofs-and-lean"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "02-ai-scientist"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "03-self-driving-labs"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "04-ai-coding-for-research"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "04-browser-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "05-layered-image-editing"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "06-video-and-world-generation"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "07-ai-music-generation"
     },
     {
       "type": "story",

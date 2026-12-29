@@ -1,0 +1,254 @@
+[
+ {
+  "claim": "2023 年的 RT-2 把动作写成文字 token 与自然语言一起训练",
+  "quote": "we express the actions as text tokens and incorporate them directly into the training set of the model in the same way as natural language tokens",
+  "src": "rt2",
+  "url": "https://arxiv.org/abs/2307.15818"
+ },
+ {
+  "claim": "RT-2 论文发布于 2023-07-28",
+  "quote": "[date] 2023-07-28",
+  "src": "rt2",
+  "url": "https://arxiv.org/abs/2307.15818"
+ },
+ {
+  "claim": "RT-2 会挑石头当临时锤子",
+  "quote": "figuring out which object to pick up for use as an improvised hammer (a rock)",
+  "src": "rt2",
+  "url": "https://arxiv.org/abs/2307.15818"
+ },
+ {
+  "claim": "π0 论文讨论通用机器人策略，即机器人基础模型",
+  "quote": "we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges",
+  "src": "pi-pi0",
+  "url": "https://arxiv.org/abs/2410.24164"
+ },
+ {
+  "claim": "π0 在预训练视觉语言模型上用 flow matching 生成动作",
+  "quote": "We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge",
+  "src": "pi-pi0",
+  "url": "https://arxiv.org/abs/2410.24164"
+ },
+ {
+  "claim": "WAM 是建在视频或世界模型底座上的策略",
+  "quote": "WAM (world-action model). A policy built on a video or world-model backbone that uses pretrained video foundation models as a prior",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "Embo 2026 年 11 月公布计划：互联网视频预训练、人形机器人数据微调",
+  "quote": "We are building one unified model, pretrained from scratch at internet scale, finetuned on robot experience from our humanoid fleet",
+  "src": "embo",
+  "url": "https://embo.com/introducing-embo"
+ },
+ {
+  "claim": "Embo 公布日期为 2026-11-23",
+  "quote": "[date] 2026-11-23",
+  "src": "embo",
+  "url": "https://embo.com/introducing-embo"
+ },
+ {
+  "claim": "UMI 是带摄像头的手持夹爪，不需要真机器人",
+  "quote": "Handheld grippers with mounted cameras (Chi et al., 2024) that let humans record robot-compatible demonstrations in the wild without a physical robot",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "遥操作费时，第一视角数据更便宜、更易扩展",
+  "quote": "collecting teleoperation data is time-consuming and expensive, while getting egocentric data is cheaper and more scalable",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "OpenVLA：7B 参数、97 万条真实机器人示范（970k = 97 万），2024 年",
+  "quote": "a 7B-parameter open-source VLA trained on a diverse collection of 970k real-world robot demonstrations",
+  "src": "openvla",
+  "url": "https://arxiv.org/abs/2406.09246"
+ },
+ {
+  "claim": "Xiaomi-Robotics-1 用 UMI 收集超过 10 万小时轨迹（100k = 10 万）",
+  "quote": "training on over 100k hours of real-world manipulation trajectories collected via UMI devices",
+  "src": "xiaomi-r1",
+  "url": "https://arxiv.org/abs/2607.15330"
+ },
+ {
+  "claim": "2025 年 10 月以来公开数据集约 20.2 万小时（202,000），约 70% 是人类第一视角视频",
+  "quote": "An estimate of public datasets released since October 2025 adds up to ~202,000 counted hours, and roughly 70% of that is human egocentric video",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "GR00T N1.7 预训练用了 2 万小时（20K）人类视频，人与机器人共用相对末端动作表示",
+  "quote": "N1.7 is pretrained on 20K hours of EgoScale human video data alongside diverse robot demonstrations. Because the relative EEF action representation is consistent",
+  "src": "groot",
+  "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/README.md"
+ },
+ {
+  "claim": "π0.7 能使用示范、含失败的次优数据和非机器人数据",
+  "quote": "including demonstrations, potentially suboptimal (autonomous) data including failures, and data from non-robot sources",
+  "src": "pi07",
+  "url": "https://arxiv.org/abs/2604.15483"
+ },
+ {
+  "claim": "π*0.6 在真实部署中通过强化学习改进",
+  "quote": "can improve through real-world deployments via reinforcement learning (RL)",
+  "src": "pi06",
+  "url": "https://arxiv.org/abs/2511.14759"
+ },
+ {
+  "claim": "System 2 慢规划，System 1 快速连续出动作",
+  "quote": "System 2 is the slow, high-level planner that breaks a task into subtask commands and tracks progress; System 1 is the fast, reactive low-level policy",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "Gemini Robotics 2.5 试点：ER 模型跟踪流程，动作模型控制手和手臂",
+  "quote": "Using our embodied reasoning model (Gemini Robotics ER) to keep track of the workflow, and the Gemini Robotics 2.5 actions model to control its hands and arms",
+  "src": "grobot25",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ },
+ {
+  "claim": "π0.7 可由高层 VLM 规划器给底层 VLA 任务",
+  "quote": "a high-level VLM planner and a goal-image generator give the low-level VLA its tasks and goals",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "是否长期保留独立的 System 1 仍是开放问题",
+  "quote": "will the advantage of fast inference be enough to keep a separate System 1",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "Gemini Robotics 1.5 用 Motion Transfer 从多本体异构数据学习",
+  "quote": "a Motion Transfer (MT) mechanism, which enables it to learn from heterogeneous, multi-embodiment robot data",
+  "src": "gr15",
+  "url": "https://arxiv.org/abs/2510.03342"
+ },
+ {
+  "claim": "π0.7 报告零样本跨本体泛化，例如叠没见过该任务的衣服",
+  "quote": "provide zero-shot cross-embodiment generalization, for example enabling a robot to fold laundry without seeing the task before",
+  "src": "pi07",
+  "url": "https://arxiv.org/abs/2604.15483"
+ },
+ {
+  "claim": "2026 年 12 月 LightManip-0 新闻稿称无需平台微调即可跨双臂机器人（厂商自测）",
+  "quote": "conducted without platform- or scene-specific fine-tuning — LightManip-0 maintained reliable manipulation performance across distinct dual-arm morphologies",
+  "src": "lightmanip",
+  "url": "https://en.prnasia.com/story/archive/5126481_CN26481_0"
+ },
+ {
+  "claim": "LightManip-0 发布于 2026-12-24",
+  "quote": "SINGAPORE, Dec. 24, 2026 /PRNewswire/",
+  "src": "lightmanip",
+  "url": "https://en.prnasia.com/story/archive/5126481_CN26481_0"
+ },
+ {
+  "claim": "新硬件仍需接口配置、控制器集成和标定",
+  "quote": "Deployment on new hardware requires standard interface configuration, low-level controller integration and hardware calibration",
+  "src": "lightmanip",
+  "url": "https://en.prnasia.com/story/archive/5126481_CN26481_0"
+ },
+ {
+  "claim": "GR00T 推理和微调命令都要求 embodiment tag",
+  "quote": "Every inference or finetuning command requires an `--embodiment-tag`. The tag determines which modality config",
+  "src": "groot",
+  "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/README.md"
+ },
+ {
+  "claim": "openpi 说 π0 在你的平台上可能行也可能不行",
+  "quote": "may or may not work for you, but you are welcome to try it and see",
+  "src": "openpi",
+  "url": "https://raw.githubusercontent.com/Physical-Intelligence/openpi/main/README.md"
+ },
+ {
+  "claim": "Google 称 Argon 能生成仿真练习并构建数字孪生",
+  "quote": "Argon can generate thousands of varied, simulated practice runs from a real-world camera scene and build a realistic digital twin",
+  "src": "grobot25",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ },
+ {
+  "claim": "过去 12 个月 arXiv VLA 论文从 464 篇到 2,026 篇（2025 年 10 月对 2026 年 10 月）",
+  "quote": "| VLA papers on arXiv, trailing 12 months | 464 | 2,026 |",
+  "src": "nv-vla-iclr",
+  "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+ },
+ {
+  "claim": "Apollo 2 在奔驰产线概念验证中拣装成功率 96%",
+  "quote": "our models helped Apptronik’s Apollo 2 humanoid pick and pack automotive parts with a 96% success rate",
+  "src": "grobot25",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ },
+ {
+  "claim": "小米团队称 RoboCasa365 成功率 57.4%，此前最好 46.6%",
+  "quote": "a 57.4% success rate on RoboCasa365, surpassing the previous best of 46.6%",
+  "src": "xiaomi-r1",
+  "url": "https://arxiv.org/abs/2607.15330"
+ },
+ {
+  "claim": "lerobot-eval 在仿真里评测，支持 LIBERO、MetaWorld",
+  "quote": "LeRobot supports standard benchmarks like **LIBERO**, **MetaWorld** and more to come",
+  "src": "lerobot",
+  "url": "https://raw.githubusercontent.com/huggingface/lerobot/main/README.md"
+ },
+ {
+  "claim": "命令用 lerobot/pi0_libero_finetuned 跑 10 回合",
+  "quote": "--policy.path=lerobot/pi0_libero_finetuned \\\n  --env.type=libero \\\n  --env.task=libero_object \\\n  --eval.n_episodes=10",
+  "src": "lerobot",
+  "url": "https://raw.githubusercontent.com/huggingface/lerobot/main/README.md"
+ },
+ {
+  "claim": "LeRobot 支持 SO101 等硬件",
+  "quote": "**Supported Hardware:** SO101, OpenARM, LeKiwi, Unitree G1",
+  "src": "lerobot",
+  "url": "https://raw.githubusercontent.com/huggingface/lerobot/main/README.md"
+ },
+ {
+  "claim": "openpi 推理显存超过 8 GB，LoRA 微调超过 22.5 GB",
+  "quote": "| Inference          | > 8 GB          | RTX 4090           |\n| Fine-Tuning (LoRA) | > 22.5 GB",
+  "src": "openpi",
+  "url": "https://raw.githubusercontent.com/Physical-Intelligence/openpi/main/README.md"
+ },
+ {
+  "claim": "openpi 只在 Ubuntu 22.04 上测过",
+  "quote": "The repo has been tested with Ubuntu 22.04, we do not currently support other operating systems",
+  "src": "openpi",
+  "url": "https://raw.githubusercontent.com/Physical-Intelligence/openpi/main/README.md"
+ },
+ {
+  "claim": "GR00T 推理需 16 GB 以上显存",
+  "quote": "**Inference:** 1 GPU with 16 GB+ VRAM",
+  "src": "groot",
+  "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/README.md"
+ },
+ {
+  "claim": "GR00T 微调建议 40 GB 以上",
+  "quote": "**Fine-tuning:** 1 or more GPUs with 40 GB+ VRAM recommended",
+  "src": "groot",
+  "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/README.md"
+ },
+ {
+  "claim": "GR00T 代码 Apache 2.0，权重 NVIDIA Open Model License",
+  "quote": "the code is released under Apache 2.0 and the model weights under the NVIDIA Open Model License",
+  "src": "groot",
+  "url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/README.md"
+ },
+ {
+  "claim": "OpenVLA 可用低秩适配在消费级 GPU 上微调",
+  "quote": "OpenVLA can be fine-tuned on consumer GPUs via modern low-rank adaptation methods",
+  "src": "openvla",
+  "url": "https://arxiv.org/abs/2406.09246"
+ },
+ {
+  "claim": "π0.5 混合多机器人、网页等数据训练，论文称能在全新的家里打扫厨房或卧室",
+  "quote": "cleaning a kitchen or bedroom, in entirely new homes",
+  "src": "pi05",
+  "url": "https://arxiv.org/abs/2504.16054"
+ },
+ {
+  "claim": "π0.5 用多台机器人、高层语义预测、网页数据等来源",
+  "quote": "uses data from multiple robots, high-level semantic prediction, web data, and other sources",
+  "src": "pi05",
+  "url": "https://arxiv.org/abs/2504.16054"
+ }
+]

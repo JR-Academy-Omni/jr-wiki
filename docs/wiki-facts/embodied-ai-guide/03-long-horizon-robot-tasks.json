@@ -1,0 +1,158 @@
+[
+ {
+  "claim": "推理模型定高层计划，动作模型把指令切成几秒的小段，例如从衣柜取雨衣",
+  "quote": "The action model then decomposes each such instruction into shorter segments that correspond to a few seconds of robot movement each (e.g., “pick up the rain jacket from the wardrobe”)",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "记忆任务：记住场景状态再复原",
+  "quote": "the agent is asked to memorize the state of the scene and objects, and then recover the original states",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "可用带教数据训练高层语言策略",
+  "quote": "we can actually use the step-by-step instructions in the coaching data to train a high-level language policy",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "直接让 π0.7 做没见过的长任务（如烤红薯）行不通",
+  "quote": "simply asking the robot to perform an unseen long-horizon task like cooking a sweet potato would not work",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "这类任务最长 5 分钟、多个阶段",
+  "quote": "requiring up to 5 minutes of interaction with multiple stages",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "失败三类：指挥错误、完成判断错误、VLA 执行失败",
+  "quote": "orchestrator errors (wrong plan or instruction to the VLA), success detector errors (ending the sub-task too early or too late), and VLA failures (inability to complete the sub-task)",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "对照组指挥模型是 Gemini 2.5 Flash",
+  "quote": "the baseline agentic system, utilizing the Gemini 2.5 Flash model as orchestrator",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "子任务总失败率 44.5%（2.5 Flash）对 22%（ER 1.5）",
+  "quote": "| Total failure rates | 44.5% | 22% |",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "规划错误从 25.5% 到 9%",
+  "quote": "| Planning | 25.5% | 9% |",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "做浓缩咖啡需按顺序完成步骤才算成功",
+  "quote": "Scoring: success if completing the required steps in order: grounds dispensed and tamped",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "倒垃圾任务满分 12 分，分步计分",
+  "quote": "return the bin to its home location (and close the cabinet / replace lid as appropriate). Maximum score: 12",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "放瓶子进衣柜记 1.0，只抓起记 0.5",
+  "quote": "1.0: if the robot placed the bottle in the wardrobe; 0.75: if the robot moved the bottle towards the wardrobe; 0.5: if the robot grasped a bottle",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "8 个任务",
+  "quote": "We choose 8 tasks across the ALOHA and Bi-arm Franka",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "单独动作模型进度分最高 44%",
+  "quote": "The Thinking VLA achieves moderate performance with a progress score up to 44 percent",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "加推理模型指挥后经常接近 80%",
+  "quote": "our GR 1.5 agent frequently achieves scores near 80%",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "10 位遥操作员做叠衬衫对照",
+  "quote": "we conducted a human subject study with 10 experienced teleoperators",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "人类进度 90.9%、成功率 80.6%；模型 85.6% 和 80%",
+  "quote": "The human operators achieved 90.9% task progress and an 80.6% success rate, while \\(\\pi_{0.7}\\) achieved 85.6% task progress and an 80% success rate",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "见过的任务常超过 90%，没见过的在 60% 到 80%",
+  "quote": "seen tasks often have success rates in excess of 90%, unseen tasks or unseen task-robot combinations have success rates in the 60-80% range",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "4 个没见过的厨房、2 个卧室，3 到 6 步指令",
+  "quote": "across 4 unseen kitchens and 2 unseen bedrooms that were not present in the training data",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "每项 3 到 6 步",
+  "quote": "follow a 3 to 6 step sequence of instructions",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "很难彻底判断任务是否没见过",
+  "quote": "it’s practically difficult when training on such large and diverse datasets to definitively determine which tasks are truly “seen” or “unseen”",
+  "src": "pi07-html",
+  "url": "https://arxiv.org/html/2604.15483v1"
+ },
+ {
+  "claim": "BEHAVIOR-1K 有 1000 种家务活动",
+  "quote": "we present 1,000 household activities that people actually spend time on",
+  "src": "behavior1k",
+  "url": "https://behavior.stanford.edu/"
+ },
+ {
+  "claim": "RoboCasa 组合任务串联技能",
+  "quote": "Composite tasks involve sequencing skills to solve semantically meaningful activities",
+  "src": "robocasa",
+  "url": "https://robocasa.ai/"
+ },
+ {
+  "claim": "超过 90% 的评测回合在仿真里",
+  "quote": "Over 90% of the evaluation episodes during the development of Gemini Robotics 1.5 were conducted in simulation",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "仍需真机评测确定模型质量",
+  "quote": "Although real-world evaluation is still required to determine model quality",
+  "src": "gr15-html",
+  "url": "https://arxiv.org/html/2510.03342"
+ },
+ {
+  "claim": "Apollo 2 汽车零件拣配试点成功率 96%",
+  "quote": "Achieving a 96% success rate, this pilot shows promising progress",
+  "src": "grobot25",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+ }
+]

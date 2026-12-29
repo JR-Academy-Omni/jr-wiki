@@ -1,0 +1,106 @@
+{
+ "vla-pipeline": {
+  "type": "flow",
+  "tone": "sky",
+  "title": "先广泛学，再拿少量自己的数据调",
+  "caption": "从大量杂数据到你的机器人，中间隔着一步微调",
+  "steps": [
+   {
+    "title": "广泛预训练",
+    "text": "多任务、多场景、多来源数据打底"
+   },
+   {
+    "title": "针对性微调",
+    "text": "用自己机器人和任务的示范接着练"
+   },
+   {
+    "title": "看和听",
+    "text": "摄像头画面加一句指令进模型"
+   },
+   {
+    "title": "出动作",
+    "text": "模型连续给出机器人该怎么动"
+   }
+  ]
+ },
+ "two-systems": {
+  "type": "sequence",
+  "tone": "mint",
+  "title": "慢的想步骤，快的管动手",
+  "caption": "以“把杯子放进水槽”为例，从上往下看",
+  "messages": [
+   {
+    "from": "你",
+    "to": "慢系统",
+    "text": "把杯子放进水槽"
+   },
+   {
+    "from": "慢系统",
+    "to": "快系统",
+    "text": "子任务一：拿起杯子"
+   },
+   {
+    "from": "快系统",
+    "to": "机器人",
+    "text": "连续输出手臂和夹爪动作"
+   },
+   {
+    "from": "机器人",
+    "to": "慢系统",
+    "text": "画面显示杯子已拿起"
+   },
+   {
+    "from": "慢系统",
+    "to": "快系统",
+    "text": "子任务二：放进水槽"
+   }
+  ]
+ },
+ "open-tools": {
+  "type": "tabs",
+  "tone": "sunshine",
+  "title": "四个开源入口，门槛各不一样",
+  "caption": "点开切换；显存数字来自各项目官方说明",
+  "tabs": [
+   {
+    "tab": "LeRobot",
+    "title": "最适合入门",
+    "text": "Hugging Face 的 PyTorch 机器人库。",
+    "points": [
+     "数据集、模型、工具一套",
+     "支持 LIBERO、MetaWorld 仿真评测",
+     "也支持 SO101 等低成本机械臂"
+    ]
+   },
+   {
+    "tab": "openpi",
+    "title": "π0 系列",
+    "text": "Physical Intelligence 开源的模型和代码。",
+    "points": [
+     "推理需超过 8 GB 显存",
+     "LoRA 微调超过 22.5 GB",
+     "官方只测过 Ubuntu 22.04"
+    ]
+   },
+   {
+    "tab": "GR00T",
+    "title": "面向人形机器人",
+    "text": "NVIDIA 的开放 VLA，当前 README 是 N1.7。",
+    "points": [
+     "推理需 16 GB 以上显存",
+     "微调建议 40 GB 以上",
+     "代码和权重两份许可"
+    ]
+   },
+   {
+    "tab": "OpenVLA",
+    "title": "经典开源 VLA",
+    "text": "7B 参数，论文发布于 2024 年。",
+    "points": [
+     "放出权重、微调笔记和代码",
+     "论文称可在消费级显卡上做低秩微调"
+    ]
+   }
+  ]
+ }
+}
