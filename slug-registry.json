@@ -3027,6 +3027,18 @@
       "slug": "windsurf-guide"
     },
     {
+      "type": "book",
+      "slug": "agent-protocols-guide"
+    },
+    {
+      "type": "book",
+      "slug": "agent-security-guide"
+    },
+    {
+      "type": "book",
+      "slug": "realtime-multimodal-guide"
+    },
+    {
       "type": "chapter",
       "book": "n8n-guide",
       "slug": "00-research-notes"
@@ -4000,6 +4012,111 @@
       "type": "chapter",
       "book": "prompt-engineering",
       "slug": "10-claude-md-practice"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "01-agent-protocols-map"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "02-mcp-spec-changes"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "03-mcp-apps"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "04-a2a-protocol"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "05-ag-ui-and-a2ui"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "06-webmcp"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "07-agent-identity-authorization"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "08-agent-payments"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "09-agent-ready-website"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "01-agent-security-map"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "02-malicious-skills-supply-chain"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "03-coding-agent-config-worms"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "04-sandbox-escape"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "05-agent-monitoring-and-overreach"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "06-reward-hacking"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "07-defend-agentic-attacks"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "08-post-quantum-migration"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "09-private-ai-inference"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "01-voice-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "02-realtime-vision"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "03-computer-use-agents"
     },
     {
       "type": "story",

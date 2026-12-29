@@ -1,0 +1,218 @@
+[
+ {
+  "claim": "A2A 是让不同框架、厂商的智能体通信的开放标准",
+  "quote": "The A2A protocol is an open standard for communication between AI agents. It gives agents a common language, whatever framework or vendor built them.",
+  "src": "a2a-what",
+  "url": "https://a2a-protocol.org/latest/topics/what-is-a2a/"
+ },
+ {
+  "claim": "对方内部逻辑、记忆、工具不用交出来",
+  "quote": "Agents collaborate without exposing their internal logic, memory, or proprietary tools.",
+  "src": "a2a-what",
+  "url": "https://a2a-protocol.org/latest/topics/what-is-a2a/"
+ },
+ {
+  "claim": "旅行规划场景：订机票、订酒店、换汇等智能体",
+  "quote": "Consider a user request for an AI assistant to plan an international trip. This task involves orchestrating multiple specialized agents",
+  "src": "a2a-what",
+  "url": "https://a2a-protocol.org/latest/topics/what-is-a2a/"
+ },
+ {
+  "claim": "没有统一协议，每接一家都得单写对接",
+  "quote": "Custom Integrations: Each interaction requires custom, point-to-point solutions, creating significant engineering overhead.",
+  "src": "a2a-what",
+  "url": "https://a2a-protocol.org/latest/topics/what-is-a2a/"
+ },
+ {
+  "claim": "客户端发起请求，远端智能体处理任务",
+  "quote": "A2A Server (Remote Agent): An agent or agentic system that exposes an A2A-compliant endpoint, processing tasks and providing responses.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "每个 A2A Server 必须提供 Agent Card",
+  "quote": "A2A Servers MUST make an Agent Card available. The Agent Card describes the server's identity, capabilities, skills, and interaction requirements.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "固定路径 /.well-known/agent-card.json",
+  "quote": "Well-Known URI: Accessing https://{server_domain}/.well-known/agent-card.json",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "卡片可选用 JWS 签名",
+  "quote": "Agent Cards MAY be digitally signed using JSON Web Signature (JWS) as defined in RFC 7515 to ensure authenticity and integrity.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "技能字段说明",
+  "quote": "examples | array of string | No | Example prompts or scenarios that this skill can handle.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "生产环境 HTTP 地址必须 HTTPS",
+  "quote": "For HTTP-based transports, must be a valid absolute HTTPS URL in production.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "Part 只能是文本、文件字节、链接、结构化数据之一",
+  "quote": "Note: A Part MUST contain exactly one of the following: text, raw, url, data",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "简单交互可直接返回 Message",
+  "quote": "The agent MAY create a new Task to process the provided message asynchronously or MAY return a direct Message response for simple interactions.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "任务编号由远端生成",
+  "quote": "Client-provided taskId values for creating new tasks is NOT supported",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "contextId 归组多个任务和消息",
+  "quote": "A contextId is an identifier that logically groups multiple related Task and Message objects",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "终态任务不能再收消息",
+  "quote": "Messages sent to Tasks that are in a terminal state (TASK_STATE_COMPLETED, TASK_STATE_FAILED, TASK_STATE_CANCELED, TASK_STATE_REJECTED) cannot accept further messages.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "用 referenceTaskIds 引用相关任务",
+  "quote": "Clients SHOULD use the referenceTaskIds field in Message to explicitly reference related tasks",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "用同一任务编号回复需要输入的任务",
+  "quote": "The client continues the interaction by sending a new message with the same taskId and contextId",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "默认阻塞到终态或中断状态；returnImmediately 为 true 立即返回",
+  "quote": "If true, the operation returns immediately after creating the task, even if processing is still in progress. If false (default), the operation MUST wait",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "请求带 A2A-Version 头，空值按 0.3",
+  "quote": "Clients MUST send the A2A-Version header with each request ... (except for 0.3 Clients - 0.3 will be assumed for empty header)",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "三种官方绑定 JSON-RPC、gRPC、HTTP+JSON",
+  "quote": "The core ones officially supported are JSONRPC, GRPC and HTTP+JSON.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "排在第一个的接口是首选",
+  "quote": "Ordered list of supported interfaces. The first entry is preferred.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "1.0.0 发布于 2026-03-12，含不兼容改动",
+  "quote": "## [1.0.0](https://github.com/a2aproject/A2A/compare/v0.3.0...v1.0.0) (2026-03-12) ... BREAKING CHANGES",
+  "src": "a2a-changelog",
+  "url": "https://raw.githubusercontent.com/a2aproject/A2A/main/CHANGELOG.md"
+ },
+ {
+  "claim": "1.0.1 发布于 2026-05-26",
+  "quote": "## [1.0.1](https://github.com/a2aproject/A2A/compare/v1.0.0...v1.0.1) (2026-05-26)",
+  "src": "a2a-changelog",
+  "url": "https://raw.githubusercontent.com/a2aproject/A2A/main/CHANGELOG.md"
+ },
+ {
+  "claim": "未声明推送能力时返回错误",
+  "quote": "If AgentCard.capabilities.pushNotifications is false or not present, operations related to push notification configuration (Create, Get, List, Delete) MUST return",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "回调要校验凭据",
+  "quote": "Clients MUST validate webhook authenticity using the provided authentication credentials",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "通知可能重复送达",
+  "quote": "Clients SHOULD process notifications idempotently, as duplicate deliveries may occur",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "远端应拒绝内网、本机地址",
+  "quote": "Agents SHOULD validate webhook URLs to prevent SSRF (Server-Side Request Forgery) attacks",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "远端必须认证每个请求",
+  "quote": "MUST authenticate every incoming request based on the provided credentials and its declared authentication requirements.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "生产环境必须加密",
+  "quote": "Production deployments MUST use encrypted communication (HTTPS for HTTP-based bindings, TLS for gRPC).",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "AUTH_REQUIRED 本身不代表授权",
+  "quote": "Agents MUST NOT treat the TASK_STATE_AUTH_REQUIRED state transition, by itself, as authorization for any particular operation.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "授权范围、有效期、撤销协议不定义",
+  "quote": "The A2A protocol does not define the scope, representation, validity, or revocation semantics of the authorization decision or credential",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "凭据最好带外直接交给需要方",
+  "quote": "Agents SHOULD receive credentials for in-task authorization requests out of band via a secure channel, such as HTTPS.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "八个状态及含义：REJECTED 是决定不做",
+  "quote": "TASK_STATE_REJECTED | Indicates that the agent has decided to not perform the task.",
+  "src": "a2a-spec",
+  "url": "https://a2a-protocol.org/latest/specification/"
+ },
+ {
+  "claim": "Linux Foundation 项目，Google 贡献，Apache 2.0",
+  "quote": "The A2A Protocol is an open source project under the Linux Foundation, contributed by Google. It is licensed under the [Apache License 2.0](LICENSE)",
+  "src": "a2a-readme",
+  "url": "https://raw.githubusercontent.com/a2aproject/A2A/main/README.md"
+ },
+ {
+  "claim": "MCP 纵向，A2A 横向",
+  "quote": "MCP is vertical. It deepens a single agent.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "修车铺例子：供应商询货",
+  "quote": "The Mechanic agent finds that a specific part is needed. It uses A2A to talk to a \"Parts Supplier\" agent and order the part.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ }
+]

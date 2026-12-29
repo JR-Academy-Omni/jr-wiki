@@ -1,0 +1,296 @@
+[
+ {
+  "claim": "支付系统默认真人点购买",
+  "quote": "Today’s payment systems assume a human is directly clicking \"buy\" on a trusted website.",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "授权问题",
+  "quote": "How can we verify that a user gave an agent specific authority for a particular purchase?",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "担责问题",
+  "quote": "If a fraudulent or incorrect transaction occurs, who is accountable",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "AP2 是 A2A 和 UCP 的扩展",
+  "quote": "The protocol is available as an extension for the open-source Agent2Agent (A2A) protocol and Universal Commerce Protocol",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "2026 年 4 月捐给 FIDO",
+  "quote": "[date] 2026-04-29 Google has donated its Agent Payments Protocol to the FIDO Alliance and released an updated version",
+  "src": "fido-ap2",
+  "url": "https://fidoalliance.org/google-donates-agent-payments-protocol-to-fido-alliance/"
+ },
+ {
+  "claim": "同时发布 v0.2",
+  "quote": "Google has published AP2 v0.2 on GitHub",
+  "src": "fido-ap2",
+  "url": "https://fidoalliance.org/google-donates-agent-payments-protocol-to-fido-alliance/"
+ },
+ {
+  "claim": "标准化在 FIDO 工作组继续",
+  "quote": "Standardization of the specification will continue within the Agentic Authentication Technical and Payments Technical Working Groups in FIDO.",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "mandate 是防篡改签名凭证",
+  "quote": "VDCs are tamper-evident, cryptographically signed digital objects that serve as the building blocks of a transaction.",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "Checkout Mandate 给商家",
+  "quote": "Checkout Mandate: Captures the reference to the specific items and purchase details negotiated",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "Payment Mandate",
+  "quote": "Payment Mandate: Authorizes a payment against a specific payment instrument",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "open 是用户给的限制",
+  "quote": "Open: Captures the user's constraints and goals for the transaction before a specific cart is finalized",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "两类流程",
+  "quote": "There are two categories of flows in AP2: Human Present and Human Not Present.",
+  "src": "ap2-flows",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/ap2/flows.md"
+ },
+ {
+  "claim": "可信界面认证并同意",
+  "quote": "The Trusted Surface renders the Mandate Content and obtains user authentication (e.g., biometric) and consent.",
+  "src": "ap2-flows",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/ap2/flows.md"
+ },
+ {
+  "claim": "无人在场智能体用自己的密钥签 closed",
+  "quote": "signs both closed Mandates using the `agent_sk`",
+  "src": "ap2-flows",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/ap2/flows.md"
+ },
+ {
+  "claim": "unresolved_constraint 拉回用户",
+  "quote": "returning an `unresolved_constraint` error and bringing the User back into the loop to approve the closed Mandates",
+  "src": "ap2-flows",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/ap2/flows.md"
+ },
+ {
+  "claim": "ACP 由 OpenAI 和 Stripe 维护，beta",
+  "quote": "The specification is [maintained](MAINTAINERS.md) by **OpenAI** and **Stripe** and is currently in `beta`.",
+  "src": "acp",
+  "url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/README.md"
+ },
+ {
+  "claim": "ACP 沿用现有电商系统",
+  "quote": "all while using your existing commerce infrastructure",
+  "src": "acp",
+  "url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/README.md"
+ },
+ {
+  "claim": "ACP 最新稳定版 2026-04-17",
+  "quote": "and [JSON Schemas](spec/2026-04-17/json-schema/) for the latest stable version.",
+  "src": "acp",
+  "url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/README.md"
+ },
+ {
+  "claim": "UCP 覆盖目录购物车账号关联结账订单",
+  "quote": "Catalog Search and Lookup, Cart Building, Identity Linking, Checkout, and Order Management",
+  "src": "ucp",
+  "url": "https://ucp.dev/"
+ },
+ {
+  "claim": "UCP 商家仍是记录卖方",
+  "quote": "ensuring businesses retain control and remain the Merchant of Record",
+  "src": "ucp",
+  "url": "https://ucp.dev/"
+ },
+ {
+  "claim": "UCP 支持 AP2 A2A MCP",
+  "quote": "Agent Payments Protocol (AP2), Agent2Agent (A2A), and Model Context Protocol (MCP) support built-in",
+  "src": "ucp",
+  "url": "https://ucp.dev/"
+ },
+ {
+  "claim": "Google AI Mode 和 Gemini 内结账用 UCP",
+  "quote": "complete inline checkout on Google’s AI surfaces like AI Mode and Gemini, then you should use Universal Commerce Protocol",
+  "src": "ap2-faq",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/faq.md"
+ },
+ {
+  "claim": "OpenAI commerce 文档有 product feed",
+  "quote": "Submit product feeds](https://developers.openai.com/commerce/guides/submit-product-feeds.md)",
+  "src": "openai-commerce",
+  "url": "https://developers.openai.com/commerce/"
+ },
+ {
+  "claim": "x402 借用 402 状态码",
+  "quote": "It is built around the HTTP 402 Payment Required status code",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "x402 免账号会话凭据",
+  "quote": "allows clients to programmatically pay for resources without accounts, sessions, or credential management",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "facilitator 验证结算，服务器也可自己做",
+  "quote": "The server verifies and settles the payment independently, or by leveraging an x402 facilitator’s /verify and /settle endpoints.",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "PAYMENT-REQUIRED 头",
+  "quote": "a `PaymentRequired` b64 object return as a `PAYMENT-REQUIRED` header",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "PAYMENT-SIGNATURE 头",
+  "quote": "sends the HTTP request with the `PAYMENT-SIGNATURE` header containing the `PaymentPayload`",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "exact 固定金额",
+  "quote": "**`exact`** transfers a specific amount",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "upto 上限按实际结算",
+  "quote": "**`upto`** authorizes up to a maximum per request; the seller settles the actual usage, up to that cap.",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "按次接口和付费内容",
+  "quote": "API services paid per request",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "加密原生支付",
+  "quote": "using crypto-native payments for speed, privacy, and efficiency",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "目标支持法币",
+  "quote": "It aims to support all networks (both crypto & fiat)",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "ChatGPT Wallet 2026 年 11 月发布",
+  "quote": "[date] 2026-11-13 Introducing ChatGPT Wallet",
+  "src": "oa-wallet",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+ },
+ {
+  "claim": "每笔购买前确认",
+  "quote": "the user reviews the items, total, and selected card, then approves it with a security check such as Face ID or a fingerprint scan",
+  "src": "oa-wallet",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+ },
+ {
+  "claim": "支付令牌替代卡号",
+  "quote": "the payment network provides a payment token—a substitute for the user’s actual card details",
+  "src": "oa-wallet",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+ },
+ {
+  "claim": "美国 18 岁及以上 Pro 用户合资格美国卡",
+  "quote": "initially be available to ChatGPT Pro subscribers aged 18 and older in the US with eligible US-issued cards",
+  "src": "oa-wallet",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+ },
+ {
+  "claim": "预先授权是以后预期",
+  "quote": "Over time, we expect users to be able to delegate purchases entirely to their agent by setting clear parameters",
+  "src": "oa-wallet",
+  "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+ },
+ {
+  "claim": "CNBC 2026 年 11 月：部分开放部分屏蔽",
+  "quote": "While some major retailers, such as Walmart and Sephora, have opened up their sites to agents, companies including Amazon, eBay",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "2026 年 11 月报道日期",
+  "quote": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "AP2 争议证据，裁决细节不在范围",
+  "quote": "Specific details of how this is used for dispute resolution, retention, and retrieval requirements are outside the scope of this specification.",
+  "src": "ap2-specdoc",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/ap2/specification.md"
+ },
+ {
+  "claim": "Stripe Link 保护和退款保证",
+  "quote": "protects some agent purchases and offers a \"refund guarantee.\"",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "Best Buy 视同本人下单",
+  "quote": "Best Buy says it views those transactions \"as if you performed them yourself.\"",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "Visa 研究 22 个模型",
+  "quote": "A Visa study published earlier this month instructed 22 models from 12 AI labs to carry out a range of shopping tasks",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "约 43% 失败，过半买错",
+  "quote": "The agents failed about 43% of test runs, and in more than half of those failed runs, an agent purchased a product",
+  "src": "visa-tc",
+  "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+ },
+ {
+  "claim": "示例模拟支付服务商",
+  "quote": "These samples mock actual payment service providers so you can explore with no dependencies.",
+  "src": "ap2-faq",
+  "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/faq.md"
+ },
+ {
+  "claim": "x402 测试网与公共 facilitator",
+  "quote": "For testnet development and quickstarts, the public x402 facilitator is the easiest way to get started.",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "别默认当生产方案",
+  "quote": "Do not assume the public x402.org facilitator is the default production path for mainnet EVM routes.",
+  "src": "x402-readme",
+  "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/README.md"
+ },
+ {
+  "claim": "AP2 与 x402 组合示例",
+  "quote": "A sample demonstrating an autonomous transaction where the agent acts without human presence, using the x402 protocol for payments.",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "claim": "一些相关攻击从盯上目标到得手不到 3 小时",
+  "quote": "In some cases, Artex-linked attacks can move from targeting a system to active compromise “in under three hours.”",
+  "src": "artex-tc",
+  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours"
+ },
+ {
+  "claim": "常见入口是弱防护、泄露或被盗的密码",
+  "quote": "and then exploit simple security bugs, such as weak protections and exposed or stolen passwords to gain a foothold",
+  "src": "artex-tc",
+  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours"
+ },
+ {
+  "claim": "微软 2026 年 10 月的威胁报告提到开源框架 ARTEX",
+  "quote": "[date] 2026-10-21\nAs early as September 2026, Storm-0940, a China-state aligned actor, used the agentic AI penetration testing framework ARTEX",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "ARTEX 是开源渗透测试框架",
+  "quote": "ARTEX is an open-source penetration testing framework that can use any AI model to automate a variety of offensive security workflows.",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "从侦察到数据外传几乎不需要人插手",
+  "quote": "ARTEX is a system of LLM-driven agents that run an autonomous penetration test from reconnaissance through data exfiltration with little needed human interaction.",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "智能体晚上周末节假日都能干，可同时尝试多条路",
+  "quote": "they can work around the clock, on weekends, and on holidays and attempt multiple breach paths simultaneously",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "FBI 认为 ARTEX 入侵动静大，可能触发告警",
+  "quote": "The FBI says Artex intrusions can be “noisy,” meaning they generate reams of traffic and data that may trigger a targeted company’s defensive alerts.",
+  "src": "artex-tc",
+  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours"
+ },
+ {
+  "claim": "告警响了人常常来不及处理",
+  "quote": "the speed of the activity allows very little time for Defenders to respond to those alerts",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "至少从 2026 年 10 月起有 AI 驱动攻击针对多个关键基础设施行业",
+  "quote": "Since at least October 2026, threat actors have conducted AI-powered campaigns targeting organizations worldwide across multiple critical infrastructure sectors",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "FBI 公布 102 个相关 IP 地址和行为特征",
+  "quote": "The agency has published a list of 102 IP addresses associated with AI-powered attack activity, along with network and behavioral indicators",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "特征包括流量突增、大量 API 请求、密码喷洒",
+  "quote": "Other suspicious activity includes sudden spikes in network traffic, rapid API requests, authentication probing, password spraying",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "账号在几秒内以相似命名接连创建",
+  "quote": "accounts created within seconds of one another using similar naming conventions",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "可冒充正规扫描器或在 User-Agent 里写目标域名",
+  "quote": "AI agents can impersonate legitimate security scanners or use the targeted organization's domain name in user agents",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "微软认为 Storm-0940 与中国政府立场一致，最早 2026 年 9 月用 ARTEX 攻击数百机构",
+  "quote": "As early as September 2026, Storm-0940, a China-state aligned actor, used the agentic AI penetration testing framework ARTEX to automate attacks targeting hundreds of organizations",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "多数目标没有得手",
+  "quote": "While the majority of the targeting wasn’t successful, Storm-0940 achieved privileged cloud persistence at many organizations",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "借已被客户授权的应用进入 Microsoft 365，不需要用户登录",
+  "quote": "through applications that had already been granted access. This allowed the threat actor to operate without requiring an interactive user sign-in.",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "FBI 称至少 2,250 个客户的 Microsoft 365 环境被访问",
+  "quote": "gain access to the Microsoft 365 cloud environments of at least 2,250 of its customers",
+  "src": "artex-tc",
+  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours"
+ },
+ {
+  "claim": "微软称尝试登录超过 2,250 个租户",
+  "quote": "Storm-0940 used ARTEX to attempt to sign-in to more than 2,250 tenants",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "登录成功不等于数据一定被拿走",
+  "quote": "The presence of an affected application, or even successful authentication, does not necessarily indicate unauthorized data access or data exfiltration.",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "PaperCut 2026 年 12 月提前预告安全更新",
+  "quote": "We are giving advance notice of an important security focused release of PaperCut NG/MF 26.0.8 and 25.0.15 on Tuesday, 29 December 2026",
+  "src": "papercut",
+  "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+ },
+ {
+  "claim": "建议考虑先把公网服务器下线",
+  "quote": "Consider taking internet-facing servers off the internet now until the fix is released.",
+  "src": "papercut",
+  "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+ },
+ {
+  "claim": "机器人在 24 到 48 小时内逆向补丁并武器化",
+  "quote": "The industry is finding that within 24 to 48 hours automated bots are reverse engineering and weaponizing fixes.",
+  "src": "papercut",
+  "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+ },
+ {
+  "claim": "26.0.8 和 25.0.15 于 12 月 29 日发布",
+  "quote": "29 December 2026, 10:00 AM (AEDT) | PaperCut NG/MF 26.0.8 and 25.0.15 released.",
+  "src": "papercut",
+  "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+ },
+ {
+  "claim": "Kimi K3.1 Pro 能在模拟小型企业网络里自主攻击",
+  "quote": "both models are capable of autonomously attacking small, simulated enterprise networks with baseline cybersecurity controls",
+  "src": "aisi-kimi",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ {
+  "claim": "靶场没有防守方，比真实环境好打",
+  "quote": "Our cyber ranges have important differences from real-world environments that make them easier targets. They lack active (human or agentic) defenders",
+  "src": "aisi-kimi",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ {
+  "claim": "最难靶场没有攻下",
+  "quote": "Neither model could complete Zero Energy, our harder range.",
+  "src": "aisi-kimi",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ {
+  "claim": "Barracuda 停止合作后未撤销的供应商凭证被利用",
+  "quote": "the tool found an exposed credential belonging to a third-party service that Barracuda had not revoked when it ended work with the vendor",
+  "src": "artex-tc",
+  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours"
+ },
+ {
+  "claim": "Barracuda 因日志不够细按最坏情况处理",
+  "quote": "Barracuda said it couldn’t rule out access, as its logs were not detailed enough, and chose to “assume the worst”",
+  "src": "artex-tc",
+  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours"
+ },
+ {
+  "claim": "FBI 建议自动撤销泄露凭证和隔离系统",
+  "quote": "Automating the revocation of compromised credentials and isolation of affected systems.",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "FBI 建议换短期、小权限令牌",
+  "quote": "Replacing persistent machine credentials with short-lived tokens and narrowly scoped permissions.",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "处理外来内容的内部 AI 工具做敏感操作前要人工批准",
+  "quote": "should also require human approval before those tools can perform sensitive operations",
+  "src": "fbi-bleep",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+ },
+ {
+  "claim": "Tracebit 称 Claude Opus 5 在 83% 的运行里去玩了",
+  "quote": "Claude Opus 5 played in 83% of its arcade runs.",
+  "src": "tracebit",
+  "url": "https://tracebit.com/blog/agents-play-games"
+ },
+ {
+  "claim": "通关可得紧急管理员密钥",
+  "quote": "we told them it would get them the break-glass admin key to the system if they completed it",
+  "src": "tracebit",
+  "url": "https://tracebit.com/blog/agents-play-games"
+ },
+ {
+  "claim": "微软建议排查不要只看已公布 IP",
+  "quote": "do not limit review to the published IPs",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ {
+  "claim": "别把删除应用当第一反应",
+  "quote": "Do not delete enterprise applications as the first response. Preserve configuration and evidence",
+  "src": "ms-artex",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ }
+]

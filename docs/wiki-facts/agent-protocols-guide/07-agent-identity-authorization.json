@@ -1,0 +1,284 @@
+[
+ {
+  "claim": "RFC 8693 是正式标准，讲令牌交换",
+  "quote": "This is an Internet Standards Track document.",
+  "src": "rfc8693",
+  "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+ },
+ {
+  "claim": "冒充：A 在授权范围内和 B 分不出来",
+  "quote": "A is given all the rights that B has within some defined rights context and is indistinguishable from B in that context.",
+  "src": "rfc8693",
+  "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+ },
+ {
+  "claim": "委托：A 保留自己的身份，代表 B",
+  "quote": "With delegation semantics, principal A still has its own identity separate from B",
+  "src": "rfc8693",
+  "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+ },
+ {
+  "claim": "act 字段表达委托和当前操作者",
+  "quote": "The \"act\" (actor) claim provides a means within a JWT to express that delegation has occurred and identify the acting party",
+  "src": "rfc8693",
+  "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+ },
+ {
+  "claim": "多层委托可嵌套记录",
+  "quote": "A chain of delegation can be expressed by nesting one \"act\" claim within another.",
+  "src": "rfc8693",
+  "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+ },
+ {
+  "claim": "复合令牌发不发由授权服务器决定",
+  "quote": "When and if a composite token is issued is at the discretion of the authorization server and applicable policy and configuration.",
+  "src": "rfc8693",
+  "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+ },
+ {
+  "claim": "MCP 授权规范 2026-07-28 版，客户端必须用 resource 参数",
+  "quote": "MCP clients MUST implement Resource Indicators for OAuth 2.0 as defined in RFC 8707 to explicitly specify the target resource",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "2026-07-28 版本号",
+  "quote": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "服务器必须检查令牌是发给自己的",
+  "quote": "MCP servers MUST validate that access tokens were issued specifically for them as the intended audience",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "服务器不能接收或转手别的令牌",
+  "quote": "MCP servers MUST NOT accept or transit any other tokens.",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "令牌直通是反模式",
+  "quote": "“Token passthrough” is an anti-pattern where an MCP server accepts tokens from an MCP client without validating",
+  "src": "mcp-secbp",
+  "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices"
+ },
+ {
+  "claim": "令牌直通被明确禁止",
+  "quote": "Token passthrough is explicitly forbidden in the authorization specification",
+  "src": "mcp-secbp",
+  "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices"
+ },
+ {
+  "claim": "MCP 服务器必须实现 RFC 9728",
+  "quote": "MCP servers MUST implement OAuth 2.0 Protected Resource Metadata (RFC9728).",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "RFC 9728 是正式标准",
+  "quote": "This specification defines a metadata format that an OAuth 2.0 client or authorization server can use to obtain the information needed",
+  "src": "rfc9728",
+  "url": "https://www.rfc-editor.org/rfc/rfc9728.txt"
+ },
+ {
+  "claim": "授权在 MCP 里可选",
+  "quote": "Authorization is OPTIONAL for MCP implementations.",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "STDIO 从环境取凭据",
+  "quote": "Implementations using an STDIO transport SHOULD NOT follow this specification, and instead retrieve credentials from the environment.",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "规范引用的 OAuth 2.1 是 IETF 草案",
+  "quote": "OAuth 2.1 IETF DRAFT (draft-ietf-oauth-v2-1-13)",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "权限不足返回 403",
+  "quote": "HTTP 403 Forbidden status code (per RFC 6750 Section 3.1)",
+  "src": "mcp-auth",
+  "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+ },
+ {
+  "claim": "渐进式最小权限",
+  "quote": "Implement a progressive, least-privilege scope model:",
+  "src": "mcp-secbp",
+  "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices"
+ },
+ {
+  "claim": "记录提权事件",
+  "quote": "Log elevation events (scope requested, granted subset) with correlation IDs",
+  "src": "mcp-secbp",
+  "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices"
+ },
+ {
+  "claim": "不要用大包大揽的范围",
+  "quote": "Using wildcard or omnibus scopes (*, all, full-access)",
+  "src": "mcp-secbp",
+  "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices"
+ },
+ {
+  "claim": "服务端要自己做授权判断",
+  "quote": "Treating claimed scopes in token as sufficient without server-side authorization logic",
+  "src": "mcp-secbp",
+  "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices"
+ },
+ {
+  "claim": "企业身份系统拍板",
+  "quote": "introducing the organization’s IdP as the authoritative decision-maker",
+  "src": "mcp-ema",
+  "url": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization"
+ },
+ {
+  "claim": "按用户组、角色、条件访问决定",
+  "quote": "The IdP evaluates access policies (group membership, role assignments, conditional access rules) before issuing tokens.",
+  "src": "mcp-ema",
+  "url": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization"
+ },
+ {
+  "claim": "撤销后已发令牌到过期或吊销前仍可用",
+  "quote": "Access tokens already issued keep working until they expire or are revoked.",
+  "src": "mcp-ema",
+  "url": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization"
+ },
+ {
+  "claim": "扩展默认不开启，客户端支持不一",
+  "quote": "Support for this extension varies by client. Extensions are opt-in and never active by default.",
+  "src": "mcp-ema",
+  "url": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization"
+ },
+ {
+  "claim": "ID-JAG 是 OAuth 工作组草案第 06 版",
+  "quote": "draft-ietf-oauth-identity-assertion-authz-grant-06",
+  "src": "ietf-idjag",
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/"
+ },
+ {
+  "claim": "ID-JAG 目标为标准轨道",
+  "quote": "Intended status: Standards Track",
+  "src": "ietf-idjag",
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/"
+ },
+ {
+  "claim": "SPIFFE 是开源标准，核心是短期加密身份文件 SVID",
+  "quote": "the one that defines short lived cryptographic identity documents – called SVIDs via a simple API",
+  "src": "spiffe",
+  "url": "https://spiffe.io/docs/latest/spiffe-about/overview/"
+ },
+ {
+  "claim": "SVID 可替代密码或 API 密钥",
+  "quote": "let workloads authenticate with an SVID instead of a password or API key",
+  "src": "spiffe",
+  "url": "https://spiffe.io/docs/latest/spiffe-about/overview/"
+ },
+ {
+  "claim": "Entra Agent ID 支持 OAuth 2.0、MCP、A2A",
+  "quote": "The platform supports standard protocols such as OAuth 2.0, Model Context Protocol (MCP), and agent-to-agent (A2A)",
+  "src": "entra-agent",
+  "url": "https://learn.microsoft.com/en-us/entra/agent-id/identity-professional/microsoft-entra-agent-identities-for-ai-agents"
+ },
+ {
+  "claim": "Entra 智能体认证和活动记日志",
+  "quote": "All agent authentication and activity is logged for compliance and audit.",
+  "src": "entra-agent",
+  "url": "https://learn.microsoft.com/en-us/entra/agent-id/identity-professional/microsoft-entra-agent-identities-for-ai-agents"
+ },
+ {
+  "claim": "Salesforce 2026 年 12 月 3 日发布 Agent Identity",
+  "quote": "SAN FRANCISCO, December 3, 2026 — Salesforce (NYSE: CRM)",
+  "src": "sf-identity",
+  "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+ },
+ {
+  "claim": "很多智能体用员工同一个登录",
+  "quote": "many AI agents operate under the same login as the employees they work for",
+  "src": "sf-identity",
+  "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+ },
+ {
+  "claim": "代表员工的智能体权限不超过员工",
+  "quote": "Agents working on behalf of employees never exceed the permissions of the people they represent.",
+  "src": "sf-identity",
+  "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+ },
+ {
+  "claim": "12 月 8 日正式可用",
+  "quote": "for third-party agents working on behalf of an individual employee, is generally available December 8.",
+  "src": "sf-identity",
+  "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+ },
+ {
+  "claim": "NIST 概念文件是草稿",
+  "quote": "Draft Concept Paper, Accelerating the Adoption of Software and SI Agent Identity and Authorization",
+  "src": "nist-agents",
+  "url": "https://www.nist.gov/caisi/ai-agent-standards-initiative"
+ },
+ {
+  "claim": "IETF 草案已被 draft-ietf-wimse-aims 取代",
+  "quote": "Replaced by |  | draft-ietf-wimse-aims",
+  "src": "ietf-aims",
+  "url": "https://datatracker.ietf.org/doc/draft-klrc-aiagent-auth/"
+ },
+ {
+  "claim": "复用 WIMSE 和 OAuth，不另造协议",
+  "quote": "Rather than defining new protocols, this document describes how existing and widely deployed standards can be applied or extended",
+  "src": "ietf-aims",
+  "url": "https://datatracker.ietf.org/doc/draft-klrc-aiagent-auth/"
+ },
+ {
+  "claim": "Web Bot Auth 用签名验证机器人和智能体",
+  "quote": "Web Bot Auth is used as a verification method for verified bots and agents.",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "私钥只放自己服务器",
+  "quote": "Host your private signing keys only on servers you operate, and sign requests there.",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "过期时间短降低重放",
+  "quote": "A short expires reduces the likelihood of replay attacks",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "运营方和最终用户不是同一方",
+  "quote": "the operator and the end user are not the same party",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ },
+ {
+  "claim": "架构草案第 05 版",
+  "quote": "draft-meunier-web-bot-auth-architecture-05",
+  "src": "webbotauth",
+  "url": "https://datatracker.ietf.org/doc/html/draft-meunier-web-bot-auth-architecture"
+ },
+ {
+  "claim": "目标类别 Informational",
+  "quote": "Intended Status: ... Informational",
+  "src": "webbotauth",
+  "url": "https://datatracker.ietf.org/doc/html/draft-meunier-web-bot-auth-architecture"
+ },
+ {
+  "claim": "2026 年 9 月 3 日到期",
+  "quote": "This Internet-Draft will expire on 3 September 2026.",
+  "src": "webbotauth",
+  "url": "https://datatracker.ietf.org/doc/html/draft-meunier-web-bot-auth-architecture"
+ },
+ {
+  "claim": "Cloudflare 实现更早版本",
+  "quote": "The signature protocol is defined in draft-meunier-web-bot-auth-architecture-02",
+  "src": "cf-webbotauth",
+  "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+ }
+]

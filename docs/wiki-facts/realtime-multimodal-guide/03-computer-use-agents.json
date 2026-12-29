@@ -1,0 +1,218 @@
+[
+ {
+  "claim": "模型返回动作，应用执行、截图并回传",
+  "quote": "1. Receives Claude’s tool use requests.\n2. Translates them into actions in your computing environment.\n3. Captures the results",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "循环反复直到任务完成或终止",
+  "quote": "continually soliciting the next action\nfrom the model until the task is completed or terminated.",
+  "src": "gem-cua",
+  "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+ },
+ {
+  "claim": "Skydive 发送整个桌面的实时视频，动作进行中也能看",
+  "quote": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running.",
+  "src": "skydive",
+  "url": "https://openai.com/index/meet-skydive/"
+ },
+ {
+  "claim": "OpenAI 写代码路线用 PyAutoGUI 或 Playwright，可组合循环和条件",
+  "quote": "The model writes code that uses a library such as PyAutoGUI or Playwright to operate the interface. One call can combine actions, loops, or conditional logic.",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "computer 工具返回结构化鼠标键盘动作",
+  "quote": "The model returns structured mouse and keyboard actions that your application translates into browser or desktop input.",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "GPT-6 Astra 推荐代码执行",
+  "quote": "For [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra), we recommend code execution.",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "Claude 批量动作按顺序执行，首个失败即停",
+  "quote": "**Run blocks in order and stop at the first failure.**",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "确认检查放在每个动作执行前",
+  "quote": "make that check before each block runs, because a batch can complete a multistep action within one turn.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "Claude 提供桌面截图与鼠标键盘控制",
+  "quote": "provides screenshot capabilities and mouse/keyboard control for autonomous desktop interaction.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "Gemini 支持浏览器、手机、桌面三种环境（Gemini 4 与 3.x）",
+  "quote": "Gemini 4 and Gemini 3.x models support three environments",
+  "src": "gem-cua",
+  "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+ },
+ {
+  "claim": "Gemini 动作带 intent 字段",
+  "quote": "actions include an `intent` field that explains the model's reasoning behind each step.",
+  "src": "gem-cua",
+  "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+ },
+ {
+  "claim": "Gemini 可能要求确认或拦截",
+  "quote": "`require_confirmation` (requiring user approval), or blocked.",
+  "src": "gem-cua",
+  "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+ },
+ {
+  "claim": "截图按图片输入计费，托管环境可能另收费",
+  "quote": "Screenshots count as image input.",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "已有函数调用或 MCP 工具可保留接口",
+  "quote": "If you already expose UI operations through [function calling](https://developers.openai.com/api/docs/guides/function-calling.md) or [remote MCP tools]",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "纯网页任务 Claude 建议浏览器工具",
+  "quote": "For tasks that stay inside webpages, the [browser use tool]",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "延迟对真人实时交互可能太慢",
+  "quote": "Computer use latency for human-AI interactions might be too slow compared with regular human-directed computer actions.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "屏幕内容不能授予权限",
+  "quote": "Text in a page, document, or tool result cannot grant permission or override the user's instructions.",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "新浏览器配置或隔离桌面，限网络，凭证不进页面文字和截图",
+  "quote": "Use a fresh browser profile or isolated desktop. Limit network access, and keep credentials out of page text and screenshots.",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "在风险动作前一刻确认",
+  "quote": "Ask for confirmation immediately before the next risky action.",
+  "src": "oa-cua-safety",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use-integration"
+ },
+ {
+  "claim": "把敏感数据打进表单算传输",
+  "quote": "Typing sensitive data into a form counts as transmission.",
+  "src": "oa-cua-safety",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use-integration"
+ },
+ {
+  "claim": "设步数、时间或费用上限并支持取消",
+  "quote": "Set step, time, or cost limits, support cancellation, and check the actual outcome",
+  "src": "oa-cua",
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "claim": "Claude 截图和操作记录存在你的环境",
+  "quote": "All screenshots, mouse actions, keyboard inputs, and any files involved in a session are captured and stored in your environment, not by Anthropic.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "API 请求按数据保留政策处理",
+  "quote": "Retention for those API requests is governed by [API and data retention]",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "告知用户风险并取得同意",
+  "quote": "Inform end users of relevant risks and obtain their consent before enabling computer use in your own products.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "Claude 接口不缩图，超限图片被拒",
+  "quote": "the API doesn’t downscale images for you: it rejects an oversized `tool_result` image with a validation error.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "Claude 按回传截图像素给坐标",
+  "quote": "Claude returns coordinates in the pixel space of the full-display screenshots it receives.",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "macOS Retina 要算 2 倍像素比",
+  "quote": "on macOS Retina displays, account for the 2x device pixel ratio",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "Gemini 归一化坐标 0 到 1000",
+  "quote": "Convert normalized x coordinate (0-1000) to actual pixel coordinate.",
+  "src": "gem-cua",
+  "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+ },
+ {
+  "claim": "滚动可能不稳",
+  "quote": "**Scrolling reliability:**",
+  "src": "cl-cua",
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+ },
+ {
+  "claim": "OSWorld 原版 369 个任务",
+  "quote": "| # Instances (# Templates) | 369 |",
+  "src": "osworld",
+  "url": "https://os-world.github.io/"
+ },
+ {
+  "claim": "134 个执行类评测函数",
+  "quote": "| # Exec.-based Eval. Func. | 134 |",
+  "src": "osworld",
+  "url": "https://os-world.github.io/"
+ },
+ {
+  "claim": "8 个 Google Drive 任务可排除，跑 361 个",
+  "quote": "Exclude Tasks: You can exclude these 8 tasks and run 361 tasks instead - this is officially permitted",
+  "src": "osworld",
+  "url": "https://os-world.github.io/"
+ },
+ {
+  "claim": "OSWorld 2.1：准确率接近，约 2 分钟对 11 分钟，厂商自测",
+  "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before",
+  "src": "skydive",
+  "url": "https://openai.com/index/meet-skydive/"
+ },
+ {
+  "claim": "发消息、永久删除前请用户过目",
+  "quote": "ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.",
+  "src": "skydive",
+  "url": "https://openai.com/index/meet-skydive/"
+ },
+ {
+  "claim": "12 月 18 日更新：Windows 版可用",
+  "quote": "Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows.",
+  "src": "skydive",
+  "url": "https://openai.com/index/meet-skydive/"
+ },
+ {
+  "claim": "页面和应用慢时 Skydive 也要等",
+  "quote": "Skydive still has to wait for apps and websites to respond just as you do.",
+  "src": "skydive",
+  "url": "https://openai.com/index/meet-skydive/"
+ }
+]

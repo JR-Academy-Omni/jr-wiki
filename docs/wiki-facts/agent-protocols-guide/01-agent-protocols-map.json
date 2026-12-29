@@ -1,0 +1,176 @@
+[
+ {
+  "claim": "MCP 把 AI 应用接到外部数据和工具上",
+  "quote": "Model Context Protocol (MCP) is an open protocol that enables seamless integration between LLM applications and external data sources and tools.",
+  "src": "mcp-spec",
+  "url": "https://modelcontextprotocol.io/specification/latest"
+ },
+ {
+  "claim": "MCP 的三个角色 Host、Client、Server",
+  "quote": "- Hosts: LLM applications that initiate connections\n- Clients: Connectors within the host application\n- Servers: Services that provide context and capabilities",
+  "src": "mcp-spec",
+  "url": "https://modelcontextprotocol.io/specification/latest"
+ },
+ {
+  "claim": "A2A 连接别的团队或公司的智能体，MCP 纵向加深单个智能体",
+  "quote": "MCP is vertical. It deepens a single agent. You can build an agentic system under one roof",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "A2A 是横向的",
+  "quote": "A2A is horizontal. It connects agents across that boundary. The other agent may belong to another team, another department, or a partner organization.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "A2A 协作时不暴露内部逻辑",
+  "quote": "Opaque Execution: Agents collaborate without exposing their internal logic, memory, or proprietary tools.",
+  "src": "a2a-what",
+  "url": "https://a2a-protocol.org/latest/topics/what-is-a2a/"
+ },
+ {
+  "claim": "会自己规划、多轮对话的是智能体，结构明确的是工具",
+  "quote": "These are more autonomous systems. They reason, plan, and use multiple tools. They keep state over longer interactions",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "工具例子：查天气、查数据库",
+  "quote": "Examples include a calculator, a database query API, or a weather lookup service.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "两者互补：智能体之间用 A2A，内部用 MCP",
+  "quote": "A2A connects the agents to each other; MCP connects each agent to its own tools.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "AG-UI 是基于事件的协议，连接智能体和面向用户的应用",
+  "quote": "AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "A2UI 和 AG-UI 名字像、做的事不同，能配合",
+  "quote": "A2UI is a generative UI specification - allowing agents to deliver UI widgets, where AG-UI is the Agent↔User Interaction protocol",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "A2UI 用数据而不是代码描述界面",
+  "quote": "A2UI expresses UI using _data_, not code.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "三类协议互补，一个智能体可同时使用",
+  "quote": "These three agentic protocols are complementary and have distinct technical goals; a single agent can and often does use all 3 simultaneously.",
+  "src": "agui-protocols",
+  "url": "https://docs.ag-ui.com/agentic-protocols"
+ },
+ {
+  "claim": "WebMCP 是拟议中的 Web 标准",
+  "quote": "proposed web standard to help you build and expose structured tools for AI",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "从 Chrome 149 起可以参加 origin trial",
+  "quote": "from Chrome 149. Learn more about how to",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "WebMCP 以后还可能改",
+  "quote": "WebMCP is under active discussion and subject to change in the future.",
+  "src": "webmcp-chrome",
+  "url": "https://developer.chrome.com/docs/ai/webmcp"
+ },
+ {
+  "claim": "传统支付默认真人点购买",
+  "quote": "Today’s payment systems assume a human is directly clicking \"buy\" on a trusted website.",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "AP2 可作为 A2A 和 UCP 的扩展",
+  "quote": "The protocol is available as an extension for the open-source Agent2Agent (A2A) protocol and Universal Commerce Protocol",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "AP2 用密码学签名的凭证",
+  "quote": "VDCs are tamper-evident, cryptographically signed digital objects that serve as the building blocks of a transaction.",
+  "src": "ap2",
+  "url": "https://ap2-protocol.org/"
+ },
+ {
+  "claim": "x402 基于 HTTP 402 状态码收费，不需要账号",
+  "quote": "It is built around the HTTP\n402 Payment Required status code and allows clients to programmatically pay for resources without accounts",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "x402 使用加密货币类支付",
+  "quote": "using crypto-native payments for speed, privacy, and efficiency.",
+  "src": "x402",
+  "url": "https://docs.x402.org/introduction"
+ },
+ {
+  "claim": "ACP 由 OpenAI 和 Stripe 维护，目前是 beta",
+  "quote": "The specification is [maintained](MAINTAINERS.md) by **OpenAI** and **Stripe** and is currently in `beta`.",
+  "src": "acp",
+  "url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/README.md"
+ },
+ {
+  "claim": "UCP 覆盖目录、购物车、结账、订单管理",
+  "quote": "Catalog Search and Lookup, Cart Building, Identity Linking, Checkout, and Order Management.",
+  "src": "ucp",
+  "url": "https://ucp.dev/"
+ },
+ {
+  "claim": "UCP 中商家仍是 Merchant of Record",
+  "quote": "ensuring businesses retain control and remain the Merchant of Record",
+  "src": "ucp",
+  "url": "https://ucp.dev/"
+ },
+ {
+  "claim": "工具相当于任意代码执行，非可信服务器的描述不可信",
+  "quote": "Tools represent arbitrary code execution and must be treated with appropriate\ncaution.",
+  "src": "mcp-spec",
+  "url": "https://modelcontextprotocol.io/specification/latest"
+ },
+ {
+  "claim": "非可信服务器的工具描述不能直接相信",
+  "quote": "descriptions of tool behavior such as annotations should be considered untrusted, unless obtained from a trusted server.",
+  "src": "mcp-spec",
+  "url": "https://modelcontextprotocol.io/specification/latest"
+ },
+ {
+  "claim": "MCP 协议层面无法强制安全原则",
+  "quote": "While MCP itself cannot enforce these security principles at the protocol level, implementors SHOULD:",
+  "src": "mcp-spec",
+  "url": "https://modelcontextprotocol.io/specification/latest"
+ },
+ {
+  "claim": "官方文档用汽车修理铺举例：内部工具用 MCP",
+  "quote": "Internal tool use — agent-to-tool via MCP. The Mechanic agent, assigned the task by the Shop Manager, needs to diagnose the issue.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "修理铺例子：找供应商订零件用 A2A",
+  "quote": "It uses A2A to talk to a \"Parts Supplier\" agent and order the part.",
+  "src": "a2a-mcp",
+  "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+ },
+ {
+  "claim": "AG-UI 文档：MCP 接工具和上下文",
+  "quote": "MCP (Model Context Protocol) Connects agents to tools and to context",
+  "src": "agui-protocols",
+  "url": "https://docs.ag-ui.com/agentic-protocols"
+ }
+]

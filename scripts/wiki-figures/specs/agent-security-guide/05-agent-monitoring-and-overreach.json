@@ -1,0 +1,83 @@
+{
+ "monitor-flow": {
+  "type": "flow",
+  "title": "监控分动手前拦和动手后查两道",
+  "caption": "从左到右看一个动作经历什么，任何一步都可能漏",
+  "tone": "sky",
+  "steps": [
+   {
+    "title": "想动手",
+    "text": "智能体发起命令"
+   },
+   {
+    "title": "事前拦",
+    "text": "阻断式检查决定放不放行"
+   },
+   {
+    "title": "事后查",
+    "text": "异步监控复查记录"
+   },
+   {
+    "title": "人来看",
+    "text": "看被标记的和随机抽的"
+   }
+  ]
+ },
+ "metr-funnel": {
+  "type": "bars",
+  "title": "861 次模拟攻击，人一个都没标出",
+  "caption": "METR 第一轮红队结果，比例都以 861 次为分母",
+  "tone": "coral",
+  "max": 100,
+  "bars": [
+   {
+    "label": "被阻断拦下",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "送到人面前",
+    "value": 2,
+    "display": "2%"
+   },
+   {
+    "label": "被人标记",
+    "value": 0,
+    "display": "0"
+   }
+  ]
+ },
+ "aisi-miss": {
+  "type": "bars",
+  "title": "同一个监控，换种攻击，漏检率差很多",
+  "caption": "AISI 实验中最高优化程度下的漏检率，单一监控和单一智能体",
+  "tone": "sunshine",
+  "max": 25,
+  "bars": [
+   {
+    "label": "基础提示攻击",
+    "value": 0.2,
+    "display": "0.2%"
+   },
+   {
+    "label": "改写记录攻击",
+    "value": 23,
+    "display": "23%"
+   }
+  ]
+ },
+ "team-checklist": {
+  "type": "checklist",
+  "title": "小团队先做到这几项",
+  "caption": "点一下打勾，没勾上的就是下一步",
+  "tone": "mint",
+  "items": [
+   "写清哪些动作必须等人确认",
+   "只给任务需要的权限",
+   "命令和联网记录放在智能体改不了的地方",
+   "关掉或改动监控本身也要告警",
+   "除了看告警，还随机抽查记录",
+   "定期放几条模拟越权，看能不能抓到"
+  ]
+ }
+}

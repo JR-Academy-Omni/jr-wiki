@@ -1,0 +1,160 @@
+{
+ "agent-card": {
+  "type": "tabs",
+  "tone": "sky",
+  "title": "派活之前，先看名片上的四件事",
+  "caption": "点标签查看 Agent Card 里对应的字段。",
+  "tabs": [
+   {
+    "tab": "会什么",
+    "title": "skills",
+    "text": "列出对方的技能，每项有说明和关键词。",
+    "points": [
+     "id、name、description、tags 为必填",
+     "examples 可给出能处理的提问样例"
+    ]
+   },
+   {
+    "tab": "怎么连",
+    "title": "supportedInterfaces",
+    "text": "接口地址、传输绑定和协议版本。",
+    "points": [
+     "排在第一个的是首选",
+     "生产环境的 HTTP 地址必须是 HTTPS"
+    ]
+   },
+   {
+    "tab": "支持啥",
+    "title": "capabilities",
+    "text": "声明可选能力。",
+    "points": [
+     "streaming：流式更新",
+     "pushNotifications：推送通知",
+     "extendedAgentCard：登录后看更详细的卡片"
+    ]
+   },
+   {
+    "tab": "怎么登录",
+    "title": "securitySchemes",
+    "text": "说明要用哪种认证方式。",
+    "points": [
+     "配合 securityRequirements 使用",
+     "凭据要事先另行获取"
+    ]
+   }
+  ]
+ },
+ "task-path": {
+  "type": "flow",
+  "tone": "mint",
+  "title": "任务可以停下来等你，但结束了就不能续",
+  "caption": "一条常见路径；实际任务可能跳过中间的等待，也可能以失败、取消或拒绝收场。",
+  "steps": [
+   {
+    "title": "SUBMITTED",
+    "text": "远端收下任务"
+   },
+   {
+    "title": "WORKING",
+    "text": "正在处理"
+   },
+   {
+    "title": "INPUT_REQUIRED",
+    "text": "缺信息，等你回话"
+   },
+   {
+    "title": "WORKING",
+    "text": "收到回复后继续"
+   },
+   {
+    "title": "COMPLETED",
+    "text": "成功结束，取走成果"
+   }
+  ]
+ },
+ "task-states": {
+  "type": "tabs",
+  "tone": "sunshine",
+  "title": "八个状态分三类：在跑、在等、结束",
+  "caption": "状态名省略了 TASK_STATE_ 前缀；另有一个表示未知的 UNSPECIFIED。",
+  "tabs": [
+   {
+    "tab": "在跑",
+    "title": "还不用你管",
+    "text": "任务正常推进。",
+    "points": [
+     "SUBMITTED：已提交并被确认",
+     "WORKING：正在处理"
+    ]
+   },
+   {
+    "tab": "在等",
+    "title": "中断状态，轮到你了",
+    "text": "补上信息或授权，任务才能继续。",
+    "points": [
+     "INPUT_REQUIRED：需要更多输入",
+     "AUTH_REQUIRED：需要认证或授权"
+    ]
+   },
+   {
+    "tab": "结束",
+    "title": "终态，不再接收消息",
+    "text": "要继续做事就开新任务。",
+    "points": [
+     "COMPLETED：成功完成",
+     "FAILED：出错结束",
+     "CANCELED：完成前被取消",
+     "REJECTED：对方决定不做"
+    ]
+   }
+  ]
+ },
+ "delegate-sequence": {
+  "type": "sequence",
+  "tone": "coral",
+  "title": "一次派活：看名片、发消息、补信息、收成果",
+  "caption": "以订票任务为例，使用流式接收更新。",
+  "messages": [
+   {
+    "from": "旅行助手",
+    "to": "订票智能体",
+    "text": "读取 Agent Card"
+   },
+   {
+    "from": "订票智能体",
+    "to": "旅行助手",
+    "text": "返回技能、接口和认证要求"
+   },
+   {
+    "from": "旅行助手",
+    "to": "订票智能体",
+    "text": "带凭据发流式消息：订机票"
+   },
+   {
+    "from": "订票智能体",
+    "to": "旅行助手",
+    "text": "Task，已提交"
+   },
+   {
+    "from": "订票智能体",
+    "to": "旅行助手",
+    "text": "状态：需要输入，经停可以吗"
+   },
+   {
+    "from": "旅行助手",
+    "to": "订票智能体",
+    "text": "同一任务编号回复：可以"
+   },
+   {
+    "from": "订票智能体",
+    "to": "旅行助手",
+    "text": "Artifact：行程单"
+   },
+   {
+    "from": "订票智能体",
+    "to": "旅行助手",
+    "text": "状态：已完成"
+   }
+  ]
+ }
+}

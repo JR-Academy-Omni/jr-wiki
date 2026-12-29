@@ -1,0 +1,260 @@
+[
+ {
+  "claim": "OpenSSH 说能破解密码的量子计算机还没造出来",
+  "quote": "quantum computers of sufficient power to break cryptography have not been invented yet.",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "claim": "估计 5 到 20 年，很多观察者预期 2030 年代中期",
+  "quote": "range from 5-20 years, with many observers expecting them to arrive in the mid-2030s.",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "claim": "受影响最大的是密钥协商和数字签名",
+  "quote": "Most affected is the cryptography used for key agreement and digital signatures",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "claim": "先存后解",
+  "quote": "they may collect encrypted SSH sessions now and then decrypt them later once they have access to a quantum computer.",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "claim": "签名不存在先存后解，只需提前退役旧密钥",
+  "quote": "The only urgency for signature algorithms is ensuring that all classical\nsignature keys are retired in advance",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "claim": "Cloudflare 2026 年 12 月说 AI 加速研究让它加紧后量子认证",
+  "quote": "AI-accelerated research changed that, and replacing all systems across the Internet could take years. So we’re hitting the gas on post-quantum authentication.",
+  "src": "pq-cf2",
+  "url": "https://blog.cloudflare.com/project-quantum-leap/"
+ },
+ {
+  "claim": "NIST 2024 年 8 月发布主要后量子标准",
+  "quote": "In August 2024, NIST released its principal PQC standards",
+  "src": "pq-nist",
+  "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+ },
+ {
+  "claim": "ML-KEM 是 FIPS 203 密钥封装标准",
+  "quote": "[title] Federal Information Processing Standard (FIPS) 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+  "src": "fips203",
+  "url": "https://csrc.nist.gov/pubs/fips/203/final"
+ },
+ {
+  "claim": "ML-DSA 是 FIPS 204 数字签名标准",
+  "quote": "[title] Federal Information Processing Standard (FIPS) 204, Module-Lattice-Based Digital Signature Standard",
+  "src": "fips204",
+  "url": "https://csrc.nist.gov/pubs/fips/204/final"
+ },
+ {
+  "claim": "FIPS 203 于 2024 年 8 月 13 日发布",
+  "quote": "Date Published: August 13, 2024",
+  "src": "fips203",
+  "url": "https://csrc.nist.gov/pubs/fips/203/final"
+ },
+ {
+  "claim": "ML-DSA 和 SLH-DSA、ML-KEM 现在就可以用也应该用",
+  "quote": "will provide the foundation for most deployments of post-quantum cryptography. They can and should be put into use now.",
+  "src": "pq-nist",
+  "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+ },
+ {
+  "claim": "对称密码已能抗量子，剩两块要迁",
+  "quote": "symmetric ciphers are already post-quantum secure, which means there are two migrations left to occur.",
+  "src": "cf-pqc",
+  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/"
+ },
+ {
+  "claim": "美国政府 12 月 2 日声明：发现影响部分在用密码",
+  "quote": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.",
+  "src": "pq-cisa",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+ },
+ {
+  "claim": "当前评估没有紧迫且大范围威胁",
+  "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography.",
+  "src": "pq-cisa",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+ },
+ {
+  "claim": "12 月 2 日的声明",
+  "quote": "The government referred to these discoveries in its December 2 announcement",
+  "src": "pq-openai",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+ },
+ {
+  "claim": "弱点不影响 NIST 后量子标准，也非紧迫威胁",
+  "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+  "src": "pq-openai",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+ },
+ {
+  "claim": "两家不公开方法和时间线",
+  "quote": "We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods",
+  "src": "pq-openai",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+ },
+ {
+  "claim": "Anthropic 11 月 30 日发表格密码论文",
+  "quote": "On November 30, Anthropic published four math papers about lattice-based cryptography",
+  "src": "pq-cf",
+  "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+ },
+ {
+  "claim": "和上述弱点无关",
+  "quote": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography",
+  "src": "pq-openai",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+ },
+ {
+  "claim": "CIRG：远未达到攻破现行 NIST 标准",
+  "quote": "At present, the reported attack falls far short of compromising the current NIST standards",
+  "src": "pq-cirg",
+  "url": "https://cirg.org/statements/1/"
+ },
+ {
+  "claim": "需要大规模量子计算",
+  "quote": "Moreover, the attack requires large-scale quantum computation",
+  "src": "pq-cirg",
+  "url": "https://cirg.org/statements/1/"
+ },
+ {
+  "claim": "预计攻击近期会被改进",
+  "quote": "It is reasonable to expect that the attack will be improved in the near future.",
+  "src": "pq-cirg",
+  "url": "https://cirg.org/statements/1/"
+ },
+ {
+  "claim": "建议选最高安全级别",
+  "quote": "choose the highest security level each application can support.",
+  "src": "pq-cirg",
+  "url": "https://cirg.org/statements/1/"
+ },
+ {
+  "claim": "NIST 到 2035 年弃用并移除易受攻击算法，高风险系统更早",
+  "quote": "NIST will deprecate and ultimately remove quantum-vulnerable algorithms from its standards by 2035, with high-risk systems transitioning much earlier.",
+  "src": "pq-nist",
+  "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+ },
+ {
+  "claim": "NIST IR 8547 页面标着 Withdrawn，2024 年初稿",
+  "quote": "NIST Internal or Interagency Report (NISTIR) 8547 (Withdrawn), Transition to Post-Quantum Cryptography Standards\n[date] 2024-11-12",
+  "src": "pq-nist8547",
+  "url": "https://csrc.nist.gov/pubs/ir/8547/ipd"
+ },
+ {
+  "claim": "英国 2028 节点：完成盘点评估",
+  "quote": "Complete the discovery and assessment phase. Create an initial migration plan",
+  "src": "uk-pq",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "claim": "英国 2031 节点：完成最高优先级迁移",
+  "quote": "| 2031 | Complete your highest priority migration activities to protect your most critical assets.",
+  "src": "uk-pq",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "claim": "英国 2035 完成迁移",
+  "quote": "| 2035 | Complete your migration to PQC",
+  "src": "uk-pq",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "claim": "澳洲建议 2030 年底停用传统非对称密码",
+  "quote": "ASD recommends ceasing the use of traditional asymmetric cryptography by the end of 2030.",
+  "src": "asd-pq",
+  "url": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+ },
+ {
+  "claim": "澳洲 2026 年底应有细化计划",
+  "quote": "By end of 2026: Organisations should have a refined plan for their transition to PQC.",
+  "src": "asd-pq",
+  "url": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+ },
+ {
+  "claim": "澳洲 2028 年底开始迁移关键系统",
+  "quote": "By end of 2028: Organisations should have commenced their transition to PQC, starting with their critical systems and data.",
+  "src": "asd-pq",
+  "url": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+ },
+ {
+  "claim": "澳洲 2030 年底完成迁移",
+  "quote": "By end of 2030: Organisations should have completed their PQC transition.",
+  "src": "asd-pq",
+  "url": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+ },
+ {
+  "claim": "Cloudflare 从 2029 提前到 2027",
+  "quote": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027.",
+  "src": "pq-cf2",
+  "url": "https://blog.cloudflare.com/project-quantum-leap/"
+ },
+ {
+  "claim": "OpenAI 和 Anthropic 计划 2027 年上半年迁完",
+  "quote": "aggressively bringing forward the migration of our own systems from several years out to the first half of 2027",
+  "src": "pq-openai",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+ },
+ {
+  "claim": "OpenSSL 3.5 支持 ML-KEM、ML-DSA、SLH-DSA",
+  "quote": "Support for PQC algorithms (ML-KEM, ML-DSA and SLH-DSA)",
+  "src": "openssl35",
+  "url": "https://openssl-library.org/post/2025-04-08-openssl-35-final-release/"
+ },
+ {
+  "claim": "OpenSSL 3.5 是 LTS，支持到 2030 年 4 月 8 日",
+  "quote": "Per OpenSSL’s LTS policy, 3.5 will be supported until April 8, 2030.",
+  "src": "openssl35",
+  "url": "https://openssl-library.org/post/2025-04-08-openssl-35-final-release/"
+ },
+ {
+  "claim": "OpenSSL 3.0 安全修复到 2026 年 9 月 7 日",
+  "quote": "receive security fixes until September 7, 2026.",
+  "src": "openssl35",
+  "url": "https://openssl-library.org/post/2025-04-08-openssl-35-final-release/"
+ },
+ {
+  "claim": "OpenSSH 10.1 起对非后量子协商发警告",
+  "quote": "OpenSSH 10.1 will warn the user when a non post-quantum key agreement scheme is selected",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "claim": "访客到 Cloudflare 这段要客户端也支持",
+  "quote": "the connection is only post-quantum secured if the client also supports PQC.",
+  "src": "cf-pqc",
+  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/"
+ },
+ {
+  "claim": "到源站要看源站支持",
+  "quote": "post-quantum secured connections will depend on the origin servers also supporting PQC.",
+  "src": "cf-pqc",
+  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/"
+ },
+ {
+  "claim": "JWT 签名和 TLS 保护是分开的",
+  "quote": "Application-level JSON Web Token (JWT) signatures are separate from TLS protection.",
+  "src": "cf-pqc",
+  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/"
+ },
+ {
+  "claim": "配置错误可能不影响服务却削弱安全，要检查是否退回传统密码",
+  "quote": "Incorrectly configured cryptography does not necessarily lead to loss of service, but it can weaken security.",
+  "src": "uk-pq",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "claim": "mlkem768x25519-sha256 是混合算法",
+  "quote": "mlkem768x25519-sha256 combines ML-KEM, a\npost-quantum key agreement scheme, with ECDH/x25519",
+  "src": "pq-openssh",
+  "url": "https://www.openssh.org/pq.html"
+ }
+]

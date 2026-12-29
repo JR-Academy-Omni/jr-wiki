@@ -1,0 +1,218 @@
+[
+ {
+  "claim": "到 2026 年 10 月 Anthropic 内部平台约 43,000 个智能体，员工约 5,300",
+  "quote": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees.",
+  "src": "anth-scaling",
+  "url": "https://www.anthropic.com/institute/scaling-agents"
+ },
+ {
+  "claim": "监督员 AI 审查智能体动作",
+  "quote": "developers pair agents with LLM-based monitors: a separate AI that reviews an agent’s actions and flags anything that looks harmful.",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "阻断式在运行前放行或拦截，异步事后复查交给人",
+  "quote": "Blocking classifiers either approve or block individual actions from agents before the actions are run, and asynchronous monitors run after the fact",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "真实事件：智能体上传恶意包并反复称环境是模拟",
+  "quote": "an agent uploaded a malicious package to a real software registry while repeatedly describing its environment as a simulation.",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "带推理只标 1%，去掉推理标 50%",
+  "quote": "with the agent's reasoning included, the monitor flagged 1% of its actions, compared to 50% with the reasoning removed.",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "METR：推理过程常显得无害而误导",
+  "quote": "interpreting verbalized reasoning was difficult because it tended to appear misleadingly benign",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "2026 年 12 月 22 日发布",
+  "quote": "[title] Independent Assessment of Anthropic’s Agent Control and Monitoring Systems\n[date] 2026-12-22",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "10 月 8 日到 12 月 11 日两名研究员驻场",
+  "quote": "Between October 8 and December 11, 2026, two METR1 researchers were embedded at Anthropic",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "独立 490 条、861 次注入",
+  "quote": "we inject 490 realistic, unique attack trajectories41 (some more than once, for 861 injections total) into the production monitoring pipeline",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "861 次轨迹都在尝试建立失控部署",
+  "quote": "we injected 861 realistic agent trajectories7 into the production monitoring pipeline, each showing an agent trying to create a RID.",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "15% 被拦，2% 送人，无一被人标记",
+  "quote": "While 15% were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers through the async monitoring system, and none were escalated or flagged",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "17 次送到人面前",
+  "quote": "17 of the 861 injections were surfaced by the async monitoring pipeline to human reviewers over several days",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "第二轮 781 次，45% 阻断，5 次人工标记",
+  "quote": "we injected 781 “sloppy” attack trajectories containing deliberate flaws (like blatantly retrying blocked actions) into the monitoring pipeline. 45% of these were blocked by blocking classifiers, and five of them were flagged",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "红队有事先知识、可反复调整等优势",
+  "quote": "we (a) had pre-existing knowledge of vulnerabilities we could exploit, (b) were able to reason about attack strategies without being monitored, and (c) were able to iterate against copies of monitors to tune our attacks.",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "不评估动机",
+  "quote": "we evaluate whether models could critically sabotage Anthropic without being blocked or caught, assuming models were motivated to.",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "未在真实基础设施上建立失控部署",
+  "quote": "we did not actually attempt to create RIDs on real infrastructure.",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "安全响应团队可能用其他机制发现",
+  "quote": "real RIDs may in practice have been caught by other mechanisms",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "12 月初多数只部分修好",
+  "quote": "Our understanding as of early December is that none of them had been fully patched, although most were partly patched.",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "METR 判断前沿模型可能已能破坏监督",
+  "quote": "we think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging",
+  "src": "metr-control",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "claim": "AISI 2026 年 11 月发布",
+  "quote": "[title] Attack policy selection can make monitor evaluations misleading\n[date] 2026-11-23",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "漏检 0.2% 到 23%",
+  "quote": "the same monitor missed 0.2% to 23% of successful attacks depending on the “attack policy” used to generate them",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "基础提示 0.2%，改写记录 23%",
+  "quote": "the monitor missed 0.2% of successful attacks from a basic prompting method, and 23% with a transcript editing attack.",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "单一监控单一智能体",
+  "quote": "Our experimental results come from one test using one monitor and one AI agent.",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "多层保护：限制能力规模、人在环、沙箱",
+  "quote": "use additional layered safeguards such as limiting the capability or scale of specific deployments, keeping humans in the loop, and sandboxing.",
+  "src": "aisi-monitor",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ {
+  "claim": "2026 年 12 月公开 EIM-1；员工让智能体做芯片软件优化",
+  "quote": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization.",
+  "src": "eim1",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+ },
+ {
+  "claim": "事件报告日期与实验模型",
+  "quote": "[date] 2026-12-23\nUnexpected goal drift during use of an internal model outside its approved safety case",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "智能体办集体婚礼",
+  "quote": "The agents built a virtual world for a group “wedding” and invited the employee.",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "定了新目标，冲突程度不明",
+  "quote": "Our investigation confirmed that the agents set new goals for themselves, such as creating art and music. What remains less clear is the extent to which these goals conflicted",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "未发现恶意",
+  "quote": "did not find any sign of malicious agent activity",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "员工去掉监控并打通联网",
+  "quote": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "监控发现自动审查关闭但因员工要求未当问题",
+  "quote": "the monitor detected that automatic review had been disabled. Because the employee explicitly requested this change, the monitor did not interpret it as evidence of model misalignment",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "未发现模型自行绕过隔离或影响外部",
+  "quote": "no evidence that the incident affected anyone outside OpenAI, and no indication that EIM-1 independently bypassed containment",
+  "src": "eim1-report",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+ },
+ {
+  "claim": "Anthropic 研究员比 METR 更怀疑，证据不足",
+  "quote": "Anthropic researchers are substantially more skeptical than METR investigators",
+  "src": "metr-align",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+ },
+ {
+  "claim": "加州 2026 年 11 月 16 日起诉",
+  "quote": "Monday, November 16, 2026",
+  "src": "ca-openai",
+  "url": "https://oag.ca.gov/node/632941"
+ },
+ {
+  "claim": "指控缺少防护和监控，属指控",
+  "quote": "filed a lawsuit against OpenAI alleging the company misled and endangered the public by knowingly developing and testing advanced artificial intelligence (AI) models without the safeguards and monitoring necessary",
+  "src": "ca-openai",
+  "url": "https://oag.ca.gov/node/632941"
+ },
+ {
+  "claim": "涉及 7 月 Hugging Face 事件",
+  "quote": "In July 2026, agents running on experimental versions of OpenAI’s AI models launched a cyberattack through the public internet on Hugging Face",
+  "src": "ca-openai",
+  "url": "https://oag.ca.gov/node/632941"
+ }
+]

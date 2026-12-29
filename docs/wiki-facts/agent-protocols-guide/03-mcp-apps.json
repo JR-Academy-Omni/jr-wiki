@@ -1,0 +1,224 @@
+[
+ {
+  "claim": "MCP Apps 让服务器返回图表、表单、看板等 HTML 界面并显示在聊天里",
+  "quote": "MCP Apps let servers return interactive HTML interfaces (data visualizations, forms, dashboards) that render directly in the chat.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "按地区看销售，可点区域下钻、切指标",
+  "quote": "A text response might list numbers, but an MCP App can render an interactive map where users click regions to drill down",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "扩展默认关闭，需主动启用",
+  "quote": "Extensions are always disabled by default and require explicit opt-in from the developer, at every stage.",
+  "src": "mcp-ext",
+  "url": "https://modelcontextprotocol.io/extensions/overview"
+ },
+ {
+  "claim": "工具声明界面资源，两种原语配对",
+  "quote": "The core pattern combines two MCP primitives: a tool that declares a UI resource in its description, plus a UI resource that renders data",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "工具描述的 _meta.ui.resourceUri 指向 ui:// 资源，可预加载",
+  "quote": "The tool description includes a _meta.ui.resourceUri field pointing to a ui:// resource. The host can preload this resource before",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "资源是 HTML 页面，常打包 JS 和 CSS",
+  "quote": "This\nresource contains an HTML page, often bundled with its JavaScript and CSS for\nsimplicity.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "外部来源在 _meta.ui.csp 声明",
+  "quote": "Apps can also load external scripts and resources from origins\nspecified in _meta.ui.csp.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "界面和宿主走 JSON-RPC 的 MCP 方言",
+  "quote": "The app and host communicate through a\nJSON-RPC protocol that forms its own dialect of MCP.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "tools/call 共用，ui/initialize 类似，很多带 ui/ 前缀",
+  "quote": "some\nare similar (e.g., ui/initialize), and most are new with a ui/ method name\nprefix.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "界面可请求工具调用、发消息、更新模型上下文、接收数据",
+  "quote": "The app can request tool calls, send messages, update the model’s\ncontext, and receive data from the host.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "app.callServerTool 每次要往返服务器",
+  "quote": "app.callServerTool(): Lets your app proactively call tools on the server.\nKeep in mind that each call involves a round-trip to the server",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "app.connect 初始化时连接宿主",
+  "quote": "app.connect(): Establishes communication with the host. Call this once",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "app.ontoolresult 在宿主推结果时触发",
+  "quote": "app.ontoolresult: A callback that fires when the host pushes a tool",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "可以不用 SDK 自己实现，支持多种框架",
+  "quote": "The App class from @modelcontextprotocol/ext-apps is a convenience wrapper,\nnot a requirement.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "沙箱阻止访问父页面、cookie、本地存储、跳转、执行脚本",
+  "quote": "The sandbox prevents your app from accessing the parent window’s DOM, reading the host’s cookies or local storage, navigating the parent page",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "不必完全信任服务器作者",
+  "quote": "hosts can safely render third-party apps without trusting the server author completely.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "宿主可限制工具或关闭打开链接能力",
+  "quote": "a host might restrict which tools an app can call or disable thesendOpenLink capability.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "权限可申请麦克风、摄像头",
+  "quote": "permissions to request additional capabilities (e.g., microphone, camera)",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "内容安全策略默认拒绝",
+  "quote": "The UI resource will eventually be rendered in a secure iframe with deny-by-default CSP configuration.",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "用不上这些好处时普通网页更简单",
+  "quote": "If your use case doesn’t benefit from these properties, a regular web app might be simpler.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "A2UI 用数据描述界面",
+  "quote": "A2UI expresses UI using _data_, not code.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "A2UI 不需要 WebView 或 HTML",
+  "quote": "WebViews or HTML are not required.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "教程要求 Node.js 20 或以上",
+  "quote": "You’ll need Node.js 20 or higher.",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "示例是显示服务器时间",
+  "quote": "Let’s build a simple app that displays the current server time.",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "Claude 网页版和桌面版支持",
+  "quote": "Claude (web) and Claude Desktop support MCP Apps.",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "README 列了 ChatGPT、VS Code、Goose 等",
+  "quote": "render inline in Claude, ChatGPT and any other compliant chat client.",
+  "src": "mcp-apps-spec",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/README.md"
+ },
+ {
+  "claim": "各宿主支持情况不同",
+  "quote": "MCP Apps is an extension to the core MCP specification. Host support varies by client.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "2026-01-26 是稳定版，另有 draft",
+  "quote": "| **2026-01-26** | Stable      | [specification/2026-01-26/apps.mdx]",
+  "src": "mcp-apps-spec",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/README.md"
+ },
+ {
+  "claim": "界面留在对话里，用户不用切标签页",
+  "quote": "The app lives inside the conversation. Users don’t switch tabs, lose their place",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "双向数据流，不需要另建接口和状态管理",
+  "quote": "A standalone web app would need its own API, authentication, and state management.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "安排会议等动作可交给宿主，需用户同意",
+  "quote": "The app can delegate actions to the host, which can then invoke the capabilities and tools the user has already connected (subject to user consent).",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "ext-apps 1.x 与 2.x 线上协议不变，可互相渲染",
+  "quote": "The wire protocol is unchanged between `ext-apps` 1.x and 2.x: a 2.x View works\nin a 1.x host and a 2.x host renders 1.x Views.",
+  "src": "mcp-apps-spec",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/README.md"
+ },
+ {
+  "claim": "有迁移 OpenAI App 的 Skill",
+  "quote": "Converts an existing OpenAI App to use MCP Apps",
+  "src": "mcp-apps-spec",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/README.md"
+ },
+ {
+  "claim": "create-mcp-app Skill 生成服务器、界面、配置",
+  "quote": "The agent will recognize the create-mcp-app skill is relevant, load its instructions, then scaffold a complete project with server, UI, and configuration files.",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ },
+ {
+  "claim": "README 客户端列表含 VS Code、Goose",
+  "quote": "<a href=\"https://code.visualstudio.com/blogs/2026/01/26/mcp-apps-support\"><img src=\"https://img.shields.io/badge/VS_Code-docs-007ACC",
+  "src": "mcp-apps-spec",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/README.md"
+ },
+ {
+  "claim": "README 客户端列表含 Goose",
+  "quote": "https://block.github.io/goose/docs/tutorials/building-mcp-apps/",
+  "src": "mcp-apps-spec",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/README.md"
+ },
+ {
+  "claim": "教程用打包工具把资源打进一个 HTML",
+  "quote": "you can bundle your assets into the HTML with a tool like vite-plugin-singlefile, which is what we will do in this tutorial.",
+  "src": "mcp-apps-build",
+  "url": "https://modelcontextprotocol.io/extensions/apps/build"
+ }
+]

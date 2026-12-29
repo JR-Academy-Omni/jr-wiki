@@ -1,0 +1,212 @@
+[
+ {
+  "claim": "云上处理需要明文",
+  "quote": "it requires unencrypted access to the user's request and accompanying personal data.",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "服务商说不记录，研究者通常无法验证",
+  "quote": "If a cloud AI service states that it does not log certain user data, there is generally no way for security researchers to verify this promise",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "2023 年 3 月 1 日起 OpenAI API 数据默认不用于训练",
+  "quote": "As of March 1, 2023, data sent to the OpenAI API is not used to train or improve OpenAI models (unless you explicitly opt in",
+  "src": "oa-data",
+  "url": "https://developers.openai.com/api/docs/guides/your-data"
+ },
+ {
+  "claim": "据 The Decoder，ChatGPT 消费者对话默认用于训练可退出",
+  "quote": "Consumer ChatGPT conversations, by contrast, are used for training by default unless users opt out.",
+  "src": "pi-decoder",
+  "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/"
+ },
+ {
+  "claim": "OpenAI 滥用监控日志最长保留 30 天",
+  "quote": "abuse monitoring logs are generated for all API feature usage and retained for up to 30 days, unless longer retention is required by law",
+  "src": "oa-data",
+  "url": "https://developers.openai.com/api/docs/guides/your-data"
+ },
+ {
+  "claim": "ZDR 需事先批准",
+  "quote": "these controls are subject to prior approval by OpenAI and acceptance of additional requirements.",
+  "src": "oa-data",
+  "url": "https://developers.openai.com/api/docs/guides/your-data"
+ },
+ {
+  "claim": "部分接口开了 ZDR 仍可能保存应用状态",
+  "quote": "may still store application state, even if Zero Data Retention is enabled.",
+  "src": "oa-data",
+  "url": "https://developers.openai.com/api/docs/guides/your-data"
+ },
+ {
+  "claim": "Anthropic 指定模型默认要求保留 30 天",
+  "quote": "which require 30-day retention unless your organization qualifies to use them with zero data retention.",
+  "src": "anth-zdr",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/zero-data-retention"
+ },
+ {
+  "claim": "法律要求或被标记内容仍可能保留，最长 2 年",
+  "quote": "if a chat or session is flagged, Anthropic may retain inputs and outputs for up to 2 years.",
+  "src": "anth-zdr",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/zero-data-retention"
+ },
+ {
+  "claim": "Anthropic 2025 年 6 月发布 Confidential Inference 研究",
+  "quote": "[title] Confidential Inference via trusted VMs\n[date] 2025-06-18",
+  "src": "anth-conf",
+  "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+ },
+ {
+  "claim": "敏感数据除处理点外保持加密",
+  "quote": "sensitive data should remain encrypted except at the point where it's processed.",
+  "src": "anth-conf",
+  "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+ },
+ {
+  "claim": "密钥服务器验过证明才给解密钥匙",
+  "quote": "A keyserver can check this proof and only release decryption keys when the recipient has proven itself secure.",
+  "src": "anth-conf",
+  "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+ },
+ {
+  "claim": "当时是早期研究，还说不准做成什么功能",
+  "quote": "we’re still early in this work and it is too soon to forecast how it will evolve into specific designs or features",
+  "src": "anth-conf",
+  "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+ },
+ {
+  "claim": "芯片支持不齐，物理机房和虚拟化层仍依赖云供应商",
+  "quote": "we'll rely on our compute providers to maintain security at the physical datacenter and in hypervisor software.",
+  "src": "anth-conf",
+  "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms"
+ },
+ {
+  "claim": "NVIDIA 方案让工作负载在交出密钥前核对硬件和安全配置",
+  "quote": "Learn how workloads verify NVIDIA hardware and security configuration before releasing secrets.",
+  "src": "nv-cc",
+  "url": "https://docs.nvidia.com/confidential-computing/index.html"
+ },
+ {
+  "claim": "Apple 2024 年 6 月发布说明",
+  "quote": "[title] Private Cloud Compute: A new frontier for AI privacy in the cloud\n[date] 2024-06-10",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "返回后不保留数据",
+  "quote": "PCC deletes the user’s data after fulfilling the request, and no user data is retained in any form after the response is returned.",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "管理权限员工也拿不到",
+  "quote": "User data is never available to Apple — even to staff with administrative access to the production service or hardware.",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "设备只把密钥交给证明与公开记录匹配的节点",
+  "quote": "the user’s device will wrap its request payload key only to the public keys of those PCC nodes whose attested measurements match a software release",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "Apple 承诺公开生产版本软件镜像",
+  "quote": "making software images of every production build of PCC publicly available for security research.",
+  "src": "apple-pcc",
+  "url": "https://security.apple.com/blog/private-cloud-compute/"
+ },
+ {
+  "claim": "Google 2025 年 11 月发布 Private AI Compute",
+  "quote": "[title] Private AI Compute: our next step in building private and helpful AI\n[date] 2025-11-11",
+  "src": "goog-pac",
+  "url": "https://blog.google/technology/ai/google-private-ai-compute/"
+ },
+ {
+  "claim": "Google 用远程证明和加密，称连 Google 也访问不到",
+  "quote": "remains accessible only to you and no one else, not even Google.",
+  "src": "goog-pac",
+  "url": "https://blog.google/technology/ai/google-private-ai-compute/"
+ },
+ {
+  "claim": "Google 当时例子是 Pixel 功能",
+  "quote": "more timely suggestions on the latest Pixel 10 phones.",
+  "src": "goog-pac",
+  "url": "https://blog.google/technology/ai/google-private-ai-compute/"
+ },
+ {
+  "claim": "OpenAI 意向页称 Private Inference 为预览版",
+  "quote": "Private Inference, als Vorschau verfügbar, kombiniert Confidential Computing",
+  "src": "pi-oa-form",
+  "url": "https://openai.com/de-DE/form/private-intelligence-interest/"
+ },
+ {
+  "claim": "2026 年 11 月报道：和首批企业客户试点",
+  "quote": "the company is now piloting the previously announced offering with its first enterprise customers.",
+  "src": "pi-decoder",
+  "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/"
+ },
+ {
+  "claim": "目前面向商业客户",
+  "quote": "For now, Private Inference targets business customers",
+  "src": "pi-decoder",
+  "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/"
+ },
+ {
+  "claim": "Anthropic 研究者 2026 年 11 月发布 FlashProve 开源原型",
+  "quote": "[title] Progress on provable inference for large language models\n[date] 2026-11-02",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ },
+ {
+  "claim": "验证者不需要权重",
+  "quote": "to verify that a response came from the requested model.",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ },
+ {
+  "claim": "证明占用 GPU 时间约为运行模型的 70 到 95 倍",
+  "quote": "This is ~70-95x the GPU time of running the model itself on vLLM",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ },
+ {
+  "claim": "只支持到 1,024 token 上下文",
+  "quote": "The system currently proves inference over contexts of up to 1,024 tokens.",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ },
+ {
+  "claim": "只证明整数模型的贪心解码",
+  "quote": "The proof is about an integer model under greedy decoding.",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ },
+ {
+  "claim": "研究原型",
+  "quote": "This release is a research prototype, and has the following technical limitations",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ },
+ {
+  "claim": "没有部署计划",
+  "quote": "there are no plans to deploy it at Anthropic or any other lab.",
+  "src": "flashprove-tc",
+  "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/"
+ },
+ {
+  "claim": "Private Safety Processing 扫描滥用但不存数据，标记内容加密存客户云",
+  "quote": "a system that lets OpenAI scan for abuse without storing customer data. Flagged content is encrypted and stored in the customer's own cloud",
+  "src": "pi-decoder",
+  "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/"
+ },
+ {
+  "claim": "独立评测者需要确认评测的模型就是实际服务的模型",
+  "quote": "independent evaluators who test AI models before and after release need to know that the model they are evaluating is the model being served.",
+  "src": "provable-inf",
+  "url": "https://www.anthropic.com/research/provable-inference"
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "claim": "AG-UI 是开放、轻量、基于事件的协议",
+  "quote": "AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "MCP 连工具和上下文，A2A 连智能体，AG-UI 连用户，可同时用",
+  "quote": "These three agentic protocols are complementary and have distinct technical goals; a single agent can and often does use all 3 simultaneously.",
+  "src": "agui-protocols",
+  "url": "https://docs.ag-ui.com/agentic-protocols"
+ },
+ {
+  "claim": "v1.0 相比 0.9/0.9.1 有主要差异",
+  "quote": "The major differences between version 1.0 and 0.9 (including 0.9.1) are:",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "版本状态记录在 specification/versions.json",
+  "quote": "The protocol evolves alongside this tooling, with version status in [`specification/versions.json`](specification/versions.json)",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "缺失引用先显示占位，渐进渲染",
+  "quote": "renderers should handle missing references gracefully by rendering placeholders (progressive rendering).",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "动态组合界面、多平台时适用",
+  "quote": "The same agent streams UI to multiple platforms or frameworks, such as Flutter, React, SwiftUI, and Jetpack Compose.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "subagentRunId 区分子智能体输出",
+  "quote": "Subagent events let an agent report that it has delegated work to a child agent, so a frontend can tell which subagent produced which output.",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "A2UI 与 AG-UI 名字像但不同，能搭配",
+  "quote": "A2UI is a generative UI specification - allowing agents to deliver UI widgets, where AG-UI is the Agent↔User Interaction protocol",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "智能体长时间运行、流式输出中间结果",
+  "quote": "Agents are long‑running and stream intermediate work—often across multi‑turn sessions.",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "传统请求响应模型不适用",
+  "quote": "Agentic applications break the simple request/response model that dominated frontend-backend development",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "建在 HTTP、WebSocket 之上",
+  "quote": "It builds on top of the foundational protocols of the web (HTTP, WebSockets) as an abstraction layer designed for the agentic age",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "终端、手机、聊天平台都可做客户端",
+  "quote": "The protocol describes an event stream rather than a rendering target, so a terminal, a mobile app, or a chat platform can each act as a client.",
+  "src": "agui",
+  "url": "https://docs.ag-ui.com/introduction"
+ },
+ {
+  "claim": "RunStarted 与 RunFinished/RunError 必须有，步骤事件可选",
+  "quote": "The RunStarted and either RunFinished or RunError events are mandatory, forming the boundaries of an agent run. Step events are optional",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "按收到顺序拼接 delta",
+  "quote": "Frontends should concatenate these deltas in the order received to construct the complete message.",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "StateSnapshot 整体替换",
+  "quote": "Frontends should replace their existing state model with the contents of this snapshot rather than trying to merge it with previous state.",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "StateDelta 用 JSON Patch",
+  "quote": "event contains incremental updates to the agent’s state in the form of JSON Patch operations (as defined in RFC 6902)",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "interrupt 结果暂停等人，用 resume 开新运行",
+  "quote": "client resumes by starting a new run whose RunAgentInput includes a resume array addressing every open interrupt.",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "THINKING 事件被 REASONING 取代",
+  "quote": "events have been replaced by REASONING_* events",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "MetaEvent 等为草案",
+  "quote": "These events are currently in draft status and may change before finalization.",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "推理事件只给信号、不暴露原始内容，可加密",
+  "quote": "These events allow agents to surface reasoning signals (e.g., summaries) and support encrypted reasoning items",
+  "src": "agui-events",
+  "url": "https://docs.ag-ui.com/concepts/events"
+ },
+ {
+  "claim": "A2UI 是开源生成式界面框架",
+  "quote": "A2UI is an open-source generative UI framework that enables agents to select, compose, or build experiences",
+  "src": "a2ui",
+  "url": "https://a2ui.org/"
+ },
+ {
+  "claim": "Apache 2.0 许可",
+  "quote": "A2UI is an **Apache 2.0** licensed project.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "用数据而非代码描述界面",
+  "quote": "A2UI expresses UI using _data_, not code. A schema for the data exchanged between the agent and the renderer enforces strict capability boundaries",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "组件由应用方通过目录授权",
+  "quote": "The widget catalog provides access to the widgets the agent is allowed to compose.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "跨信任边界、第三方智能体适用",
+  "quote": "The agent is remote, third-party, or operates across a trust boundary.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "当前规范是 v1.0",
+  "quote": "**A2UI v1.0** is the current specification.",
+  "src": "a2ui-v1",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/docs/site/src/content/docs/specification/v1.0-a2ui.md"
+ },
+ {
+  "claim": "状态为 Current",
+  "quote": "**Version:** 1.0 **Status:** Current",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "v1.0 消息封装改名、@ 前缀",
+  "quote": "v1.0 renames the wire envelopes to `agent_to_renderer` and `renderer_to_agent`, prefixes dynamic bindings with `@`",
+  "src": "a2ui-v1",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/docs/site/src/content/docs/specification/v1.0-a2ui.md"
+ },
+ {
+  "claim": "组件扁平列表靠 id 引用",
+  "quote": "The components are provided as a flat list, and their relationships are defined by ID references in an adjacency list.",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "updateDataModel 更新数据",
+  "quote": "`updateDataModel`: Provides new data to be inserted into or to replace a surface's data model.",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "action 消息回传智能体",
+  "quote": "Messages also flow from the renderer to the agent: user interactions (`action`)",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "示例消息版本 1.0",
+  "quote": "\"version\": \"1.0\", \"createSurface\": { \"surfaceId\": \"user_profile_card\"",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "React、Angular、Lit 渲染器",
+  "quote": "| [@a2ui/angular](typescript/renderers/angular/)            | Angular renderer.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "有些包尚未发布",
+  "quote": "Packages marked \"Not published yet\" can be used from source.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "决策模型支持为实验性",
+  "quote": "[decision model](python/a2ui_agent_experimental/) support in Python.",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "路线图：MCP App 内与宿主共享状态",
+  "quote": "Shared state between A2UI and the MCP host when A2UI runs inside an MCP App",
+  "src": "a2ui-readme",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/README.md"
+ },
+ {
+  "claim": "传输要求顺序可靠、分帧、元数据",
+  "quote": "**Reliable delivery**: Messages must be delivered in the order they were generated.",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "AG-UI 是标准传输绑定",
+  "quote": "is the standard transport binding for Agent–User Interaction.",
+  "src": "a2ui-v1p",
+  "url": "https://raw.githubusercontent.com/google/A2UI/main/specification/v1_0/docs/a2ui_protocol.md"
+ },
+ {
+  "claim": "A2UI 可在支持 MCP Apps 的宿主里运行",
+  "quote": "In hosts that support MCP Apps, the same A2UI surface can run inside an MCP App.",
+  "src": "a2ui",
+  "url": "https://a2ui.org/"
+ },
+ {
+  "claim": "MCP Apps 返回交互 HTML",
+  "quote": "MCP Apps let servers return interactive HTML interfaces (data visualizations, forms, dashboards) that render directly in the chat.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "在宿主控制的沙箱 iframe 运行",
+  "quote": "MCP Apps run in a sandboxed iframe controlled by the host.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ },
+ {
+  "claim": "各客户端支持情况不同",
+  "quote": "MCP Apps is an extension to the core MCP specification. Host support varies by client.",
+  "src": "mcp-apps",
+  "url": "https://modelcontextprotocol.io/extensions/apps/overview"
+ }
+]
