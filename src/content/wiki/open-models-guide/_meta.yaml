@@ -1,0 +1,9 @@
+title: "开放模型与专用模型选型指南"
+description: "Qwen、DeepSeek、GLM、Kimi、Mistral、Gemma、gpt-oss 怎么选，许可证怎么看，自己的电脑能跑什么，个人智能体和决策模型怎么挑"
+tags:
+  - open-weights
+  - qwen
+  - deepseek
+  - local-llm
+  - license
+order: 45

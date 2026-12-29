@@ -1,0 +1,152 @@
+[
+ {
+  "claim": "TechCrunch：决策模型是不产出输出 token 的 LLM，在预设选项间快速决定",
+  "quote": "Decision models are LLMs that don’t produce output tokens; instead, they’re tuned to use their general intelligence to quickly and cheaply decide between preset options",
+  "src": "tc-decision",
+  "url": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/"
+ },
+ {
+  "claim": "决策模型从固定选项选择并给出每项概率，因此便宜快",
+  "quote": "Decision models choose from a fixed set of options, with a probability for each, in one call. That makes them cheap and fast",
+  "src": "aa-decision-eval",
+  "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "Decisions API 发到 POST /v1/decisions，模型 gpt-6-luna",
+  "quote": "Send requests to `POST /v1/decisions` using `gpt-6-luna`, the only currently supported model.",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "请求示例：扣款工单",
+  "quote": "\"input\": \"I was charged twice for my order.\",\n    \"questions\": [{\n      \"type\": \"choice\",\n      \"name\": \"department\"",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "响应示意 billing 概率 0.95",
+  "quote": "{ \"value\": \"billing\", \"probability\": 0.95 },",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "其余三项 0.02、0.01、0.02",
+  "quote": "{ \"value\": \"technical\", \"probability\": 0.02 },\n        { \"value\": \"shipping\", \"probability\": 0.01 },\n        { \"value\": \"other\", \"probability\": 0.02 }",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "confidence 0.93",
+  "quote": "\"confidence\": 0.93",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "一次请求 1 到 400 个问题",
+  "quote": "Include between 1 and 400 questions in a request. Put independent questions in the same `questions` array to evaluate shared input.",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "有依赖的决定分开请求",
+  "quote": "For decisions that depend on an earlier answer, send separate requests. For example, check for damage first",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "三种题型 predicate、choice、score",
+  "quote": "| `predicate` | Check a condition, such as visible damage or passage relevance.",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "语言模型结构化输出不给各选项概率",
+  "quote": "An LLM answers with a structured output that names the option it chose, so it gives no probability for each option.",
+  "src": "aa-decision",
+  "url": "https://artificialanalysis.ai/articles/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "应用自己执行动作",
+  "quote": "Decisions returns typed answers; your application runs any actions those answers select.",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "要生成对象或解释时用 Structured Outputs，调工具用 function calling",
+  "quote": "when you need to generate an object that follows your own JSON schema, such as extracted fields or a written explanation, or [function calling]",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "2017 年论文发现现代神经网络校准差",
+  "quote": "We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated.",
+  "src": "calib-guo",
+  "url": "https://arxiv.org/abs/1706.04599"
+ },
+ {
+  "claim": "论文日期 2017",
+  "quote": "[date] 2017-06-14",
+  "src": "calib-guo",
+  "url": "https://arxiv.org/abs/1706.04599"
+ },
+ {
+  "claim": "v1.0 发布时观察到决策模型过度自信",
+  "quote": "Overall, across almost all probability levels, accuracy falls below that probability for all decision models.",
+  "src": "aa-decision",
+  "url": "https://artificialanalysis.ai/articles/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "过度自信主要来自知识和推理题",
+  "quote": "This is driven by relatively poor calibration on the knowledge and reasoning tasks in HLE-MultiChoice and AA-Omniscience-Decision.",
+  "src": "aa-decision",
+  "url": "https://artificialanalysis.ai/articles/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "阈值按假阳性和假阴性代价选，用带标注的例子",
+  "quote": "Use labeled examples from your application to set thresholds for routing, filtering, or review. Choose thresholds based on the cost of false positives and false negatives.",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "类别覆盖不全时加 other 兜底送人工队列",
+  "quote": "Include a fallback option such as `\"other\"` when your categories don't cover every possible input. Your application can send that result to a general review queue.",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ },
+ {
+  "claim": "v1.0 结论：速度成本占优，知识和推理落后",
+  "quote": "Decision models offer significant speed and cost advantages over language models, but trail on knowledge and reasoning.",
+  "src": "aa-decision",
+  "url": "https://artificialanalysis.ai/articles/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "AA-Symmetry 检查改顺序、换问法后答案是否变化",
+  "quote": "asked as 460 forms that mean the same: options written into the state, options reworded, or the question negated.",
+  "src": "aa-decision-eval",
+  "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "最新版 Decision Index 为 v2.1",
+  "quote": "[title] Artificial Analysis Decision Index v2.1\n[date] 2026-12-03",
+  "src": "aa-decision-eval",
+  "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "v2.1 文档决策与抽取占 30%",
+  "quote": "| Decision-making and extraction | 30% | AA-Paperclip |",
+  "src": "aa-decision-eval",
+  "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "v2.1 工具调用占 10%",
+  "quote": "| Tool calling | 10% | When2Call | Decision Score |",
+  "src": "aa-decision-eval",
+  "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+ },
+ {
+  "claim": "问题要拆开、选项含义要分清",
+  "quote": "Separate different concerns into different questions, give choices distinct meanings",
+  "src": "oa-decisions",
+  "url": "https://developers.openai.com/api/docs/guides/decisions"
+ }
+]

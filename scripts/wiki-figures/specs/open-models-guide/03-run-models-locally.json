@@ -1,0 +1,71 @@
+{
+ "quant-bars": {
+  "type": "bars",
+  "title": "位数减半，内存大致减半",
+  "caption": "Gemma 4 12B 的官方近似值（GB），含约 20% 加载开销，不含上下文。",
+  "max": 30,
+  "bars": [
+   {
+    "label": "16-bit",
+    "value": 26.7,
+    "display": "26.7GB"
+   },
+   {
+    "label": "8-bit",
+    "value": 13.4,
+    "display": "13.4GB"
+   },
+   {
+    "label": "4-bit",
+    "value": 6.7,
+    "display": "6.7GB"
+   }
+  ]
+ },
+ "ram-tiers": {
+  "type": "tabs",
+  "title": "内存分四档，先挑装得下还有余量的",
+  "caption": "点你的内存大小；“官方”是来源页面原话，“估算”是按公式推的。",
+  "tabs": [
+   {
+    "tab": "8GB",
+    "title": "从小模型开始",
+    "text": "以练手和轻任务为主。",
+    "points": [
+     "官方：Gemma 4 E2B 的 4-bit 版约 2.9GB",
+     "官方：E4B 的 4-bit 版约 4.5GB"
+    ],
+    "note": "以上不含上下文和系统占用。"
+   },
+   {
+    "tab": "16GB",
+    "title": "可以试 20B 左右",
+    "text": "上下文别开太长。",
+    "points": [
+     "官方：gpt-oss-20b 可在 16GB 内存内运行",
+     "官方：Gemma 4 12B 的 8-bit 版约 13.4GB，很挤",
+     "官方：26B A4B 的 4-bit 版约 14.4GB，几乎占满"
+    ]
+   },
+   {
+    "tab": "32GB",
+    "title": "选择明显变多",
+    "text": "可以跑为本地设计的智能体模型。",
+    "points": [
+     "官方：Inkling 2 Mini 支持至少 32GB 的 Mac",
+     "官方：Muse Glimmer 1.5 量化版称 32GB 足够放 100 万 token 上下文",
+     "估算：27B 的 4-bit 版权重约 16.5GB"
+    ]
+   },
+   {
+    "tab": "64GB",
+    "title": "可以用更高精度",
+    "text": "同样的模型换更多位数。",
+    "points": [
+     "官方：Gemma 4 31B 的 8-bit 版约 34.9GB",
+     "估算：27B 的 8-bit 版权重约 29GB"
+    ]
+   }
+  ]
+ }
+}

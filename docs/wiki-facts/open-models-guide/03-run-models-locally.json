@@ -1,0 +1,194 @@
+[
+ {
+  "claim": "Ollama 本地接口地址和示例请求",
+  "quote": "curl http://localhost:11434/api/chat -d",
+  "src": "ollama-readme",
+  "url": "https://raw.githubusercontent.com/ollama/ollama/main/README.md"
+ },
+ {
+  "claim": "64GB 档：31B 的 8-bit 版约 34.9GB，可放下（按表格数字推算）",
+  "quote": "Gemma 4 31B | 69.9 GB | 34.9 GB | 17.5 GB",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "量化用更低精度存权重，缩小体积、可能提速",
+  "quote": "Quantization reduces the precision of model weights (e.g., from 32-bit floats to 4-bit integers), which shrinks the model's size and can speed up inference.",
+  "src": "llamaquant",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md"
+ },
+ {
+  "claim": "量化可能带来准确度损失",
+  "quote": "This process however, may introduce some accuracy loss",
+  "src": "llamaquant",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md"
+ },
+ {
+  "claim": "F16 约 16 位",
+  "quote": "F16 | 16.0005 | 14.96",
+  "src": "llamaquant",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md"
+ },
+ {
+  "claim": "Q8_0 约 8.5 位",
+  "quote": "Q8_0 | 8.5008 | 7.95",
+  "src": "llamaquant",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md"
+ },
+ {
+  "claim": "Q4_K_M 约 4.89 位（Llama-3.1-8B）",
+  "quote": "Q4_K_M | 4.8944 | 4.58",
+  "src": "llamaquant",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md"
+ },
+ {
+  "claim": "位数来自 Llama-3.1-8B",
+  "quote": "### [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)",
+  "src": "llamaquant",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md"
+ },
+ {
+  "claim": "Qwen3.8-27B 参数量 27B；估算 27×16÷8=54GB、27×8.5÷8≈29GB、27×4.89÷8≈16.5GB",
+  "quote": "Number of Parameters: 27B",
+  "src": "qwen38-27",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 12B：16/8/4-bit 约 26.7/13.4/6.7 GB",
+  "quote": "Gemma 4 12B | 26.7 GB | 13.4 GB | 6.7 GB",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "表格含约 20% 加载开销，指 GPU 或 TPU 显存",
+  "quote": "Approximate GPU or TPU memory required to load Gemma 4 models based on parameter count, quantization level and 20% overhead of loading additional things.",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "不含支撑软件和上下文窗口",
+  "quote": "They don't include the additional VRAM needed for supporting software or the context window.",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "上下文缓存随 token 数增长",
+  "quote": "Memory consumption will increase dynamically based on the total number of tokens in your prompt and the generated response.",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "Gemma 有 QAT 官方量化版",
+  "quote": "Gemma offers official Quantization-Aware Training (QAT) models.",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "gpt-oss 用 MXFP4 量化",
+  "quote": "The models were post-trained with MXFP4 quantization of the MoE weights",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "Gemma 4 26B A4B 只激活约 40 亿，260 亿全部要装入内存",
+  "quote": "While it only activates 4 billion parameters per token during generation, all 26 billion parameters must be loaded into memory",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "26B A4B 的 4-bit 版约 14.4GB",
+  "quote": "Gemma 4 26B A4B | 57.7 GB | 28.8 GB | 14.4 GB",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "E4B 4-bit 约 4.5GB",
+  "quote": "Gemma 4 E4B | 17.9 GB | 8.9 GB | 4.5 GB",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "E2B 4-bit 约 2.9GB",
+  "quote": "Gemma 4 E2B | 11.4 GB | 5.7 GB | 2.9 GB",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "31B 8-bit 约 34.9GB",
+  "quote": "Gemma 4 31B | 69.9 GB | 34.9 GB | 17.5 GB",
+  "src": "gemma-core",
+  "url": "https://ai.google.dev/gemma/docs/core"
+ },
+ {
+  "claim": "Qwen4-35B-A3B：35B 激活 3B，另有 20B n-gram embedding 和 2B MTP",
+  "quote": "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP",
+  "src": "qwen4",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-20b 可在 16GB 内存内运行",
+  "quote": "the `gpt-oss-20b` model run within 16GB of memory",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "gpt-oss-120b 可放进单张 80GB GPU",
+  "quote": "making `gpt-oss-120b` run on a single 80GB GPU",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "Inkling 2 Mini 支持至少 32GB 的 Mac",
+  "quote": "running on any Mac system (MacBook, Mac Mini) with at least 32GB RAM via Ollama",
+  "src": "inkling2mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ {
+  "claim": "Glimmer 1.5：4-bit KV 缓存下 32GB 足够 100 万 token",
+  "quote": "With 4-bit KV-cache quantization, 32 GB of RAM is enough for a million tokens of context",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "INT4 权重加 1M KV 缓存约 22.1 GiB",
+  "quote": "Memory for weights + 1M KV cache* | ~22.1 GiB",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "另有约 2.5–3.5 GiB 运行缓冲；24 GiB GPU 可放 512K",
+  "quote": "Excludes runtime compute and activation buffers (~2.5–3.5 GiB). 24 GiB GPUs fit 512K context",
+  "src": "glimmer15",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "claim": "Ollama 安装命令（macOS、Linux）",
+  "quote": "curl -fsSL https://ollama.com/install.sh | sh",
+  "src": "ollama-readme",
+  "url": "https://raw.githubusercontent.com/ollama/ollama/main/README.md"
+ },
+ {
+  "claim": "ollama pull / run gpt-oss:20b",
+  "quote": "ollama pull gpt-oss:20b ollama run gpt-oss:20b",
+  "src": "gptoss",
+  "url": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md"
+ },
+ {
+  "claim": "llama.cpp 安装命令",
+  "quote": "curl -LsSf https://llama.app/install.sh | sh",
+  "src": "llamacpp",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md"
+ },
+ {
+  "claim": "llama cli 从 Hugging Face 下载并运行",
+  "quote": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF",
+  "src": "llamacpp",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md"
+ },
+ {
+  "claim": "llama serve 开兼容 OpenAI 的接口",
+  "quote": "# Launch OpenAI-compatible API server llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
+  "src": "llamacpp",
+  "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md"
+ }
+]

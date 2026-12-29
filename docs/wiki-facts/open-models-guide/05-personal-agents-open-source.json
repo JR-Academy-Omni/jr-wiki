@@ -1,0 +1,212 @@
+[
+ {
+  "claim": "OpenClaw 是跑在自己电脑上、接多种聊天渠道的开源个人助手",
+  "quote": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "状态、记忆和凭证在你的硬件上",
+  "quote": "State, memory, and credentials live on your hardware.",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "提示词发给你配置的模型服务商和聊天平台",
+  "quote": "Your prompts go to the model provider and chat platforms you configure",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "OpenClaw 为 MIT，Foundation 维护",
+  "quote": "[MIT](LICENSE) © OpenClaw Foundation.",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "每天更新检查默认开启，匿名功能统计需主动开启",
+  "quote": "The daily update check is on by default.",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "匿名功能统计是 opt-in",
+  "quote": "Anonymous feature statistics are opt-in.",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "主会话工具默认在主机运行，除非配置沙箱",
+  "quote": "Tools run on the host for the main session unless you configure sandboxing.",
+  "src": "openclaw",
+  "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md"
+ },
+ {
+  "claim": "默认网关只监听本机，容器例外",
+  "quote": "The Gateway listens on loopback only. Containers are the exception and need auth",
+  "src": "openclaw-sec",
+  "url": "https://docs.openclaw.ai/gateway/security"
+ },
+ {
+  "claim": "多数渠道对陌生私信回配对码",
+  "quote": "Most channels answer an unknown DM sender with a pairing code.",
+  "src": "openclaw-sec",
+  "url": "https://docs.openclaw.ai/gateway/security"
+ },
+ {
+  "claim": "openclaw security audit 检查设置偏移",
+  "quote": "To check whether your setup has drifted from safe settings, run:",
+  "src": "openclaw-sec",
+  "url": "https://docs.openclaw.ai/gateway/security"
+ },
+ {
+  "claim": "一个网关一个信任边界",
+  "quote": "**One trust boundary per Gateway.** Use one Gateway for yourself, or for a\n  team whose members trust each other.",
+  "src": "openclaw-sec",
+  "url": "https://docs.openclaw.ai/gateway/security"
+ },
+ {
+  "claim": "Hermes 记偏好、搜旧对话、把任务变成技能，手机接着聊",
+  "quote": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.",
+  "src": "hermes",
+  "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+ },
+ {
+  "claim": "Hermes 自带定时调度、向各平台投递",
+  "quote": "Built-in cron scheduler with delivery to any platform.",
+  "src": "hermes",
+  "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+ },
+ {
+  "claim": "Hermes README 写 MIT",
+  "quote": "MIT — see [LICENSE](LICENSE).",
+  "src": "hermes",
+  "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+ },
+ {
+  "claim": "Hermes 安全模型八层",
+  "quote": "The security model has eight layers:",
+  "src": "hermes-sec",
+  "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+ },
+ {
+  "claim": "审批默认 smart，用辅助模型评估风险",
+  "quote": "| **smart** (default) | Use an auxiliary LLM to assess risk.",
+  "src": "hermes-sec",
+  "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+ },
+ {
+  "claim": "manual 模式总是询问",
+  "quote": "| **manual** | Always prompt the user for approval on dangerous commands. |",
+  "src": "hermes-sec",
+  "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+ },
+ {
+  "claim": "off 等同 --yolo，跳过审批",
+  "quote": "| **off** | Disable all approval checks — equivalent to running with `--yolo`.",
+  "src": "hermes-sec",
+  "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+ },
+ {
+  "claim": "容器后端跳过危险命令检查",
+  "quote": "dangerous command checks are **skipped** because the container itself is the security boundary",
+  "src": "hermes-sec",
+  "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+ },
+ {
+  "claim": "Hermes 没配允许名单且未开全员放行时拒绝所有用户",
+  "quote": "If **no allowlists are configured** and `GATEWAY_ALLOW_ALL_USERS` is not set, **all users are denied**.",
+  "src": "hermes-sec",
+  "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+ },
+ {
+  "claim": "OpenClaw 事件处置：围堵、轮换、审计、收集",
+  "quote": "Operator incident response](/gateway/security/operator-incident-response) - Contain, rotate, audit, and collect evidence after a suspected compromise.",
+  "src": "openclaw-sec",
+  "url": "https://docs.openclaw.ai/gateway/security"
+ },
+ {
+  "claim": "goose 是通用智能体，有桌面应用和命令行",
+  "quote": "goose is a general-purpose agent for coding, research, writing, automation, and data analysis.",
+  "src": "goose",
+  "url": "https://raw.githubusercontent.com/block/goose/main/README.md"
+ },
+ {
+  "claim": "goose 通过 MCP 连工具和数据",
+  "quote": "Connect tools and data through the [Model Context Protocol (MCP)]",
+  "src": "goose",
+  "url": "https://raw.githubusercontent.com/block/goose/main/README.md"
+ },
+ {
+  "claim": "goose 归属 Linux Foundation 的 AAIF",
+  "quote": "goose is part of the [Agentic AI Foundation (AAIF)](https://aaif.io/) at the Linux Foundation.",
+  "src": "goose",
+  "url": "https://raw.githubusercontent.com/block/goose/main/README.md"
+ },
+ {
+  "claim": "OpenCode 是开源 AI 编程智能体",
+  "quote": "The open source AI coding agent.",
+  "src": "opencode",
+  "url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/README.md"
+ },
+ {
+  "claim": "OpenCode 桌面应用为 Beta",
+  "quote": "### Desktop App (BETA)\n\nOpenCode is also available as a desktop application.",
+  "src": "opencode",
+  "url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/README.md"
+ },
+ {
+  "claim": "plan 角色默认拒绝改文件，跑命令前询问",
+  "quote": "Denies file edits by default\n  - Asks permission before running bash commands",
+  "src": "opencode",
+  "url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/README.md"
+ },
+ {
+  "claim": "截至 2026 年 12 月 29 日 OpenClaw 星数 397,000",
+  "quote": "\"stargazers_count\": 397000,",
+  "src": "gh-openclaw",
+  "url": "https://api.github.com/repos/openclaw/openclaw"
+ },
+ {
+  "claim": "Hermes Agent 星数 276,985",
+  "quote": "\"stargazers_count\": 276985,",
+  "src": "gh-hermes",
+  "url": "https://api.github.com/repos/NousResearch/hermes-agent"
+ },
+ {
+  "claim": "Hermes 接口未识别许可证类型",
+  "quote": "\"spdx_id\": \"NOASSERTION\",",
+  "src": "gh-hermes",
+  "url": "https://api.github.com/repos/NousResearch/hermes-agent"
+ },
+ {
+  "claim": "goose 星数 58,332",
+  "quote": "\"stargazers_count\": 58332,",
+  "src": "gh-goose",
+  "url": "https://api.github.com/repos/block/goose"
+ },
+ {
+  "claim": "goose 仓库为 aaif-goose/goose",
+  "quote": "\"full_name\": \"aaif-goose/goose\",",
+  "src": "gh-goose",
+  "url": "https://api.github.com/repos/block/goose"
+ },
+ {
+  "claim": "goose 许可证 Apache 2.0",
+  "quote": "\"spdx_id\": \"Apache-2.0\",",
+  "src": "gh-goose",
+  "url": "https://api.github.com/repos/block/goose"
+ },
+ {
+  "claim": "OpenCode 星数 237,282",
+  "quote": "\"stargazers_count\": 237282,",
+  "src": "gh-opencode",
+  "url": "https://api.github.com/repos/anomalyco/opencode"
+ },
+ {
+  "claim": "OpenCode 许可证 MIT",
+  "quote": "\"name\": \"MIT License\",\n    \"spdx_id\": \"MIT\",",
+  "src": "gh-opencode",
+  "url": "https://api.github.com/repos/anomalyco/opencode"
+ }
+]

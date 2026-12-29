@@ -3047,6 +3047,10 @@
       "slug": "ai-for-science-guide"
     },
     {
+      "type": "book",
+      "slug": "open-models-guide"
+    },
+    {
       "type": "chapter",
       "book": "n8n-guide",
       "slug": "00-research-notes"
@@ -4180,6 +4184,36 @@
       "type": "chapter",
       "book": "realtime-multimodal-guide",
       "slug": "07-ai-music-generation"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "01-how-to-choose-open-models"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "02-open-model-licenses"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "03-run-models-locally"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "04-open-model-families"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "05-personal-agents-open-source"
+    },
+    {
+      "type": "chapter",
+      "book": "open-models-guide",
+      "slug": "06-decision-models"
     },
     {
       "type": "story",
