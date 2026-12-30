@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-30",
+  "school": "uq",
+  "summary": {
+    "hookMain": "昆士兰大学 UQ",
+    "hookSub": "假期待办 两件事",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "暑期学期 1 月 4 日前退课不记学术处罚，学费照算。",
+      "国际生 2 月 19 日前注册，2 月 22 日开课。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "暑期退课",
+        "data": "1 月 4 日"
+      },
+      {
+        "num": "02",
+        "title": "S1 日期",
+        "data": "2 月 19 日"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "课程",
+      "h2Main": "暑期学期：1 月 4 日是免学术处罚退课截止日",
+      "h2Sub": "学费责任仍然保留",
+      "h2Highlight": "1 月 4 日",
+      "lead": "UQ 校历：1 月 4 日复课，同一天是暑期学期免学术处罚退课或取消注册的截止日。",
+      "bullets": [
+        {
+          "k": "复课",
+          "v": "2027-01-04"
+        },
+        {
+          "k": "免学术处罚退课",
+          "v": "1 月 4 日截止"
+        },
+        {
+          "k": "学费",
+          "v": "仍需承担"
+        }
+      ],
+      "sourceQuote": "4 Jan – Last date to withdraw from courses or cancel your enrolment without academic penalty (financial liability remains)",
+      "sourceUrl": "https://about.uq.edu.au/academic-calendar",
+      "source": "UQ Academic calendar · 2026-12-30 查阅"
+    },
+    {
+      "idx": "02",
+      "category": "招生与注册",
+      "h2Main": "2027 S1：国际生 2 月 19 日前完成注册",
+      "h2Sub": "2 月 15 日起迎新周，2 月 22 日开课",
+      "h2Highlight": "2 月 19 日",
+      "lead": "UQ 2027 校历：2 月 15–19 日迎新周，2 月 19 日国际生注册截止，2 月 22 日开课。",
+      "bullets": [
+        {
+          "k": "迎新周",
+          "v": "2 月 15–19 日"
+        },
+        {
+          "k": "国际生注册截止",
+          "v": "2 月 19 日"
+        },
+        {
+          "k": "开课",
+          "v": "2 月 22 日"
+        }
+      ],
+      "sourceQuote": "19 Feb – Due date to enrol – international students",
+      "sourceUrl": "https://about.uq.edu.au/academic-calendar",
+      "source": "UQ Academic calendar · 2026-12-30 查阅"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "暑期退课",
+        "body": "暑期学期 1 月 4 日前退课不记学术处罚，学费照算。"
+      },
+      {
+        "n": "02",
+        "title": "S1 日期",
+        "body": "国际生 2 月 19 日前注册，2 月 22 日开课。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/30"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UQ 假期两件事",
+      "body": "昆士兰大学官网两条，假期里值得花两分钟核一下：暑期退课、S1 日期。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UQ 暑课 1 月 4 日",
+      "body": "在读 UQ 暑期学期的同学：1 月 4 日复课，也是退课不记学术处罚的截止日。\n\n注意学费照算。纠结要不要硬撑的话，这几天想清楚。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "UQ 明年 S1 时间点",
+      "body": "UQ 2027 S1：1 月 11 日开放课表偏好，2 月 19 日前国际生完成注册，2 月 22 日开课。\n\n学费 3 月 5 日到期。我会现在就设提醒。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "UQ 日期与动作",
+      "body": "· 暑期学期 1 月 4 日前退课不记学术处罚，学费照算。\n· 国际生 2 月 19 日前注册，2 月 22 日开课。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "你卡在哪一步",
+      "body": "读 UQ 的同学，这两条里哪条和你有关？评论区扣 1 或 2。",
+      "tags": "#昆士兰大学 #UQ #布里斯班留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UQ 假期待办：暑期退课与S1 日期",
+    "lead": "昆士兰大学官网两条：暑期学期 1 月 4 日退课节点、2027 S1 开学日期。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "暑期学期 1 月 4 日前退课不记学术处罚，学费照算。",
+        "国际生 2 月 19 日前注册，2 月 22 日开课。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 暑期学期：1 月 4 日是免学术处罚退课截止日",
+        "paragraphs": [
+          "正在读 UQ 暑期学期的同学注意：1 月 4 日复课，同时也是退课或取消注册而不记学术处罚的截止日。",
+          "官网括号里写明学费责任保留，也就是退了课钱照算。",
+          "同一页列出 2 月 5 日是 mySI-net 退课的截止日（有学术处罚和学费责任），2 月 13 日暑期学期结束。持学生签证的同学退课前先确认学习量要求。",
+          "官网原文：4 Jan – Last date to withdraw from courses or cancel your enrolment without academic penalty (financial liability remains)"
+        ],
+        "sourceHtml": "UQ Academic calendar · 2026-12-30 查阅 · <a href=\"https://about.uq.edu.au/academic-calendar\">查看原文</a>"
+      },
+      {
+        "h2": "02 2027 S1：国际生 2 月 19 日前完成注册",
+        "paragraphs": [
+          "2027 年 Semester 1 的几个日期：1 月 11 日 12 点 My Timetable 开放偏好选择，2 月 1 日 12 点发布个人课表并开放调整。",
+          "国际生注册截止是 2 月 19 日，2 月 15 至 19 日是迎新周，2 月 22 日开课。",
+          "学费缴纳截止是 3 月 5 日，census date 是 3 月 31 日。建议把这几个日期直接加进手机日历。",
+          "官网原文：19 Feb – Due date to enrol – international students"
+        ],
+        "sourceHtml": "UQ Academic calendar · 2026-12-30 查阅 · <a href=\"https://about.uq.edu.au/academic-calendar\">查看原文</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网信息整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "昆士兰大学假期待办两条📌\n\n1. 暑期学期 1 月 4 日前退课不记学术处罚，学费照算。\n2. 国际生 2 月 19 日前注册，2 月 22 日开课。\n\n都是对着官网核过的，适用人群看清楚。有在读的同学吗？",
+        "tags": [
+          "#昆士兰大学",
+          "#UQ",
+          "#布里斯班留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

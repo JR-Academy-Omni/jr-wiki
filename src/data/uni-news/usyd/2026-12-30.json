@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-30",
+  "school": "usyd",
+  "summary": {
+    "hookMain": "悉尼大学 USYD",
+    "hookSub": "假期待办 两件事",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "Opal 优惠资格报送有误，受影响的卡会被停用。",
+      "领政府补助的学生，学籍变动 14 天内要告知政府。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "交通优惠",
+        "data": "资格被报错"
+      },
+      {
+        "num": "02",
+        "title": "学生补助",
+        "data": "14 天内"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "校园服务",
+      "h2Main": "Opal 学生优惠：部分学生资格被报错",
+      "h2Sub": "收到学校或 Opal 邮件的同学要核对",
+      "h2Highlight": "资格被报错",
+      "lead": "悉尼大学学生公告：学校发现向交通部门报送时，把部分不符合条件的学生报成了符合。",
+      "bullets": [
+        {
+          "k": "问题",
+          "v": "部分学生资格报错"
+        },
+        {
+          "k": "后果",
+          "v": "当前优惠卡会被停用"
+        },
+        {
+          "k": "通知方式",
+          "v": "学校与 Opal 邮件"
+        }
+      ],
+      "sourceQuote": "Unfortunately, we recently identified that we reported some students as being eligible for Transport for NSW’s concession entitlement when they are not.",
+      "sourceUrl": "https://www.sydney.edu.au/students/news/announcements/transport-concession-error.html",
+      "source": "USYD 学生公告 · 2026-12-30 查阅"
+    },
+    {
+      "idx": "02",
+      "category": "学籍与补助",
+      "h2Main": "领政府学生补助：学籍变动要及时报",
+      "h2Sub": "退课、休学、换专业、改学习量都算",
+      "h2Highlight": "14 天内",
+      "lead": "悉尼大学学生公告提醒：领 Youth Allowance、Austudy、ABSTUDY 等补助的学生，学籍变动要在 14 天内告知政府。",
+      "bullets": [
+        {
+          "k": "适用",
+          "v": "领政府学生补助的学生"
+        },
+        {
+          "k": "时限",
+          "v": "变动后 14 天内"
+        },
+        {
+          "k": "风险",
+          "v": "多领款项需退回"
+        }
+      ],
+      "sourceQuote": "It’s also important you tell the Government about your changes to your enrolment within 14 days of the change.",
+      "sourceUrl": "https://www.sydney.edu.au/students/news/announcements/government-student-payments.html",
+      "source": "USYD 学生公告 · 2026-12-30 查阅"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "交通优惠",
+        "body": "Opal 优惠资格报送有误，受影响的卡会被停用。"
+      },
+      {
+        "n": "02",
+        "title": "学生补助",
+        "body": "领政府补助的学生，学籍变动 14 天内要告知政府。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/30"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "USYD 假期两件事",
+      "body": "悉尼大学官网两条，假期里值得花两分钟核一下：交通优惠、学生补助。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "Opal 学生卡要查一下",
+      "body": "悉大学生公告：学校报送数据出错，部分不符合条件的同学被显示成可以用优惠票。\n\n受影响的卡会被停用，学校和 Opal 会发邮件。假期里邮件别漏看。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "领补助的同学看这里",
+      "body": "领 Youth Allowance、Austudy 这类政府补助的同学：休学、退课、换专业、改学习量，都要在 14 天内告诉政府。\n\n晚了可能多领，之后要退。多数留学生用不到这条。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "USYD 日期与动作",
+      "body": "· Opal 优惠资格报送有误，受影响的卡会被停用。\n· 领政府补助的学生，学籍变动 14 天内要告知政府。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "你卡在哪一步",
+      "body": "读 USYD 的同学，这两条里哪条和你有关？评论区扣 1 或 2。",
+      "tags": "#悉尼大学 #USYD #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "USYD 假期待办：交通优惠与学生补助",
+    "lead": "悉尼大学官网两条：Opal 学生优惠报送错误、政府学生补助信息变更。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "Opal 优惠资格报送有误，受影响的卡会被停用。",
+        "领政府补助的学生，学籍变动 14 天内要告知政府。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 Opal 学生优惠：部分学生资格被报错",
+        "paragraphs": [
+          "悉尼大学在学生公告里说明：学校报送给 Transport for NSW 的数据有误，部分不符合条件的学生被显示为可以享受交通优惠，Student Portal 里的显示也跟着错了。",
+          "学校表示已修正报送问题，并用邮件联系受影响的学生。受影响的话，当前的 Concession Opal 卡会被停用；卡内余额转移步骤可在 Transport for NSW 网站查。",
+          "没收到相关邮件的同学，可以顺手核对一下自己的邮箱和垃圾箱。资格规则由 Transport for NSW 决定。",
+          "官网原文：Unfortunately, we recently identified that we reported some students as being eligible for Transport for NSW’s concession entitlement when they are not."
+        ],
+        "sourceHtml": "USYD 学生公告 · 2026-12-30 查阅 · <a href=\"https://www.sydney.edu.au/students/news/announcements/transport-concession-error.html\">查看原文</a>"
+      },
+      {
+        "h2": "02 领政府学生补助：学籍变动要及时报",
+        "paragraphs": [
+          "这条针对正在领澳洲政府学生补助的同学（如 Youth Allowance、Austudy、ABSTUDY）。多数持学生签证的留学生不在这类补助范围内，本地生和 PR 同学请留意。",
+          "公告列出的变动包括：休学、退读课程、退掉单元、换专业、改学习量、奖学金金额变化。",
+          "变动后 14 天内要告知政府，否则可能多领并需要退回。在 Sydney Student 里的修改也尽量早做，截止时间常常是 census date。",
+          "官网原文：It’s also important you tell the Government about your changes to your enrolment within 14 days of the change."
+        ],
+        "sourceHtml": "USYD 学生公告 · 2026-12-30 查阅 · <a href=\"https://www.sydney.edu.au/students/news/announcements/government-student-payments.html\">查看原文</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网信息整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "悉尼大学假期待办两条📌\n\n1. Opal 优惠资格报送有误，受影响的卡会被停用。\n2. 领政府补助的学生，学籍变动 14 天内要告知政府。\n\n都是对着官网核过的，适用人群看清楚。有在读的同学吗？",
+        "tags": [
+          "#悉尼大学",
+          "#USYD",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}

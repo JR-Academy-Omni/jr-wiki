@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-30",
+  "school": "unsw",
+  "summary": {
+    "hookMain": "新南威尔士大学 UNSW",
+    "hookSub": "假期待办 两件事",
+    "hookSubHighlight": "两",
+    "subLines": [
+      "2027 T2 国际生奖学金申请 2 月 26 日截止。",
+      "本地身份本科新生 1 月 8 日前提交。"
+    ],
+    "previewCards": [
+      {
+        "num": "01",
+        "title": "T2 奖学金",
+        "data": "2 月 26 日截止"
+      },
+      {
+        "num": "02",
+        "title": "Equity 轮次",
+        "data": "1 月 8 日"
+      }
+    ]
+  },
+  "news": [
+    {
+      "idx": "01",
+      "category": "奖学金",
+      "h2Main": "2027 T2 国际生奖学金开放申请",
+      "h2Sub": "本科与授课型研究生，2027 年 T2 入学",
+      "h2Highlight": "2 月 26 日截止",
+      "lead": "UNSW 奖学金页面：申请编号 PUCA1029，2026 年 12 月 1 日开放，2027 年 2 月 26 日 23:59 截止。",
+      "bullets": [
+        {
+          "k": "编号",
+          "v": "PUCA1029"
+        },
+        {
+          "k": "开放",
+          "v": "2026-12-01"
+        },
+        {
+          "k": "截止",
+          "v": "2027-02-26 23:59"
+        }
+      ],
+      "sourceQuote": "Please note this application will open on Tuesday, 01 December 2026 and close at AEST 11:59PM on Friday, 26 February 2027.",
+      "sourceUrl": "https://www.scholarships.unsw.edu.au/scholarships/id/2017/7431",
+      "source": "UNSW Scholarships · 2026-12-30 查阅"
+    },
+    {
+      "idx": "02",
+      "category": "奖学金",
+      "h2Main": "Equity 奖学金 1 月第二轮：1 月 8 日截止",
+      "h2Sub": "限澳洲公民、PR 和新西兰公民",
+      "h2Highlight": "1 月 8 日",
+      "lead": "UNSW 2027 Equity 奖学金时间表：新入学本科生 1 月第二轮申请 1 月 8 日截止，1 月 22 日发 offer。",
+      "bullets": [
+        {
+          "k": "身份",
+          "v": "澳洲公民 / PR / 新西兰公民"
+        },
+        {
+          "k": "申请截止",
+          "v": "2027-01-08"
+        },
+        {
+          "k": "发放通知",
+          "v": "2027-01-22"
+        }
+      ],
+      "sourceQuote": "January Round 2 Commencing undergraduate students ES: 8 Jan 2027 22 Jan 2027",
+      "sourceUrl": "https://www.scholarships.unsw.edu.au/scholarships/id/2000",
+      "source": "UNSW Scholarships · 2026-12-30 查阅"
+    }
+  ],
+  "quickview": {
+    "titleMain": "今日速览",
+    "titleHighlight": "一眼看完",
+    "sub": "官网两条 · 对照原文整理",
+    "items": [
+      {
+        "n": "01",
+        "title": "T2 奖学金",
+        "body": "2027 T2 国际生奖学金申请 2 月 26 日截止。"
+      },
+      {
+        "n": "02",
+        "title": "Equity 轮次",
+        "body": "本地身份本科新生 1 月 8 日前提交。"
+      }
+    ],
+    "cta": {
+      "big": "关注每日大学日报",
+      "sub": "澳洲大学资讯 · 每天 3 校",
+      "badge": "12/30"
+    }
+  },
+  "xhsCopy": {
+    "p1": {
+      "title": "UNSW 假期两件事",
+      "body": "新南威尔士大学官网两条，假期里值得花两分钟核一下：T2 奖学金、Equity 轮次。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p2": {
+      "title": "UNSW T2 奖学金开了",
+      "body": "打算 2027 年 T2 入学 UNSW 的同学：国际生奖学金申请编号 PUCA1029，2027 年 2 月 26 日 23:59 截止。\n\n不同奖项条件不一样，我会先对着官网列表过一遍再填。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p3": {
+      "title": "PR 同学看 1 月 8 日",
+      "body": "有澳洲 PR 或公民身份、准备读 UNSW 本科的新生：Equity 奖学金 1 月第二轮 1 月 8 日截止。\n\n持学生签证的同学不适用。符合条件也要竞争评选。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p4": {
+      "title": "UNSW 日期与动作",
+      "body": "· 2027 T2 国际生奖学金申请 2 月 26 日截止。\n· 本地身份本科新生 1 月 8 日前提交。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    },
+    "p5": {
+      "title": "你卡在哪一步",
+      "body": "读 UNSW 的同学，这两条里哪条和你有关？评论区扣 1 或 2。",
+      "tags": "#新南威尔士大学 #UNSW #悉尼留学 #澳洲留学 #澳洲大学"
+    }
+  },
+  "mp": {
+    "title": "UNSW 假期待办：T2 奖学金与Equity 轮次",
+    "lead": "新南威尔士大学官网两条：2027 T2 国际生奖学金开放申请、Equity 奖学金 1 月轮次。",
+    "quickview": {
+      "title": "两条速览",
+      "items": [
+        "2027 T2 国际生奖学金申请 2 月 26 日截止。",
+        "本地身份本科新生 1 月 8 日前提交。"
+      ]
+    },
+    "meta": {
+      "readTime": "3 分钟"
+    },
+    "newsBodies": [
+      {
+        "h2": "01 2027 T2 国际生奖学金开放申请",
+        "paragraphs": [
+          "计划 2027 年 T2 入读 UNSW 本科或授课型硕士的国际生，可以在 Scholarship Application Online 提交 PUCA1029 申请。页面写明截止时间为 2027 年 2 月 26 日 23:59（官网标注 AEST）。",
+          "页面列出的奖项里，Australia’s Global University Award 金额为 10,000 澳元、为期 1 年，款项抵扣首年第二个学期的学费，要求全日制到校就读的国际生。",
+          "提交申请代表可能被纳入评选，不代表一定获得。各奖项的条件不同，申请前对照官网逐项看。研究型硕士和博士走 Graduate Research School。",
+          "官网原文：Please note this application will open on Tuesday, 01 December 2026 and close at AEST 11:59PM on Friday, 26 February 2027."
+        ],
+        "sourceHtml": "UNSW Scholarships · 2026-12-30 查阅 · <a href=\"https://www.scholarships.unsw.edu.au/scholarships/id/2017/7431\">查看原文</a>"
+      },
+      {
+        "h2": "02 Equity 奖学金 1 月第二轮：1 月 8 日截止",
+        "paragraphs": [
+          "这个项目面向经济或教育条件处于不利情况的学生，居留身份限澳洲公民、澳洲 PR 和新西兰公民。持学生签证的国际生不在范围内。",
+          "时间表里，新入学本科生 January Round 2 的 Equity Scholarships 申请截止是 2027 年 1 月 8 日，offer 通知日期是 1 月 22 日。",
+          "官网说明符合条件不保证获得，按竞争评审发放。offer 会陆续发到 2027 年 3 月。",
+          "官网原文：January Round 2 Commencing undergraduate students ES: 8 Jan 2027 22 Jan 2027"
+        ],
+        "sourceHtml": "UNSW Scholarships · 2026-12-30 查阅 · <a href=\"https://www.scholarships.unsw.edu.au/scholarships/id/2000\">查看原文</a>"
+      }
+    ],
+    "cta": {
+      "big": "每日澳洲大学资讯",
+      "sub": "每天 3 校 · 官网信息整理"
+    }
+  },
+  "drafts": {
+    "sections": [
+      {
+        "heading": "草稿 A · 合集（主推）",
+        "body": "新南威尔士大学假期待办两条📌\n\n1. 2027 T2 国际生奖学金申请 2 月 26 日截止。\n2. 本地身份本科新生 1 月 8 日前提交。\n\n都是对着官网核过的，适用人群看清楚。有在读的同学吗？",
+        "tags": [
+          "#新南威尔士大学",
+          "#UNSW",
+          "#悉尼留学",
+          "#澳洲留学",
+          "#澳洲大学"
+        ]
+      }
+    ],
+    "sensitivityScan": [
+      {
+        "category": "绝对化",
+        "rule": "最 / 第一 / 唯一 / 100% / 首个",
+        "result": "未检出"
+      },
+      {
+        "category": "教育承诺",
+        "rule": "包过 / 保录取 / 稳上 / 必中",
+        "result": "未检出"
+      },
+      {
+        "category": "引流",
+        "rule": "加V / VX / 薇信 / 私信领取 / 关注公众号",
+        "result": "未检出"
+      },
+      {
+        "category": "封号红线",
+        "rule": "品牌名 / 域名 / 二维码",
+        "result": "未检出"
+      },
+      {
+        "category": "AI 味",
+        "rule": "首先 / 值得注意的是 / 综上所述 / 此外 / 作为一个",
+        "result": "未检出"
+      },
+      {
+        "category": "医疗化妆品",
+        "rule": "治疗 / 速效 / 纯天然",
+        "result": "未检出"
+      },
+      {
+        "category": "政治金融",
+        "rule": "保本 / 稳赚 / 年化 / 荐股",
+        "result": "未检出"
+      }
+    ]
+  }
+}
