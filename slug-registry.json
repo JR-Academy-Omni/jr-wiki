@@ -1,5 +1,5 @@
 {
-  "lockedAt": "2026-12-22T23:35:28.533Z",
+  "lockedAt": "2027-01-01T23:35:08.218Z",
   "version": 1,
   "slugs": [
     {
@@ -601,6 +601,14 @@
     {
       "type": "article",
       "slug": "ai-daily-2026-12-25"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-26"
+    },
+    {
+      "type": "article",
+      "slug": "ai-daily-2026-12-27"
     },
     {
       "type": "article",
@@ -1393,6 +1401,38 @@
     {
       "type": "article",
       "slug": "it-daily-2026-12-23"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-24"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-25"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-26"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-27"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-28"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-29"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2026-12-30"
+    },
+    {
+      "type": "article",
+      "slug": "it-daily-2027-01-02"
     },
     {
       "type": "article",
@@ -2936,7 +2976,43 @@
     },
     {
       "type": "book",
+      "slug": "agent-protocols-guide"
+    },
+    {
+      "type": "book",
+      "slug": "agent-security-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-at-work-guide"
+    },
+    {
+      "type": "book",
       "slug": "ai-engineer"
+    },
+    {
+      "type": "book",
+      "slug": "ai-evals-safety-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-for-science-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-in-daily-life"
+    },
+    {
+      "type": "book",
+      "slug": "ai-infrastructure-guide"
+    },
+    {
+      "type": "book",
+      "slug": "ai-rules-for-developers"
+    },
+    {
+      "type": "book",
+      "slug": "ai-search-guide"
     },
     {
       "type": "book",
@@ -2973,6 +3049,10 @@
     {
       "type": "book",
       "slug": "dify-guide"
+    },
+    {
+      "type": "book",
+      "slug": "embodied-ai-guide"
     },
     {
       "type": "book",
@@ -3020,11 +3100,19 @@
     },
     {
       "type": "book",
+      "slug": "open-models-guide"
+    },
+    {
+      "type": "book",
       "slug": "openhands-guide"
     },
     {
       "type": "book",
       "slug": "prompt-engineering"
+    },
+    {
+      "type": "book",
+      "slug": "realtime-multimodal-guide"
     },
     {
       "type": "book",
@@ -3047,51 +3135,109 @@
       "slug": "windsurf-guide"
     },
     {
-      "type": "book",
-      "slug": "agent-protocols-guide"
-    },
-    {
-      "type": "book",
-      "slug": "agent-security-guide"
-    },
-    {
-      "type": "book",
-      "slug": "realtime-multimodal-guide"
-    },
-    {
-      "type": "book",
-      "slug": "embodied-ai-guide"
-    },
-    {
-      "type": "book",
-      "slug": "ai-for-science-guide"
-    },
-    {
-      "type": "book",
-      "slug": "open-models-guide"
-    },
-    {
-      "type": "book",
-      "slug": "ai-rules-for-developers"
-    },
-    {
-      "type": "book",
-      "slug": "ai-search-guide"
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "01-agent-protocols-map"
     },
     {
       "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "00-research-notes"
+      "book": "agent-protocols-guide",
+      "slug": "02-mcp-spec-changes"
     },
     {
       "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "01-getting-started"
+      "book": "agent-protocols-guide",
+      "slug": "03-mcp-apps"
     },
     {
       "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "01-quick-start"
+      "book": "agent-protocols-guide",
+      "slug": "04-a2a-protocol"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "05-ag-ui-and-a2ui"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "06-webmcp"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "07-agent-identity-authorization"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "08-agent-payments"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-protocols-guide",
+      "slug": "09-agent-ready-website"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "01-agent-security-map"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "02-malicious-skills-supply-chain"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "03-coding-agent-config-worms"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "04-sandbox-escape"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "05-agent-monitoring-and-overreach"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "06-reward-hacking"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "07-defend-agentic-attacks"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "08-post-quantum-migration"
+    },
+    {
+      "type": "chapter",
+      "book": "agent-security-guide",
+      "slug": "09-private-ai-inference"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-at-work-guide",
+      "slug": "01-ai-and-entry-level-jobs"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-at-work-guide",
+      "slug": "02-ai-resume-screening"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-at-work-guide",
+      "slug": "03-ai-firing-rules"
     },
     {
       "type": "chapter",
@@ -3100,388 +3246,8 @@
     },
     {
       "type": "chapter",
-      "book": "aider-guide",
-      "slug": "01-what-is-aider"
-    },
-    {
-      "type": "chapter",
-      "book": "bolt-new-guide",
-      "slug": "01-what-is-bolt-new"
-    },
-    {
-      "type": "chapter",
-      "book": "cline-guide",
-      "slug": "01-what-is-cline"
-    },
-    {
-      "type": "chapter",
-      "book": "continue-guide",
-      "slug": "01-what-is-continue"
-    },
-    {
-      "type": "chapter",
-      "book": "coze-guide",
-      "slug": "01-what-is-coze"
-    },
-    {
-      "type": "chapter",
-      "book": "crewai-guide",
-      "slug": "01-what-is-crewai"
-    },
-    {
-      "type": "chapter",
-      "book": "cursor-guide",
-      "slug": "01-what-is-cursor"
-    },
-    {
-      "type": "chapter",
-      "book": "dify-guide",
-      "slug": "01-what-is-dify"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "01-what-is-gamma"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "01-what-is-github-copilot"
-    },
-    {
-      "type": "chapter",
-      "book": "jules-guide",
-      "slug": "01-what-is-jules"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "01-what-is-kiro"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "01-what-is-lovable"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "01-what-is-manus"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "01-what-is-n8n"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "01-what-is-n8n"
-    },
-    {
-      "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "01-what-is-notebooklm"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "01-what-is-openhands"
-    },
-    {
-      "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "01-what-is-prompt"
-    },
-    {
-      "type": "chapter",
-      "book": "replit-agent-guide",
-      "slug": "01-what-is-replit-agent"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "01-what-is-trae"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "01-what-is-v0"
-    },
-    {
-      "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "01-what-is-vercel-ai-sdk"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "01-what-is-windsurf"
-    },
-    {
-      "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "02-basic-techniques"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "02-five-killer-workflows"
-    },
-    {
-      "type": "chapter",
-      "book": "aider-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "bolt-new-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "cline-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "continue-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "coze-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "crewai-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "cursor-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "dify-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "jules-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "replit-agent-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "02-getting-started"
-    },
-    {
-      "type": "chapter",
       "book": "ai-engineer",
       "slug": "02-llm-fundamentals"
-    },
-    {
-      "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "02-membership-tiers"
-    },
-    {
-      "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "02-multi-file-editing"
-    },
-    {
-      "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "03-advanced-patterns"
-    },
-    {
-      "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "03-cert-master"
-    },
-    {
-      "type": "chapter",
-      "book": "aider-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "bolt-new-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "cline-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "continue-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "coze-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "crewai-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "cursor-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "dify-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "jules-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "replit-agent-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "03-core-features"
-    },
-    {
-      "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "03-git-workflow"
     },
     {
       "type": "chapter",
@@ -3490,153 +3256,8 @@
     },
     {
       "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "03-self-hosting-deployment"
-    },
-    {
-      "type": "chapter",
-      "book": "aider-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "bolt-new-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "cline-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "continue-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "coze-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "crewai-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "cursor-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "dify-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "jules-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "replit-agent-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "04-advanced-tips"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "04-ai-agent"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "04-ai-agent-advanced"
-    },
-    {
-      "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "04-hooks-automation"
-    },
-    {
-      "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "04-job-hunter"
-    },
-    {
-      "type": "chapter",
       "book": "ai-engineer",
       "slug": "04-rag-systems"
-    },
-    {
-      "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "04-real-world-templates"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "05-advanced-tips"
     },
     {
       "type": "chapter",
@@ -3645,8 +3266,173 @@
     },
     {
       "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "05-common-mistakes"
+      "book": "ai-engineer",
+      "slug": "06-fine-tuning-evaluation"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-engineer",
+      "slug": "07-production-deployment"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-engineer",
+      "slug": "08-career-path"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "01-how-to-read-system-card"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "02-ai-risk-levels"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "03-metr-time-horizon"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "04-llm-hallucination-tests"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "05-ai-interpretability"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "06-model-constitution-and-spec"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-evals-safety-guide",
+      "slug": "07-ai-sandbagging"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "01-ai-math-proofs-and-lean"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "02-ai-scientist"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "03-self-driving-labs"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-for-science-guide",
+      "slug": "04-ai-coding-for-research"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-in-daily-life",
+      "slug": "01-ai-glasses"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-in-daily-life",
+      "slug": "02-ai-companion-chat"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-in-daily-life",
+      "slug": "03-ai-toys"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-infrastructure-guide",
+      "slug": "01-gpu-tpu-trainium"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-infrastructure-guide",
+      "slug": "02-hbm-memory"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-infrastructure-guide",
+      "slug": "03-pytorch-on-tpu-trainium"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "01-eu-ai-act"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "02-china-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "03-australia-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "04-us-ai-rules"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "05-copyright-and-training-data"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-rules-for-developers",
+      "slug": "06-ai-content-labels"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "01-how-ai-search-cites-websites"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "02-search-console-ai-data"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "03-llms-txt"
+    },
+    {
+      "type": "chapter",
+      "book": "ai-search-guide",
+      "slug": "04-ai-crawler-control"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "01-what-is-aider"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
@@ -3655,13 +3441,148 @@
     },
     {
       "type": "chapter",
+      "book": "aider-guide",
+      "slug": "06-watch-mode"
+    },
+    {
+      "type": "chapter",
+      "book": "aider-guide",
+      "slug": "07-auto-lint-test"
+    },
+    {
+      "type": "chapter",
+      "book": "bolt-new-guide",
+      "slug": "01-what-is-bolt-new"
+    },
+    {
+      "type": "chapter",
+      "book": "bolt-new-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "bolt-new-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "bolt-new-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
       "book": "bolt-new-guide",
       "slug": "05-faq"
     },
     {
       "type": "chapter",
+      "book": "bolt-new-guide",
+      "slug": "06-fullstack-deploy"
+    },
+    {
+      "type": "chapter",
+      "book": "bolt-new-guide",
+      "slug": "07-team-collaboration"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "01-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "02-multi-file-editing"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "03-git-workflow"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "04-hooks-automation"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "05-mcp-servers"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "06-debugging-techniques"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "07-claude-md-best-practices"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "08-parallel-dev-worktree"
+    },
+    {
+      "type": "chapter",
+      "book": "claude-code-guide",
+      "slug": "09-subagent-design"
+    },
+    {
+      "type": "chapter",
+      "book": "cline-guide",
+      "slug": "01-what-is-cline"
+    },
+    {
+      "type": "chapter",
+      "book": "cline-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "cline-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "cline-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
       "book": "cline-guide",
       "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "cline-guide",
+      "slug": "06-cli-and-automation"
+    },
+    {
+      "type": "chapter",
+      "book": "cline-guide",
+      "slug": "07-local-models-and-kanban"
+    },
+    {
+      "type": "chapter",
+      "book": "continue-guide",
+      "slug": "01-what-is-continue"
+    },
+    {
+      "type": "chapter",
+      "book": "continue-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "continue-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "continue-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
@@ -3671,207 +3592,52 @@
     {
       "type": "chapter",
       "book": "coze-guide",
+      "slug": "01-what-is-coze"
+    },
+    {
+      "type": "chapter",
+      "book": "coze-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "coze-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "coze-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "coze-guide",
       "slug": "05-faq"
     },
     {
       "type": "chapter",
       "book": "crewai-guide",
+      "slug": "01-what-is-crewai"
+    },
+    {
+      "type": "chapter",
+      "book": "crewai-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "crewai-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "crewai-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "crewai-guide",
       "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "cursor-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "dify-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "jules-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "replit-agent-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "05-faq"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "05-mcp-integration"
-    },
-    {
-      "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "05-mcp-servers"
-    },
-    {
-      "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "05-uni-mate"
-    },
-    {
-      "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "06-audio-overview-deep"
-    },
-    {
-      "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "06-bootcamps"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "06-cascade-debugging"
-    },
-    {
-      "type": "chapter",
-      "book": "cline-guide",
-      "slug": "06-cli-and-automation"
-    },
-    {
-      "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "06-debugging-techniques"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-guide",
-      "slug": "06-error-handling-monitoring"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-engineer",
-      "slug": "06-fine-tuning-evaluation"
-    },
-    {
-      "type": "chapter",
-      "book": "bolt-new-guide",
-      "slug": "06-fullstack-deploy"
-    },
-    {
-      "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "06-http-request-api"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "06-manus-2-new-architecture"
-    },
-    {
-      "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "06-mcp-integration"
-    },
-    {
-      "type": "chapter",
-      "book": "cursor-guide",
-      "slug": "06-mcp-servers"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "06-multi-model-guide"
-    },
-    {
-      "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "06-multimodal-prompting"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "06-planning-mode"
-    },
-    {
-      "type": "chapter",
-      "book": "dify-guide",
-      "slug": "06-rag-knowledge-base"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "06-real-project-workflow"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "06-supabase-fullstack"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "06-supabase-integration"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "06-template-customization"
     },
     {
       "type": "chapter",
@@ -3880,98 +3646,43 @@
     },
     {
       "type": "chapter",
-      "book": "aider-guide",
-      "slug": "06-watch-mode"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "06-workflows"
-    },
-    {
-      "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "07-account-billing"
-    },
-    {
-      "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "07-agentic-prompt-design"
-    },
-    {
-      "type": "chapter",
-      "book": "github-copilot-guide",
-      "slug": "07-ai-code-review"
-    },
-    {
-      "type": "chapter",
-      "book": "aider-guide",
-      "slug": "07-auto-lint-test"
-    },
-    {
-      "type": "chapter",
-      "book": "openhands-guide",
-      "slug": "07-automations-cost-tracking"
-    },
-    {
-      "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "07-claude-md-best-practices"
-    },
-    {
-      "type": "chapter",
-      "book": "lovable-guide",
-      "slug": "07-deploy-production"
-    },
-    {
-      "type": "chapter",
-      "book": "gamma-guide",
-      "slug": "07-export-workflows"
-    },
-    {
-      "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "07-git-integration"
-    },
-    {
-      "type": "chapter",
-      "book": "kiro-guide",
-      "slug": "07-kiro-web-and-crew"
-    },
-    {
-      "type": "chapter",
-      "book": "cline-guide",
-      "slug": "07-local-models-and-kanban"
-    },
-    {
-      "type": "chapter",
-      "book": "manus-guide",
-      "slug": "07-mcp-connectors-integrations"
-    },
-    {
-      "type": "chapter",
-      "book": "trae-guide",
-      "slug": "07-pitfalls-and-2026-updates"
-    },
-    {
-      "type": "chapter",
-      "book": "v0-guide",
-      "slug": "07-platform-api"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-engineer",
-      "slug": "07-production-deployment"
-    },
-    {
-      "type": "chapter",
       "book": "crewai-guide",
       "slug": "07-production-deployment"
     },
     {
       "type": "chapter",
-      "book": "notebooklm-guide",
-      "slug": "07-research-workflow"
+      "book": "crewai-guide",
+      "slug": "08-knowledge-sources"
+    },
+    {
+      "type": "chapter",
+      "book": "cursor-guide",
+      "slug": "01-what-is-cursor"
+    },
+    {
+      "type": "chapter",
+      "book": "cursor-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "cursor-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "cursor-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "cursor-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "cursor-guide",
+      "slug": "06-mcp-servers"
     },
     {
       "type": "chapter",
@@ -3981,72 +3692,122 @@
     {
       "type": "chapter",
       "book": "dify-guide",
+      "slug": "01-what-is-dify"
+    },
+    {
+      "type": "chapter",
+      "book": "dify-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "dify-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "dify-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "dify-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "dify-guide",
+      "slug": "06-rag-knowledge-base"
+    },
+    {
+      "type": "chapter",
+      "book": "dify-guide",
       "slug": "07-self-hosting"
     },
     {
       "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "07-source-control-team"
+      "book": "embodied-ai-guide",
+      "slug": "01-robot-foundation-models"
     },
     {
       "type": "chapter",
-      "book": "bolt-new-guide",
-      "slug": "07-team-collaboration"
+      "book": "embodied-ai-guide",
+      "slug": "02-robot-simulation-sim2real"
     },
     {
       "type": "chapter",
-      "book": "vercel-ai-sdk-guide",
-      "slug": "07-testing-observability"
+      "book": "embodied-ai-guide",
+      "slug": "03-long-horizon-robot-tasks"
     },
     {
       "type": "chapter",
-      "book": "ai-engineer",
-      "slug": "08-career-path"
+      "book": "gamma-guide",
+      "slug": "01-what-is-gamma"
     },
     {
       "type": "chapter",
-      "book": "jr-academy-guide",
-      "slug": "08-faq"
+      "book": "gamma-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "windsurf-guide",
-      "slug": "08-fullstack-project"
+      "book": "gamma-guide",
+      "slug": "03-core-features"
     },
     {
       "type": "chapter",
-      "book": "crewai-guide",
-      "slug": "08-knowledge-sources"
+      "book": "gamma-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
-      "book": "n8n-workflow-automation",
-      "slug": "08-monitoring-production"
+      "book": "gamma-guide",
+      "slug": "05-faq"
     },
     {
       "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "08-parallel-dev-worktree"
+      "book": "gamma-guide",
+      "slug": "06-template-customization"
     },
     {
       "type": "chapter",
-      "book": "v0-guide",
-      "slug": "08-production-checklist"
+      "book": "gamma-guide",
+      "slug": "07-export-workflows"
     },
     {
       "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "08-prompt-testing"
+      "book": "github-copilot-guide",
+      "slug": "01-what-is-github-copilot"
     },
     {
       "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "09-prompt-security"
+      "book": "github-copilot-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "claude-code-guide",
-      "slug": "09-subagent-design"
+      "book": "github-copilot-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "github-copilot-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "github-copilot-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "github-copilot-guide",
+      "slug": "06-multi-model-guide"
+    },
+    {
+      "type": "chapter",
+      "book": "github-copilot-guide",
+      "slug": "07-ai-code-review"
     },
     {
       "type": "chapter",
@@ -4330,168 +4091,298 @@
     },
     {
       "type": "chapter",
-      "book": "prompt-engineering",
-      "slug": "10-claude-md-practice"
+      "book": "jr-academy-guide",
+      "slug": "01-quick-start"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "01-agent-protocols-map"
+      "book": "jr-academy-guide",
+      "slug": "02-membership-tiers"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "02-mcp-spec-changes"
+      "book": "jr-academy-guide",
+      "slug": "03-cert-master"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "03-mcp-apps"
+      "book": "jr-academy-guide",
+      "slug": "04-job-hunter"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "04-a2a-protocol"
+      "book": "jr-academy-guide",
+      "slug": "05-uni-mate"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "05-ag-ui-and-a2ui"
+      "book": "jr-academy-guide",
+      "slug": "06-bootcamps"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "06-webmcp"
+      "book": "jr-academy-guide",
+      "slug": "07-account-billing"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "07-agent-identity-authorization"
+      "book": "jr-academy-guide",
+      "slug": "08-faq"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "08-agent-payments"
+      "book": "jules-guide",
+      "slug": "01-what-is-jules"
     },
     {
       "type": "chapter",
-      "book": "agent-protocols-guide",
-      "slug": "09-agent-ready-website"
+      "book": "jules-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "01-agent-security-map"
+      "book": "jules-guide",
+      "slug": "03-core-features"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "02-malicious-skills-supply-chain"
+      "book": "jules-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "03-coding-agent-config-worms"
+      "book": "jules-guide",
+      "slug": "05-faq"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "04-sandbox-escape"
+      "book": "kiro-guide",
+      "slug": "01-what-is-kiro"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "05-agent-monitoring-and-overreach"
+      "book": "kiro-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "06-reward-hacking"
+      "book": "kiro-guide",
+      "slug": "03-core-features"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "07-defend-agentic-attacks"
+      "book": "kiro-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "08-post-quantum-migration"
+      "book": "kiro-guide",
+      "slug": "05-faq"
     },
     {
       "type": "chapter",
-      "book": "agent-security-guide",
-      "slug": "09-private-ai-inference"
+      "book": "kiro-guide",
+      "slug": "06-workflows"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "01-voice-agents"
+      "book": "kiro-guide",
+      "slug": "07-kiro-web-and-crew"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "02-realtime-vision"
+      "book": "lovable-guide",
+      "slug": "01-what-is-lovable"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "03-computer-use-agents"
+      "book": "lovable-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "embodied-ai-guide",
-      "slug": "01-robot-foundation-models"
+      "book": "lovable-guide",
+      "slug": "03-core-features"
     },
     {
       "type": "chapter",
-      "book": "embodied-ai-guide",
-      "slug": "02-robot-simulation-sim2real"
+      "book": "lovable-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
-      "book": "embodied-ai-guide",
-      "slug": "03-long-horizon-robot-tasks"
+      "book": "lovable-guide",
+      "slug": "05-faq"
     },
     {
       "type": "chapter",
-      "book": "ai-for-science-guide",
-      "slug": "01-ai-math-proofs-and-lean"
+      "book": "lovable-guide",
+      "slug": "06-supabase-integration"
     },
     {
       "type": "chapter",
-      "book": "ai-for-science-guide",
-      "slug": "02-ai-scientist"
+      "book": "lovable-guide",
+      "slug": "07-deploy-production"
     },
     {
       "type": "chapter",
-      "book": "ai-for-science-guide",
-      "slug": "03-self-driving-labs"
+      "book": "manus-guide",
+      "slug": "01-what-is-manus"
     },
     {
       "type": "chapter",
-      "book": "ai-for-science-guide",
-      "slug": "04-ai-coding-for-research"
+      "book": "manus-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "04-browser-agents"
+      "book": "manus-guide",
+      "slug": "03-core-features"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "05-layered-image-editing"
+      "book": "manus-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "06-video-and-world-generation"
+      "book": "manus-guide",
+      "slug": "05-faq"
     },
     {
       "type": "chapter",
-      "book": "realtime-multimodal-guide",
-      "slug": "07-ai-music-generation"
+      "book": "manus-guide",
+      "slug": "06-manus-2-new-architecture"
+    },
+    {
+      "type": "chapter",
+      "book": "manus-guide",
+      "slug": "07-mcp-connectors-integrations"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "00-research-notes"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "01-what-is-n8n"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "02-five-killer-workflows"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "03-self-hosting-deployment"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "04-ai-agent-advanced"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "05-mcp-integration"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-guide",
+      "slug": "06-error-handling-monitoring"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "01-what-is-n8n"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "04-ai-agent"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "05-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "06-http-request-api"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "07-source-control-team"
+    },
+    {
+      "type": "chapter",
+      "book": "n8n-workflow-automation",
+      "slug": "08-monitoring-production"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "01-what-is-notebooklm"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "06-audio-overview-deep"
+    },
+    {
+      "type": "chapter",
+      "book": "notebooklm-guide",
+      "slug": "07-research-workflow"
     },
     {
       "type": "chapter",
@@ -4525,53 +4416,298 @@
     },
     {
       "type": "chapter",
-      "book": "ai-rules-for-developers",
-      "slug": "01-eu-ai-act"
+      "book": "openhands-guide",
+      "slug": "01-what-is-openhands"
     },
     {
       "type": "chapter",
-      "book": "ai-rules-for-developers",
-      "slug": "02-china-ai-rules"
+      "book": "openhands-guide",
+      "slug": "02-getting-started"
     },
     {
       "type": "chapter",
-      "book": "ai-rules-for-developers",
-      "slug": "03-australia-ai-rules"
+      "book": "openhands-guide",
+      "slug": "03-core-features"
     },
     {
       "type": "chapter",
-      "book": "ai-rules-for-developers",
-      "slug": "04-us-ai-rules"
+      "book": "openhands-guide",
+      "slug": "04-advanced-tips"
     },
     {
       "type": "chapter",
-      "book": "ai-rules-for-developers",
-      "slug": "05-copyright-and-training-data"
+      "book": "openhands-guide",
+      "slug": "05-faq"
     },
     {
       "type": "chapter",
-      "book": "ai-rules-for-developers",
-      "slug": "06-ai-content-labels"
+      "book": "openhands-guide",
+      "slug": "06-planning-mode"
     },
     {
       "type": "chapter",
-      "book": "ai-search-guide",
-      "slug": "01-how-ai-search-cites-websites"
+      "book": "openhands-guide",
+      "slug": "07-automations-cost-tracking"
     },
     {
       "type": "chapter",
-      "book": "ai-search-guide",
-      "slug": "02-search-console-ai-data"
+      "book": "prompt-engineering",
+      "slug": "01-what-is-prompt"
     },
     {
       "type": "chapter",
-      "book": "ai-search-guide",
-      "slug": "03-llms-txt"
+      "book": "prompt-engineering",
+      "slug": "02-basic-techniques"
     },
     {
       "type": "chapter",
-      "book": "ai-search-guide",
-      "slug": "04-ai-crawler-control"
+      "book": "prompt-engineering",
+      "slug": "03-advanced-patterns"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "04-real-world-templates"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "05-common-mistakes"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "06-multimodal-prompting"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "07-agentic-prompt-design"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "08-prompt-testing"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "09-prompt-security"
+    },
+    {
+      "type": "chapter",
+      "book": "prompt-engineering",
+      "slug": "10-claude-md-practice"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "01-voice-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "02-realtime-vision"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "03-computer-use-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "04-browser-agents"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "05-layered-image-editing"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "06-video-and-world-generation"
+    },
+    {
+      "type": "chapter",
+      "book": "realtime-multimodal-guide",
+      "slug": "07-ai-music-generation"
+    },
+    {
+      "type": "chapter",
+      "book": "replit-agent-guide",
+      "slug": "01-what-is-replit-agent"
+    },
+    {
+      "type": "chapter",
+      "book": "replit-agent-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "replit-agent-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "replit-agent-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "replit-agent-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "01-what-is-trae"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "06-real-project-workflow"
+    },
+    {
+      "type": "chapter",
+      "book": "trae-guide",
+      "slug": "07-pitfalls-and-2026-updates"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "01-what-is-v0"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "06-supabase-fullstack"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "07-platform-api"
+    },
+    {
+      "type": "chapter",
+      "book": "v0-guide",
+      "slug": "08-production-checklist"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "01-what-is-vercel-ai-sdk"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "06-mcp-integration"
+    },
+    {
+      "type": "chapter",
+      "book": "vercel-ai-sdk-guide",
+      "slug": "07-testing-observability"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "01-what-is-windsurf"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "02-getting-started"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "03-core-features"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "04-advanced-tips"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "05-faq"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "06-cascade-debugging"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "07-git-integration"
+    },
+    {
+      "type": "chapter",
+      "book": "windsurf-guide",
+      "slug": "08-fullstack-project"
     },
     {
       "type": "story",
@@ -4580,102 +4716,6 @@
     {
       "type": "story",
       "slug": "bob-civil-to-devops"
-    },
-    {
-      "type": "book",
-      "slug": "ai-at-work-guide"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-at-work-guide",
-      "slug": "01-ai-and-entry-level-jobs"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-at-work-guide",
-      "slug": "02-ai-resume-screening"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-at-work-guide",
-      "slug": "03-ai-firing-rules"
-    },
-    {
-      "type": "book",
-      "slug": "ai-evals-safety-guide"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "01-how-to-read-system-card"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "02-ai-risk-levels"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "03-metr-time-horizon"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "04-llm-hallucination-tests"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "05-ai-interpretability"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "06-model-constitution-and-spec"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-evals-safety-guide",
-      "slug": "07-ai-sandbagging"
-    },
-    {
-      "type": "book",
-      "slug": "ai-in-daily-life"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-in-daily-life",
-      "slug": "01-ai-glasses"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-in-daily-life",
-      "slug": "02-ai-companion-chat"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-in-daily-life",
-      "slug": "03-ai-toys"
-    },
-    {
-      "type": "book",
-      "slug": "ai-infrastructure-guide"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-infrastructure-guide",
-      "slug": "01-gpu-tpu-trainium"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-infrastructure-guide",
-      "slug": "02-hbm-memory"
-    },
-    {
-      "type": "chapter",
-      "book": "ai-infrastructure-guide",
-      "slug": "03-pytorch-on-tpu-trainium"
     }
   ]
 }
