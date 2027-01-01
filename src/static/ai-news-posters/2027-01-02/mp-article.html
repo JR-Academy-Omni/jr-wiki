@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 日报 2027-01-02 · 公众号文章（内部）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --mp-primary: #ff5757;
+  --mp-highlight: #ffce44;
+  --mp-dark: #10162f;
+}
+</style>
+<link rel="stylesheet" href="../../_lib/mp-page.v1.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div>
+      <h1>📰 AI 日报 · <span>公众号文章</span> · 2027-01-02</h1>
+      <div class="sub">左侧 375px 手机预览 · 右侧进度 + 操作。点「📋 复制富文本」后粘到公众号编辑器，图片自动抓取 re-host。</div>
+    </div>
+    <div class="acts">
+      <a class="btn" href="./">← 回海报库</a>
+      <button class="btn" id="btn-copy-html">📋 复制富文本</button>
+      <button class="btn primary" id="btn-download-all" disabled>⬇ 下载 5 张 PNG</button>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="phone-bar">
+          <span><span class="dot"></span>mp.weixin.qq.com</span>
+          <span>375px · 预览</span>
+        </div>
+        <article class="mp" id="mp-article">
+<div class="mp-title">美国点名要尽快换掉的加密算法 / 一批州 AI 法生效 / Grok 5 开放 beta / Claude 用户起诉 Anthropic</div>
+<div class="mp-meta">
+  <span class="author">JR Academy AI 日报</span>
+  <span>·</span><span>2027-01-02</span>
+  <span>·</span><span>阅读约 8 分钟</span>
+</div>
+<div class="mp-lead">2027-01-02 AI 日报，今日 4 条：美国点名要尽快换掉的加密算法；一批美国州 AI 法 1 月 1 日生效；Grok 5 开放 beta 申请；Claude 设备检测引来集体诉讼。</div>
+<img class="mp-img" src="./poster-0.png" alt="图 1 · 合集海报" data-poster="poster-0" data-file="mp-01-summary.png">
+<div class="mp-caption">图 1 · 合集海报</div>
+<hr class="mp-divider">
+<div class="mp-hook">01 · 安全</div>
+<div class="mp-h2">美国点名要尽快换掉的加密算法</div>
+<img class="mp-img" src="./poster-1.png" alt="图 2 · 海报 01" data-poster="poster-1" data-file="mp-02-01-pqc-algorithms.png">
+<div class="mp-caption">图 2 · 海报 01</div>
+<div class="mp-oneline"><strong>一句话</strong>：原因是前沿 AI 实验室的数学发现。</div>
+<p>美国时间 12 月 30 日，多个安全与标准机构发布后续联合声明。理由写得很直白：美国政府认定，本国前沿 AI 实验室（声明里叫 SI labs）的数学发现，对部分传统公钥密码学构成风险。</p>
+<p>清单分两档。DSA、已弃用的 Diffie-Hellman 群组（如 IKE group 22、23、24）和基于配对的椭圆曲线密码学最脆弱，要求立即缓解。P-384、P-521 以外的素数域椭圆曲线也要加速迁到后量子算法，声明举的例子是 ECDH P-256、ECDSA P-256 和 Ed25519。</p>
+<p>别理解成「今天就被破解了」。CyberScoop 引述官员说法：和 12 月初那份声明相比，没有发现让情况变得更糟的新信息，这次是帮防守方排优先级。</p>
+<p>能马上做的事：盘点 TLS 证书、SSH 密钥、代码签名和 JWT 签名分别用了什么算法。高价值资产、面向公网的系统、需要长期保密的数据排前面。</p>
+<div class="mp-source">来源：<a href="https://nist.gov">nist.gov</a> · <a href="https://cyberscoop.com">cyberscoop.com</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">02 · 监管</div>
+<div class="mp-h2">一批美国州 AI 法 1 月 1 日生效</div>
+<img class="mp-img" src="./poster-2.png" alt="图 3 · 海报 02" data-poster="poster-2" data-file="mp-03-02-state-ai-laws.png">
+<div class="mp-caption">图 3 · 海报 02</div>
+<div class="mp-oneline"><strong>一句话</strong>：招聘和监控员工用 AI，多了告知义务。</div>
+<p>科罗拉多的 SB 26-189 针对「自动决策技术」。只要它实质影响就业、教育、住房、贷款、保险、医疗等决定，开发者要给部署方提供技术文档，写明用途、训练数据类别和已知局限；部署方要在用户接触时给出清晰提示。结果对当事人不利的，30 天内要用平实语言说明这套系统起了什么作用，当事人可以要求更正数据和人工复核。</p>
+<p>Bloomberg Law 提到，加州同一天开始要求雇主在使用 AI 时做披露和人工监督，另有几项限制员工监控的法律生效。同一篇报道也提醒：xAI 和美国司法部对科罗拉多这部法提出了法律挑战，州政府的执行可能推迟。</p>
+<p>给做产品的团队：如果有美国用户，并且 AI 参与筛简历、打分、推荐录用，现在就把日志和「人工复核」入口补上。具体适用范围请让法务对照原文。</p>
+<div class="mp-source">来源：<a href="https://leg.colorado.gov">leg.colorado.gov</a> · <a href="https://news.bloomberglaw.com">news.bloomberglaw.com</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">03 · 模型</div>
+<div class="mp-h2">Grok 5 开放 beta 申请</div>
+<img class="mp-img" src="./poster-3.png" alt="图 4 · 海报 03" data-poster="poster-3" data-file="mp-04-03-grok-5-beta.png">
+<div class="mp-caption">图 4 · 海报 03</div>
+<div class="mp-oneline"><strong>一句话</strong>：跑分跳升明显，厂商自测部分要打折看。</div>
+<p>SpaceXSI 发布 Grok 5 beta，主打编码、工程和知识工作，需要申请加入。标价是每百万输入 token 2 美元、输出 6 美元、缓存 token 0.2 美元，beta 期间 API 半价。官方说长上下文（1M）在 beta 结束后按标准价 3 倍提供。</p>
+<p>官方称它在 SpaceX 和 Tesla 的真实工程评测上超过所有公开模型。这两套是自家评测，外部没法复现。Latent Space 的汇总里，它在 Artificial Analysis 智能指数上比 Grok 4.7 高了 25 分。这个跳幅是实的，但综合指数高不代表你的场景一定好用。</p>
+<p>建议：挑 10 到 20 个你真实做过的任务，和现在用的模型并排跑，记成功率和单任务成本。半价期的账单不能拿来做预算。</p>
+<div class="mp-source">来源：<a href="https://spacexsi.com">spacexsi.com</a> · <a href="https://latent.space">latent.space</a></div>
+<hr class="mp-divider">
+<div class="mp-hook">04 · 隐私</div>
+<div class="mp-h2">Claude 设备检测引来集体诉讼</div>
+<img class="mp-img" src="./poster-4.png" alt="图 5 · 海报 04" data-poster="poster-4" data-file="mp-05-04-claude-lawsuit.png">
+<div class="mp-caption">图 5 · 海报 04</div>
+<div class="mp-oneline"><strong>一句话</strong>：起诉书里的说法还只是指控。</div>
+<p>12 月 30 日，案件 Boswell et al. v. Anthropic 在加州北区联邦法院立案。起因是 Claude Desktop 里的反欺诈测试 Umber Finch，Anthropic 称它在 12 月 15 日到 27 日运行，覆盖不到 10% 的个人账号，现在已关闭、数据在删。</p>
+<p>起诉书的主张包括：检测随常规更新下发，更新说明里没提；应用向 Anthropic 服务器请求许可，却没问用户；用户没有拒绝开关。原告要求赔偿，并要求今后做类似检查前单独取得知情同意。这些都是指控，法院还没有认定。</p>
+<p>对开发者的提醒很具体：反滥用模块要读设备信息，就在安装或首次运行时说清楚读什么、为什么读，给一个能拒绝的选项。</p>
+<div class="mp-source">来源：<a href="https://hallattorneys.com">hallattorneys.com</a> · <a href="https://tomshardware.com">tomshardware.com</a></div>
+<hr class="mp-divider">
+<div class="mp-quickview">
+  <h3>📌 今日速览</h3>
+  <ul>
+    <li><strong>安全</strong>：美国点名要尽快换掉的加密算法</li>
+    <li><strong>监管</strong>：一批美国州 AI 法 1 月 1 日生效</li>
+    <li><strong>模型</strong>：Grok 5 开放 beta 申请</li>
+    <li><strong>隐私</strong>：Claude 设备检测引来集体诉讼</li>
+  </ul>
+</div>
+<div class="mp-cta">
+  <div class="big">🎯 想每天 9 点收到 AI 日报？</div>
+  <div class="sub">关注 JR Academy 公众号 · 回复「AI 日报」自动订阅<br>官网 jracademy.ai/blog · 历史日报全开放</div>
+</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="card">
+        <h2>🎯 发稿就绪 <span class="tag">READY</span></h2>
+        <div class="render-status done" id="render-status">✅ 文章已就绪，点「📋 复制富文本」粘到公众号</div>
+        <p style="margin-top:10px">海报走同目录 <code>./poster-0.png</code> ~ <code>./poster-4.png</code>（CI 部署时 puppeteer 产出，WeChat 粘贴时自动抓取 re-host）。本地 <code>bun run render:posters</code> 手动生成。</p>
+      </div>
+
+      <div class="card">
+        <h2>📊 稿件信息 <span class="tag">META</span></h2>
+        <div class="stat-grid">
+          <div class="stat-item"><div class="v">1909</div><div class="k">字数</div></div>
+          <div class="stat-item"><div class="v">5</div><div class="k">海报</div></div>
+          <div class="stat-item"><div class="v">4</div><div class="k">新闻</div></div>
+          <div class="stat-item"><div class="v">5</div><div class="k">分钟读</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🚀 发稿 2 步 <span class="tag">FLOW</span></h2>
+        <ol>
+          <li><strong>点「📋 复制富文本」</strong>：图片 URL 自动转成 <code>https://jr-academy-ai.github.io/...</code> 绝对地址。</li>
+          <li><strong>粘到公众号编辑器</strong>：<code>mp.weixin.qq.com</code> → <code>⌘/Ctrl+V</code> → 图文自动 re-host → 预览 → 发布。</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>⚙️ 日志 <span class="tag">LOG</span></h2>
+        <div id="log"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="../../_lib/mp-inline.v1.js"></script>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：所有复制/粘贴逻辑在 ../../_lib/mp-inline.v1.js。
+ * 数据来源：src/data/ai-daily/2027-01-02.json → build/pipelines/ai-daily.pipeline.ts 生成。
+ * 请勿手改此文件。
+ * ------------------------------------------------------------------ */
+MpInline.init({
+  articleSel: '#mp-article',
+  copyBtnSel: '#btn-copy-html',
+  brand: {"primary":"#ff5757","highlight":"#ffce44","dark":"#10162f","onDark":"#ffffff"},
+  onStatus: (msg, kind) => {
+    const el = document.getElementById('render-status');
+    if (el) { el.textContent = msg; el.className = 'render-status ' + (kind || ''); }
+  },
+  onLog: (msg) => {
+    const log = document.getElementById('log');
+    if (log) log.textContent += msg + '\n';
+  },
+});
+</script>
+</body>
+</html>

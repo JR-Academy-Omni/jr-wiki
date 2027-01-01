@@ -1,0 +1,295 @@
+<!doctype html>
+
+<!-- 由 build/pipelines/ai-daily.pipeline.ts 自动生成 -->
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 每日头条海报 · 2027-01-02（Canvas 版）</title>
+<meta name="description" content="2027-01-02 AI 日报 · 1 张合集 + 5 张单图海报，Canvas 2D 原生绘制，自带二维码扫码看原文。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="../_lib/poster-renderer.v2.js"></script>
+</head>
+<body>
+<script>
+/* ------------------------------------------------------------------
+ * 薄壳页面：只放数据 + 一次 renderAll() 调用。
+ * 所有画法 / UI / 事件都在 ../_lib/poster-renderer.v2.js 里。
+ * 数据来源：src/data/ai-daily/2027-01-02.json
+ * 由 build/pipelines/ai-daily.pipeline.ts 自动生成，请勿手改此文件。
+ * ------------------------------------------------------------------ */
+
+const POSTER_DATA = {
+  "date": "2027-01-02",
+  "summary": {
+    "hook": [
+      {
+        "text": "美国点名要尽快换掉的加密算法"
+      },
+      {
+        "text": "一批美国州 AI 法 1 月 1 日生效"
+      },
+      {
+        "text": "Grok 5 开放 beta 申请"
+      }
+    ],
+    "sub": "今天四条：加密算法、州 AI 法、Grok 5、隐私诉讼。",
+    "items": [
+      {
+        "num": "01",
+        "cat": "安全",
+        "numColor": "#EF4444",
+        "t": "美国点名要尽快换掉的加密算法"
+      },
+      {
+        "num": "02",
+        "cat": "监管",
+        "numColor": "#F59E0B",
+        "t": "一批美国州 AI 法 1 月 1 日生效"
+      },
+      {
+        "num": "03",
+        "cat": "模型",
+        "numColor": "#2563EB",
+        "t": "Grok 5 开放 beta 申请"
+      },
+      {
+        "num": "04",
+        "cat": "隐私",
+        "numColor": "#8B5CF6",
+        "t": "Claude 设备检测引来集体诉讼"
+      }
+    ]
+  },
+  "news": [
+    {
+      "slug": "01-pqc-algorithms",
+      "idx": "01",
+      "catText": "安全",
+      "accent": "#EF4444",
+      "bg": {
+        "top": "安全",
+        "mid": "PQC",
+        "bot": "2027.01.02",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "美国点名要尽快换掉的加密算法"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "原因是前沿 AI 实验室的数学发现。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "美国多机构发联合声明，DSA、旧 DH 群组、配对曲线、P-256、Ed25519 等需加速迁移"
+        },
+        {
+          "k": "为什么重要",
+          "v": "DSA、旧 DH 群组和配对密码学被要求立即缓解"
+        },
+        {
+          "k": "对你的影响",
+          "v": "盘一下 TLS、SSH、签名里用了哪些曲线和密钥算法"
+        }
+      ],
+      "src": "📎 nist.gov · cyberscoop.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "claim": "需加速迁移的原因",
+          "quote": "the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography."
+        },
+        {
+          "type": "independent",
+          "publisher": "CyberScoop",
+          "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+          "claim": "声明内容与背景",
+          "quote": "U.S. national security agencies urged speedier migration to post-quantum cryptography on Wednesday for several encryption algorithms"
+        }
+      ]
+    },
+    {
+      "slug": "02-state-ai-laws",
+      "idx": "02",
+      "catText": "监管",
+      "accent": "#F59E0B",
+      "bg": {
+        "top": "监管",
+        "mid": "AI Law",
+        "bot": "2027.01.02",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "一批美国州 AI 法 1 月 1 日生效"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "招聘和监控员工用 AI，多了告知义务。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "加州、科罗拉多等州的 AI 相关法律 1 月 1 日起生效"
+        },
+        {
+          "k": "为什么重要",
+          "v": "科罗拉多要求告知、解释不利决定并提供人工复核"
+        },
+        {
+          "k": "对你的影响",
+          "v": "做招聘或信贷类产品，要能说清 AI 参与了哪一步"
+        }
+      ],
+      "src": "📎 leg.colorado.gov · news.bloomberglaw.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Colorado General Assembly",
+          "url": "https://leg.colorado.gov/bills/sb26-189",
+          "claim": "开发者义务起始日",
+          "quote": "starting January 1, 2027, to provide a deployer of a covered ADMT (deployer) with technical documentation describing the covered ADMT's intended uses"
+        },
+        {
+          "type": "independent",
+          "publisher": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/daily-labor-report/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check",
+          "claim": "加州与科罗拉多雇主义务",
+          "quote": "On New Year’s Day, California and Colorado will impose disclosure and human oversight requirements on employers’ use of artificial intelligence."
+        }
+      ]
+    },
+    {
+      "slug": "03-grok-5-beta",
+      "idx": "03",
+      "catText": "模型",
+      "accent": "#2563EB",
+      "bg": {
+        "top": "模型",
+        "mid": "Grok 5",
+        "bot": "2027.01.02",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Grok 5 开放 beta 申请"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "跑分跳升明显，厂商自测部分要打折看。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "SpaceXSI 发布 Grok 5 beta，面向编码、工程和知识工作"
+        },
+        {
+          "k": "为什么重要",
+          "v": "标价输入 2 美元、输出 6 美元每百万 token，beta 期 API 半价"
+        },
+        {
+          "k": "对你的影响",
+          "v": "拿自己的任务对比测一轮，别只看榜单"
+        }
+      ],
+      "src": "📎 spacexsi.com · latent.space",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "SpaceXSI",
+          "url": "https://spacexsi.com/news/grok-5",
+          "claim": "定价与 beta 折扣",
+          "quote": "Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens. During the beta, API pricing is 50% off"
+        },
+        {
+          "type": "independent",
+          "publisher": "Latent Space",
+          "url": "https://latent.space/p/ainews-grok-5/",
+          "claim": "独立指数上的提升",
+          "quote": "The 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index"
+        }
+      ]
+    },
+    {
+      "slug": "04-claude-lawsuit",
+      "idx": "04",
+      "catText": "隐私",
+      "accent": "#8B5CF6",
+      "bg": {
+        "top": "隐私",
+        "mid": "Claude",
+        "bot": "2027.01.02",
+        "topRight": ""
+      },
+      "title": [
+        {
+          "text": "Claude 设备检测引来集体诉讼"
+        }
+      ],
+      "oneline": [
+        {
+          "text": "起诉书里的说法还只是指控。"
+        }
+      ],
+      "bullets": [
+        {
+          "k": "发生了什么",
+          "v": "两名付费用户 12 月 30 日在旧金山联邦法院起诉 Anthropic"
+        },
+        {
+          "k": "为什么重要",
+          "v": "原告要求以后做类似检查前单独征得知情同意"
+        },
+        {
+          "k": "对你的影响",
+          "v": "桌面应用要采设备信息，先写清楚、先问用户"
+        }
+      ],
+      "src": "📎 hallattorneys.com · tomshardware.com",
+      "sourceEvidence": [
+        {
+          "type": "primary",
+          "publisher": "Hall Attorneys（原告律所）",
+          "url": "https://www.hallattorneys.com/news/anthropic-class-action",
+          "claim": "起诉时间与法院",
+          "quote": "filed December 30, 2026 in the U.S. District Court for the Northern District of California."
+        },
+        {
+          "type": "independent",
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+          "claim": "起诉方与时间",
+          "quote": "filed a proposed class action lawsuit against Anthropic on December 30."
+        }
+      ]
+    }
+  ],
+  "mp": {
+    "title": "美国点名要尽快换掉的加密算法 / 一批州 AI 法生效 / Grok 5 开放 beta / Claude 用户起诉 Anthropic"
+  },
+  "articleUrl": "https://jracademy.ai/blog/ai-daily-2027-01-02"
+};
+
+PosterRenderer.renderAll({
+  DATE: POSTER_DATA.date,
+  SUMMARY: POSTER_DATA.summary,
+  NEWS: POSTER_DATA.news,
+  articleUrl: POSTER_DATA.articleUrl,
+  // 高度完全随内容自适应（renderer v2 不再 snap 到离散档位）
+  FLEX_HEIGHT: true,
+});
+</script>
+</body>
+</html>
